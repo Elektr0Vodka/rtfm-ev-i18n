@@ -4213,7 +4213,7 @@
     "_ai": true
   },
   "chat_mcoimg_undecodable_detail": {
-    "value": "MCOimg v3-afbeelding, {bytes} bytes. De gegevens konden niet worden gedecodeerd.",
+    "value": "MCOimg {version}-afbeelding, {bytes} bytes. De gegevens konden niet worden gedecodeerd.",
     "_ai": true
   },
   "chat_group_data_placeholder": {

@@ -4189,7 +4189,7 @@
     "_ai": true
   },
   "chat_mcoimg_detail": {
-    "value": "MCOimg v3, {width}×{height} px, {bytes} Bytes",
+    "value": "MCOimg {version}, {width}×{height} px, {bytes} Bytes",
     "_ai": true
   },
   "chat_mcoimg_undecodable": {
@@ -4197,7 +4197,7 @@
     "_ai": true
   },
   "chat_mcoimg_undecodable_detail": {
-    "value": "MCOimg-v3-Bild, {bytes} Bytes. Die Daten ließen sich nicht dekodieren.",
+    "value": "MCOimg-{version}-Bild, {bytes} Bytes. Die Daten ließen sich nicht dekodieren.",
     "_ai": true
   },
   "chat_group_data_placeholder": {
