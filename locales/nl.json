@@ -7321,6 +7321,18 @@
     "value": "Laad opnieuw om de nieuwe versie te gebruiken.",
     "_ai": true
   },
+  "page_error_title": {
+    "value": "Deze pagina kon niet worden geladen.",
+    "_ai": true
+  },
+  "page_error_body": {
+    "value": "De app is misschien bijgewerkt, of de verbinding viel even weg. Laad opnieuw om het nog eens te proberen; de andere pagina's werken nog.",
+    "_ai": true
+  },
+  "page_error_reload": {
+    "value": "Opnieuw laden",
+    "_ai": true
+  },
   "toast_app_updated_reload": {
     "value": "Opnieuw laden",
     "_ai": true
@@ -20241,6 +20253,22 @@
   },
   "settings_host_repeater_channels_heading": {
     "value": "Geblokkeerde kanalen",
+    "_ai": true
+  },
+  "settings_host_repeater_channels_desc": {
+    "value": "Een naam blokkeert alleen dat kanaal: het pakket moet bij de sleutel passen. Een hash-byte blokkeert elk kanaal met dezelfde byte, ongeveer 1 op 256.",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_name_placeholder": {
+    "value": "#kanaal of Public",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_add_name": {
+    "value": "Kanaal blokkeren",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_hash_only": {
+    "value": "alleen hash",
     "_ai": true
   },
   "settings_host_repeater_channel_hash_placeholder": {

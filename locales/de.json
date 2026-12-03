@@ -7287,6 +7287,18 @@
     "value": "Neu laden, um die neue Version zu nutzen.",
     "_ai": true
   },
+  "page_error_title": {
+    "value": "Diese Seite konnte nicht geladen werden.",
+    "_ai": true
+  },
+  "page_error_body": {
+    "value": "Die App wurde vielleicht aktualisiert, oder die Verbindung war kurz weg. Lade neu, um es noch einmal zu versuchen; die anderen Seiten funktionieren weiter.",
+    "_ai": true
+  },
+  "page_error_reload": {
+    "value": "Neu laden",
+    "_ai": true
+  },
   "toast_app_updated_reload": {
     "value": "Neu laden",
     "_ai": true
@@ -20208,6 +20220,22 @@
   },
   "settings_host_repeater_channels_heading": {
     "value": "Blockierte Kanäle",
+    "_ai": true
+  },
+  "settings_host_repeater_channels_desc": {
+    "value": "Ein Name blockiert nur diesen Kanal: Das Paket muss zum Schlüssel passen. Ein Hash-Byte blockiert jeden Kanal mit demselben Byte, etwa 1 von 256.",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_name_placeholder": {
+    "value": "#kanal oder Public",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_add_name": {
+    "value": "Kanal blockieren",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_hash_only": {
+    "value": "nur Hash",
     "_ai": true
   },
   "settings_host_repeater_channel_hash_placeholder": {
