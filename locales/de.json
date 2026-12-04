@@ -1877,6 +1877,10 @@
     "value": "Gast-Passwort",
     "_ai": true
   },
+  "fleet_secret_kind_ro_password": {
+    "value": "Nur-Lese-Passwort",
+    "_ai": true
+  },
   "fleet_secret_kind_wifi": {
     "value": "WLAN",
     "_ai": true
@@ -11078,6 +11082,51 @@
     "value": "Repeater und Room-Server zu map.meshcore.io oder einem kompatiblen Karten-API-Endpunkt hochladen.",
     "_ai": true
   },
+  "settings_fanout_type_observer_poll": {
+    "value": "Observer-Abfragewerte",
+    "_ai": true
+  },
+  "settings_fanout_desc_observer_poll": {
+    "value": "Signierte Repeater-Messwerte empfangen, die DMC-Observer-Firmware über MQTT veröffentlicht, und sie dem Telemetrieverlauf der Repeater hinzufügen. Nur Empfang, kein Funkverkehr.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_desc": {
+    "value": "Abonniert die Messwerte und Abfrageschlüssel-Bindungen, die Observer-Repeater mit der Poll-Firmware veröffentlichen. Ein Messwert wird nur gespeichert, wenn seine Signatur gültig ist, er jünger als eine Stunde ist, er neuer ist als der letzte dieses Observers für diesen Repeater und der Repeater einer deiner Kontakte ist. Es wird nichts gefunkt oder an den Broker veröffentlicht.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_iata_label": null,
+  "settings_fanout_observer_poll_iata_placeholder": {
+    "value": "Leer = alle Regionen",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_allowlist_label": {
+    "value": "Nur diese Observer (optional)",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_allowlist_hint": {
+    "value": "Öffentliche Schlüssel der Observer, einer pro Zeile. Leer lassen, um jeden Observer mit gültiger Signatur anzunehmen.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_seen_title": {
+    "value": "Gesehene Observer",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_seen_empty": {
+    "value": "Noch keine Observer-Messwerte angenommen.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_seen_counts": {
+    "value": "{readings} Messwerte gespeichert, {targets} Repeater",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_binding_verified": {
+    "value": "Abfrageschlüssel verifiziert",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_binding_missing": {
+    "value": "Kein verifizierter Abfrageschlüssel",
+    "_ai": true
+  },
   "settings_fanout_meshrank_topic_required": {
     "value": "MeshRank-Pakettopic ist erforderlich",
     "_ai": true
@@ -14245,6 +14294,38 @@
   },
   "repeater_telemetry_source_snmp": {
     "value": "Quelle: SNMP",
+    "_ai": true
+  },
+  "repeater_telemetry_source_observer_poll": {
+    "value": "Quelle: Observer-Abfrage durch {name}",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_key_verified": {
+    "value": "Abfrageschlüssel verifiziert",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_key_unverified": {
+    "value": "Abfrageschlüssel nicht verifiziert",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_key_none": {
+    "value": "Kein Abfrageschlüssel genannt",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_access_guest": {
+    "value": "Gast-Login",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_access_read_only": {
+    "value": "Nur-Lese-Login",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_access_read_write": {
+    "value": "Lese-Schreib-Login",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_signal": {
+    "value": "Observer-Verbindung: SNR {snr} dB, RSSI {rssi} dBm",
     "_ai": true
   },
   "map_popup_reading_age": {
@@ -19511,6 +19592,10 @@
   },
   "repeater_settings_guest_password": {
     "value": "Gastpasswort",
+    "_ai": true
+  },
+  "repeater_settings_ro_password": {
+    "value": "Nur-Lese-Passwort (1.19+)",
     "_ai": true
   },
   "repeater_settings_radio": {
@@ -26022,6 +26107,30 @@
   },
   "sensor_push_unsupported": {
     "value": "Für Push nicht unterstützt",
+    "_ai": true
+  },
+  "sensor_push_hint_repeater": {
+    "value": "Der Repeater sendet selbst neue Messwerte, wenn sich ein markierter Wert um mehr als das Minimum ändert. Benötigt Repeater-Firmware 1.19 oder neuer und eine Nur-Lese- oder Admin-Anmeldung (kein Gast). Er sendet nur, wenn eine Scope-Region eingestellt ist. Abonnieren und Verlängern (etwa einmal pro Stunde) senden.",
+    "_ai": true
+  },
+  "sensor_push_no_channels_repeater": {
+    "value": "Lies zuerst die LPP-Telemetrie des Repeaters, um seine Kanäle zu sehen.",
+    "_ai": true
+  },
+  "sensor_push_error_refused_repeater": {
+    "value": "Der Repeater hat abgelehnt: prüfe, ob eine Scope-Region eingestellt ist und ob du als Nur-Lese oder Admin angemeldet bist, nicht als Gast.",
+    "_ai": true
+  },
+  "sensor_push_error_no_reply_repeater": {
+    "value": "Keine Antwort vom Repeater (Firmware älter als 1.19 antwortet nicht); neuer Versuch alle 15 Minuten, solange Push an ist.",
+    "_ai": true
+  },
+  "sensor_push_min_distance": {
+    "value": "Min. Abstand (m)",
+    "_ai": true
+  },
+  "sensor_push_movement_note": {
+    "value": "Bewegung: Push, wenn sich der Sensor um mehr als so viele Meter bewegt. Benötigt Sensor-Firmware 1.19 oder neuer und eine Admin-Anmeldung.",
     "_ai": true
   },
   "repeater_power_label": {

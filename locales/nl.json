@@ -1885,6 +1885,10 @@
     "value": "Gastwachtwoord",
     "_ai": true
   },
+  "fleet_secret_kind_ro_password": {
+    "value": "Alleen-lezen wachtwoord",
+    "_ai": true
+  },
   "fleet_secret_kind_wifi": {
     "value": "Wifi",
     "_ai": true
@@ -11080,6 +11084,54 @@
     "value": "Upload repeaters en roomservers naar map.meshcore.io of een compatibel map-API-eindpunt.",
     "_ai": true
   },
+  "settings_fanout_type_observer_poll": {
+    "value": "Observer-pollmetingen",
+    "_ai": true
+  },
+  "settings_fanout_desc_observer_poll": {
+    "value": "Ontvang ondertekende repeatermetingen die DMC-observerfirmware via MQTT publiceert en voeg ze toe aan de telemetriegeschiedenis van repeaters. Alleen ontvangen, geen radioverkeer.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_desc": {
+    "value": "Abonneert op de metingen en polling-sleutelkoppelingen die observer-repeaters met de pollfirmware publiceren. Een meting wordt alleen opgeslagen als de handtekening klopt, ze jonger is dan een uur, ze nieuwer is dan de vorige van die observer voor die repeater, en de repeater een van je contacten is. Er wordt niets via de radio verzonden of naar de broker gepubliceerd.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_iata_label": {
+    "value": "Regio (IATA)",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_iata_placeholder": {
+    "value": "Leeg = alle regio's",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_allowlist_label": {
+    "value": "Alleen deze observers (optioneel)",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_allowlist_hint": {
+    "value": "Publieke sleutels van observers, een per regel. Laat leeg om elke observer met een geldige handtekening te accepteren.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_seen_title": {
+    "value": "Geziene observers",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_seen_empty": {
+    "value": "Nog geen observermetingen geaccepteerd.",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_seen_counts": {
+    "value": "{readings} metingen opgeslagen, {targets} repeaters",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_binding_verified": {
+    "value": "Polling-sleutel geverifieerd",
+    "_ai": true
+  },
+  "settings_fanout_observer_poll_binding_missing": {
+    "value": "Geen geverifieerde polling-sleutel",
+    "_ai": true
+  },
   "settings_fanout_meshrank_topic_required": {
     "value": "MeshRank-pakkettopic is verplicht",
     "_ai": true
@@ -14256,6 +14308,38 @@
   },
   "repeater_telemetry_source_snmp": {
     "value": "Bron: SNMP",
+    "_ai": true
+  },
+  "repeater_telemetry_source_observer_poll": {
+    "value": "Bron: observer-poll door {name}",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_key_verified": {
+    "value": "Polling-sleutel geverifieerd",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_key_unverified": {
+    "value": "Polling-sleutel niet geverifieerd",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_key_none": {
+    "value": "Geen polling-sleutel genoemd",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_access_guest": {
+    "value": "gastlogin",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_access_read_only": {
+    "value": "alleen-lezen login",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_access_read_write": {
+    "value": "lezen-schrijven login",
+    "_ai": true
+  },
+  "repeater_telemetry_observer_signal": {
+    "value": "Obserververbinding: SNR {snr} dB, RSSI {rssi} dBm",
     "_ai": true
   },
   "map_popup_reading_age": {
@@ -19544,6 +19628,10 @@
   },
   "repeater_settings_guest_password": {
     "value": "Gastwachtwoord",
+    "_ai": true
+  },
+  "repeater_settings_ro_password": {
+    "value": "Alleen-lezen wachtwoord (1.19+)",
     "_ai": true
   },
   "repeater_settings_radio": {
@@ -26063,6 +26151,30 @@
   },
   "sensor_push_unsupported": {
     "value": "Niet geschikt voor push",
+    "_ai": true
+  },
+  "sensor_push_hint_repeater": {
+    "value": "De repeater stuurt zelf nieuwe metingen wanneer een aangevinkte waarde meer verandert dan het minimum. Vereist repeater-firmware 1.19 of nieuwer en een alleen-lezen- of admin-login (geen gast). Hij pusht alleen als er een scope-regio is ingesteld. Abonneren en verlengen (ongeveer eens per uur) zenden uit.",
+    "_ai": true
+  },
+  "sensor_push_no_channels_repeater": {
+    "value": "Lees eerst de LPP-telemetrie van de repeater om de kanalen te zien.",
+    "_ai": true
+  },
+  "sensor_push_error_refused_repeater": {
+    "value": "De repeater weigerde: controleer of er een scope-regio is ingesteld en of je als alleen-lezen of admin bent ingelogd, niet als gast.",
+    "_ai": true
+  },
+  "sensor_push_error_no_reply_repeater": {
+    "value": "Geen antwoord van de repeater (firmware ouder dan 1.19 antwoordt niet); nieuwe poging elke 15 minuten zolang push aan staat.",
+    "_ai": true
+  },
+  "sensor_push_min_distance": {
+    "value": "Min. afstand (m)",
+    "_ai": true
+  },
+  "sensor_push_movement_note": {
+    "value": "Beweging: push wanneer de sensor meer dan dit aantal meter verplaatst. Vereist sensor-firmware 1.19 of nieuwer en een admin-login.",
     "_ai": true
   },
   "repeater_power_label": {
