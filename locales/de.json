@@ -344,6 +344,95 @@
     "value": "Löschen",
     "_ai": true
   },
+  "picture_send_button": {
+    "value": "Bild senden",
+    "_ai": true
+  },
+  "picture_send_title": {
+    "value": "Bild senden",
+    "_ai": true
+  },
+  "picture_send_description_channel": {
+    "value": "Das Bild wird klein genug für ein Kanal-Datagramm gemacht (höchstens {budget} Bytes mit deinem Knotennamen). Senden strahlt aus.",
+    "_ai": true
+  },
+  "picture_send_description_dm": {
+    "value": "Das Bild wird klein genug für eine Direktnachricht gemacht (höchstens {budget} Bytes). Senden strahlt aus.",
+    "_ai": true
+  },
+  "picture_send_choose": {
+    "value": "Bild auswählen",
+    "_ai": true
+  },
+  "picture_send_compression": {
+    "value": "Kompression",
+    "_ai": true
+  },
+  "picture_send_compression_normal": {
+    "value": "Normal (schnell)",
+    "_ai": true
+  },
+  "picture_send_compression_high": {
+    "value": "Hoch (langsamer, etwas kleiner)",
+    "_ai": true
+  },
+  "picture_send_palette": {
+    "value": "Farben",
+    "_ai": true
+  },
+  "picture_send_encoding": {
+    "value": "Wird kodiert...",
+    "_ai": true
+  },
+  "picture_send_too_large": {
+    "value": "Dieses Bild passt nicht in {budget} Bytes, auch nicht sehr klein. Versuche weniger Farben oder ein einfacheres Bild.",
+    "_ai": true
+  },
+  "picture_send_preview": {
+    "value": "Vorschau des Bildes, wie es gesendet wird",
+    "_ai": true
+  },
+  "picture_send_bytes": {
+    "value": "{size} / {budget} Bytes",
+    "_ai": true
+  },
+  "picture_send_dimensions": null,
+  "picture_send_failed": {
+    "value": "Bild konnte nicht gesendet werden",
+    "_ai": true
+  },
+  "delete_contact_title": {
+    "value": "\"{name}\" löschen?",
+    "_ai": true
+  },
+  "delete_contact_description": {
+    "value": "Wähle, wie viel entfernt wird. Wenn alles entfernt wird, gilt der Knoten als neu, sobald er wieder gehört wird.",
+    "_ai": true
+  },
+  "delete_contact_scope_legend": {
+    "value": "Was löschen",
+    "_ai": true
+  },
+  "delete_contact_scope_contact": {
+    "value": "Nur Kontakt entfernen",
+    "_ai": true
+  },
+  "delete_contact_scope_contact_desc": {
+    "value": "Verlauf und Nachrichten bleiben und erscheinen wieder, wenn der Kontakt erneut hinzugefügt wird.",
+    "_ai": true
+  },
+  "delete_contact_scope_all": {
+    "value": "Alles über diesen Knoten entfernen",
+    "_ai": true
+  },
+  "delete_contact_scope_all_desc": {
+    "value": "Entfernt auch Adverts, Standorte, Telemetrie, Pfade, Links und Namen. Botlisten, Sensor-Push und Flotteneinträge bleiben erhalten.",
+    "_ai": true
+  },
+  "delete_contact_also_messages": {
+    "value": "Auch seine Nachrichten löschen (DMs und Kanalbeiträge)",
+    "_ai": true
+  },
   "common_no_conversations_yet": {
     "value": "Noch keine Unterhaltungen",
     "_ai": true
@@ -7681,6 +7770,30 @@
     "value": "Zeigt ein kleines Symbol bei empfangenen Nachrichten, die SMAZ-komprimiert ankamen (von MeshCore Open komprimiert gesendet). Nachrichten, die vor dieser Version gespeichert wurden, werden nicht markiert. Standardmäßig deaktiviert.",
     "_ai": true
   },
+  "settings_chat_markup_label": {
+    "value": "Chat-Formatierung anzeigen",
+    "_ai": true
+  },
+  "settings_chat_markup_desc": {
+    "value": "Zeigt Textformatierung, die andere Apps senden (etwa MeshCore Open): **fett**, __kursiv__, _unterstrichen_, ~~durchgestrichen~~, ```mono``` und Farbtags wie [r]rot[/r], dazu Zitat-Antworten als Zitat über der Antwort. Ausschalten, um Nachrichten genau wie empfangen zu sehen, mit allen Zeichen. Standardmäßig aktiviert.",
+    "_ai": true
+  },
+  "chat_quote_not_found": {
+    "value": "Zitierte Nachricht hier nicht gefunden",
+    "_ai": true
+  },
+  "chat_quote_jump": {
+    "value": "Zur zitierten Nachricht springen",
+    "_ai": true
+  },
+  "settings_reply_quote_label": {
+    "value": "Beim Antworten die Nachricht zitieren",
+    "_ai": true
+  },
+  "settings_reply_quote_desc": {
+    "value": "Die Antworttaste setzt @[Name] >erste 10 Zeichen... vor deine Antwort, damit MeshCore Open und RTFM-EV zeigen, auf welche Nachricht du antwortest. Das Zitat wird mit deiner Antwort gesendet und zählt im Bytezähler mit. Ausschalten, um nur @[Name] zu senden. Standardmäßig aktiviert.",
+    "_ai": true
+  },
   "settings_path_hop_width_label": {
     "value": "Pfad-Hop-Breite anzeigen",
     "_ai": true
@@ -10840,6 +10953,30 @@
     "value": "Neue {types}, die über eine Werbenachricht gehört werden, werden nicht zu deiner Kontaktliste hinzugefügt.",
     "_ai": true
   },
+  "settings_radioapp_require_location_heading": {
+    "value": "Neue Knoten ohne Standort überspringen",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_desc": {
+    "value": "Markierte Typen werden nur hinzugefügt, wenn ihr Advert einen Standort enthält (0,0 zählt als keiner). Bestehende Kontakte werden weiterhin aktualisiert, und ein übersprungener Knoten wird hinzugefügt, sobald er mit Standort advertet. Das gilt auch für Knoten, die das Funkgerät selbst in seine Kontaktliste aufgenommen hat. Manuelles Hinzufügen und Favoriten auf dem Funkgerät sind nicht betroffen.",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_clients": {
+    "value": "Clients ohne Standort überspringen",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_repeaters": {
+    "value": "Repeater ohne Standort überspringen",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_room_servers": {
+    "value": "Room-Server ohne Standort überspringen",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_sensors": {
+    "value": "Sensoren ohne Standort überspringen",
+    "_ai": true
+  },
   "settings_radioapp_blocked_contacts_heading": {
     "value": "Blockierte Kontakte",
     "_ai": true
@@ -13191,6 +13328,14 @@
   },
   "packet_export_csv": {
     "value": "CSV exportieren",
+    "_ai": true
+  },
+  "packet_export_pcapng": {
+    "value": "pcapng exportieren",
+    "_ai": true
+  },
+  "packet_export_pcapng_title": {
+    "value": "Ausgewählte Pakete als pcapng-Datei für Wireshark mit dem MeshCore-Dissector speichern",
     "_ai": true
   },
   "packet_select_row_aria": {
@@ -17863,6 +18008,191 @@
   },
   "channel_registry_sync_failed": {
     "value": "Synchronisierung fehlgeschlagen.",
+    "_ai": true
+  },
+  "catalog_open_button": {
+    "value": "Aus Katalog",
+    "_ai": true
+  },
+  "catalog_open_title": {
+    "value": "Kanäle aus dem Community-Kanalkatalog auswählen",
+    "_ai": true
+  },
+  "catalog_title": {
+    "value": "Community-Kanalkatalog",
+    "_ai": true
+  },
+  "catalog_explainer": {
+    "value": "Kanallisten, von der Community gepflegt. Gewünschte ankreuzen und dem Register hinzufügen. Quelle:",
+    "_ai": true
+  },
+  "catalog_updated": {
+    "value": "aktualisiert {date}",
+    "_ai": true
+  },
+  "catalog_country_label": {
+    "value": "Land",
+    "_ai": true
+  },
+  "catalog_source_label": {
+    "value": "Quelle",
+    "_ai": true
+  },
+  "catalog_source_countries": {
+    "value": "Community-Katalog, nach Land",
+    "_ai": true
+  },
+  "catalog_source_mccl": {
+    "value": "MCCL-Masterliste",
+    "_ai": true
+  },
+  "catalog_choose_country": {
+    "value": "Land wählen",
+    "_ai": true
+  },
+  "catalog_country_option": null,
+  "catalog_search_placeholder": {
+    "value": "Nach Name oder Beschreibung suchen",
+    "_ai": true
+  },
+  "catalog_loading": {
+    "value": "Katalog wird geladen…",
+    "_ai": true
+  },
+  "catalog_pick_country_hint": {
+    "value": "Land wählen, um seine Kanäle zu sehen.",
+    "_ai": true
+  },
+  "catalog_no_matches": {
+    "value": "Keine passenden Kanäle.",
+    "_ai": true
+  },
+  "catalog_select_shown": {
+    "value": "Alle angezeigten auswählen ({shown} von {total})",
+    "_ai": true
+  },
+  "catalog_keyed": {
+    "value": "eigener Schlüssel",
+    "_ai": true
+  },
+  "catalog_keyed_title": {
+    "value": "Dieser Kanal hat einen eigenen Schlüssel, nicht aus dem Namen abgeleitet",
+    "_ai": true
+  },
+  "catalog_in_registry": {
+    "value": "Im Register",
+    "_ai": true
+  },
+  "catalog_in_channels": {
+    "value": "In Kanälen",
+    "_ai": true
+  },
+  "catalog_show_more": {
+    "value": "Mehr anzeigen (noch {count})",
+    "_ai": true
+  },
+  "catalog_skipped": {
+    "plural": {
+      "one": "{count} Katalogeintrag wurde ausgelassen, weil er die Prüfung nicht bestanden hat.",
+      "other": "{count} Katalogeinträge wurden ausgelassen, weil sie die Prüfung nicht bestanden haben."
+    },
+    "_ai": true
+  },
+  "catalog_selected_count": {
+    "plural": {
+      "one": "{count} ausgewählt",
+      "other": "{count} ausgewählt"
+    },
+    "_ai": true
+  },
+  "catalog_add_to_registry": {
+    "value": "Zum Register hinzufügen ({count})",
+    "_ai": true
+  },
+  "catalog_add_to_registry_and_channels": {
+    "value": "Zu Register und Kanälen hinzufügen ({count})",
+    "_ai": true
+  },
+  "catalog_added_result": {
+    "plural": {
+      "one": "{count} Kanal zum Register hinzugefügt.",
+      "other": "{count} Kanäle zum Register hinzugefügt."
+    },
+    "_ai": true
+  },
+  "catalog_load_failed": {
+    "value": "Katalog konnte nicht geladen werden.",
+    "_ai": true
+  },
+  "catalog_add_failed": {
+    "value": "Hinzufügen der Kanäle fehlgeschlagen.",
+    "_ai": true
+  },
+  "catalog_regions_label": {
+    "value": "Community-Regionskatalog",
+    "_ai": true
+  },
+  "catalog_regions_open_button": {
+    "value": "Aus dem Community-Katalog",
+    "_ai": true
+  },
+  "catalog_regions_desc": {
+    "value": "Regionscodes aus dem Community-Katalog (meshcore-regions, CC0) ankreuzen und zur Liste oben hinzufügen. Vorhandene Namen bleiben; nichts wird entfernt.",
+    "_ai": true
+  },
+  "catalog_regions_title": {
+    "value": "Community-Regionskatalog",
+    "_ai": true
+  },
+  "catalog_regions_explainer": {
+    "value": "Regionscodes, die die Community pflegt, jede Nacht von der KiekR-Karte synchronisiert. Der Code (zum Beispiel nl-nh-ams) ist der Regionsname, den Repeater verwenden; der Text daneben ist nur eine Bezeichnung. Quelle:",
+    "_ai": true
+  },
+  "catalog_regions_unused_note": {
+    "value": "Der Katalog enthält jeden Code, den jemand eingetragen hat, viele werden also nicht auf Sendung genutzt. Einen ungenutzten Code hinzuzufügen schadet nicht: Kein Paket passt darauf.",
+    "_ai": true
+  },
+  "catalog_regions_search_placeholder": {
+    "value": "Code oder Name suchen",
+    "_ai": true
+  },
+  "catalog_regions_pick_country_hint": {
+    "value": "Land wählen, um seine Regionen zu sehen.",
+    "_ai": true
+  },
+  "catalog_regions_no_matches": {
+    "value": "Keine passenden Regionen.",
+    "_ai": true
+  },
+  "catalog_regions_select_shown": {
+    "value": "Alle angezeigten auswählen ({count})",
+    "_ai": true
+  },
+  "catalog_regions_known": {
+    "value": "Bekannt",
+    "_ai": true
+  },
+  "catalog_regions_expand": {
+    "value": "{code} aufklappen",
+    "_ai": true
+  },
+  "catalog_regions_collapse": {
+    "value": "{code} zuklappen",
+    "_ai": true
+  },
+  "catalog_regions_add": {
+    "value": "Zu bekannten Regionen hinzufügen ({count})",
+    "_ai": true
+  },
+  "catalog_regions_added": {
+    "plural": {
+      "one": "{count} Region hinzugefügt; {named} gespeicherte Nachrichten markiert.",
+      "other": "{count} Regionen hinzugefügt; {named} gespeicherte Nachrichten markiert."
+    },
+    "_ai": true
+  },
+  "catalog_regions_add_failed": {
+    "value": "Hinzufügen der Regionen fehlgeschlagen.",
     "_ai": true
   },
   "channel_registry_unexpected_response": {

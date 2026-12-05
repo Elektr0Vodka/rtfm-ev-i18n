@@ -344,6 +344,92 @@
     "value": "Verwijderen",
     "_ai": true
   },
+  "picture_send_button": {
+    "value": "Afbeelding sturen",
+    "_ai": true
+  },
+  "picture_send_title": {
+    "value": "Afbeelding sturen",
+    "_ai": true
+  },
+  "picture_send_description_channel": {
+    "value": "De afbeelding wordt klein genoeg gemaakt voor één kanaaldatagram (maximaal {budget} bytes met je nodenaam). Versturen zendt uit.",
+    "_ai": true
+  },
+  "picture_send_description_dm": {
+    "value": "De afbeelding wordt klein genoeg gemaakt voor één direct bericht (maximaal {budget} bytes). Versturen zendt uit.",
+    "_ai": true
+  },
+  "picture_send_choose": {
+    "value": "Kies een afbeelding",
+    "_ai": true
+  },
+  "picture_send_compression": {
+    "value": "Compressie",
+    "_ai": true
+  },
+  "picture_send_compression_normal": {
+    "value": "Normaal (snel)",
+    "_ai": true
+  },
+  "picture_send_compression_high": {
+    "value": "Hoog (langzamer, iets kleiner)",
+    "_ai": true
+  },
+  "picture_send_palette": {
+    "value": "Kleuren",
+    "_ai": true
+  },
+  "picture_send_encoding": {
+    "value": "Bezig met coderen...",
+    "_ai": true
+  },
+  "picture_send_too_large": {
+    "value": "Deze afbeelding past niet in {budget} bytes, ook niet heel klein. Probeer minder kleuren of een eenvoudigere afbeelding.",
+    "_ai": true
+  },
+  "picture_send_preview": {
+    "value": "Voorbeeld van de afbeelding zoals die verstuurd wordt",
+    "_ai": true
+  },
+  "picture_send_bytes": null,
+  "picture_send_dimensions": null,
+  "picture_send_failed": {
+    "value": "Afbeelding versturen mislukt",
+    "_ai": true
+  },
+  "delete_contact_title": {
+    "value": "\"{name}\" verwijderen?",
+    "_ai": true
+  },
+  "delete_contact_description": {
+    "value": "Kies hoeveel je verwijdert. Als je alles verwijdert, telt de node als nieuw zodra hij weer gehoord wordt.",
+    "_ai": true
+  },
+  "delete_contact_scope_legend": {
+    "value": "Wat verwijderen",
+    "_ai": true
+  },
+  "delete_contact_scope_contact": {
+    "value": "Alleen contact verwijderen",
+    "_ai": true
+  },
+  "delete_contact_scope_contact_desc": {
+    "value": "De geschiedenis en berichten blijven, en komen terug als het contact opnieuw wordt toegevoegd.",
+    "_ai": true
+  },
+  "delete_contact_scope_all": {
+    "value": "Alles over deze node verwijderen",
+    "_ai": true
+  },
+  "delete_contact_scope_all_desc": {
+    "value": "Verwijdert ook adverts, locaties, telemetrie, paden, links en namen. Botlijsten, sensor-push en vlootgegevens blijven bewaard.",
+    "_ai": true
+  },
+  "delete_contact_also_messages": {
+    "value": "Ook de berichten verwijderen (DM's en kanaalberichten)",
+    "_ai": true
+  },
   "common_no_conversations_yet": {
     "value": "Nog geen gesprekken",
     "_ai": true
@@ -7715,6 +7801,30 @@
     "value": "Toon een klein icoon bij ontvangen berichten die SMAZ-gecomprimeerd binnenkwamen (gecomprimeerd verstuurd door MeshCore Open). Berichten die voor deze versie zijn opgeslagen krijgen geen markering. Standaard uit.",
     "_ai": true
   },
+  "settings_chat_markup_label": {
+    "value": "Chatopmaak weergeven",
+    "_ai": true
+  },
+  "settings_chat_markup_desc": {
+    "value": "Toon tekstopmaak die andere apps sturen (zoals MeshCore Open): **vet**, __cursief__, _onderstreept_, ~~doorgehaald~~, ```mono``` en kleurtags zoals [r]rood[/r], en citaat-antwoorden als citaat boven het antwoord. Zet uit om berichten precies te zien zoals ze binnenkwamen, met de tekens erbij. Standaard aan.",
+    "_ai": true
+  },
+  "chat_quote_not_found": {
+    "value": "Geciteerd bericht hier niet gevonden",
+    "_ai": true
+  },
+  "chat_quote_jump": {
+    "value": "Ga naar het geciteerde bericht",
+    "_ai": true
+  },
+  "settings_reply_quote_label": {
+    "value": "Citeer het bericht bij beantwoorden",
+    "_ai": true
+  },
+  "settings_reply_quote_desc": {
+    "value": "De antwoordknop zet @[Naam] >eerste 10 tekens... voor je antwoord, zodat MeshCore Open en RTFM-EV tonen op welk bericht je reageert. Het citaat gaat mee met je antwoord en telt mee in de byteteller. Zet uit om alleen @[Naam] te sturen. Standaard aan.",
+    "_ai": true
+  },
   "settings_path_hop_width_label": {
     "value": "Padhopbreedte tonen",
     "_ai": true
@@ -10842,6 +10952,30 @@
     "value": "Nieuwe {types} die via een advertentie worden gehoord, worden niet aan je contactenlijst toegevoegd.",
     "_ai": true
   },
+  "settings_radioapp_require_location_heading": {
+    "value": "Nieuwe nodes zonder locatie overslaan",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_desc": {
+    "value": "Aangevinkte types worden alleen toegevoegd als hun advert een locatie bevat (0,0 telt als geen). Bestaande contacten worden nog steeds bijgewerkt, en een overgeslagen node wordt toegevoegd zodra hij een advert met locatie stuurt. Dit geldt ook voor nodes die de radio zelf aan zijn contactlijst heeft toegevoegd. Handmatig toevoegen en favorieten op de radio worden niet beïnvloed.",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_clients": {
+    "value": "Clients zonder locatie overslaan",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_repeaters": {
+    "value": "Repeaters zonder locatie overslaan",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_room_servers": {
+    "value": "Roomservers zonder locatie overslaan",
+    "_ai": true
+  },
+  "settings_radioapp_require_location_sensors": {
+    "value": "Sensoren zonder locatie overslaan",
+    "_ai": true
+  },
   "settings_radioapp_blocked_contacts_heading": {
     "value": "Geblokkeerde Contacten",
     "_ai": true
@@ -13200,6 +13334,14 @@
   },
   "packet_export_csv": {
     "value": "CSV exporteren",
+    "_ai": true
+  },
+  "packet_export_pcapng": {
+    "value": "pcapng exporteren",
+    "_ai": true
+  },
+  "packet_export_pcapng_title": {
+    "value": "Sla de geselecteerde pakketten op als pcapng-bestand voor Wireshark met de MeshCore-dissector",
     "_ai": true
   },
   "packet_select_row_aria": {
@@ -17895,6 +18037,191 @@
   },
   "channel_registry_sync_failed": {
     "value": "Synchroniseren mislukt.",
+    "_ai": true
+  },
+  "catalog_open_button": {
+    "value": "Uit catalogus",
+    "_ai": true
+  },
+  "catalog_open_title": {
+    "value": "Kies kanalen uit de communitycatalogus",
+    "_ai": true
+  },
+  "catalog_title": {
+    "value": "Communitycatalogus van kanalen",
+    "_ai": true
+  },
+  "catalog_explainer": {
+    "value": "Kanalenlijsten die de community bijhoudt. Vink aan wat je wilt en voeg ze toe aan je register. Bron:",
+    "_ai": true
+  },
+  "catalog_updated": {
+    "value": "bijgewerkt {date}",
+    "_ai": true
+  },
+  "catalog_country_label": {
+    "value": "Land",
+    "_ai": true
+  },
+  "catalog_source_label": {
+    "value": "Bron",
+    "_ai": true
+  },
+  "catalog_source_countries": {
+    "value": "Communitycatalogus, per land",
+    "_ai": true
+  },
+  "catalog_source_mccl": {
+    "value": "MCCL-masterlijst",
+    "_ai": true
+  },
+  "catalog_choose_country": {
+    "value": "Kies een land",
+    "_ai": true
+  },
+  "catalog_country_option": null,
+  "catalog_search_placeholder": {
+    "value": "Zoek op naam of omschrijving",
+    "_ai": true
+  },
+  "catalog_loading": {
+    "value": "Catalogus laden…",
+    "_ai": true
+  },
+  "catalog_pick_country_hint": {
+    "value": "Kies een land om de kanalen te zien.",
+    "_ai": true
+  },
+  "catalog_no_matches": {
+    "value": "Geen kanalen gevonden.",
+    "_ai": true
+  },
+  "catalog_select_shown": {
+    "value": "Alles getoonde selecteren ({shown} van {total})",
+    "_ai": true
+  },
+  "catalog_keyed": {
+    "value": "eigen sleutel",
+    "_ai": true
+  },
+  "catalog_keyed_title": {
+    "value": "Dit kanaal heeft een eigen sleutel, niet afgeleid van de naam",
+    "_ai": true
+  },
+  "catalog_in_registry": {
+    "value": "In register",
+    "_ai": true
+  },
+  "catalog_in_channels": {
+    "value": "In kanalen",
+    "_ai": true
+  },
+  "catalog_show_more": {
+    "value": "Meer tonen (nog {count})",
+    "_ai": true
+  },
+  "catalog_skipped": {
+    "plural": {
+      "one": "{count} catalogusregel is weggelaten omdat die de controle niet doorstond.",
+      "other": "{count} catalogusregels zijn weggelaten omdat ze de controle niet doorstonden."
+    },
+    "_ai": true
+  },
+  "catalog_selected_count": {
+    "plural": {
+      "one": "{count} geselecteerd",
+      "other": "{count} geselecteerd"
+    },
+    "_ai": true
+  },
+  "catalog_add_to_registry": {
+    "value": "Toevoegen aan register ({count})",
+    "_ai": true
+  },
+  "catalog_add_to_registry_and_channels": {
+    "value": "Toevoegen aan register en kanalen ({count})",
+    "_ai": true
+  },
+  "catalog_added_result": {
+    "plural": {
+      "one": "{count} kanaal toegevoegd aan het register.",
+      "other": "{count} kanalen toegevoegd aan het register."
+    },
+    "_ai": true
+  },
+  "catalog_load_failed": {
+    "value": "Catalogus kon niet worden geladen.",
+    "_ai": true
+  },
+  "catalog_add_failed": {
+    "value": "Toevoegen van de kanalen mislukt.",
+    "_ai": true
+  },
+  "catalog_regions_label": {
+    "value": "Community-regiocatalogus",
+    "_ai": true
+  },
+  "catalog_regions_open_button": {
+    "value": "Uit community-catalogus",
+    "_ai": true
+  },
+  "catalog_regions_desc": {
+    "value": "Vink regiocodes aan uit de community-catalogus (meshcore-regions, CC0) en voeg ze toe aan de lijst hierboven. Namen die er al staan blijven staan; er wordt niets verwijderd.",
+    "_ai": true
+  },
+  "catalog_regions_title": {
+    "value": "Community-regiocatalogus",
+    "_ai": true
+  },
+  "catalog_regions_explainer": {
+    "value": "Regiocodes die de community bijhoudt, elke nacht gesynchroniseerd vanaf de KiekR-kaart. De code (bijvoorbeeld nl-nh-ams) is de regionaam die repeaters gebruiken; de tekst ernaast is een label. Bron:",
+    "_ai": true
+  },
+  "catalog_regions_unused_note": {
+    "value": "De catalogus bevat elke code die iemand heeft aangemeld, dus veel codes worden niet in de lucht gebruikt. Een ongebruikte code toevoegen kan geen kwaad: er past geen pakket op.",
+    "_ai": true
+  },
+  "catalog_regions_search_placeholder": {
+    "value": "Zoek op code of naam",
+    "_ai": true
+  },
+  "catalog_regions_pick_country_hint": {
+    "value": "Kies een land om de regio's te zien.",
+    "_ai": true
+  },
+  "catalog_regions_no_matches": {
+    "value": "Geen regio's gevonden.",
+    "_ai": true
+  },
+  "catalog_regions_select_shown": {
+    "value": "Alles hier selecteren ({count})",
+    "_ai": true
+  },
+  "catalog_regions_known": {
+    "value": "Bekend",
+    "_ai": true
+  },
+  "catalog_regions_expand": {
+    "value": "{code} uitklappen",
+    "_ai": true
+  },
+  "catalog_regions_collapse": {
+    "value": "{code} inklappen",
+    "_ai": true
+  },
+  "catalog_regions_add": {
+    "value": "Toevoegen aan bekende regio's ({count})",
+    "_ai": true
+  },
+  "catalog_regions_added": {
+    "plural": {
+      "one": "{count} regio toegevoegd; {named} opgeslagen berichten gelabeld.",
+      "other": "{count} regio's toegevoegd; {named} opgeslagen berichten gelabeld."
+    },
+    "_ai": true
+  },
+  "catalog_regions_add_failed": {
+    "value": "Toevoegen van de regio's mislukt.",
     "_ai": true
   },
   "channel_registry_unexpected_response": {
