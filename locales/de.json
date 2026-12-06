@@ -4984,6 +4984,46 @@
     "value": "Erneut versuchen",
     "_ai": true
   },
+  "chat_translate_action": {
+    "value": "Übersetzen",
+    "_ai": true
+  },
+  "chat_translate_hide_action": {
+    "value": "Übersetzung ausblenden",
+    "_ai": true
+  },
+  "chat_translate_loading": {
+    "value": "Wird übersetzt...",
+    "_ai": true
+  },
+  "chat_translate_note": {
+    "value": "Maschinelle Übersetzung durch {model}. Sie kann falsch sein.",
+    "_ai": true
+  },
+  "chat_translate_same_language": {
+    "value": "Bereits in deiner Sprache.",
+    "_ai": true
+  },
+  "chat_translate_error_unreachable": {
+    "value": "Der Ollama-Server ist nicht erreichbar.",
+    "_ai": true
+  },
+  "chat_translate_error_unconfigured": {
+    "value": "Übersetzen ist nicht eingerichtet: Schalte Ollama ein und gib in den Einstellungen ein Modell an.",
+    "_ai": true
+  },
+  "chat_translate_error_no_text": {
+    "value": "Diese Nachricht enthält keinen Text zum Übersetzen.",
+    "_ai": true
+  },
+  "chat_translate_error_failed": {
+    "value": "Übersetzung fehlgeschlagen.",
+    "_ai": true
+  },
+  "chat_translate_retry": {
+    "value": "Erneut versuchen",
+    "_ai": true
+  },
   "chat_retry_sent": {
     "value": "Nachricht erneut gesendet",
     "_ai": true
@@ -15304,6 +15344,142 @@
     "value": "GPX exportieren",
     "_ai": true
   },
+  "los_title": {
+    "value": "Sichtlinie",
+    "_ai": true
+  },
+  "los_point_a": null,
+  "los_point_b": null,
+  "los_point_unset": {
+    "value": "Nicht gesetzt",
+    "_ai": true
+  },
+  "los_height_a": {
+    "value": "Antenne A (m)",
+    "_ai": true
+  },
+  "los_height_b": {
+    "value": "Antenne B (m)",
+    "_ai": true
+  },
+  "los_frequency": {
+    "value": "Frequenz (MHz)",
+    "_ai": true
+  },
+  "los_need_two_points": {
+    "value": "Wähle zwei Punkte, um das Profil zu sehen.",
+    "_ai": true
+  },
+  "los_loading": {
+    "value": "Höhendaten werden geladen...",
+    "_ai": true
+  },
+  "los_error": {
+    "value": "Die Höhenkacheln konnten nicht geladen werden. Sie kommen aus dem Internet (AWS Open Data); prüfe die Verbindung.",
+    "_ai": true
+  },
+  "los_retry": {
+    "value": "Erneut versuchen",
+    "_ai": true
+  },
+  "los_check_inputs": {
+    "value": "Gib Antennenhöhen von 0 bis 1000 m und eine Frequenz in MHz ein.",
+    "_ai": true
+  },
+  "los_verdict_clear": {
+    "value": "Frei",
+    "_ai": true
+  },
+  "los_verdict_fresnel": {
+    "value": "Fresnelzone behindert",
+    "_ai": true
+  },
+  "los_verdict_blocked": {
+    "value": "Blockiert",
+    "_ai": true
+  },
+  "los_worst_above_line": {
+    "value": "Schlechtester Punkt bei {distance} von A: der Boden liegt {height} über der geraden Linie.",
+    "_ai": true
+  },
+  "los_worst_below_line": {
+    "value": "Schlechtester Punkt bei {distance} von A: {height} frei, {percent} % der ersten Fresnelzone.",
+    "_ai": true
+  },
+  "los_distance": {
+    "value": "Entfernung",
+    "_ai": true
+  },
+  "los_fspl": {
+    "value": "Freiraumdämpfung",
+    "_ai": true
+  },
+  "los_value_m": null,
+  "los_value_db": null,
+  "los_series_ground": {
+    "value": "Boden + Erdkrümmung",
+    "_ai": true
+  },
+  "los_series_bulge": {
+    "value": "Erdkrümmung",
+    "_ai": true
+  },
+  "los_series_line": {
+    "value": "Sichtlinie",
+    "_ai": true
+  },
+  "los_series_fresnel": {
+    "value": "Erste Fresnelzone",
+    "_ai": true
+  },
+  "los_series_fresnel60": {
+    "value": "60 % der Zone",
+    "_ai": true
+  },
+  "los_assumptions": {
+    "value": "k = {k} (Standardrefraktion); frei, wenn {percent} % der ersten Fresnelzone frei sind; alle {spacing} ein Messpunkt.",
+    "_ai": true
+  },
+  "los_limits": {
+    "value": "Höhe von {source}: nur blanker Boden, keine Gebäude oder Bäume. Knotenpositionen sind wie angekündigt. Der Kachelserver sieht, welches Gebiet du prüfst.",
+    "_ai": true
+  },
+  "los_dialog_description": {
+    "value": "Von {from} nach {to}",
+    "_ai": true
+  },
+  "los_map_hint": {
+    "value": "Klicke auf die Karte oder einen Knoten für Punkt A, dann für Punkt B. Ziehe eine Nadel, um sie zu verschieben; ein dritter Klick beginnt neu.",
+    "_ai": true
+  },
+  "los_map_clear": {
+    "value": "Punkte löschen",
+    "_ai": true
+  },
+  "los_map_close": {
+    "value": "Sichtlinie schließen",
+    "_ai": true
+  },
+  "los_popup_from_here": {
+    "value": "Sichtlinie von hier",
+    "_ai": true
+  },
+  "los_to_me": {
+    "value": "Sichtlinie zu mir",
+    "_ai": true
+  },
+  "los_to_me_title": {
+    "value": "Höhenprofil und Fresnelzone zwischen deinem Funkgerät und diesem Knoten",
+    "_ai": true
+  },
+  "los_hop_button": {
+    "value": "Sichtlinie",
+    "_ai": true
+  },
+  "los_hop_title": {
+    "value": "Sichtlinie von {from} nach {to}",
+    "_ai": true
+  },
   "map_gpx_manual_location": {
     "value": "manueller Standort",
     "_ai": true
@@ -19060,7 +19236,7 @@
     "_ai": true
   },
   "settings_ollama_description": {
-    "value": "Beim Öffnen eines Kanals mit ungelesenen Nachrichten kann eine kurze Zusammenfassung angezeigt werden, geschrieben von einem Modell auf einem Ollama-Server, den du selbst betreibst. Der RTFM-EV-Server ruft Ollama auf, daher muss die Adresse unten vom Server aus erreichbar sein, nicht von diesem Browser. Standardmäßig aus; deine Kanalnachrichten werden an diesen Server gesendet, wenn es eingeschaltet ist.",
+    "value": "Beim Öffnen eines Kanals mit ungelesenen Nachrichten kann eine kurze Zusammenfassung angezeigt werden, geschrieben von einem Modell auf einem Ollama-Server, den du selbst betreibst. Der RTFM-EV-Server ruft Ollama auf, daher muss die Adresse unten vom Server aus erreichbar sein, nicht von diesem Browser. Standardmäßig aus; deine Kanalnachrichten werden an diesen Server gesendet, wenn es eingeschaltet ist. Die Aktion Übersetzen an einer Nachricht nutzt denselben Server und dasselbe Modell: Der Text der Nachricht, die du übersetzt, wird dorthin gesendet.",
     "_ai": true
   },
   "settings_ollama_enable_label": {
@@ -19076,7 +19252,7 @@
     "_ai": true
   },
   "settings_ollama_model_help": {
-    "value": "Ein Modell, das du bereits geladen hast, benannt wie in \"ollama list\". Ein kleines Modell wie phi3:mini reicht für ein paar Sätze. Zusammenfassungen bleiben aus, bis dies gesetzt ist.",
+    "value": "Ein Modell, das du bereits geladen hast, benannt wie in \"ollama list\". Ein kleines Modell wie phi3:mini reicht für ein paar Sätze. Zusammenfassungen bleiben aus, bis dies gesetzt ist. Übersetzen nutzt dasselbe Modell.",
     "_ai": true
   },
   "region_override_current_setting_label": {
@@ -21671,6 +21847,164 @@
   },
   "mesh_health_tab_fuota": {
     "value": "Firmware-Updates",
+    "_ai": true
+  },
+  "mesh_health_tab_loops": {
+    "value": "Schleifen",
+    "_ai": true
+  },
+  "loop_finder_kind_loop": {
+    "value": "Schleife",
+    "_ai": true
+  },
+  "loop_finder_kind_probable": {
+    "value": "Wahrscheinlich",
+    "_ai": true
+  },
+  "loop_finder_kind_possible": {
+    "value": "Möglich",
+    "_ai": true
+  },
+  "loop_finder_kind_loop_hint": {
+    "value": "Die wiederholte ID ist 2 Byte oder länger und genau ein bekannter Knoten hat sie.",
+    "_ai": true
+  },
+  "loop_finder_kind_probable_hint": {
+    "value": "Mehrere bekannte Knoten haben die ID; einer bleibt übrig, nachdem die zu weit von ihren Nachbarn im Pfad entfernten wegfallen.",
+    "_ai": true
+  },
+  "loop_finder_kind_possible_hint": {
+    "value": "Eine 1-Byte-ID, eine ID ohne bekannten Knoten oder mehr als ein verbleibender Kandidat. Es können zwei verschiedene Knoten sein.",
+    "_ai": true
+  },
+  "loop_finder_repeat_title": {
+    "value": "{name}: {kind}. Bekannte Knoten mit dieser ID: {candidates}",
+    "_ai": true
+  },
+  "loop_finder_packet_gone": {
+    "value": "Dieses Paket ist nicht mehr gespeichert.",
+    "_ai": true
+  },
+  "loop_finder_filter_all": {
+    "value": "Alle",
+    "_ai": true
+  },
+  "loop_finder_tile_scanned": {
+    "value": "Geprüfte Kopien",
+    "_ai": true
+  },
+  "loop_finder_tile_looped": {
+    "value": "Pakete mit Schleife",
+    "_ai": true
+  },
+  "loop_finder_intro": {
+    "value": "Pakete, deren Pfad dieselbe Relay-ID mehr als einmal enthält, aus den Kopien, die dieses Funkgerät gehört hat. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "loop_finder_stored_note": {
+    "value": "Nutzt die gespeicherten Kopien ab {since}. Wie lange sie aufbewahrt werden, legst du unter Einstellungen, Datenbank, Relay-Empfänge fest (Standard 48 Stunden).",
+    "_ai": true
+  },
+  "loop_finder_stored_none": {
+    "value": "Noch keine gespeicherten Kopien.",
+    "_ai": true
+  },
+  "loop_finder_setting_min_hash": {
+    "value": "Kleinste Hop-ID",
+    "_ai": true
+  },
+  "loop_finder_setting_bytes": {
+    "plural": {
+      "one": "{count} Byte",
+      "other": "{count} Byte"
+    },
+    "_ai": true
+  },
+  "loop_finder_setting_max_hop": {
+    "value": "Längster Funkhop (km)",
+    "_ai": true
+  },
+  "loop_finder_setting_reset": {
+    "value": "Standard",
+    "_ai": true
+  },
+  "loop_finder_one_byte_warning": {
+    "value": "1-Byte-IDs teilen sich viele Knoten, daher sind ihre Wiederholungen immer Möglich und meist Rauschen.",
+    "_ai": true
+  },
+  "loop_finder_empty": {
+    "value": "Keine Pakete mit Schleife in diesem Zeitraum.",
+    "_ai": true
+  },
+  "loop_finder_col_packet": {
+    "value": "Paket",
+    "_ai": true
+  },
+  "loop_finder_col_kind": {
+    "value": "Art",
+    "_ai": true
+  },
+  "loop_finder_col_path": {
+    "value": "Pfad",
+    "_ai": true
+  },
+  "loop_finder_col_repeated": {
+    "value": "Wiederholt",
+    "_ai": true
+  },
+  "loop_finder_col_copies": {
+    "value": "Kopien",
+    "_ai": true
+  },
+  "loop_finder_col_node": {
+    "value": "Knoten",
+    "_ai": true
+  },
+  "loop_finder_col_id": {
+    "value": "ID",
+    "_ai": true
+  },
+  "loop_finder_col_last_seen": {
+    "value": "Zuletzt gesehen",
+    "_ai": true
+  },
+  "loop_finder_open_packet": {
+    "value": "Paket öffnen",
+    "_ai": true
+  },
+  "loop_finder_hops": {
+    "plural": {
+      "one": "{count} Hop, {bytes}-Byte-IDs",
+      "other": "{count} Hops, {bytes}-Byte-IDs"
+    },
+    "_ai": true
+  },
+  "loop_finder_repeat_detail": {
+    "value": "{times}x im Pfad, {candidates} bekannt",
+    "_ai": true
+  },
+  "loop_finder_nodes_heading": {
+    "value": "Pakete mit Schleife pro Knoten",
+    "_ai": true
+  },
+  "loop_finder_unknown_node": {
+    "value": "Unbekannter Knoten",
+    "_ai": true
+  },
+  "loop_finder_contact_heading": {
+    "value": "Schleifen (48 h)",
+    "_ai": true
+  },
+  "loop_finder_contact_none": {
+    "value": "Kein gespeichertes Paket kam zweimal an diesem Knoten vorbei.",
+    "_ai": true
+  },
+  "loop_finder_contact_summary": {
+    "value": "Schleife {loop}, Wahrscheinlich {probable}, Möglich {possible}",
+    "_ai": true
+  },
+  "loop_finder_contact_hint": {
+    "value": "Mesh-Zustand, Schleifen zeigt alle Pakete und die Einstellungen.",
     "_ai": true
   },
   "fuota_caption": {

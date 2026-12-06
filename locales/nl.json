@@ -5007,6 +5007,46 @@
     "value": "Opnieuw proberen",
     "_ai": true
   },
+  "chat_translate_action": {
+    "value": "Vertalen",
+    "_ai": true
+  },
+  "chat_translate_hide_action": {
+    "value": "Vertaling verbergen",
+    "_ai": true
+  },
+  "chat_translate_loading": {
+    "value": "Bezig met vertalen...",
+    "_ai": true
+  },
+  "chat_translate_note": {
+    "value": "Machinevertaling door {model}. Die kan fout zijn.",
+    "_ai": true
+  },
+  "chat_translate_same_language": {
+    "value": "Al in jouw taal.",
+    "_ai": true
+  },
+  "chat_translate_error_unreachable": {
+    "value": "Kan de Ollama-server niet bereiken.",
+    "_ai": true
+  },
+  "chat_translate_error_unconfigured": {
+    "value": "Vertalen is niet ingesteld: zet Ollama aan en vul een model in bij Instellingen.",
+    "_ai": true
+  },
+  "chat_translate_error_no_text": {
+    "value": "Dit bericht bevat geen tekst om te vertalen.",
+    "_ai": true
+  },
+  "chat_translate_error_failed": {
+    "value": "Vertalen is mislukt.",
+    "_ai": true
+  },
+  "chat_translate_retry": {
+    "value": "Opnieuw proberen",
+    "_ai": true
+  },
   "chat_retry_sent": {
     "value": "Bericht opnieuw verzonden",
     "_ai": true
@@ -15318,6 +15358,142 @@
     "value": "GPX exporteren",
     "_ai": true
   },
+  "los_title": {
+    "value": "Zichtlijn",
+    "_ai": true
+  },
+  "los_point_a": null,
+  "los_point_b": null,
+  "los_point_unset": {
+    "value": "Niet gekozen",
+    "_ai": true
+  },
+  "los_height_a": {
+    "value": "Antenne A (m)",
+    "_ai": true
+  },
+  "los_height_b": {
+    "value": "Antenne B (m)",
+    "_ai": true
+  },
+  "los_frequency": {
+    "value": "Frequentie (MHz)",
+    "_ai": true
+  },
+  "los_need_two_points": {
+    "value": "Kies twee punten om het profiel te zien.",
+    "_ai": true
+  },
+  "los_loading": {
+    "value": "Hoogtegegevens laden...",
+    "_ai": true
+  },
+  "los_error": {
+    "value": "De hoogtetegels konden niet worden geladen. Ze komen van internet (AWS Open Data); controleer de verbinding.",
+    "_ai": true
+  },
+  "los_retry": {
+    "value": "Opnieuw proberen",
+    "_ai": true
+  },
+  "los_check_inputs": {
+    "value": "Vul antennehoogtes van 0 tot 1000 m en een frequentie in MHz in.",
+    "_ai": true
+  },
+  "los_verdict_clear": {
+    "value": "Vrij",
+    "_ai": true
+  },
+  "los_verdict_fresnel": {
+    "value": "Fresnelzone gehinderd",
+    "_ai": true
+  },
+  "los_verdict_blocked": {
+    "value": "Geblokkeerd",
+    "_ai": true
+  },
+  "los_worst_above_line": {
+    "value": "Slechtste punt op {distance} van A: de grond ligt {height} boven de rechte lijn.",
+    "_ai": true
+  },
+  "los_worst_below_line": {
+    "value": "Slechtste punt op {distance} van A: {height} vrij, {percent} % van de eerste Fresnelzone.",
+    "_ai": true
+  },
+  "los_distance": {
+    "value": "Afstand",
+    "_ai": true
+  },
+  "los_fspl": {
+    "value": "Vrije-ruimteverlies",
+    "_ai": true
+  },
+  "los_value_m": null,
+  "los_value_db": null,
+  "los_series_ground": {
+    "value": "Grond + aardkromming",
+    "_ai": true
+  },
+  "los_series_bulge": {
+    "value": "Aardkromming",
+    "_ai": true
+  },
+  "los_series_line": {
+    "value": "Zichtlijn",
+    "_ai": true
+  },
+  "los_series_fresnel": {
+    "value": "Eerste Fresnelzone",
+    "_ai": true
+  },
+  "los_series_fresnel60": {
+    "value": "60 % van de zone",
+    "_ai": true
+  },
+  "los_assumptions": {
+    "value": "k = {k} (standaardrefractie); vrij als {percent} % van de eerste Fresnelzone vrij is; elke {spacing} een meetpunt.",
+    "_ai": true
+  },
+  "los_limits": {
+    "value": "Hoogte van {source}: alleen kale grond, geen gebouwen of bomen. Nodeposities zijn zoals geadverteerd. De tegelserver ziet welk gebied je bekijkt.",
+    "_ai": true
+  },
+  "los_dialog_description": {
+    "value": "Van {from} naar {to}",
+    "_ai": true
+  },
+  "los_map_hint": {
+    "value": "Klik op de kaart of een node voor punt A, daarna voor punt B. Sleep een speld om hem te verplaatsen; een derde klik begint opnieuw.",
+    "_ai": true
+  },
+  "los_map_clear": {
+    "value": "Punten wissen",
+    "_ai": true
+  },
+  "los_map_close": {
+    "value": "Zichtlijn sluiten",
+    "_ai": true
+  },
+  "los_popup_from_here": {
+    "value": "Zichtlijn vanaf hier",
+    "_ai": true
+  },
+  "los_to_me": {
+    "value": "Zichtlijn naar mij",
+    "_ai": true
+  },
+  "los_to_me_title": {
+    "value": "Hoogteprofiel en Fresnelzone tussen jouw radio en deze node",
+    "_ai": true
+  },
+  "los_hop_button": {
+    "value": "Zichtlijn",
+    "_ai": true
+  },
+  "los_hop_title": {
+    "value": "Zichtlijn van {from} naar {to}",
+    "_ai": true
+  },
   "map_gpx_manual_location": {
     "value": "handmatige locatie",
     "_ai": true
@@ -19092,7 +19268,7 @@
     "_ai": true
   },
   "settings_ollama_description": {
-    "value": "Bij het openen van een kanaal met ongelezen berichten kan een korte samenvatting worden getoond, geschreven door een model op een Ollama-server die je zelf draait. De RTFM-EV-server roept Ollama aan, dus het adres hieronder moet bereikbaar zijn vanaf de server, niet vanaf deze browser. Standaard uit; je kanaalberichten worden naar die server gestuurd als dit aan staat.",
+    "value": "Bij het openen van een kanaal met ongelezen berichten kan een korte samenvatting worden getoond, geschreven door een model op een Ollama-server die je zelf draait. De RTFM-EV-server roept Ollama aan, dus het adres hieronder moet bereikbaar zijn vanaf de server, niet vanaf deze browser. Standaard uit; je kanaalberichten worden naar die server gestuurd als dit aan staat. De actie Vertalen op een bericht gebruikt dezelfde server en hetzelfde model: de tekst van het bericht dat je vertaalt wordt erheen gestuurd.",
     "_ai": true
   },
   "settings_ollama_enable_label": {
@@ -19108,7 +19284,7 @@
     "_ai": true
   },
   "settings_ollama_model_help": {
-    "value": "Een model dat je al hebt opgehaald, met de naam zoals \"ollama list\" die toont. Een klein model zoals phi3:mini is genoeg voor een paar zinnen. Samenvattingen blijven uit tot dit is ingevuld.",
+    "value": "Een model dat je al hebt opgehaald, met de naam zoals \"ollama list\" die toont. Een klein model zoals phi3:mini is genoeg voor een paar zinnen. Samenvattingen blijven uit tot dit is ingevuld. Vertalen gebruikt hetzelfde model.",
     "_ai": true
   },
   "region_override_current_setting_label": {
@@ -21701,6 +21877,152 @@
   },
   "mesh_health_tab_fuota": {
     "value": "Firmware-updates",
+    "_ai": true
+  },
+  "mesh_health_tab_loops": {
+    "value": "Lussen",
+    "_ai": true
+  },
+  "loop_finder_kind_loop": {
+    "value": "Lus",
+    "_ai": true
+  },
+  "loop_finder_kind_probable": {
+    "value": "Waarschijnlijk",
+    "_ai": true
+  },
+  "loop_finder_kind_possible": {
+    "value": "Mogelijk",
+    "_ai": true
+  },
+  "loop_finder_kind_loop_hint": {
+    "value": "Het herhaalde id is 2 bytes of langer en precies één bekende node heeft het.",
+    "_ai": true
+  },
+  "loop_finder_kind_probable_hint": {
+    "value": "Meerdere bekende nodes hebben het id; er blijft er één over na het wegvallen van nodes die te ver van hun buren in het pad staan.",
+    "_ai": true
+  },
+  "loop_finder_kind_possible_hint": {
+    "value": "Een id van 1 byte, een id dat geen bekende node heeft, of meer dan één kandidaat over. Het kunnen twee verschillende nodes zijn.",
+    "_ai": true
+  },
+  "loop_finder_repeat_title": {
+    "value": "{name}: {kind}. Bekende nodes met dit id: {candidates}",
+    "_ai": true
+  },
+  "loop_finder_packet_gone": {
+    "value": "Dit pakket is niet meer opgeslagen.",
+    "_ai": true
+  },
+  "loop_finder_filter_all": {
+    "value": "Alle",
+    "_ai": true
+  },
+  "loop_finder_tile_scanned": {
+    "value": "Kopieën bekeken",
+    "_ai": true
+  },
+  "loop_finder_tile_looped": {
+    "value": "Pakketten met lus",
+    "_ai": true
+  },
+  "loop_finder_intro": {
+    "value": "Pakketten waarvan het pad hetzelfde relay-id meer dan eens bevat, uit de kopieën die deze radio hoorde. Er wordt niets verzonden.",
+    "_ai": true
+  },
+  "loop_finder_stored_note": {
+    "value": "Gebruikt de opgeslagen kopieën, die beginnen op {since}. Hoe lang ze bewaard blijven stel je in onder Instellingen, Database, Relay-ontvangsten (standaard 48 uur).",
+    "_ai": true
+  },
+  "loop_finder_stored_none": {
+    "value": "Nog geen opgeslagen kopieën.",
+    "_ai": true
+  },
+  "loop_finder_setting_min_hash": {
+    "value": "Kleinste hop-id",
+    "_ai": true
+  },
+  "loop_finder_setting_bytes": null,
+  "loop_finder_setting_max_hop": {
+    "value": "Langste radiohop (km)",
+    "_ai": true
+  },
+  "loop_finder_setting_reset": {
+    "value": "Standaard",
+    "_ai": true
+  },
+  "loop_finder_one_byte_warning": {
+    "value": "Id's van 1 byte worden door veel nodes gedeeld, dus hun herhalingen zijn altijd Mogelijk en meestal ruis.",
+    "_ai": true
+  },
+  "loop_finder_empty": {
+    "value": "Geen pakketten met een lus in deze periode.",
+    "_ai": true
+  },
+  "loop_finder_col_packet": {
+    "value": "Pakket",
+    "_ai": true
+  },
+  "loop_finder_col_kind": {
+    "value": "Soort",
+    "_ai": true
+  },
+  "loop_finder_col_path": {
+    "value": "Pad",
+    "_ai": true
+  },
+  "loop_finder_col_repeated": {
+    "value": "Herhaald",
+    "_ai": true
+  },
+  "loop_finder_col_copies": {
+    "value": "Kopieën",
+    "_ai": true
+  },
+  "loop_finder_col_node": null,
+  "loop_finder_col_id": null,
+  "loop_finder_col_last_seen": {
+    "value": "Laatst gezien",
+    "_ai": true
+  },
+  "loop_finder_open_packet": {
+    "value": "Pakket openen",
+    "_ai": true
+  },
+  "loop_finder_hops": {
+    "plural": {
+      "one": "{count} hop, id's van {bytes} bytes",
+      "other": "{count} hops, id's van {bytes} bytes"
+    },
+    "_ai": true
+  },
+  "loop_finder_repeat_detail": {
+    "value": "{times}x in pad, {candidates} bekend",
+    "_ai": true
+  },
+  "loop_finder_nodes_heading": {
+    "value": "Pakketten met lus per node",
+    "_ai": true
+  },
+  "loop_finder_unknown_node": {
+    "value": "Onbekende node",
+    "_ai": true
+  },
+  "loop_finder_contact_heading": {
+    "value": "Lussen (48 u)",
+    "_ai": true
+  },
+  "loop_finder_contact_none": {
+    "value": "Geen opgeslagen pakket kwam twee keer langs deze node.",
+    "_ai": true
+  },
+  "loop_finder_contact_summary": {
+    "value": "Lus {loop}, Waarschijnlijk {probable}, Mogelijk {possible}",
+    "_ai": true
+  },
+  "loop_finder_contact_hint": {
+    "value": "Meshgezondheid, Lussen toont alle pakketten en de instellingen.",
     "_ai": true
   },
   "fuota_caption": {
