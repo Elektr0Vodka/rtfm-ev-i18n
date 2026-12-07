@@ -110,6 +110,10 @@
     "value": "Menü öffnen",
     "_ai": true
   },
+  "a11y_close_menu": {
+    "value": "Menü schließen",
+    "_ai": true
+  },
   "a11y_path_discovery": {
     "value": "Pfaderkennung",
     "_ai": true
@@ -641,6 +645,246 @@
   },
   "buddy_tip_bookmarks": {
     "value": "Nachrichten mit Lesezeichen, neueste zuerst. Klicke darauf, um dorthin zu springen, füge eine Notiz hinzu oder exportiere alle.",
+    "_ai": true
+  },
+  "nav_meshdeck": null,
+  "buddy_tip_meshdeck": {
+    "value": "Spalten nebeneinander, die jeweils einem Kanal, einer DM oder einem Room oder einem Stichwort folgen. Neue Nachrichten kommen live an; klicke auf eine Karte, um sie im Chat zu öffnen.",
+    "_ai": true
+  },
+  "meshdeck_live": null,
+  "meshdeck_live_title": {
+    "value": "Spalten aktualisieren sich, sobald neue Nachrichten ankommen",
+    "_ai": true
+  },
+  "meshdeck_add_column": {
+    "value": "Spalte hinzufügen",
+    "_ai": true
+  },
+  "meshdeck_add": {
+    "value": "Hinzufügen",
+    "_ai": true
+  },
+  "meshdeck_add_column_desc": {
+    "value": "Folge einem Kanal, einer DM oder einem Room oder einem Wort oder Satz im ganzen Mesh. Nur lesen: es wird nichts gesendet.",
+    "_ai": true
+  },
+  "meshdeck_kind_label": {
+    "value": "Spaltentyp",
+    "_ai": true
+  },
+  "meshdeck_kind_channel": {
+    "value": "Kanal",
+    "_ai": true
+  },
+  "meshdeck_kind_contact": {
+    "value": "DM oder Room",
+    "_ai": true
+  },
+  "meshdeck_kind_keyword": {
+    "value": "Stichwort",
+    "_ai": true
+  },
+  "meshdeck_pick_channel": {
+    "value": "Kanal",
+    "_ai": true
+  },
+  "meshdeck_pick_channel_placeholder": {
+    "value": "Kanal wählen",
+    "_ai": true
+  },
+  "meshdeck_pick_contact": {
+    "value": "Unterhaltung",
+    "_ai": true
+  },
+  "meshdeck_pick_contact_placeholder": {
+    "value": "Nach Name oder Schlüssel suchen",
+    "_ai": true
+  },
+  "meshdeck_no_contacts": {
+    "value": "Keine passenden Kontakte.",
+    "_ai": true
+  },
+  "meshdeck_keyword_label": {
+    "value": "Wort oder Satz",
+    "_ai": true
+  },
+  "meshdeck_keyword_placeholder": {
+    "value": "z. B. Repeater",
+    "_ai": true
+  },
+  "meshdeck_keyword_hint": {
+    "value": "Groß- und Kleinschreibung egal. Durchsucht den Nachrichtentext, einschließlich des Absendernamens im Kanal, wie die Nachrichtensuche.",
+    "_ai": true
+  },
+  "meshdeck_keyword_scope": {
+    "value": "Wo",
+    "_ai": true
+  },
+  "meshdeck_whole_mesh": {
+    "value": "Das ganze Mesh",
+    "_ai": true
+  },
+  "meshdeck_subtitle_channel": {
+    "value": "Kanal",
+    "_ai": true
+  },
+  "meshdeck_subtitle_dm": {
+    "value": "Direktnachricht",
+    "_ai": true
+  },
+  "meshdeck_column_aria": {
+    "value": "Spalte {title}",
+    "_ai": true
+  },
+  "meshdeck_drag_hint": {
+    "value": "Ziehen, um diese Spalte zu verschieben",
+    "_ai": true
+  },
+  "meshdeck_new_count": {
+    "plural": {
+      "one": "{count} neu",
+      "other": "{count} neu"
+    },
+    "_ai": true
+  },
+  "meshdeck_filter": {
+    "value": "Spaltenfilter",
+    "_ai": true
+  },
+  "meshdeck_filter_sender": {
+    "value": "Absender",
+    "_ai": true
+  },
+  "meshdeck_filter_sender_placeholder": {
+    "value": "Name enthält...",
+    "_ai": true
+  },
+  "meshdeck_filter_hide": {
+    "value": "Ausblenden",
+    "_ai": true
+  },
+  "meshdeck_hide_spam": null,
+  "meshdeck_hide_duplicates": {
+    "value": "Duplikate",
+    "_ai": true
+  },
+  "meshdeck_hide_malformed": {
+    "value": "Fehlerhaft",
+    "_ai": true
+  },
+  "meshdeck_hide_name_filtered": {
+    "value": "Treffer des Namensmusters",
+    "_ai": true
+  },
+  "meshdeck_hide_bots": null,
+  "meshdeck_hide_unscoped": {
+    "value": "Kanalnachrichten ohne Region",
+    "_ai": true
+  },
+  "meshdeck_column_menu": {
+    "value": "Spaltenoptionen",
+    "_ai": true
+  },
+  "meshdeck_move_left": {
+    "value": "Nach links",
+    "_ai": true
+  },
+  "meshdeck_move_right": {
+    "value": "Nach rechts",
+    "_ai": true
+  },
+  "meshdeck_remove_column": {
+    "value": "Spalte entfernen",
+    "_ai": true
+  },
+  "meshdeck_sort_label": {
+    "value": "Sortieren",
+    "_ai": true
+  },
+  "meshdeck_sort_newest": {
+    "value": "Neueste zuerst",
+    "_ai": true
+  },
+  "meshdeck_sort_oldest": {
+    "value": "Älteste zuerst",
+    "_ai": true
+  },
+  "meshdeck_sort_heard": {
+    "value": "Am häufigsten gehört zuerst",
+    "_ai": true
+  },
+  "meshdeck_sort_hops": {
+    "value": "Wenigste Hops zuerst",
+    "_ai": true
+  },
+  "meshdeck_sort_columns": {
+    "value": "Spalten sortieren",
+    "_ai": true
+  },
+  "meshdeck_sort_columns_name": {
+    "value": "Nach Name",
+    "_ai": true
+  },
+  "meshdeck_sort_columns_kind": {
+    "value": "Nach Typ",
+    "_ai": true
+  },
+  "meshdeck_sort_columns_latest": {
+    "value": "Nach neuester Nachricht",
+    "_ai": true
+  },
+  "meshdeck_empty": {
+    "value": "Noch keine Nachrichten.",
+    "_ai": true
+  },
+  "meshdeck_empty_keyword": {
+    "value": "Noch keine Nachrichten mit diesem Stichwort.",
+    "_ai": true
+  },
+  "meshdeck_load_older": {
+    "value": "Ältere laden",
+    "_ai": true
+  },
+  "meshdeck_open_message": {
+    "value": "Nachricht von {sender} im Chat öffnen",
+    "_ai": true
+  },
+  "meshdeck_hops_title": null,
+  "meshdeck_hops_aria": null,
+  "meshdeck_heard_title": {
+    "value": "Mal gehört",
+    "_ai": true
+  },
+  "meshdeck_echoes_title": {
+    "value": "Wiederholungen gehört",
+    "_ai": true
+  },
+  "meshdeck_heard_aria": {
+    "plural": {
+      "one": "{count} Mal gehört",
+      "other": "{count} Mal gehört"
+    },
+    "_ai": true
+  },
+  "meshdeck_switch_column": {
+    "value": "Spalte anzeigen",
+    "_ai": true
+  },
+  "meshdeck_full": {
+    "value": "Ein Deck hat höchstens {max} Spalten",
+    "_ai": true
+  },
+  "meshdeck_empty_deck": {
+    "value": "Noch keine Spalten. Füge eine hinzu, um einem Kanal, einer DM oder einem Room oder einem Stichwort zu folgen.",
+    "_ai": true
+  },
+  "meshdeck_load_failed": {
+    "value": "MeshDeck konnte nicht geladen werden: {error}",
+    "_ai": true
+  },
+  "meshdeck_save_failed": {
+    "value": "MeshDeck-Spalten konnten nicht gespeichert werden",
     "_ai": true
   },
   "bookmarks_refresh": {
@@ -6692,6 +6936,46 @@
     "value": "Füge einen meshcore://-Link aus einem anderen MeshCore-Client ein. Die Signatur des Adverts wird geprüft, bevor der Kontakt ins Funkgerät importiert wird. Es wird nichts gesendet.",
     "_ai": true
   },
+  "chat_contact_paste_label": {
+    "value": "Analyzer-Link oder öffentlichen Schlüssel einfügen",
+    "_ai": true
+  },
+  "chat_contact_paste_placeholder": {
+    "value": "Node-Link eines Analyzers oder 64-stelliger Hex-Schlüssel",
+    "_ai": true
+  },
+  "chat_contact_paste_help": {
+    "value": "Liest Node-Links der Seiten unter Einstellungen → Datenbank → Externe Analyzer, Add-Contact-Links und reine öffentliche Schlüssel. Es füllt nur das Formular unten aus: Hinzugefügt wird erst, wenn du auf Erstellen klickst.",
+    "_ai": true
+  },
+  "chat_contact_paste_filled_site": {
+    "value": "Öffentlicher Schlüssel von {site} übernommen.",
+    "_ai": true
+  },
+  "chat_contact_paste_filled_key": {
+    "value": "Öffentlicher Schlüssel eingetragen.",
+    "_ai": true
+  },
+  "chat_contact_paste_filled_key_name": {
+    "value": "Öffentlicher Schlüssel und Name eingetragen.",
+    "_ai": true
+  },
+  "chat_contact_paste_unknown_link": {
+    "value": "Dieser Link ist kein Node-Link einer Seite unter Einstellungen → Datenbank → Externe Analyzer. Füge stattdessen den 64-stelligen öffentlichen Schlüssel ein oder trage die Seite dort ein.",
+    "_ai": true
+  },
+  "chat_contact_paste_invalid": {
+    "value": "Das ist weder ein 64-stelliger öffentlicher Hex-Schlüssel noch ein Link, den dieses Formular lesen kann.",
+    "_ai": true
+  },
+  "chat_contact_prefilled_from_link": {
+    "value": "Aus einem Link ausgefüllt. Prüfe den öffentlichen Schlüssel und den Namen und klicke dann auf Erstellen, um den Kontakt hinzuzufügen.",
+    "_ai": true
+  },
+  "toast_add_contact_link_invalid": {
+    "value": "Der Add-Contact-Link enthält keinen gültigen 64-stelligen öffentlichen Schlüssel.",
+    "_ai": true
+  },
   "chat_import_contact_link_invalid": {
     "value": "Der Link muss mit meshcore:// beginnen",
     "_ai": true
@@ -7802,12 +8086,40 @@
     "value": "SMAZ-komprimiert empfangen",
     "_ai": true
   },
+  "chat_signature_valid_title": {
+    "value": "Signiert. Die Signatur passt zum Schlüssel {key} eines bekannten Kontakts mit diesem Namen. Eine Signatur belegt einen Schlüssel, nicht wer einen Namen trägt.",
+    "_ai": true
+  },
+  "chat_signature_invalid_title": {
+    "value": "Signiert, aber die Signatur passt zu keinem bekannten Schlüssel für diesen Namen. Ein umbenannter Knoten oder eine geänderte Nachricht kann die Ursache sein.",
+    "_ai": true
+  },
+  "chat_signature_unverifiable_title": {
+    "value": "Signiert, aber kein bekannter Kontakt mit diesem Namen hat einen vollständigen Schlüssel zur Prüfung.",
+    "_ai": true
+  },
   "settings_smaz_indicator_label": {
     "value": "Komprimierungsanzeige einblenden",
     "_ai": true
   },
   "settings_smaz_indicator_desc": {
     "value": "Zeigt ein kleines Symbol bei empfangenen Nachrichten, die SMAZ-komprimiert ankamen (von MeshCore Open komprimiert gesendet). Nachrichten, die vor dieser Version gespeichert wurden, werden nicht markiert. Standardmäßig deaktiviert.",
+    "_ai": true
+  },
+  "settings_split_grouping_label": {
+    "value": "Geteilte Nachrichten gruppieren",
+    "_ai": true
+  },
+  "settings_split_grouping_desc": {
+    "value": "Zeigt eine lange Nachricht, die der Absender in nummerierte Teile wie \"(1/3)\", \"[1/3]\" oder \"... (1/3)\" geteilt hat, als eine Nachricht. Teile desselben Absenders im selben Chat, empfangen innerhalb von 10 Minuten. Nur Anzeige: Die gespeicherten Nachrichten ändern sich nicht. Ein Klick auf das Teile-Label zeigt jeden Teil mit eigener Zeit, Hops und Aktionen. Standardmäßig an.",
+    "_ai": true
+  },
+  "settings_split_grouping_bare_label": {
+    "value": "Auch ein einfaches \"1/3\" am Ende gruppieren",
+    "_ai": true
+  },
+  "settings_split_grouping_bare_desc": {
+    "value": "Behandelt auch ein einfaches \"1/3\" am Ende einer Nachricht als Teilnummer. Standardmäßig aus: Auch andere Nachrichten enden so, etwa Batteriewarnungen, und würden versehentlich zusammengeführt.",
     "_ai": true
   },
   "settings_chat_markup_label": {
@@ -19597,11 +19909,45 @@
     "_ai": true
   },
   "settings_db_wordlist_url_label": {
-    "value": "Wortlisten-Sync-URL",
+    "value": "Wortlisten-Sync-URLs",
     "_ai": true
   },
   "settings_db_wordlist_url_hint": {
-    "value": "URL eines externen JSON-Arrays mit Kandidaten-Kanalnamen. Der Server ruft es ab und der Kanalfinder im Browser fügt die Namen beim nächsten Öffnen in seine Wortliste ein. Dabei wird eine Anfrage an diese Quelle gesendet.",
+    "value": "URLs externer JSON-Arrays mit Kandidaten-Kanalnamen, höchstens {max}. Der Server ruft jede URL ab und führt die Namen zusammen (Duplikate entfernt, Groß- und Kleinschreibung ignoriert); der Kanalfinder im Browser fügt sie beim nächsten Öffnen in seine Wortliste ein. Eine fehlgeschlagene URL hält die anderen nicht auf. Dabei wird an jede Quelle eine Anfrage gesendet.",
+    "_ai": true
+  },
+  "settings_db_wordlist_url_aria": {
+    "value": "Wortlisten-Sync-URL {index}",
+    "_ai": true
+  },
+  "settings_db_wordlist_add_button": {
+    "value": "Hinzufügen",
+    "_ai": true
+  },
+  "settings_db_wordlist_remove_button": {
+    "value": "Entfernen",
+    "_ai": true
+  },
+  "settings_db_wordlist_remove_aria": {
+    "value": "Wortlisten-Sync-URL {url} entfernen",
+    "_ai": true
+  },
+  "settings_db_wordlist_source_ok": {
+    "plural": {
+      "one": "Letzte Synchronisation: {count} Name von dieser URL",
+      "other": "Letzte Synchronisation: {count} Namen von dieser URL"
+    },
+    "_ai": true
+  },
+  "settings_db_wordlist_source_failed": {
+    "value": "Letzte Synchronisation fehlgeschlagen: {error}",
+    "_ai": true
+  },
+  "settings_db_wordlist_toast_partial": {
+    "plural": {
+      "one": "{count} Wort synchronisiert; {failed} von {total} URLs fehlgeschlagen",
+      "other": "{count} Wörter synchronisiert; {failed} von {total} URLs fehlgeschlagen"
+    },
     "_ai": true
   },
   "settings_db_wordlist_cached_count": {
@@ -21853,6 +22199,10 @@
     "value": "Schleifen",
     "_ai": true
   },
+  "mesh_health_tab_scope_audit": {
+    "value": "Scope-Prüfung",
+    "_ai": true
+  },
   "loop_finder_kind_loop": {
     "value": "Schleife",
     "_ai": true
@@ -22005,6 +22355,191 @@
   },
   "loop_finder_contact_hint": {
     "value": "Mesh-Zustand, Schleifen zeigt alle Pakete und die Einstellungen.",
+    "_ai": true
+  },
+  "scope_audit_intro": {
+    "value": "Pro Repeater die Regionen, die er laut eigener Angabe flutet, neben den Regionen der Transport-Flood-Pakete, die wir ihn weiterleiten hörten. Eine Kopie zählt für das Relay, von dem wir sie hörten (der letzte Hop, IDs ab 2 Byte, genau ein bekannter Knoten), und ihre Region wird über die bekannten Regionen benannt.",
+    "_ai": true
+  },
+  "scope_audit_sources": {
+    "value": "Die Liste eines Repeaters ist seine letzte Regionsantwort, die du abgerufen hast: der Bereich Regionen auf seinem Dashboard, der Befehl region in seiner Konsole oder Regionen ermitteln. Diese Seite sendet nichts und fragt keinen Repeater nach seinen Regionen.",
+    "_ai": true
+  },
+  "scope_audit_no_known_regions": {
+    "value": "Die bekannten Regionen sind leer, daher kann keine Region benannt werden und jede Kopie zählt als unbekannter Scope. Füge Regionsnamen unter Einstellungen, Funk hinzu.",
+    "_ai": true
+  },
+  "scope_audit_totals": {
+    "value": "{scanned} Transport-Flood-Kopien im Zeitraum: {attributed} einem Relay zugeordnet, {ambiguous} mit einer ID, die mehrere Knoten teilen, {unattributed} von einer ID ohne bekannten Knoten (oder 1 Byte).",
+    "_ai": true
+  },
+  "scope_audit_tile_with_list": {
+    "value": "Repeater mit Liste",
+    "_ai": true
+  },
+  "scope_audit_tile_copies": {
+    "value": "Kopien zugeordnet",
+    "_ai": true
+  },
+  "scope_audit_tile_unknown_share": {
+    "value": "Unbekannter Scope",
+    "_ai": true
+  },
+  "scope_audit_status_mismatch": {
+    "value": "Abweichung",
+    "_ai": true
+  },
+  "scope_audit_status_ok": {
+    "value": "Stimmt",
+    "_ai": true
+  },
+  "scope_audit_status_no_traffic": {
+    "value": "Nicht gehört",
+    "_ai": true
+  },
+  "scope_audit_status_unknown": {
+    "value": "Keine Liste",
+    "_ai": true
+  },
+  "scope_audit_status_mismatch_hint": {
+    "value": "Eine angegebene Region wurde nie von ihm gehört, oder er leitete eine Region weiter, die er nicht angibt.",
+    "_ai": true
+  },
+  "scope_audit_status_ok_hint": {
+    "value": "Jede von ihm gehörte Region ist angegeben, und jede angegebene Region, die wir erkennen können, wurde gehört.",
+    "_ai": true
+  },
+  "scope_audit_status_no_traffic_hint": {
+    "value": "Er hat eine Liste, aber keine Transport-Flood-Kopie in diesem Zeitraum kam von ihm.",
+    "_ai": true
+  },
+  "scope_audit_status_unknown_hint": {
+    "value": "Für diesen Repeater ist keine Regionsantwort gespeichert, also gibt es nichts zu vergleichen.",
+    "_ai": true
+  },
+  "scope_audit_no_list": {
+    "value": "Keine Liste gespeichert",
+    "_ai": true
+  },
+  "scope_audit_none_heard": {
+    "value": "Nichts gehört",
+    "_ai": true
+  },
+  "scope_audit_declared_seen": {
+    "plural": {
+      "one": "{count} Kopie in dieser Region gehört",
+      "other": "{count} Kopien in dieser Region gehört"
+    },
+    "_ai": true
+  },
+  "scope_audit_declared_wildcard": {
+    "value": "Der Platzhalter (alle Regionen); nicht verglichen",
+    "_ai": true
+  },
+  "scope_audit_declared_blocked": {
+    "value": "Angegeben mit gesperrtem Flood",
+    "_ai": true
+  },
+  "scope_audit_declared_not_checkable": {
+    "value": "Nicht in den bekannten Regionen, daher kann ihr Verkehr nicht erkannt werden",
+    "_ai": true
+  },
+  "scope_audit_declared_not_seen": {
+    "value": "Angegeben, aber in diesem Zeitraum nie von diesem Repeater gehört",
+    "_ai": true
+  },
+  "scope_audit_observed_title": {
+    "plural": {
+      "one": "{count} Kopie, {packets} Paket(e)",
+      "other": "{count} Kopien, {packets} Paket(e)"
+    },
+    "_ai": true
+  },
+  "scope_audit_observed_not_declared": {
+    "plural": {
+      "one": "Leitete {count} Kopie in einer Region weiter, die er nicht angibt",
+      "other": "Leitete {count} Kopien in einer Region weiter, die er nicht angibt"
+    },
+    "_ai": true
+  },
+  "scope_audit_observed_blocked": {
+    "plural": {
+      "one": "Leitete {count} Kopie in einer Region weiter, die er als gesperrt angibt",
+      "other": "Leitete {count} Kopien in einer Region weiter, die er als gesperrt angibt"
+    },
+    "_ai": true
+  },
+  "scope_audit_source_cli": {
+    "value": "Admin",
+    "_ai": true
+  },
+  "scope_audit_source_anon": {
+    "value": "Gast",
+    "_ai": true
+  },
+  "scope_audit_list_from": {
+    "value": "Liste vom {when} ({source})",
+    "_ai": true
+  },
+  "scope_audit_show_unknown": {
+    "plural": {
+      "one": "Auch {count} Relay zeigen, das ohne gespeicherte Liste gehört wurde",
+      "other": "Auch {count} Relays zeigen, die ohne gespeicherte Liste gehört wurden"
+    },
+    "_ai": true
+  },
+  "scope_audit_empty_no_lists": {
+    "value": "Noch kein Repeater hat eine gespeicherte Regionsliste. Rufe eine über den Bereich Regionen eines Repeaters, seine Konsole (region) oder Regionen ermitteln ab; die Antwort wird hier gespeichert.",
+    "_ai": true
+  },
+  "scope_audit_empty": {
+    "value": "Kein Repeater in diesem Zeitraum anzuzeigen.",
+    "_ai": true
+  },
+  "scope_audit_col_repeater": null,
+  "scope_audit_col_status": null,
+  "scope_audit_col_declared": {
+    "value": "Angegeben",
+    "_ai": true
+  },
+  "scope_audit_col_heard": {
+    "value": "Beim Weiterleiten gehört",
+    "_ai": true
+  },
+  "scope_audit_col_unknown": {
+    "value": "Unbekannter Scope",
+    "_ai": true
+  },
+  "scope_audit_col_last_heard": {
+    "value": "Zuletzt gehört",
+    "_ai": true
+  },
+  "scope_audit_legend": {
+    "value": "Angegeben: orange = nie gehört, gestrichelt = nicht in den bekannten Regionen, durchgestrichen = Flood gesperrt, ^ = Heimat. Gehört: rot = nicht in seiner Liste mit erlaubtem Flood; die Zahl ist die Anzahl Kopien.",
+    "_ai": true
+  },
+  "scope_audit_contact_heading": {
+    "value": "Scope-Prüfung (48 h)",
+    "_ai": true
+  },
+  "scope_audit_contact_unknown": {
+    "value": "Für diesen Repeater ist keine Regionsliste gespeichert. Der Bereich Regionen oder der Befehl region in der Konsole ruft eine ab (das sendet eine Anfrage); die Antwort wird für diese Prüfung gespeichert.",
+    "_ai": true
+  },
+  "scope_audit_flag_not_seen": {
+    "value": "Angegeben, aber nie gehört: {names}",
+    "_ai": true
+  },
+  "scope_audit_flag_not_declared": {
+    "value": "Gehört, aber nicht angegeben: {names}",
+    "_ai": true
+  },
+  "scope_audit_flag_unknown_share": {
+    "value": "Unbekannter Scope: {share} ({count} von {total} Kopien)",
+    "_ai": true
+  },
+  "scope_audit_contact_hint": {
+    "value": "Mesh-Zustand, Scope-Prüfung zeigt jeden Repeater.",
     "_ai": true
   },
   "fuota_caption": {
@@ -23922,6 +24457,34 @@
   },
   "chat_bot_badge_title": {
     "value": "Dieser Absender steht auf einer deiner aktivierten Botlisten",
+    "_ai": true
+  },
+  "chat_split_badge": {
+    "value": "{total} Teile",
+    "_ai": true
+  },
+  "chat_split_badge_partial": {
+    "value": "{received} von {total} empfangen",
+    "_ai": true
+  },
+  "chat_split_toggle_title": {
+    "value": "Geteilte Nachricht: Originalteile ein- oder ausblenden",
+    "_ai": true
+  },
+  "chat_split_parts_label": {
+    "value": "Originalteile",
+    "_ai": true
+  },
+  "chat_split_part_label": {
+    "value": "Teil {index}/{total}",
+    "_ai": true
+  },
+  "chat_split_part_missing": {
+    "value": "Teil {index}/{total} nicht empfangen",
+    "_ai": true
+  },
+  "chat_split_part_duplicate": {
+    "value": "Doppelt",
     "_ai": true
   },
   "chat_filter_hide_bots": {
@@ -27598,6 +28161,86 @@
     "value": "Leistung wird geladen...",
     "_ai": true
   },
+  "nav_soundscape": null,
+  "common_loading_soundscape": {
+    "value": "Soundscape wird geladen...",
+    "_ai": true
+  },
+  "soundscape_title": null,
+  "soundscape_state_on": {
+    "value": "spielt",
+    "_ai": true
+  },
+  "soundscape_state_off": {
+    "value": "aus",
+    "_ai": true
+  },
+  "soundscape_play": {
+    "value": "Abspielen",
+    "_ai": true
+  },
+  "soundscape_stop": {
+    "value": "Stoppen",
+    "_ai": true
+  },
+  "soundscape_bed": {
+    "value": "Musikbett",
+    "_ai": true
+  },
+  "soundscape_bed_hint": {
+    "value": "Die gehaltenen Streicher, der Puls und die Band der Stimmung. Aus lässt nur die Paketklänge übrig.",
+    "_ai": true
+  },
+  "soundscape_mood": {
+    "value": "Stimmung",
+    "_ai": true
+  },
+  "soundscape_volume": {
+    "value": "Lautstärke",
+    "_ai": true
+  },
+  "soundscape_open_page": {
+    "value": "Soundscape-Seite öffnen",
+    "_ai": true
+  },
+  "soundscape_intro": {
+    "value": "Generative Musik aus den Paketen, die dein Funkgerät hört. Jeder Pakettyp ist eine Stimme: ein klareres Signal spielt einen höheren Ton, mehr Hops ein längeres Echo. Über Funk wird nichts gesendet.",
+    "_ai": true
+  },
+  "soundscape_hint": {
+    "value": "Drücke Abspielen, um zu starten. Dein Browser lässt eine Seite erst nach einem Klick Töne abspielen.",
+    "_ai": true
+  },
+  "soundscape_heard": {
+    "value": "Gehörte Pakete pro Stimme",
+    "_ai": true
+  },
+  "soundscape_fullscreen": {
+    "value": "Vollbild",
+    "_ai": true
+  },
+  "soundscape_voice_advert": null,
+  "soundscape_voice_channel": {
+    "value": "Kanalnachrichten",
+    "_ai": true
+  },
+  "soundscape_voice_direct": {
+    "value": "Direktnachrichten",
+    "_ai": true
+  },
+  "soundscape_voice_ack": null,
+  "soundscape_voice_route": {
+    "value": "Pfade und Traces",
+    "_ai": true
+  },
+  "soundscape_voice_request": {
+    "value": "Anfragen",
+    "_ai": true
+  },
+  "soundscape_voice_other": {
+    "value": "Sonstige",
+    "_ai": true
+  },
   "buddy_tip_performance": {
     "value": "Leistung zeigt, was RTFM-EV selbst tut: CPU, Speicher, die Event-Loop, Hintergrundaufgaben und mehr.",
     "_ai": true
@@ -30064,6 +30707,839 @@
   },
   "antenna_test_compare_all": {
     "value": "Alle Nodes",
+    "_ai": true
+  },
+  "distress_severity_0": null,
+  "distress_severity_1": {
+    "value": "DRINGEND",
+    "_ai": true
+  },
+  "distress_severity_2": {
+    "value": "SICHERHEIT",
+    "_ai": true
+  },
+  "distress_severity_3": null,
+  "distress_kind_sos": null,
+  "distress_source_mecp": null,
+  "distress_source_fieldmesh": null,
+  "distress_source_keyword": {
+    "value": "Stichwort",
+    "_ai": true
+  },
+  "distress_drill": {
+    "value": "Übung",
+    "_ai": true
+  },
+  "distress_acknowledged": {
+    "value": "Bestätigt",
+    "_ai": true
+  },
+  "distress_banner_from": {
+    "value": "von {name}",
+    "_ai": true
+  },
+  "distress_banner_from_in": {
+    "value": "von {name} in {channel}",
+    "_ai": true
+  },
+  "distress_battery": {
+    "value": "Akku {pct}%",
+    "_ai": true
+  },
+  "distress_open_message": {
+    "value": "Nachricht öffnen",
+    "_ai": true
+  },
+  "distress_show_on_map": {
+    "value": "Auf Karte zeigen",
+    "_ai": true
+  },
+  "distress_acknowledge": {
+    "value": "Bestätigen",
+    "_ai": true
+  },
+  "distress_acknowledge_all": {
+    "value": "Alle bestätigen ({count})",
+    "_ai": true
+  },
+  "distress_ack_failed": {
+    "value": "Die Meldung konnte nicht bestätigt werden",
+    "_ai": true
+  },
+  "distress_settings_save_failed": {
+    "value": "Die Einstellungen für Notrufe konnten nicht gespeichert werden",
+    "_ai": true
+  },
+  "buddy_distress_channel": {
+    "value": "{what} von {name} in {channel}! Klick, um es zu lesen.",
+    "_ai": true
+  },
+  "buddy_distress_dm": {
+    "value": "{what} von {name}! Klick, um es zu lesen.",
+    "_ai": true
+  },
+  "settings_distress_group_title": {
+    "value": "Notrufe",
+    "_ai": true
+  },
+  "settings_distress_intro": {
+    "value": "Alarme für empfangene Notfallnachrichten. Ein Alarm ertönt auch bei stummgeschalteten Unterhaltungen und in Ruhezeiten und wird auch für Unterhaltungen ohne Push gepusht. Deine eigene Sperrliste gilt weiterhin. Nur Empfang: RTFM-EV sendet nie ein SOS.",
+    "_ai": true
+  },
+  "settings_distress_mecp_label": {
+    "value": "MECP-Nachrichten",
+    "_ai": true
+  },
+  "settings_distress_mecp_desc": {
+    "value": "MECP/0 (MAYDAY) und MECP/1 (DRINGEND) lösen einen Alarm aus. SICHERHEIT, ROUTINE und Übungen (D01, D02) werden nur im Chat markiert.",
+    "_ai": true
+  },
+  "settings_distress_fieldmesh_label": null,
+  "settings_distress_fieldmesh_desc": {
+    "value": "Eine Nachricht, die mit !SOS beginnt, löst nur in einem Kanal einen Alarm aus, dessen Name \"sos\" enthält. In anderen Kanälen bleibt sie eine normale Nachricht.",
+    "_ai": true
+  },
+  "settings_distress_keyword_label": {
+    "value": "Stichwort am Anfang",
+    "_ai": true
+  },
+  "settings_distress_keyword_desc": {
+    "value": "Jede Kanalnachricht, Direktnachricht oder Raumnachricht, die mit dem Stichwort beginnt (Groß- und Kleinschreibung egal), löst einen Alarm aus, wie bei MCLite. Standardmäßig aus: Es passt auch auf normalen Chat wie \"SOSO\".",
+    "_ai": true
+  },
+  "settings_distress_keyword_text_label": {
+    "value": "Stichwort",
+    "_ai": true
+  },
+  "settings_distress_push_label": {
+    "value": "Web Push für Alarme",
+    "_ai": true
+  },
+  "settings_distress_push_desc": {
+    "value": "Sendet bei jedem Alarm eine Push-Benachrichtigung an jedes registrierte Gerät, unabhängig von der Push-Auswahl pro Unterhaltung.",
+    "_ai": true
+  },
+  "settings_distress_siren_label": {
+    "value": "Sirene in diesem Browser",
+    "_ai": true
+  },
+  "settings_distress_siren_desc": {
+    "value": "Ertönt bei jedem neuen Alarm, auch für die Unterhaltung, die du gerade ansiehst, und für stummgeschaltete Unterhaltungen. Nur in diesem Browser gespeichert.",
+    "_ai": true
+  },
+  "settings_distress_siren_test": {
+    "value": "Sirene testen",
+    "_ai": true
+  },
+  "mesh_health_tab_packet_types": {
+    "value": "Pakettypen",
+    "_ai": true
+  },
+  "mesh_ptypes_caption": {
+    "value": "Empfangene Pakete im Zeitverlauf, nach Payload-Typ, Route oder Pfad-Hashgröße. Gezählt aus gespeicherten Paketen: Ein Paket, das über einen anderen Repeater erneut ankommt, zählt einmal. Die Hashgröße stammt aus dem Pfad-Byte des Pakets. Hier wird nichts gesendet.",
+    "_ai": true
+  },
+  "mesh_ptypes_empty": {
+    "value": "Keine Pakete in diesem Zeitraum empfangen.",
+    "_ai": true
+  },
+  "mesh_ptypes_tile_packets": {
+    "value": "Pakete",
+    "_ai": true
+  },
+  "mesh_ptypes_tile_packets_filtered": {
+    "value": "von {count} im Zeitraum",
+    "_ai": true
+  },
+  "mesh_ptypes_tile_peak": {
+    "value": "Stärkstes Intervall",
+    "_ai": true
+  },
+  "mesh_ptypes_tile_top": {
+    "value": "Größter Anteil",
+    "_ai": true
+  },
+  "mesh_ptypes_share": {
+    "value": "{percent}% der angezeigten Pakete",
+    "_ai": true
+  },
+  "mesh_ptypes_tile_bucket": {
+    "value": "Intervallgröße",
+    "_ai": true
+  },
+  "mesh_ptypes_tile_bucket_sub": {
+    "value": "{count} Intervalle",
+    "_ai": true
+  },
+  "mesh_ptypes_bucket_minutes": {
+    "value": "{count} Min.",
+    "_ai": true
+  },
+  "mesh_ptypes_bucket_hours": {
+    "value": "{count} Std.",
+    "_ai": true
+  },
+  "mesh_ptypes_bucket_days": {
+    "value": "{count} T.",
+    "_ai": true
+  },
+  "mesh_ptypes_chart_heading": {
+    "value": "Pakete im Zeitverlauf",
+    "_ai": true
+  },
+  "mesh_ptypes_split_label": {
+    "value": "Aufteilen nach",
+    "_ai": true
+  },
+  "mesh_ptypes_split_type": {
+    "value": "Payload-Typ",
+    "_ai": true
+  },
+  "mesh_ptypes_split_route": null,
+  "mesh_ptypes_split_hash": {
+    "value": "Hashgröße",
+    "_ai": true
+  },
+  "mesh_ptypes_style_label": {
+    "value": "Diagrammstil",
+    "_ai": true
+  },
+  "mesh_ptypes_style_lines": {
+    "value": "Linien",
+    "_ai": true
+  },
+  "mesh_ptypes_style_stacked": {
+    "value": "Gestapelt",
+    "_ai": true
+  },
+  "mesh_ptypes_route_flood": null,
+  "mesh_ptypes_route_transport_flood": {
+    "value": "Transport-Flood",
+    "_ai": true
+  },
+  "mesh_ptypes_route_direct": {
+    "value": "Direkt",
+    "_ai": true
+  },
+  "mesh_ptypes_route_transport_direct": {
+    "value": "Transport-Direkt",
+    "_ai": true
+  },
+  "mesh_ptypes_hash_1": {
+    "value": "1 Byte",
+    "_ai": true
+  },
+  "mesh_ptypes_hash_2": {
+    "value": "2 Byte",
+    "_ai": true
+  },
+  "mesh_ptypes_hash_3": {
+    "value": "3 Byte",
+    "_ai": true
+  },
+  "mesh_ptypes_unknown": {
+    "value": "Unbekannt",
+    "_ai": true
+  },
+  "mesh_ptypes_none_shown": {
+    "value": "Alle Reihen sind ausgeblendet. Klicke eine in der Legende an, um sie anzuzeigen.",
+    "_ai": true
+  },
+  "mesh_ptypes_show_all": {
+    "value": "Alle anzeigen",
+    "_ai": true
+  },
+  "mesh_ptypes_tooltip_total": {
+    "value": "Gesamt {count}",
+    "_ai": true
+  },
+  "node_watch_title": null,
+  "node_watch_intro": {
+    "value": "Erhalte eine Meldung, wenn dieser Knoten verstummt, sein Akku knapp wird oder das Signal, mit dem er weiterleitet, sinkt. Passiv: nur bereits empfangene Daten werden geprüft, es wird nichts gesendet.",
+    "_ai": true
+  },
+  "node_watch_watch": {
+    "value": "Diesen Knoten beobachten",
+    "_ai": true
+  },
+  "node_watch_unwatch": {
+    "value": "Nicht mehr beobachten",
+    "_ai": true
+  },
+  "node_watch_save": {
+    "value": "Regeln speichern",
+    "_ai": true
+  },
+  "node_watch_failed": {
+    "value": "Node watch fehlgeschlagen: {error}",
+    "_ai": true
+  },
+  "node_watch_invalid_number": {
+    "value": "Nur Zahlen eingeben (ein Akkufeld leer lassen, um es nicht zu nutzen).",
+    "_ai": true
+  },
+  "node_watch_ok": null,
+  "node_watch_rule_silent": {
+    "value": "Nicht gehört seit",
+    "_ai": true
+  },
+  "node_watch_rule_battery": {
+    "value": "Akku bei oder unter",
+    "_ai": true
+  },
+  "node_watch_rule_battery_pct": {
+    "value": "Akku in Prozent",
+    "_ai": true
+  },
+  "node_watch_rule_battery_volts": {
+    "value": "Akkuspannung",
+    "_ai": true
+  },
+  "node_watch_rule_snr": {
+    "value": "SNR-Abfall von",
+    "_ai": true
+  },
+  "node_watch_rule_snr_samples": {
+    "value": "Mindestzahl Empfänge",
+    "_ai": true
+  },
+  "node_watch_unit_hours": {
+    "value": "Stunden",
+    "_ai": true
+  },
+  "node_watch_unit_pct_or": {
+    "value": "% oder",
+    "_ai": true
+  },
+  "node_watch_unit_volts": null,
+  "node_watch_unit_db_min": {
+    "value": "dB, mit mindestens",
+    "_ai": true
+  },
+  "node_watch_unit_receptions": {
+    "value": "Empfängen in beiden Zeiträumen",
+    "_ai": true
+  },
+  "node_watch_rules_hint": {
+    "value": "SNR vergleicht den Median der letzten 24 h mit den 7 Tagen davor, aus Paketen, die dieser Knoten zu uns weitergeleitet hat. Nur für Repeater und Room-Server, deren Präfix kein anderer bekannter Repeater teilt.",
+    "_ai": true
+  },
+  "node_watch_status_last_heard": {
+    "value": "Zuletzt gehört: {time}",
+    "_ai": true
+  },
+  "node_watch_status_never": {
+    "value": "Zuletzt gehört: nie",
+    "_ai": true
+  },
+  "node_watch_status_battery": {
+    "value": "Akku: {volts} V ({pct}%), {time}",
+    "_ai": true
+  },
+  "node_watch_status_no_battery": {
+    "value": "Akku: kein gespeicherter Messwert",
+    "_ai": true
+  },
+  "node_watch_status_snr": {
+    "value": "SNR-Median: {recent} dB letzte 24 h ({recentCount} Empfänge), {baseline} dB die 7 Tage davor ({baselineCount})",
+    "_ai": true
+  },
+  "node_watch_status_snr_none": {
+    "value": "SNR: noch keine weitergeleiteten Pakete gespeichert",
+    "_ai": true
+  },
+  "node_watch_status_snr_unavailable": {
+    "value": "SNR: für diesen Knoten nicht verfügbar",
+    "_ai": true
+  },
+  "node_watch_open_silent": {
+    "value": "Seit {hours} h still",
+    "_ai": true
+  },
+  "node_watch_open_battery": {
+    "value": "Akku schwach: {volts} V",
+    "_ai": true
+  },
+  "node_watch_open_snr": {
+    "value": "SNR {drop} dB niedriger",
+    "_ai": true
+  },
+  "node_watch_settings_save_failed": {
+    "value": "Node-watch-Einstellung konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "settings_node_watch_group_title": null,
+  "settings_node_watch_intro": {
+    "value": "Meldungen für beobachtete Knoten: zu lange still, Akku schwach oder ein schwächeres Signal. Beobachten wird auf der Kontaktseite eines Knotens eingeschaltet. Alle 5 Minuten anhand bereits empfangener Daten geprüft; es wird nichts gesendet.",
+    "_ai": true
+  },
+  "settings_node_watch_push_label": {
+    "value": "Web Push für beobachtete Knoten",
+    "_ai": true
+  },
+  "settings_node_watch_push_desc": {
+    "value": "Jede Meldung und einen Hinweis, wenn ein stiller Knoten zurück ist, an jedes Gerät mit Push senden. Innerhalb von 6 Stunden erneut: ohne Push gespeichert.",
+    "_ai": true
+  },
+  "settings_node_watch_list_title": {
+    "value": "Beobachtete Knoten",
+    "_ai": true
+  },
+  "settings_node_watch_empty": {
+    "value": "Noch kein Knoten wird beobachtet. Öffne die Kontaktseite eines Knotens und wähle Diesen Knoten beobachten.",
+    "_ai": true
+  },
+  "settings_node_watch_history_title": {
+    "value": "Letzte Meldungen",
+    "_ai": true
+  },
+  "settings_node_watch_history_row": null,
+  "settings_node_watch_history_cleared": {
+    "value": "(vorbei {time})",
+    "_ai": true
+  },
+  "settings_node_watch_history_quiet": {
+    "value": "(kein Push: zu schnell erneut)",
+    "_ai": true
+  },
+  "settings_buddy_group_watch": {
+    "value": "Beobachtete Knoten und Routen",
+    "_ai": true
+  },
+  "buddy_watch_silent": {
+    "value": "{name} wurde seit {hours} h nicht gehört. Klicken zum Öffnen.",
+    "_ai": true
+  },
+  "buddy_watch_back": {
+    "value": "{name} ist wieder auf Sendung.",
+    "_ai": true
+  },
+  "buddy_watch_battery": {
+    "value": "Der Akku von {name} ist schwach: {volts} V ({pct}%).",
+    "_ai": true
+  },
+  "buddy_watch_snr": {
+    "value": "Das Signal von {name} ist um {drop} dB gesunken.",
+    "_ai": true
+  },
+  "push_node_watch_silent_title": {
+    "value": "{name} ist verstummt",
+    "_ai": true
+  },
+  "push_node_watch_silent_body": {
+    "value": "Seit {hours} h nicht gehört.",
+    "_ai": true
+  },
+  "push_node_watch_back_title": {
+    "value": "{name} ist zurück",
+    "_ai": true
+  },
+  "push_node_watch_back_body": {
+    "value": "Nach {hours} h wieder gehört.",
+    "_ai": true
+  },
+  "push_node_watch_back_body_any": {
+    "value": "Wieder gehört.",
+    "_ai": true
+  },
+  "push_node_watch_battery_title": {
+    "value": "{name}: Akku schwach",
+    "_ai": true
+  },
+  "push_node_watch_battery_body": null,
+  "push_node_watch_snr_title": {
+    "value": "{name}: schwächeres Signal",
+    "_ai": true
+  },
+  "push_node_watch_snr_body": {
+    "value": "SNR {recent} dB, {drop} dB unter dem 7-Tage-Median von {baseline} dB.",
+    "_ai": true
+  },
+  "buddy_quiet_part_watch": {
+    "plural": {
+      "one": "{count} Beobachtungsmeldung",
+      "other": "{count} Beobachtungsmeldungen"
+    },
+    "_ai": true
+  },
+  "nav_collapse_sidebar_shortcut": {
+    "value": "Seitenleiste einklappen ([)",
+    "_ai": true
+  },
+  "nav_expand_sidebar_shortcut": {
+    "value": "Seitenleiste ausklappen ([)",
+    "_ai": true
+  },
+  "nav_rail_chats": null,
+  "nav_rail_recent": {
+    "value": "Zuletzt",
+    "_ai": true
+  },
+  "nav_quick_item_unread": null,
+  "nav_quick_item_mention": {
+    "value": "{name}, {unread}, erwähnt dich",
+    "_ai": true
+  },
+  "nav_switch_chat": {
+    "value": "Chat wechseln",
+    "_ai": true
+  },
+  "nav_switch_chat_description": {
+    "value": "Favoriten und letzte Unterhaltungen",
+    "_ai": true
+  },
+  "nav_all_chats": {
+    "value": "Alle Chats",
+    "_ai": true
+  },
+  "nav_quick_empty": {
+    "value": "Noch keine letzten Unterhaltungen",
+    "_ai": true
+  },
+  "mesh_health_tab_route_watch": null,
+  "route_watch_intro": {
+    "value": "Beobachte eine Route aus zwei oder mehr Relays (Repeater oder Room Server) in Reihenfolge. Alle 5 Minuten prüft der Server die Paketpfade, die unser Funkgerät bereits gespeichert hat: Eine Route ist gesund, wenn im Fenster genug Pakete ihr gefolgt sind. Passiv: Es wird nichts gesendet. Unser Funkgerät ist der einzige Beobachter, daher zeigt eine Route außerhalb seiner Reichweite Keine Abdeckung.",
+    "_ai": true
+  },
+  "route_watch_push_label": {
+    "value": "Web Push für beobachtete Routen",
+    "_ai": true
+  },
+  "route_watch_push_desc": {
+    "value": "Push, wenn eine gesunde Route ungesund wird oder die Abdeckung verliert, und wenn sie wieder gesund ist, an jedes Gerät mit Push. Innerhalb von 6 Stunden erneut schlecht: ohne Push gespeichert.",
+    "_ai": true
+  },
+  "route_watch_save_failed": {
+    "value": "Die Einstellung von Route watch konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "route_watch_failed": {
+    "value": "Route watch fehlgeschlagen: {error}",
+    "_ai": true
+  },
+  "route_watch_delete_confirm": {
+    "value": "{name} nicht mehr beobachten? Tagesstreifen und Meldungen werden entfernt.",
+    "_ai": true
+  },
+  "route_watch_packet_gone": {
+    "value": "Dieses Paket ist nicht mehr gespeichert.",
+    "_ai": true
+  },
+  "route_watch_add": {
+    "value": "Route hinzufügen",
+    "_ai": true
+  },
+  "route_watch_load_failed": {
+    "value": "Die beobachteten Routen konnten nicht geladen werden.",
+    "_ai": true
+  },
+  "route_watch_empty": {
+    "value": "Noch keine Route wird beobachtet. Füge hier eine hinzu oder wähle Route beobachten in der Pfadansicht einer Nachricht oder auf einer Link-Seite.",
+    "_ai": true
+  },
+  "route_watch_history_title": {
+    "value": "Letzte Meldungen",
+    "_ai": true
+  },
+  "route_watch_history_row": null,
+  "route_watch_history_cleared": {
+    "value": "(wieder gesund {time})",
+    "_ai": true
+  },
+  "route_watch_history_quiet": {
+    "value": "(kein Push: zu schnell erneut schlecht)",
+    "_ai": true
+  },
+  "route_watch_state_line": null,
+  "route_watch_off": {
+    "value": "Aus",
+    "_ai": true
+  },
+  "route_watch_open_since": {
+    "value": "{what} seit {time}",
+    "_ai": true
+  },
+  "route_watch_edit": {
+    "value": "Bearbeiten",
+    "_ai": true
+  },
+  "route_watch_disable": {
+    "value": "Ausschalten",
+    "_ai": true
+  },
+  "route_watch_enable": {
+    "value": "Einschalten",
+    "_ai": true
+  },
+  "route_watch_delete": {
+    "value": "Löschen",
+    "_ai": true
+  },
+  "route_watch_counts": {
+    "value": "{count} Pakete folgten ihr in den letzten {hours} h ({threshold} nötig), von {receptions} gespeicherten Kopien.",
+    "_ai": true
+  },
+  "route_watch_window_incomplete": {
+    "value": "Das Funkgerät hört noch kürzer als dieses Fenster, daher wird ein ungesunder Zustand noch nicht beurteilt.",
+    "_ai": true
+  },
+  "route_watch_width_warning": {
+    "value": "Vergleichsbreite 1 Byte: 1-Byte-Hop-Hashes teilen sich viele Relays, Treffer können also falsch sein.",
+    "_ai": true
+  },
+  "route_watch_matches_hide": {
+    "value": "Letzte Treffer ausblenden",
+    "_ai": true
+  },
+  "route_watch_matches_show": {
+    "plural": {
+      "one": "{count} letzten Treffer zeigen",
+      "other": "{count} letzte Treffer zeigen"
+    },
+    "_ai": true
+  },
+  "route_watch_match_copies": {
+    "plural": {
+      "one": "{count} Kopie",
+      "other": "{count} Kopien"
+    },
+    "_ai": true
+  },
+  "route_watch_match_open": {
+    "value": "Paket öffnen",
+    "_ai": true
+  },
+  "route_watch_node_ambiguous": {
+    "value": "Passt zu {count} bekannten Relays",
+    "_ai": true
+  },
+  "route_watch_node_not_heard": {
+    "value": "Im Fenster nicht als Hop gesehen",
+    "_ai": true
+  },
+  "route_watch_strip_label": {
+    "value": "Letzte 30 Tage",
+    "_ai": true
+  },
+  "route_watch_strip_day": {
+    "value": "{day}: {count} Pakete, {state}",
+    "_ai": true
+  },
+  "route_watch_strip_not_judged": {
+    "value": "nicht beurteilt",
+    "_ai": true
+  },
+  "route_watch_strip_no_data": {
+    "value": "{day}: keine Daten",
+    "_ai": true
+  },
+  "route_watch_strip_hint": {
+    "value": "Letzte 30 Tage (UTC), der schlechteste Zustand pro Tag.",
+    "_ai": true
+  },
+  "route_watch_state_healthy": {
+    "value": "Gesund",
+    "_ai": true
+  },
+  "route_watch_state_unhealthy": {
+    "value": "Ungesund",
+    "_ai": true
+  },
+  "route_watch_state_no_coverage": {
+    "value": "Keine Abdeckung",
+    "_ai": true
+  },
+  "route_watch_quality_clear": {
+    "value": "deutlich",
+    "_ai": true
+  },
+  "route_watch_quality_marginal": {
+    "value": "knapp",
+    "_ai": true
+  },
+  "route_watch_quality_failing": {
+    "value": "ausfallend",
+    "_ai": true
+  },
+  "route_watch_quality_unknown": {
+    "value": "unbekannt",
+    "_ai": true
+  },
+  "route_watch_editor_edit": {
+    "value": "Route bearbeiten",
+    "_ai": true
+  },
+  "route_watch_editor_new": {
+    "value": "Neue Route",
+    "_ai": true
+  },
+  "route_watch_field_name": null,
+  "route_watch_field_name_placeholder": {
+    "value": "Leer: aus den Knotennamen gebildet",
+    "_ai": true
+  },
+  "route_watch_field_nodes": {
+    "value": "Knoten, in Routenreihenfolge",
+    "_ai": true
+  },
+  "route_watch_field_node": {
+    "value": "Knoten {n}",
+    "_ai": true
+  },
+  "route_watch_field_node_placeholder": {
+    "value": "Repeatername, öffentlicher Schlüssel oder Hex-Präfix",
+    "_ai": true
+  },
+  "route_watch_remove_node": {
+    "value": "Entfernen",
+    "_ai": true
+  },
+  "route_watch_add_node": {
+    "value": "Knoten hinzufügen",
+    "_ai": true
+  },
+  "route_watch_nodes_hint": {
+    "value": "Nur Relays stehen in Paketpfaden: der Absender und unser eigenes Funkgerät nicht. Andere Hops dürfen zwischen den Knoten liegen.",
+    "_ai": true
+  },
+  "route_watch_field_match_width": {
+    "value": "Vergleichsbreite (Bytes)",
+    "_ai": true
+  },
+  "route_watch_field_window": {
+    "value": "Fenster (Stunden)",
+    "_ai": true
+  },
+  "route_watch_field_threshold": {
+    "value": "Pakete für gesund",
+    "_ai": true
+  },
+  "route_watch_field_clear_threshold": {
+    "value": "Pakete für deutlich",
+    "_ai": true
+  },
+  "route_watch_field_max_hop_span": {
+    "value": "Max. Hops erster bis letzter Knoten",
+    "_ai": true
+  },
+  "route_watch_field_max_path_length": {
+    "value": "Max. Pfadlänge (leer: keine Grenze)",
+    "_ai": true
+  },
+  "route_watch_field_reversible": {
+    "value": "Die umgekehrte Reihenfolge zählt auch",
+    "_ai": true
+  },
+  "route_watch_knobs_hint": {
+    "value": "Pfade mit Hop-Hashes schmaler als die Vergleichsbreite werden ignoriert. Das Fenster ist höchstens 24 Stunden: gespeicherte Pfade werden standardmäßig 48 Stunden behalten.",
+    "_ai": true
+  },
+  "route_watch_error_node": {
+    "value": "Ein Knoten muss ein bekannter Relay-Name, ein öffentlicher Schlüssel oder ein Hex-Präfix aus ganzen Bytes sein.",
+    "_ai": true
+  },
+  "route_watch_error_two_nodes": {
+    "value": "Eine Route braucht mindestens zwei Knoten.",
+    "_ai": true
+  },
+  "route_watch_error_number": {
+    "value": "Nur ganze Zahlen eingeben (max. Pfadlänge leer lassen für keine Grenze).",
+    "_ai": true
+  },
+  "route_watch_error_width": {
+    "value": "Jeder Knoten muss mindestens so lang sein wie die Vergleichsbreite.",
+    "_ai": true
+  },
+  "route_watch_error_clear": {
+    "value": "Pakete für deutlich muss mindestens Pakete für gesund sein.",
+    "_ai": true
+  },
+  "route_watch_error_ambiguous_name": {
+    "value": "Zwei Relays haben diesen Namen: gib stattdessen den öffentlichen Schlüssel ein.",
+    "_ai": true
+  },
+  "route_watch_preview_result": {
+    "value": "Jetzt: {state}, {quality}. {count} Pakete in den letzten {hours} h.",
+    "_ai": true
+  },
+  "route_watch_preview_heard": {
+    "value": "gehört",
+    "_ai": true
+  },
+  "route_watch_preview_not_heard": {
+    "value": "nicht gehört",
+    "_ai": true
+  },
+  "route_watch_preview_no_days": {
+    "value": "Keine passenden Pakete in den gespeicherten Pfaden.",
+    "_ai": true
+  },
+  "route_watch_preview_days": {
+    "value": "Pro Tag: {days}",
+    "_ai": true
+  },
+  "route_watch_save": {
+    "value": "Speichern",
+    "_ai": true
+  },
+  "route_watch_preview": {
+    "value": "Vorschau auf gespeicherten Daten",
+    "_ai": true
+  },
+  "route_watch_cancel": {
+    "value": "Abbrechen",
+    "_ai": true
+  },
+  "path_modal_watch_route_button": {
+    "value": "Route beobachten",
+    "_ai": true
+  },
+  "path_modal_watch_route_title": {
+    "value": "Diese Relays als Route zu Route watch (Mesh Health) hinzufügen. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "path_modal_watch_route_added": {
+    "value": "Route watch: {name} hinzugefügt. Siehe Mesh Health > Route watch.",
+    "_ai": true
+  },
+  "link_detail_watch_route_title": {
+    "value": "Diesen Link als Route zu Route watch (Mesh Health) hinzufügen. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "buddy_route_watch_unhealthy": {
+    "value": "Route {name} ist ungesund: nur {count} Pakete folgten ihr. Klicken für Mesh Health.",
+    "_ai": true
+  },
+  "buddy_route_watch_no_coverage": {
+    "value": "Route {name} hat keine Abdeckung mehr: {nodes} nicht gehört.",
+    "_ai": true
+  },
+  "buddy_route_watch_back": {
+    "value": "Route {name} ist wieder gesund.",
+    "_ai": true
+  },
+  "push_route_watch_unhealthy_title": {
+    "value": "Route {name}: ungesund",
+    "_ai": true
+  },
+  "push_route_watch_unhealthy_body": {
+    "value": "{count} von {threshold} Paketen folgten ihr in den letzten {hours} h.",
+    "_ai": true
+  },
+  "push_route_watch_no_coverage_title": {
+    "value": "Route {name}: keine Abdeckung",
+    "_ai": true
+  },
+  "push_route_watch_no_coverage_body": {
+    "value": "In den letzten {hours} h nicht als Hop gehört: {nodes}.",
+    "_ai": true
+  },
+  "push_route_watch_back_title": {
+    "value": "Route {name} ist wieder gesund",
+    "_ai": true
+  },
+  "push_route_watch_back_body": {
+    "value": "{count} Pakete folgten ihr in den letzten {hours} h.",
     "_ai": true
   }
 }
