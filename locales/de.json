@@ -15687,7 +15687,7 @@
     "_ai": true
   },
   "los_error": {
-    "value": "Die Höhenkacheln konnten nicht geladen werden. Sie kommen aus dem Internet (AWS Open Data); prüfe die Verbindung.",
+    "value": "Die Höhendaten konnten nicht geladen werden. Sie kommen aus dem Internet (die Quelle unter Einstellungen > Karte); prüfe die Verbindung.",
     "_ai": true
   },
   "los_retry": {
@@ -15708,6 +15708,14 @@
   },
   "los_verdict_blocked": {
     "value": "Blockiert",
+    "_ai": true
+  },
+  "los_too_short": {
+    "value": "Zu kurz zum Prüfen",
+    "_ai": true
+  },
+  "los_too_short_detail": {
+    "value": "Die Enden liegen {distance} auseinander. Diese Prüfung braucht hier mindestens {min}: vier Höhenpixel von {pixel} aus {source} und zehn Wellenlängen des Funksignals.",
     "_ai": true
   },
   "los_worst_above_line": {
@@ -15790,6 +15798,42 @@
   },
   "los_hop_title": {
     "value": "Sichtlinie von {from} nach {to}",
+    "_ai": true
+  },
+  "los_share_button_title": {
+    "value": "Diese Sichtlinie als Bild speichern",
+    "_ai": true
+  },
+  "los_limits_surface": {
+    "value": "Höhe von {source}: Boden mit Gebäuden und Bäumen, aus der Luft gemessen. Antennenhöhen zählen ab dem blanken Boden an jedem Ende. Knotenpositionen sind wie angekündigt. Der Datenserver sieht, welches Gebiet du prüfst.",
+    "_ai": true
+  },
+  "los_limits_buildings": {
+    "value": "Höhe von {source}: blanker Boden plus Gebäude an ihrem höchsten Dachpunkt; keine Bäume. Antennenhöhen zählen ab dem blanken Boden an jedem Ende. Knotenpositionen sind wie angekündigt. Die Datenserver sehen, welches Gebiet du prüfst.",
+    "_ai": true
+  },
+  "los_limits_custom": {
+    "value": "Höhe aus deinen eigenen Kacheln ({source}). Knotenpositionen sind wie angekündigt. Der Kachelserver sieht, welches Gebiet du prüfst.",
+    "_ai": true
+  },
+  "los_fallback_note": {
+    "value": "{count} von {total} Punkten haben keine AHN-Daten (Ausland oder Wasser) und nutzen {source}.",
+    "_ai": true
+  },
+  "los_buildings_note": {
+    "value": "Gebäude aus 3D BAG entlang des Pfads: {count}.",
+    "_ai": true
+  },
+  "los_buildings_capped": {
+    "value": "Nur die ersten {count} Gebäude entlang des Pfads wurden geladen.",
+    "_ai": true
+  },
+  "los_series_surface": {
+    "value": "Boden, Gebäude, Bäume + Erdkrümmung",
+    "_ai": true
+  },
+  "los_series_buildings": {
+    "value": "Boden, Gebäude + Erdkrümmung",
     "_ai": true
   },
   "map_gpx_manual_location": {
@@ -16965,6 +17009,72 @@
     "value": "Karten-Startansicht",
     "_ai": true
   },
+  "settings_los_heading": {
+    "value": "Höhe für die Sichtlinie",
+    "_ai": true
+  },
+  "settings_los_description": {
+    "value": "Woher das Sichtlinien-Werkzeug die Höhe entlang eines Pfads liest. Dein Browser holt die Daten bei dieser Quelle, also sieht die Quelle, welches Gebiet du prüfst.",
+    "_ai": true
+  },
+  "settings_los_source_label": {
+    "value": "Höhenquelle",
+    "_ai": true
+  },
+  "settings_los_source_global": {
+    "value": "Weltweites Gelände (AWS Open Data, etwa 24 m, blanker Boden)",
+    "_ai": true
+  },
+  "settings_los_source_ahn_dtm": {
+    "value": "AHN Boden, Niederlande (0,5 m, blanker Boden)",
+    "_ai": true
+  },
+  "settings_los_source_ahn_dsm": {
+    "value": "AHN Oberfläche, Niederlande (0,5 m, mit Gebäuden und Bäumen)",
+    "_ai": true
+  },
+  "settings_los_source_ahn_dtm_3dbag": {
+    "value": "AHN Boden + 3D-BAG-Gebäude, Niederlande (keine Bäume)",
+    "_ai": true
+  },
+  "settings_los_source_custom": {
+    "value": "Eigener Kachelserver",
+    "_ai": true
+  },
+  "settings_los_ahn_note": {
+    "value": "AHN kommt von PDOK, 3D BAG von 3dbag.nl. Im Ausland und auf Wasser hat AHN keine Daten; diese Punkte nutzen das weltweite Gelände.",
+    "_ai": true
+  },
+  "settings_los_custom_url_label": {
+    "value": "Kachel-URL",
+    "_ai": true
+  },
+  "settings_los_custom_url_hint": {
+    "value": "XYZ-Kacheln mit 256 px und {z}, {x} und {y}, zum Beispiel https://tiles.example.org/dem/{z}/{x}/{y}.png. Der Server muss Anfragen anderer Seiten erlauben (CORS).",
+    "_ai": true
+  },
+  "settings_los_custom_encoding_label": {
+    "value": "Höhenkodierung",
+    "_ai": true
+  },
+  "settings_los_custom_encoding_terrarium": null,
+  "settings_los_custom_encoding_mapbox": null,
+  "settings_los_custom_max_zoom_label": {
+    "value": "Höchster Zoom",
+    "_ai": true
+  },
+  "settings_los_custom_save": {
+    "value": "Kachelquelle speichern",
+    "_ai": true
+  },
+  "settings_los_custom_invalid": {
+    "value": "Gib eine http- oder https-URL mit {z}, {x} und {y} ein.",
+    "_ai": true
+  },
+  "settings_los_custom_unset": {
+    "value": "Noch keine Kachel-URL gespeichert: Die Sichtlinie nutzt das weltweite Gelände, bis du eine speicherst.",
+    "_ai": true
+  },
   "settings_map_home_description": {
     "value": "Legen Sie fest, wo die Karte beim Öffnen startet. Diese Einstellungen werden auf dem Server gespeichert und gelten überall, wo Sie sich anmelden.",
     "_ai": true
@@ -17647,6 +17757,569 @@
   },
   "cracker_wordlist_custom_load_failed": {
     "value": "Eine ausgewaehlte Wortliste konnte nicht geladen werden",
+    "_ai": true
+  },
+  "cracker_popout_button": {
+    "value": "Abdocken",
+    "_ai": true
+  },
+  "cracker_popout_window_title": {
+    "value": "Kanalfinder",
+    "_ai": true
+  },
+  "cracker_popout_main_app": {
+    "value": "Haupt-App",
+    "_ai": true
+  },
+  "cracker_popout_show": {
+    "value": "Fenster zeigen",
+    "_ai": true
+  },
+  "cracker_popout_open_running": {
+    "value": "Der Kanalfinder sucht in einem eigenen Fenster.",
+    "_ai": true
+  },
+  "cracker_popout_open_idle": {
+    "value": "Der Kanalfinder ist in einem eigenen Fenster offen. Starte die Suche dort.",
+    "_ai": true
+  },
+  "cracker_popout_running_elsewhere": {
+    "value": "Der Kanalfinder ist in einem eigenen Fenster offen; suche dort.",
+    "_ai": true
+  },
+  "cracker_popout_blocked": {
+    "value": "Dein Browser hat das Fenster blockiert. Erlaube Pop-ups für diese Seite.",
+    "_ai": true
+  },
+  "cracker_methods_button": {
+    "value": "Suchmethoden",
+    "_ai": true
+  },
+  "cracker_methods_live": null,
+  "cracker_methods_stored": {
+    "value": "Gespeichert",
+    "_ai": true
+  },
+  "cracker_methods_wordlist": {
+    "value": "Wortlisten",
+    "_ai": true
+  },
+  "cracker_methods_name_guess": {
+    "value": "Namen raten",
+    "_ai": true
+  },
+  "cracker_methods_length": {
+    "value": "Namenslänge",
+    "_ai": true
+  },
+  "cracker_methods_min_length": {
+    "value": "Min. Länge",
+    "_ai": true
+  },
+  "cracker_methods_max_length": {
+    "value": "Max. Länge",
+    "_ai": true
+  },
+  "cracker_methods_nothing": {
+    "value": "{scope}: Wortlisten und Namen raten sind beide aus, daher werden diese Pakete übersprungen.",
+    "_ai": true
+  },
+  "cracker_methods_age_window": {
+    "value": "Gefundene Nachricht darf so viele Tage älter sein als das Paket",
+    "_ai": true
+  },
+  "cracker_methods_help": {
+    "value": "Live: Pakete, die eingehen, während die Suche offen ist. Gespeichert: Pakete aus einer Verlaufssuche. Wortlisten probiert die eingeschalteten Listen in ihrer Reihenfolge; Wortpaare verbindet zwei Wörter (langsam). Namen raten probiert jeden Namen der gewählten Längen (a-z, 0-9, -); jedes weitere Zeichen dauert etwa 37-mal länger. \"Fehlgeschlagene bei n+1 erneut versuchen\" setzt das Namen raten ein Zeichen länger fort.",
+    "_ai": true
+  },
+  "cracker_lists_all": {
+    "value": "Alle an",
+    "_ai": true
+  },
+  "cracker_lists_none": {
+    "value": "Alle aus",
+    "_ai": true
+  },
+  "cracker_lists_download_merged": {
+    "value": "Alle verwendeten Wörter herunterladen ({count})",
+    "_ai": true
+  },
+  "cracker_lists_order_help": {
+    "value": "Listen werden von oben nach unten probiert.",
+    "_ai": true
+  },
+  "cracker_lists_move_up": {
+    "value": "{name} nach oben",
+    "_ai": true
+  },
+  "cracker_lists_move_down": {
+    "value": "{name} nach unten",
+    "_ai": true
+  },
+  "cracker_lists_view": {
+    "value": "Ansehen",
+    "_ai": true
+  },
+  "cracker_lists_edit": {
+    "value": "Ansehen / bearbeiten",
+    "_ai": true
+  },
+  "cracker_lists_view_named": {
+    "value": "{name} ansehen",
+    "_ai": true
+  },
+  "cracker_lists_download_named": {
+    "value": "{name} herunterladen",
+    "_ai": true
+  },
+  "cracker_lists_delete_named": {
+    "value": "{name} löschen",
+    "_ai": true
+  },
+  "cracker_lists_synced": {
+    "value": "Synchronisierte Listen",
+    "_ai": true
+  },
+  "cracker_lists_synced_note": {
+    "value": "von den Synchronisationsadressen in den Einstellungen",
+    "_ai": true
+  },
+  "cracker_lists_registry": {
+    "value": "Kanalnamen",
+    "_ai": true
+  },
+  "cracker_lists_registry_note": {
+    "value": "über Aus Kanaelen synchronisieren",
+    "_ai": true
+  },
+  "cracker_list_loading": {
+    "value": "Wörter werden geladen...",
+    "_ai": true
+  },
+  "cracker_list_load_failed": {
+    "value": "Liste konnte nicht geladen werden",
+    "_ai": true
+  },
+  "cracker_list_count": {
+    "plural": {
+      "one": "{count} Wort",
+      "other": "{count} Wörter"
+    },
+    "_ai": true
+  },
+  "cracker_list_search": {
+    "value": "Wörter suchen",
+    "_ai": true
+  },
+  "cracker_list_download": {
+    "value": "Herunterladen",
+    "_ai": true
+  },
+  "cracker_list_shown_first": {
+    "value": "Erste {shown} von {total} angezeigt",
+    "_ai": true
+  },
+  "cracker_list_matches": {
+    "plural": {
+      "one": "{count} Treffer",
+      "other": "{count} Treffer"
+    },
+    "_ai": true
+  },
+  "cracker_list_no_words": {
+    "value": "Keine Wörter.",
+    "_ai": true
+  },
+  "cracker_list_remove_selected": {
+    "plural": {
+      "one": "{count} Wort entfernen",
+      "other": "{count} Wörter entfernen"
+    },
+    "_ai": true
+  },
+  "cracker_list_add_label": {
+    "value": "Hinzuzufügende Wörter",
+    "_ai": true
+  },
+  "cracker_list_add_placeholder": {
+    "value": "Hinzuzufügende Wörter, getrennt durch Leerzeichen, Kommas oder Zeilenumbrüche",
+    "_ai": true
+  },
+  "cracker_list_add_button": {
+    "value": "Wörter hinzufügen",
+    "_ai": true
+  },
+  "cracker_list_words_added": {
+    "plural": {
+      "one": "{count} Wort hinzugefügt",
+      "other": "{count} Wörter hinzugefügt"
+    },
+    "_ai": true
+  },
+  "cracker_list_words_removed": {
+    "plural": {
+      "one": "{count} Wort entfernt",
+      "other": "{count} Wörter entfernt"
+    },
+    "_ai": true
+  },
+  "cracker_list_edit_failed": {
+    "value": "Liste konnte nicht geändert werden",
+    "_ai": true
+  },
+  "cracker_historical_button": {
+    "value": "Verlaufssuche",
+    "_ai": true
+  },
+  "cracker_historical_help": {
+    "value": "Durchsucht Gruppennachrichten, die schon in der Datenbank liegen, aber nicht entschlüsselt werden konnten, damit früher genutzte Kanäle gefunden werden. Sie läuft in Runden: jede Runde nimmt pro Kanal-Hash (das erste Byte eines Kanalschlüssels) die neuesten noch nicht probierten, die aktivsten zuerst, und die nächste Runde startet, wenn die Suche die vorige abgearbeitet hat, bis jede gespeicherte Nachricht im Zeitraum probiert wurde oder du stoppst. Pakete von Kanälen, die du schon hast, sind entschlüsselt und kommen nicht wieder, daher wird ein zweiter Kanal mit demselben Hash nicht übersehen. Ein gefundener Kanal entschlüsselt seine anderen gespeicherten Nachrichten, wenn \"Historische Pakete entschlüsseln, wenn Schlüssel gefunden wird\" an ist. Es werden nur gespeicherte Pakete gelesen; über Funk wird nichts gesendet. Live-Pakete gehen vor.",
+    "_ai": true
+  },
+  "cracker_historical_start": {
+    "value": "Verlaufssuche starten",
+    "_ai": true
+  },
+  "cracker_historical_stop": {
+    "value": "Verlaufssuche stoppen",
+    "_ai": true
+  },
+  "cracker_historical_round_limit": {
+    "value": "Pro Runde höchstens",
+    "_ai": true
+  },
+  "cracker_historical_round_summary": {
+    "value": "Runde {round}: {added} hinzugefügt, {tried} bisher probiert. Noch {total} nicht entschlüsselte Gruppennachrichten in diesem Zeitraum ({hashes} Kanal-Hashes).",
+    "_ai": true
+  },
+  "cracker_historical_done": {
+    "value": "Verlaufssuche fertig: jede gespeicherte Gruppennachricht in diesem Zeitraum wurde probiert.",
+    "_ai": true
+  },
+  "cracker_historical_range": {
+    "value": "Zurückblicken",
+    "_ai": true
+  },
+  "cracker_historical_range_24h": {
+    "value": "Letzte 24 Stunden",
+    "_ai": true
+  },
+  "cracker_historical_range_7d": {
+    "value": "Letzte 7 Tage",
+    "_ai": true
+  },
+  "cracker_historical_range_30d": {
+    "value": "Letzte 30 Tage",
+    "_ai": true
+  },
+  "cracker_historical_range_all": {
+    "value": "Alles Gespeicherte",
+    "_ai": true
+  },
+  "cracker_historical_per_hash": {
+    "value": "Pro Kanal-Hash",
+    "_ai": true
+  },
+  "cracker_historical_loading": {
+    "value": "Gespeicherte Nachrichten werden gelesen...",
+    "_ai": true
+  },
+  "cracker_historical_progress": {
+    "value": "Gespeicherte Nachrichten: {pending} wartend, {found} gefunden, {failed} nicht gefunden. Drücke Kanäle finden zum Starten.",
+    "_ai": true
+  },
+  "cracker_historical_backfill_off": {
+    "value": "\"Historische Pakete entschlüsseln, wenn Schlüssel gefunden wird\" ist aus: ein gefundener Kanal entschlüsselt seine anderen gespeicherten Nachrichten dann nicht.",
+    "_ai": true
+  },
+  "cracker_historical_failed": {
+    "value": "Gespeicherte Gruppennachrichten konnten nicht gelesen werden",
+    "_ai": true
+  },
+  "chat_words_button": {
+    "value": "Aus Chat lernen",
+    "_ai": true
+  },
+  "cracker_wordlist_mentioned_channels": {
+    "value": "Erwähnte #Kanäle",
+    "_ai": true
+  },
+  "cracker_wordlist_mentioned_channels_note": {
+    "value": "Namen, die im Chat genannt werden",
+    "_ai": true
+  },
+  "chat_words_title": {
+    "value": "Aus Chat lernen",
+    "_ai": true
+  },
+  "chat_words_desc": {
+    "value": "Erstellt Wortlisten für die Kanalsuche aus Wörtern im Kanal-Chat und zeigt, welche #Kanäle genannt werden. Es werden nur gespeicherte Nachrichten gelesen; über Funk wird nichts gesendet. Direktnachrichten und eigene Nachrichten werden nie verwendet.",
+    "_ai": true
+  },
+  "chat_words_tab_live": {
+    "value": "Live lernen",
+    "_ai": true
+  },
+  "chat_words_tab_review": {
+    "value": "Prüfen ({count})",
+    "_ai": true
+  },
+  "chat_words_tab_scan": {
+    "value": "Gespeicherten Chat durchsuchen",
+    "_ai": true
+  },
+  "chat_words_tab_mentions": {
+    "value": "#Kanal-Erwähnungen",
+    "_ai": true
+  },
+  "chat_words_loading": {
+    "value": "Wird geladen...",
+    "_ai": true
+  },
+  "chat_words_load_failed": {
+    "value": "Aus Chat lernen konnte nicht geladen werden",
+    "_ai": true
+  },
+  "chat_words_live_enabled": {
+    "value": "Neue Wörter lernen, während der Chat eingeht",
+    "_ai": true
+  },
+  "chat_words_mode_legend": {
+    "value": "Was mit einem neuen Wort passiert",
+    "_ai": true
+  },
+  "chat_words_mode_review": {
+    "value": "Neue Wörter zur Prüfung zurückhalten",
+    "_ai": true
+  },
+  "chat_words_mode_auto": {
+    "value": "Neue Wörter direkt zur Wortliste hinzufügen",
+    "_ai": true
+  },
+  "chat_words_live_target": {
+    "value": "Wortliste für gelernte Wörter",
+    "_ai": true
+  },
+  "chat_words_live_target_new": {
+    "value": "Neue Liste \"From chat\" (wird bei Bedarf erstellt)",
+    "_ai": true
+  },
+  "chat_words_exclude_label": {
+    "value": "Nie aus diesen Kanälen lernen",
+    "_ai": true
+  },
+  "chat_words_exclude_help": {
+    "value": "Kanalnamen durch Kommas getrennt, zum Beispiel #coredrive, #wardrive. Groß- und Kleinschreibung und ein # am Anfang spielen keine Rolle.",
+    "_ai": true
+  },
+  "chat_words_mentions_enabled": {
+    "value": "#Kanal-Erwähnungen im Chat zählen",
+    "_ai": true
+  },
+  "chat_words_live_status": {
+    "value": "{pending} warten auf Prüfung, {added} direkt zu einer Liste hinzugefügt.",
+    "_ai": true
+  },
+  "chat_words_last_run": {
+    "value": "Zuletzt geprüft {time}.",
+    "_ai": true
+  },
+  "chat_words_live_help": {
+    "value": "Ein Wort gilt als neu, wenn keine deiner hochgeladenen oder gelernten Wortlisten es enthält. Wörter bestehen aus Kleinbuchstaben a-z, 0-9 und -, 2 bis 30 Zeichen; Buchstaben mit Akzent werden umgewandelt (zürich wird zurich). Die mitgelieferten englischen und niederländischen Listen liegen im Browser, daher prüft das Live-Lernen sie nicht; nutze beim Prüfen \"Wörter ausblenden, die die Suche schon kennt\".",
+    "_ai": true
+  },
+  "chat_words_save": {
+    "value": "Speichern",
+    "_ai": true
+  },
+  "chat_words_saved": {
+    "value": "Aus Chat lernen gespeichert",
+    "_ai": true
+  },
+  "chat_words_save_failed": {
+    "value": "Speichern fehlgeschlagen",
+    "_ai": true
+  },
+  "chat_words_target_label": {
+    "value": "Hinzufügen zu",
+    "_ai": true
+  },
+  "chat_words_target_new": {
+    "value": "Neue Wortliste",
+    "_ai": true
+  },
+  "chat_words_new_list_name": {
+    "value": "Name der neuen Wortliste",
+    "_ai": true
+  },
+  "chat_words_default_list_name": null,
+  "chat_words_hide_known": {
+    "value": "Wörter ausblenden, die die Suche schon kennt",
+    "_ai": true
+  },
+  "chat_words_select_all": {
+    "value": "Alle auswählen",
+    "_ai": true
+  },
+  "chat_words_select_none": {
+    "value": "Keine auswählen",
+    "_ai": true
+  },
+  "chat_words_shown_count": {
+    "value": "{shown} angezeigt, {selected} ausgewählt",
+    "_ai": true
+  },
+  "chat_words_no_words": {
+    "value": "Keine neuen Wörter.",
+    "_ai": true
+  },
+  "chat_words_col_word": {
+    "value": "Wort",
+    "_ai": true
+  },
+  "chat_words_col_mentions": {
+    "value": "Nachrichten",
+    "_ai": true
+  },
+  "chat_words_col_channel": {
+    "value": "Zuletzt gehört in",
+    "_ai": true
+  },
+  "chat_words_add_selected": {
+    "plural": {
+      "one": "{count} Wort hinzufügen",
+      "other": "{count} Wörter hinzufügen"
+    },
+    "_ai": true
+  },
+  "chat_words_reject_selected": {
+    "plural": {
+      "one": "{count} Wort ablehnen",
+      "other": "{count} Wörter ablehnen"
+    },
+    "_ai": true
+  },
+  "chat_words_clear_rejected": {
+    "value": "Abgelehnte Wörter wieder anbieten",
+    "_ai": true
+  },
+  "chat_words_added_toast": {
+    "plural": {
+      "one": "{count} Wort zur Wortliste hinzugefügt",
+      "other": "{count} Wörter zur Wortliste hinzugefügt"
+    },
+    "_ai": true
+  },
+  "chat_words_add_failed": {
+    "value": "Wörter konnten nicht hinzugefügt werden",
+    "_ai": true
+  },
+  "chat_words_rejected_toast": {
+    "plural": {
+      "one": "{count} Wort abgelehnt",
+      "other": "{count} Wörter abgelehnt"
+    },
+    "_ai": true
+  },
+  "chat_words_rejected_cleared": {
+    "plural": {
+      "one": "{count} abgelehntes Wort wird wieder angeboten",
+      "other": "{count} abgelehnte Wörter werden wieder angeboten"
+    },
+    "_ai": true
+  },
+  "chat_words_reject_failed": {
+    "value": "Wörter konnten nicht abgelehnt werden",
+    "_ai": true
+  },
+  "chat_words_scan_range": {
+    "value": "Zurückblicken",
+    "_ai": true
+  },
+  "chat_words_range_24h": {
+    "value": "Letzte 24 Stunden",
+    "_ai": true
+  },
+  "chat_words_range_7d": {
+    "value": "Letzte 7 Tage",
+    "_ai": true
+  },
+  "chat_words_range_30d": {
+    "value": "Letzte 30 Tage",
+    "_ai": true
+  },
+  "chat_words_range_all": {
+    "value": "Gesamter gespeicherter Chat",
+    "_ai": true
+  },
+  "chat_words_scan": {
+    "value": "Durchsuchen",
+    "_ai": true
+  },
+  "chat_words_scanning": {
+    "value": "Wird durchsucht...",
+    "_ai": true
+  },
+  "chat_words_scan_failed": {
+    "value": "Durchsuchen fehlgeschlagen",
+    "_ai": true
+  },
+  "chat_words_scan_help": {
+    "value": "Liest gespeicherten Kanal-Chat einmal und listet Wörter, die keine deiner hochgeladenen oder gelernten Wortlisten enthält. Nichts wird gespeichert, bis du Wörter hinzufügst. Ausgeschlossene Kanäle und abgelehnte Wörter werden ausgelassen.",
+    "_ai": true
+  },
+  "chat_words_scan_summary": {
+    "value": "{words} neue Wörter in {messages} Nachrichten (die 5000 häufigsten werden angezeigt).",
+    "_ai": true
+  },
+  "chat_words_mentions_names": {
+    "plural": {
+      "one": "{count} Kanalname",
+      "other": "{count} Kanalnamen"
+    },
+    "_ai": true
+  },
+  "chat_words_mentions_total": {
+    "plural": {
+      "one": "{count} Erwähnung",
+      "other": "{count} Erwähnungen"
+    },
+    "_ai": true
+  },
+  "chat_words_mentions_known": {
+    "value": "{count} bekannt",
+    "_ai": true
+  },
+  "chat_words_mentions_not_found": {
+    "value": "{count} noch nicht gefunden",
+    "_ai": true
+  },
+  "chat_words_mentions_help": {
+    "value": "Jeder #Kanalname, der im empfangenen Kanal-Chat genannt wird, auf jedem Kanal. \"Bekannt\" heißt, dass ein Kanal mit diesem Namen in deiner Kanalliste ist. Die Namen gehen über die Wortliste \"Erwähnte #Kanäle\" an die Suche. Fahre über eine Zeile, um die letzte Nachricht zu sehen.",
+    "_ai": true
+  },
+  "chat_words_mentions_empty": {
+    "value": "Noch keine #Kanal-Erwähnungen.",
+    "_ai": true
+  },
+  "chat_words_refresh": {
+    "value": "Aktualisieren",
+    "_ai": true
+  },
+  "chat_words_col_channel_name": {
+    "value": "Kanal",
+    "_ai": true
+  },
+  "chat_words_col_status": null,
+  "chat_words_col_heard_on": {
+    "value": "Erwähnt in",
+    "_ai": true
+  },
+  "chat_words_status_known": {
+    "value": "Bekannt",
+    "_ai": true
+  },
+  "chat_words_status_not_found": {
+    "value": "Noch nicht gefunden",
     "_ai": true
   },
   "toast_wordlist_uploaded": {
@@ -24961,8 +25634,32 @@
     "value": "Übersicht",
     "_ai": true
   },
-  "spam_tab_protection": {
-    "value": "Schutz",
+  "spam_tab_blocks": {
+    "value": "Aktive Sperren",
+    "_ai": true
+  },
+  "spam_tab_channels": {
+    "value": "Kanäle",
+    "_ai": true
+  },
+  "spam_tab_exceptions": {
+    "value": "Ausnahmen",
+    "_ai": true
+  },
+  "spam_tab_repeater": {
+    "value": "Sperren nach Quellrepeater",
+    "_ai": true
+  },
+  "spam_tab_text": {
+    "value": "Sperren nach Nachrichtentext",
+    "_ai": true
+  },
+  "spam_tab_duplicates": {
+    "value": "Duplikate unterdrücken",
+    "_ai": true
+  },
+  "spam_tab_names": {
+    "value": "Absendernamen",
     "_ai": true
   },
   "spam_tab_messages": {
@@ -25550,12 +26247,16 @@
     "value": "Durchlassen",
     "_ai": true
   },
-  "spam_manual_title": {
-    "value": "Selbst etwas sperren",
-    "_ai": true
-  },
   "spam_manual_desc": {
     "value": "Für Spam, der übersehen wurde. Sperren sind für Spaminhalte und Spamrepeater, nicht um eine Person zum Schweigen zu bringen.",
+    "_ai": true
+  },
+  "spam_manual_hop_title": {
+    "value": "Selbst einen Repeater sperren",
+    "_ai": true
+  },
+  "spam_manual_text_title": {
+    "value": "Selbst einen Text sperren",
     "_ai": true
   },
   "spam_manual_hop_label": {
@@ -25779,32 +26480,12 @@
     "value": "OpenHop kann nur dann lesen, wer eine Nachricht gesendet hat und was darin steht, wenn es den Kanalschlüssel hat. Wird \"{name}\" auf dem Knoten durchgesetzt, wird der Schlüssel dieses privaten Kanals in die Richtliniendatei des Knotens (policy.yaml) kopiert, wo ihn jeder mit Zugriff auf den Knoten lesen kann. Fortfahren?",
     "_ai": true
   },
-  "spam_group_repeater": {
-    "value": "Sperren nach Quellrepeater",
-    "_ai": true
-  },
-  "spam_group_text": {
-    "value": "Sperren nach Nachrichtentext",
-    "_ai": true
-  },
-  "spam_group_duplicates": {
-    "value": "Duplikate unterdrücken",
-    "_ai": true
-  },
-  "spam_group_known": {
-    "value": "Bekannte Personen",
-    "_ai": true
-  },
-  "spam_group_names": {
-    "value": "Absendernamen",
-    "_ai": true
-  },
-  "spam_group_timing": {
-    "value": "Zeiten und Grenzen",
-    "_ai": true
-  },
   "spam_group_evidence": {
     "value": "Beweisprotokoll",
+    "_ai": true
+  },
+  "spam_known_settings_title": {
+    "value": "Einstellungen für bekannte Personen",
     "_ai": true
   },
   "spam_unit_seconds": {
@@ -25831,6 +26512,10 @@
   },
   "spam_setting_watch_out": {
     "value": "Achtung: {text}",
+    "_ai": true
+  },
+  "spam_setting_shared": {
+    "value": "Eine Einstellung, auch zu sehen auf: {tabs}. Eine Änderung hier gilt dort auch.",
     "_ai": true
   },
   "spam_settings_save": {

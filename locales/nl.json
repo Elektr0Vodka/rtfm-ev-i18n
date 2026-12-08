@@ -15701,7 +15701,7 @@
     "_ai": true
   },
   "los_error": {
-    "value": "De hoogtetegels konden niet worden geladen. Ze komen van internet (AWS Open Data); controleer de verbinding.",
+    "value": "De hoogtegegevens konden niet worden geladen. Ze komen van internet (de bron in Instellingen > Kaart); controleer de verbinding.",
     "_ai": true
   },
   "los_retry": {
@@ -15722,6 +15722,14 @@
   },
   "los_verdict_blocked": {
     "value": "Geblokkeerd",
+    "_ai": true
+  },
+  "los_too_short": {
+    "value": "Te kort om te controleren",
+    "_ai": true
+  },
+  "los_too_short_detail": {
+    "value": "De punten liggen {distance} uit elkaar. Deze controle heeft hier minstens {min} nodig: vier hoogtepixels van {pixel} uit {source}, en tien golflengtes van het radiosignaal.",
     "_ai": true
   },
   "los_worst_above_line": {
@@ -15804,6 +15812,42 @@
   },
   "los_hop_title": {
     "value": "Zichtlijn van {from} naar {to}",
+    "_ai": true
+  },
+  "los_share_button_title": {
+    "value": "Sla deze zichtlijn op als afbeelding",
+    "_ai": true
+  },
+  "los_limits_surface": {
+    "value": "Hoogte van {source}: grond met gebouwen en bomen, vanuit de lucht gemeten. Antennehoogtes tellen vanaf de kale grond aan elke kant. Nodeposities zijn zoals geadverteerd. De databron ziet welk gebied je bekijkt.",
+    "_ai": true
+  },
+  "los_limits_buildings": {
+    "value": "Hoogte van {source}: kale grond plus gebouwen op hun hoogste dakpunt; geen bomen. Antennehoogtes tellen vanaf de kale grond aan elke kant. Nodeposities zijn zoals geadverteerd. De databronnen zien welk gebied je bekijkt.",
+    "_ai": true
+  },
+  "los_limits_custom": {
+    "value": "Hoogte uit je eigen tegels ({source}). Nodeposities zijn zoals geadverteerd. De tegelserver ziet welk gebied je bekijkt.",
+    "_ai": true
+  },
+  "los_fallback_note": {
+    "value": "{count} van {total} punten hebben geen AHN-gegevens (buitenland of water) en gebruiken {source}.",
+    "_ai": true
+  },
+  "los_buildings_note": {
+    "value": "Gebouwen uit 3D BAG langs het pad: {count}.",
+    "_ai": true
+  },
+  "los_buildings_capped": {
+    "value": "Alleen de eerste {count} gebouwen langs het pad zijn geladen.",
+    "_ai": true
+  },
+  "los_series_surface": {
+    "value": "Grond, gebouwen, bomen + aardkromming",
+    "_ai": true
+  },
+  "los_series_buildings": {
+    "value": "Grond, gebouwen + aardkromming",
     "_ai": true
   },
   "map_gpx_manual_location": {
@@ -16989,6 +17033,72 @@
     "value": "Startweergave kaart",
     "_ai": true
   },
+  "settings_los_heading": {
+    "value": "Hoogte voor zichtlijn",
+    "_ai": true
+  },
+  "settings_los_description": {
+    "value": "Waar de zichtlijntool de hoogte langs een pad leest. Je browser haalt de gegevens bij die bron op, dus de bron ziet welk gebied je bekijkt.",
+    "_ai": true
+  },
+  "settings_los_source_label": {
+    "value": "Hoogtebron",
+    "_ai": true
+  },
+  "settings_los_source_global": {
+    "value": "Wereldwijd terrein (AWS Open Data, ongeveer 24 m, kale grond)",
+    "_ai": true
+  },
+  "settings_los_source_ahn_dtm": {
+    "value": "AHN maaiveld, Nederland (0,5 m, kale grond)",
+    "_ai": true
+  },
+  "settings_los_source_ahn_dsm": {
+    "value": "AHN oppervlak, Nederland (0,5 m, met gebouwen en bomen)",
+    "_ai": true
+  },
+  "settings_los_source_ahn_dtm_3dbag": {
+    "value": "AHN maaiveld + 3D BAG-gebouwen, Nederland (geen bomen)",
+    "_ai": true
+  },
+  "settings_los_source_custom": {
+    "value": "Eigen tegelserver",
+    "_ai": true
+  },
+  "settings_los_ahn_note": {
+    "value": "AHN komt van PDOK, 3D BAG van 3dbag.nl. In het buitenland en op water heeft AHN geen gegevens; die punten gebruiken het wereldwijde terrein.",
+    "_ai": true
+  },
+  "settings_los_custom_url_label": {
+    "value": "Tegel-URL",
+    "_ai": true
+  },
+  "settings_los_custom_url_hint": {
+    "value": "XYZ-tegels van 256 px met {z}, {x} en {y}, bijvoorbeeld https://tiles.example.org/dem/{z}/{x}/{y}.png. De server moet verzoeken van andere sites toestaan (CORS).",
+    "_ai": true
+  },
+  "settings_los_custom_encoding_label": {
+    "value": "Hoogtecodering",
+    "_ai": true
+  },
+  "settings_los_custom_encoding_terrarium": null,
+  "settings_los_custom_encoding_mapbox": null,
+  "settings_los_custom_max_zoom_label": {
+    "value": "Hoogste zoom",
+    "_ai": true
+  },
+  "settings_los_custom_save": {
+    "value": "Tegelbron opslaan",
+    "_ai": true
+  },
+  "settings_los_custom_invalid": {
+    "value": "Vul een http- of https-URL in met {z}, {x} en {y}.",
+    "_ai": true
+  },
+  "settings_los_custom_unset": {
+    "value": "Nog geen tegel-URL opgeslagen: de zichtlijn gebruikt het wereldwijde terrein tot je er een opslaat.",
+    "_ai": true
+  },
   "settings_map_home_description": {
     "value": "Kies waar de kaart begint bij het openen. Deze instellingen worden op de server bewaard en gelden overal waar je inlogt.",
     "_ai": true
@@ -17673,6 +17783,569 @@
   },
   "cracker_wordlist_custom_load_failed": {
     "value": "Kon een geselecteerde woordenlijst niet laden",
+    "_ai": true
+  },
+  "cracker_popout_button": {
+    "value": "Losmaken",
+    "_ai": true
+  },
+  "cracker_popout_window_title": {
+    "value": "Kanaalzoeker",
+    "_ai": true
+  },
+  "cracker_popout_main_app": {
+    "value": "Hoofdapp",
+    "_ai": true
+  },
+  "cracker_popout_show": {
+    "value": "Venster tonen",
+    "_ai": true
+  },
+  "cracker_popout_open_running": {
+    "value": "De kanaalzoeker zoekt in een eigen venster.",
+    "_ai": true
+  },
+  "cracker_popout_open_idle": {
+    "value": "De kanaalzoeker staat open in een eigen venster. Start het zoeken daar.",
+    "_ai": true
+  },
+  "cracker_popout_running_elsewhere": {
+    "value": "De kanaalzoeker staat open in een eigen venster; zoek daar.",
+    "_ai": true
+  },
+  "cracker_popout_blocked": {
+    "value": "Je browser blokkeerde het venster. Sta pop-ups toe voor deze site.",
+    "_ai": true
+  },
+  "cracker_methods_button": {
+    "value": "Zoekmethoden",
+    "_ai": true
+  },
+  "cracker_methods_live": null,
+  "cracker_methods_stored": {
+    "value": "Opgeslagen",
+    "_ai": true
+  },
+  "cracker_methods_wordlist": {
+    "value": "Woordenlijsten",
+    "_ai": true
+  },
+  "cracker_methods_name_guess": {
+    "value": "Namen raden",
+    "_ai": true
+  },
+  "cracker_methods_length": {
+    "value": "Naamlengte",
+    "_ai": true
+  },
+  "cracker_methods_min_length": {
+    "value": "Min. lengte",
+    "_ai": true
+  },
+  "cracker_methods_max_length": {
+    "value": "Max. lengte",
+    "_ai": true
+  },
+  "cracker_methods_nothing": {
+    "value": "{scope}: woordenlijsten en namen raden staan allebei uit, dus deze pakketten worden overgeslagen.",
+    "_ai": true
+  },
+  "cracker_methods_age_window": {
+    "value": "Gevonden bericht mag zoveel dagen ouder zijn dan het pakket",
+    "_ai": true
+  },
+  "cracker_methods_help": {
+    "value": "Live: pakketten die binnenkomen terwijl de zoeker open is. Opgeslagen: pakketten uit een historische scan. Woordenlijsten probeert de lijsten die aan staan, in hun volgorde; woordparen plakt twee woorden aan elkaar (traag). Namen raden probeert elke naam van de gekozen lengtes (a-z, 0-9, -); elk extra teken duurt ongeveer 37 keer langer. \"Mislukte opnieuw proberen bij n+1\" gaat met namen raden één teken langer verder.",
+    "_ai": true
+  },
+  "cracker_lists_all": {
+    "value": "Alles aan",
+    "_ai": true
+  },
+  "cracker_lists_none": {
+    "value": "Alles uit",
+    "_ai": true
+  },
+  "cracker_lists_download_merged": {
+    "value": "Alle gebruikte woorden downloaden ({count})",
+    "_ai": true
+  },
+  "cracker_lists_order_help": {
+    "value": "Lijsten worden van boven naar beneden geprobeerd.",
+    "_ai": true
+  },
+  "cracker_lists_move_up": {
+    "value": "{name} omhoog",
+    "_ai": true
+  },
+  "cracker_lists_move_down": {
+    "value": "{name} omlaag",
+    "_ai": true
+  },
+  "cracker_lists_view": {
+    "value": "Bekijken",
+    "_ai": true
+  },
+  "cracker_lists_edit": {
+    "value": "Bekijken / bewerken",
+    "_ai": true
+  },
+  "cracker_lists_view_named": {
+    "value": "{name} bekijken",
+    "_ai": true
+  },
+  "cracker_lists_download_named": {
+    "value": "{name} downloaden",
+    "_ai": true
+  },
+  "cracker_lists_delete_named": {
+    "value": "{name} verwijderen",
+    "_ai": true
+  },
+  "cracker_lists_synced": {
+    "value": "Gesynchroniseerde lijsten",
+    "_ai": true
+  },
+  "cracker_lists_synced_note": {
+    "value": "van de synchronisatieadressen in Instellingen",
+    "_ai": true
+  },
+  "cracker_lists_registry": {
+    "value": "Kanaalnamen",
+    "_ai": true
+  },
+  "cracker_lists_registry_note": {
+    "value": "van Synchroniseer vanuit kanalen",
+    "_ai": true
+  },
+  "cracker_list_loading": {
+    "value": "Woorden laden...",
+    "_ai": true
+  },
+  "cracker_list_load_failed": {
+    "value": "Kon de lijst niet laden",
+    "_ai": true
+  },
+  "cracker_list_count": {
+    "plural": {
+      "one": "{count} woord",
+      "other": "{count} woorden"
+    },
+    "_ai": true
+  },
+  "cracker_list_search": {
+    "value": "Woorden zoeken",
+    "_ai": true
+  },
+  "cracker_list_download": {
+    "value": "Downloaden",
+    "_ai": true
+  },
+  "cracker_list_shown_first": {
+    "value": "Eerste {shown} van {total} getoond",
+    "_ai": true
+  },
+  "cracker_list_matches": {
+    "plural": {
+      "one": "{count} treffer",
+      "other": "{count} treffers"
+    },
+    "_ai": true
+  },
+  "cracker_list_no_words": {
+    "value": "Geen woorden.",
+    "_ai": true
+  },
+  "cracker_list_remove_selected": {
+    "plural": {
+      "one": "{count} woord verwijderen",
+      "other": "{count} woorden verwijderen"
+    },
+    "_ai": true
+  },
+  "cracker_list_add_label": {
+    "value": "Woorden om toe te voegen",
+    "_ai": true
+  },
+  "cracker_list_add_placeholder": {
+    "value": "Woorden om toe te voegen, gescheiden door spaties, komma's of nieuwe regels",
+    "_ai": true
+  },
+  "cracker_list_add_button": {
+    "value": "Woorden toevoegen",
+    "_ai": true
+  },
+  "cracker_list_words_added": {
+    "plural": {
+      "one": "{count} woord toegevoegd",
+      "other": "{count} woorden toegevoegd"
+    },
+    "_ai": true
+  },
+  "cracker_list_words_removed": {
+    "plural": {
+      "one": "{count} woord verwijderd",
+      "other": "{count} woorden verwijderd"
+    },
+    "_ai": true
+  },
+  "cracker_list_edit_failed": {
+    "value": "Kon de lijst niet wijzigen",
+    "_ai": true
+  },
+  "cracker_historical_button": {
+    "value": "Historische scan",
+    "_ai": true
+  },
+  "cracker_historical_help": {
+    "value": "Doorzoekt groepsberichten die al in de database staan maar niet ontsleuteld konden worden, zodat kanalen uit het verleden gevonden kunnen worden. Het werkt in rondes: elke ronde neemt per kanaalhash (de eerste byte van een kanaalsleutel) de nieuwste nog niet geprobeerde, drukste eerst, en de volgende ronde start als de zoeker de vorige heeft afgewerkt, totdat elk opgeslagen bericht in de periode is geprobeerd of je stopt. Pakketten van kanalen die je al hebt zijn ontsleuteld en komen niet terug, dus een tweede kanaal met dezelfde hash wordt niet gemist. Een gevonden kanaal ontsleutelt de andere opgeslagen berichten als \"Historische pakketten ontsleutelen als sleutel gevonden\" aan staat. Alleen opgeslagen pakketten worden gelezen; er wordt niets via de radio verzonden. Live pakketten gaan voor.",
+    "_ai": true
+  },
+  "cracker_historical_start": {
+    "value": "Historische scan starten",
+    "_ai": true
+  },
+  "cracker_historical_stop": {
+    "value": "Historische scan stoppen",
+    "_ai": true
+  },
+  "cracker_historical_round_limit": {
+    "value": "Per ronde maximaal",
+    "_ai": true
+  },
+  "cracker_historical_round_summary": {
+    "value": "Ronde {round}: {added} toegevoegd, {tried} tot nu toe geprobeerd. Nog {total} niet-ontsleutelde groepsberichten in deze periode ({hashes} kanaalhashes).",
+    "_ai": true
+  },
+  "cracker_historical_done": {
+    "value": "Historische scan klaar: elk opgeslagen groepsbericht in deze periode is geprobeerd.",
+    "_ai": true
+  },
+  "cracker_historical_range": {
+    "value": "Terugkijken",
+    "_ai": true
+  },
+  "cracker_historical_range_24h": {
+    "value": "Laatste 24 uur",
+    "_ai": true
+  },
+  "cracker_historical_range_7d": {
+    "value": "Laatste 7 dagen",
+    "_ai": true
+  },
+  "cracker_historical_range_30d": {
+    "value": "Laatste 30 dagen",
+    "_ai": true
+  },
+  "cracker_historical_range_all": {
+    "value": "Alles wat is opgeslagen",
+    "_ai": true
+  },
+  "cracker_historical_per_hash": {
+    "value": "Per kanaalhash",
+    "_ai": true
+  },
+  "cracker_historical_loading": {
+    "value": "Opgeslagen berichten lezen...",
+    "_ai": true
+  },
+  "cracker_historical_progress": {
+    "value": "Opgeslagen berichten: {pending} wachtend, {found} gevonden, {failed} niet gevonden. Druk op Kanalen zoeken om te starten.",
+    "_ai": true
+  },
+  "cracker_historical_backfill_off": {
+    "value": "\"Historische pakketten ontsleutelen als sleutel gevonden\" staat uit: een gevonden kanaal ontsleutelt de andere opgeslagen berichten dan niet.",
+    "_ai": true
+  },
+  "cracker_historical_failed": {
+    "value": "Kon opgeslagen groepsberichten niet lezen",
+    "_ai": true
+  },
+  "chat_words_button": {
+    "value": "Leren van chat",
+    "_ai": true
+  },
+  "cracker_wordlist_mentioned_channels": {
+    "value": "Genoemde #kanalen",
+    "_ai": true
+  },
+  "cracker_wordlist_mentioned_channels_note": {
+    "value": "namen die mensen in chat noemen",
+    "_ai": true
+  },
+  "chat_words_title": {
+    "value": "Leren van chat",
+    "_ai": true
+  },
+  "chat_words_desc": {
+    "value": "Bouw woordenlijsten voor de kanaalzoeker uit woorden in kanaalchat en zie welke #kanalen mensen noemen. Alleen opgeslagen berichten worden gelezen; er wordt niets via de radio verzonden. Privéberichten en je eigen berichten worden nooit gebruikt.",
+    "_ai": true
+  },
+  "chat_words_tab_live": {
+    "value": "Live leren",
+    "_ai": true
+  },
+  "chat_words_tab_review": {
+    "value": "Beoordelen ({count})",
+    "_ai": true
+  },
+  "chat_words_tab_scan": {
+    "value": "Opgeslagen chat scannen",
+    "_ai": true
+  },
+  "chat_words_tab_mentions": {
+    "value": "#kanaal-vermeldingen",
+    "_ai": true
+  },
+  "chat_words_loading": {
+    "value": "Laden...",
+    "_ai": true
+  },
+  "chat_words_load_failed": {
+    "value": "Kon Leren van chat niet laden",
+    "_ai": true
+  },
+  "chat_words_live_enabled": {
+    "value": "Nieuwe woorden leren terwijl de chat binnenkomt",
+    "_ai": true
+  },
+  "chat_words_mode_legend": {
+    "value": "Wat er met een nieuw woord gebeurt",
+    "_ai": true
+  },
+  "chat_words_mode_review": {
+    "value": "Nieuwe woorden vasthouden om te beoordelen",
+    "_ai": true
+  },
+  "chat_words_mode_auto": {
+    "value": "Nieuwe woorden direct aan de woordenlijst toevoegen",
+    "_ai": true
+  },
+  "chat_words_live_target": {
+    "value": "Woordenlijst voor geleerde woorden",
+    "_ai": true
+  },
+  "chat_words_live_target_new": {
+    "value": "Nieuwe lijst \"From chat\" (wordt gemaakt wanneer nodig)",
+    "_ai": true
+  },
+  "chat_words_exclude_label": {
+    "value": "Nooit leren van deze kanalen",
+    "_ai": true
+  },
+  "chat_words_exclude_help": {
+    "value": "Kanaalnamen gescheiden door komma's, bijvoorbeeld #coredrive, #wardrive. Hoofdletters en een # vooraan maken niet uit.",
+    "_ai": true
+  },
+  "chat_words_mentions_enabled": {
+    "value": "#kanaal-vermeldingen in chat tellen",
+    "_ai": true
+  },
+  "chat_words_live_status": {
+    "value": "{pending} wachten op beoordeling, {added} direct aan een lijst toegevoegd.",
+    "_ai": true
+  },
+  "chat_words_last_run": {
+    "value": "Laatst gecontroleerd {time}.",
+    "_ai": true
+  },
+  "chat_words_live_help": {
+    "value": "Een woord is nieuw als geen van je geüploade of geleerde woordenlijsten het bevat. Woorden zijn kleine letters a-z, 0-9 en -, 2 tot 30 tekens; letters met accenten worden omgezet (zürich wordt zurich). De meegeleverde Engelse en Nederlandse lijsten staan in de browser, dus het live leren controleert die niet; gebruik \"Woorden verbergen die de zoeker al heeft\" bij het beoordelen.",
+    "_ai": true
+  },
+  "chat_words_save": {
+    "value": "Opslaan",
+    "_ai": true
+  },
+  "chat_words_saved": {
+    "value": "Leren van chat opgeslagen",
+    "_ai": true
+  },
+  "chat_words_save_failed": {
+    "value": "Kon niet opslaan",
+    "_ai": true
+  },
+  "chat_words_target_label": {
+    "value": "Toevoegen aan",
+    "_ai": true
+  },
+  "chat_words_target_new": {
+    "value": "Nieuwe woordenlijst",
+    "_ai": true
+  },
+  "chat_words_new_list_name": {
+    "value": "Naam nieuwe woordenlijst",
+    "_ai": true
+  },
+  "chat_words_default_list_name": null,
+  "chat_words_hide_known": {
+    "value": "Woorden verbergen die de zoeker al heeft",
+    "_ai": true
+  },
+  "chat_words_select_all": {
+    "value": "Alles selecteren",
+    "_ai": true
+  },
+  "chat_words_select_none": {
+    "value": "Niets selecteren",
+    "_ai": true
+  },
+  "chat_words_shown_count": {
+    "value": "{shown} getoond, {selected} geselecteerd",
+    "_ai": true
+  },
+  "chat_words_no_words": {
+    "value": "Geen nieuwe woorden.",
+    "_ai": true
+  },
+  "chat_words_col_word": {
+    "value": "Woord",
+    "_ai": true
+  },
+  "chat_words_col_mentions": {
+    "value": "Berichten",
+    "_ai": true
+  },
+  "chat_words_col_channel": {
+    "value": "Laatst gehoord in",
+    "_ai": true
+  },
+  "chat_words_add_selected": {
+    "plural": {
+      "one": "{count} woord toevoegen",
+      "other": "{count} woorden toevoegen"
+    },
+    "_ai": true
+  },
+  "chat_words_reject_selected": {
+    "plural": {
+      "one": "{count} woord afwijzen",
+      "other": "{count} woorden afwijzen"
+    },
+    "_ai": true
+  },
+  "chat_words_clear_rejected": {
+    "value": "Afgewezen woorden opnieuw aanbieden",
+    "_ai": true
+  },
+  "chat_words_added_toast": {
+    "plural": {
+      "one": "{count} woord aan de woordenlijst toegevoegd",
+      "other": "{count} woorden aan de woordenlijst toegevoegd"
+    },
+    "_ai": true
+  },
+  "chat_words_add_failed": {
+    "value": "Kon de woorden niet toevoegen",
+    "_ai": true
+  },
+  "chat_words_rejected_toast": {
+    "plural": {
+      "one": "{count} woord afgewezen",
+      "other": "{count} woorden afgewezen"
+    },
+    "_ai": true
+  },
+  "chat_words_rejected_cleared": {
+    "plural": {
+      "one": "{count} afgewezen woord wordt opnieuw aangeboden",
+      "other": "{count} afgewezen woorden worden opnieuw aangeboden"
+    },
+    "_ai": true
+  },
+  "chat_words_reject_failed": {
+    "value": "Kon de woorden niet afwijzen",
+    "_ai": true
+  },
+  "chat_words_scan_range": {
+    "value": "Terugkijken",
+    "_ai": true
+  },
+  "chat_words_range_24h": {
+    "value": "Laatste 24 uur",
+    "_ai": true
+  },
+  "chat_words_range_7d": {
+    "value": "Laatste 7 dagen",
+    "_ai": true
+  },
+  "chat_words_range_30d": {
+    "value": "Laatste 30 dagen",
+    "_ai": true
+  },
+  "chat_words_range_all": {
+    "value": "Alle opgeslagen chat",
+    "_ai": true
+  },
+  "chat_words_scan": {
+    "value": "Scannen",
+    "_ai": true
+  },
+  "chat_words_scanning": {
+    "value": "Scannen...",
+    "_ai": true
+  },
+  "chat_words_scan_failed": {
+    "value": "Scannen mislukt",
+    "_ai": true
+  },
+  "chat_words_scan_help": {
+    "value": "Leest opgeslagen kanaalchat één keer en toont woorden die geen van je geüploade of geleerde woordenlijsten bevat. Er wordt niets opgeslagen totdat je woorden toevoegt. Uitgesloten kanalen en afgewezen woorden worden overgeslagen.",
+    "_ai": true
+  },
+  "chat_words_scan_summary": {
+    "value": "{words} nieuwe woorden in {messages} berichten (de 5000 meest gebruikte staan in de lijst).",
+    "_ai": true
+  },
+  "chat_words_mentions_names": {
+    "plural": {
+      "one": "{count} kanaalnaam",
+      "other": "{count} kanaalnamen"
+    },
+    "_ai": true
+  },
+  "chat_words_mentions_total": {
+    "plural": {
+      "one": "{count} vermelding",
+      "other": "{count} vermeldingen"
+    },
+    "_ai": true
+  },
+  "chat_words_mentions_known": {
+    "value": "{count} bekend",
+    "_ai": true
+  },
+  "chat_words_mentions_not_found": {
+    "value": "{count} nog niet gevonden",
+    "_ai": true
+  },
+  "chat_words_mentions_help": {
+    "value": "Elke #kanaalnaam die in ontvangen kanaalchat wordt genoemd, op elk kanaal. \"Bekend\" betekent dat een kanaal met die naam in je kanalenlijst staat. De namen gaan naar de zoeker via de woordenlijst \"Genoemde #kanalen\". Beweeg over een rij om het laatste bericht te zien.",
+    "_ai": true
+  },
+  "chat_words_mentions_empty": {
+    "value": "Nog geen #kanaal-vermeldingen.",
+    "_ai": true
+  },
+  "chat_words_refresh": {
+    "value": "Vernieuwen",
+    "_ai": true
+  },
+  "chat_words_col_channel_name": {
+    "value": "Kanaal",
+    "_ai": true
+  },
+  "chat_words_col_status": null,
+  "chat_words_col_heard_on": {
+    "value": "Genoemd in",
+    "_ai": true
+  },
+  "chat_words_status_known": {
+    "value": "Bekend",
+    "_ai": true
+  },
+  "chat_words_status_not_found": {
+    "value": "Nog niet gevonden",
     "_ai": true
   },
   "toast_wordlist_uploaded": {
@@ -24991,8 +25664,32 @@
     "value": "Overzicht",
     "_ai": true
   },
-  "spam_tab_protection": {
-    "value": "Bescherming",
+  "spam_tab_blocks": {
+    "value": "Actieve blokkades",
+    "_ai": true
+  },
+  "spam_tab_channels": {
+    "value": "Kanalen",
+    "_ai": true
+  },
+  "spam_tab_exceptions": {
+    "value": "Uitzonderingen",
+    "_ai": true
+  },
+  "spam_tab_repeater": {
+    "value": "Blokkeren op bronrepeater",
+    "_ai": true
+  },
+  "spam_tab_text": {
+    "value": "Blokkeren op berichttekst",
+    "_ai": true
+  },
+  "spam_tab_duplicates": {
+    "value": "Duplicaten onderdrukken",
+    "_ai": true
+  },
+  "spam_tab_names": {
+    "value": "Afzendernamen",
     "_ai": true
   },
   "spam_tab_messages": {
@@ -25578,12 +26275,16 @@
     "value": "Doorlaten",
     "_ai": true
   },
-  "spam_manual_title": {
-    "value": "Zelf iets blokkeren",
-    "_ai": true
-  },
   "spam_manual_desc": {
     "value": "Voor spam die gemist is. Blokkades zijn voor spaminhoud en spamrepeaters, niet om iemand het zwijgen op te leggen.",
+    "_ai": true
+  },
+  "spam_manual_hop_title": {
+    "value": "Zelf een repeater blokkeren",
+    "_ai": true
+  },
+  "spam_manual_text_title": {
+    "value": "Zelf een tekst blokkeren",
     "_ai": true
   },
   "spam_manual_hop_label": {
@@ -25806,32 +26507,12 @@
     "value": "OpenHop kan alleen lezen wie een bericht stuurde en wat erin staat als het de kanaalsleutel heeft. Als je \"{name}\" op de node afdwingt, wordt de sleutel van dit privékanaal naar het beleidsbestand van de node (policy.yaml) gekopieerd, waar iedereen met toegang tot de node hem kan lezen. Doorgaan?",
     "_ai": true
   },
-  "spam_group_repeater": {
-    "value": "Blokkeren op bronrepeater",
-    "_ai": true
-  },
-  "spam_group_text": {
-    "value": "Blokkeren op berichttekst",
-    "_ai": true
-  },
-  "spam_group_duplicates": {
-    "value": "Duplicaten onderdrukken",
-    "_ai": true
-  },
-  "spam_group_known": {
-    "value": "Bekende mensen",
-    "_ai": true
-  },
-  "spam_group_names": {
-    "value": "Afzendernamen",
-    "_ai": true
-  },
-  "spam_group_timing": {
-    "value": "Tijden en limieten",
-    "_ai": true
-  },
   "spam_group_evidence": {
     "value": "Bewijslog",
+    "_ai": true
+  },
+  "spam_known_settings_title": {
+    "value": "Instellingen bekende mensen",
     "_ai": true
   },
   "spam_unit_seconds": {
@@ -25858,6 +26539,10 @@
   },
   "spam_setting_watch_out": {
     "value": "Let op: {text}",
+    "_ai": true
+  },
+  "spam_setting_shared": {
+    "value": "Eén instelling, ook te zien op: {tabs}. Wijzig je hem hier, dan verandert hij daar ook.",
     "_ai": true
   },
   "spam_settings_save": {
