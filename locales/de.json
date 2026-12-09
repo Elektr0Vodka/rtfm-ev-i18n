@@ -32226,5 +32226,880 @@
   "push_route_watch_back_body": {
     "value": "{count} Pakete folgten ihr in den letzten {hours} h.",
     "_ai": true
+  },
+  "dashboards_card_note_title": {
+    "value": "Notiz",
+    "_ai": true
+  },
+  "dashboards_card_note_desc": {
+    "value": "Eigener Text, für Beschriftungen und Erinnerungen.",
+    "_ai": true
+  },
+  "dashboards_note_empty": {
+    "value": "Leere Notiz. Bearbeite das Dashboard und öffne die Karteneinstellungen, um etwas hineinzuschreiben.",
+    "_ai": true
+  },
+  "dashboards_note_text_label": null,
+  "dashboards_card_own_battery_title": {
+    "value": "Akku (eigenes Funkgerät)",
+    "_ai": true
+  },
+  "dashboards_card_own_battery_desc": {
+    "value": "Letzte Akkuspannung des verbundenen Funkgeräts.",
+    "_ai": true
+  },
+  "dashboards_card_no_data": {
+    "value": "Noch keine Daten",
+    "_ai": true
+  },
+  "dashboards_card_mynode_identity_title": {
+    "value": "Node-Identität",
+    "_ai": true
+  },
+  "dashboards_card_mynode_identity_desc": {
+    "value": "Name, öffentlicher Schlüssel, Funkeinstellungen, Firmware und Position deines Funkgeräts.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_activity_summary_desc": {
+    "value": "Pakete, Bytes und Raten im Zeitraum.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_bytes_chart_desc": {
+    "value": "Von deinem Funkgerät empfangene Bytes als Balkendiagramm.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_packets_chart_desc": {
+    "value": "Von deinem Funkgerät empfangene Pakete als Balkendiagramm.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_packet_types_chart_desc": {
+    "value": "Empfangene Pakete gestapelt nach Pakettyp.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_snr_chart_desc": {
+    "value": "Durchschnittlicher SNR empfangener Pakete.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_rssi_chart_desc": {
+    "value": "Durchschnittlicher RSSI empfangener Pakete gegen das Grundrauschen.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_noise_floor_chart_desc": {
+    "value": "Das Grundrauschen, das dein Funkgerät jede Minute misst.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_airtime_chart_desc": {
+    "value": "Empfangs- und Sendezeit als Anteil der Zeit. Ausgeblendet, wenn das Funkgerät nichts meldet.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_rx_errors_chart_desc": {
+    "value": "Pakete, die das Funkgerät nicht dekodieren konnte. Ausgeblendet, wenn das Funkgerät sie nicht zählt.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_battery_chart_desc": {
+    "value": "Akkuspannung deines Funkgeräts. Ohne Messwerte ausgeblendet.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_stats_desc": {
+    "value": "Sitzungs- und Datenbankstatistiken für den Zeitraum.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_session_breakdowns_desc": {
+    "value": "Pakettypen, Routenmix, Hops und Signal dieser Sitzung.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_live_signal_desc": {
+    "value": "RSSI jedes Pakets der letzten Minuten gegen das Grundrauschen.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_radar_desc": {
+    "value": "Knoten, die dein Funkgerät direkt hört, nach Richtung und Entfernung.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_neighbors_active_desc": {
+    "value": "Am häufigsten gehörte direkte Nachbarn.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_neighbors_strongest_desc": {
+    "value": "Direkte Nachbarn mit dem stärksten Signal.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_details_desc": {
+    "value": "Funkeinstellungen, Modell, Firmware und Verbindung.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_cli_console_desc": {
+    "value": "Befehle auf deinem eigenen Funkgerät ausführen. Sie laufen auf dem Funkgerät und werden nicht gesendet.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_network_totals_desc": {
+    "value": "Summen von Paketen, Nachrichten und Kontakten.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_nodes_heard_desc": {
+    "value": "Gehörte Knoten in der letzten Stunde, am letzten Tag und in der letzten Woche.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_busiest_channels_desc": {
+    "value": "Kanäle mit den meisten Nachrichten in den letzten 24 Stunden.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_path_hash_width_desc": {
+    "value": "Anteil der 1-, 2- und 3-Byte-Pfad-Hashes in den letzten 24 Stunden.",
+    "_ai": true
+  },
+  "dashboards_mynode_range_follow": {
+    "value": "Zeitraum des Dashboards verwenden",
+    "_ai": true
+  },
+  "dashboards_mynode_range_own": {
+    "value": "Eigener Zeitraum",
+    "_ai": true
+  },
+  "dashboards_reset": {
+    "value": "Auf Standard zurücksetzen",
+    "_ai": true
+  },
+  "dashboards_reset_confirm": {
+    "value": "\"{name}\" auf das Standardlayout zurücksetzen? Deine Änderungen gehen verloren.",
+    "_ai": true
+  },
+  "dashboards_reset_failed": {
+    "value": "Dashboard konnte nicht zurückgesetzt werden",
+    "_ai": true
+  },
+  "dashboards_builtin_tag": {
+    "value": "Integriert",
+    "_ai": true
+  },
+  "dashboards_card_error": {
+    "value": "Daten konnten nicht geladen werden",
+    "_ai": true
+  },
+  "dashboards_age_now": {
+    "value": "gerade eben",
+    "_ai": true
+  },
+  "dashboards_age_minutes": {
+    "value": "vor {count} Min.",
+    "_ai": true
+  },
+  "dashboards_age_hours": {
+    "value": "vor {count} Std.",
+    "_ai": true
+  },
+  "dashboards_age_days": {
+    "value": "vor {count} T.",
+    "_ai": true
+  },
+  "dashboards_app_node_unknown": {
+    "value": "Knoten auf dieser Installation nicht bekannt",
+    "_ai": true
+  },
+  "dashboards_app_node_unknown_hint": {
+    "value": "War: {name}",
+    "_ai": true
+  },
+  "dashboards_app_pick_in_settings": {
+    "value": "Tippe auf Bearbeiten und öffne dann die Einstellungen dieser Karte, um einen Knoten zu wählen.",
+    "_ai": true
+  },
+  "dashboards_app_pick_in_settings_editing": {
+    "value": "Öffne die Einstellungen dieser Karte, um einen Knoten zu wählen.",
+    "_ai": true
+  },
+  "dashboards_app_node_filter": {
+    "value": "Nach Name oder Schlüssel filtern",
+    "_ai": true
+  },
+  "dashboards_app_node_none": {
+    "value": "Keine Knoten zur Auswahl.",
+    "_ai": true
+  },
+  "dashboards_app_window_label": {
+    "value": "Zeitraum",
+    "_ai": true
+  },
+  "dashboards_app_window_dashboard": {
+    "value": "Wie das Dashboard",
+    "_ai": true
+  },
+  "dashboards_app_split_label": {
+    "value": "Aufteilen nach",
+    "_ai": true
+  },
+  "dashboards_app_trend_mode_label": {
+    "value": "Anzeigen",
+    "_ai": true
+  },
+  "dashboards_app_pick_node": {
+    "value": "Wähle einen Knoten in den Einstellungen dieser Karte.",
+    "_ai": true
+  },
+  "dashboards_app_snmp_no_poll": {
+    "value": "Noch keine SNMP-Abfrage gespeichert",
+    "_ai": true
+  },
+  "dashboards_app_snmp_layout_label": null,
+  "dashboards_app_snmp_layout_list": {
+    "value": "Liste",
+    "_ai": true
+  },
+  "dashboards_app_snmp_layout_dashboard": {
+    "value": "Dashboard (breite Karten)",
+    "_ai": true
+  },
+  "dashboards_app_feed_pick": {
+    "value": "Wähle einen Kanal in den Einstellungen dieser Karte.",
+    "_ai": true
+  },
+  "dashboards_app_feed_repick": {
+    "value": "Privater Kanal {name}: wähle ihn in den Einstellungen dieser Karte erneut. Kanalschlüssel werden nie geteilt.",
+    "_ai": true
+  },
+  "dashboards_app_feed_missing": {
+    "value": "Kanal {name} ist auf dieser Installation nicht vorhanden.",
+    "_ai": true
+  },
+  "dashboards_app_feed_empty": {
+    "value": "Noch keine Nachrichten in diesem Kanal",
+    "_ai": true
+  },
+  "dashboards_app_feed_channel_label": {
+    "value": "Kanal",
+    "_ai": true
+  },
+  "dashboards_app_feed_channel_none": {
+    "value": "Kanal wählen",
+    "_ai": true
+  },
+  "dashboards_app_feed_hide_label": {
+    "value": "Ausblenden",
+    "_ai": true
+  },
+  "dashboards_app_map_no_location": {
+    "value": "Kein Standort bekannt für {name}",
+    "_ai": true
+  },
+  "dashboards_app_map_label": {
+    "value": "Karte um {name}",
+    "_ai": true
+  },
+  "dashboards_app_map_own": {
+    "value": "Eigenes Funkgerät",
+    "_ai": true
+  },
+  "dashboards_app_map_node": {
+    "value": "Ein Knoten",
+    "_ai": true
+  },
+  "dashboards_app_map_target_label": {
+    "value": "Zentrieren auf",
+    "_ai": true
+  },
+  "dashboards_app_map_zoom_label": null,
+  "dashboards_app_watch_none": {
+    "value": "Keine Knoten beobachtet. Beobachten wird auf der Kontaktseite eines Knotens eingeschaltet.",
+    "_ai": true
+  },
+  "dashboards_app_watch_all_ok": {
+    "value": "Alle beobachteten Knoten sind OK",
+    "_ai": true
+  },
+  "dashboards_app_watch_only_alerts": {
+    "value": "Nur Knoten mit Meldungen",
+    "_ai": true
+  },
+  "dashboards_card_node_watch_title": null,
+  "dashboards_card_node_watch_desc": {
+    "value": "Beobachtete Knoten und ihre offenen Meldungen (still, Akku schwach, SNR-Abfall).",
+    "_ai": true
+  },
+  "dashboards_card_map_title": {
+    "value": "Karte",
+    "_ai": true
+  },
+  "dashboards_card_map_desc": {
+    "value": "Eine kleine Karte um dein eigenes Funkgerät oder einen gewählten Knoten.",
+    "_ai": true
+  },
+  "dashboards_card_channel_feed_title": {
+    "value": "Kanal-Feed",
+    "_ai": true
+  },
+  "dashboards_card_channel_feed_desc": {
+    "value": "Die Nachrichten eines Kanals, laufend aktualisiert, wie in einer Mesh Deck-Spalte. Nur lesen; der Kanalschlüssel wird nie exportiert.",
+    "_ai": true
+  },
+  "dashboards_card_snmp_latest_title": {
+    "value": "SNMP-Werte",
+    "_ai": true
+  },
+  "dashboards_card_snmp_latest_desc": {
+    "value": "Die neueste gespeicherte SNMP-Abfrage eines Knotens. Liest nur gespeicherte Abfragen; fragt selbst nichts ab.",
+    "_ai": true
+  },
+  "dashboards_card_mesh_packet_types_title": {
+    "value": "Pakettypen",
+    "_ai": true
+  },
+  "dashboards_card_mesh_packet_types_desc": {
+    "value": "Mesh Health: empfangene Pakete im Zeitverlauf nach Typ, Route oder Hash-Größe.",
+    "_ai": true
+  },
+  "dashboards_card_mesh_requests_title": {
+    "value": "Anfragevolumen",
+    "_ai": true
+  },
+  "dashboards_card_mesh_requests_desc": {
+    "value": "Mesh Health: Flood- und Direktanfragen und ihre Antworten im Zeitverlauf.",
+    "_ai": true
+  },
+  "dashboards_card_mesh_filter_trend_title": {
+    "value": "Spam & Bots-Verlauf",
+    "_ai": true
+  },
+  "dashboards_card_mesh_filter_trend_desc": {
+    "value": "Mesh Health: Spam, fehlerhafte, doppelte und Bot-Nachrichten im Zeitverlauf.",
+    "_ai": true
+  },
+  "dashboards_edit": {
+    "value": "Bearbeiten",
+    "_ai": true
+  },
+  "dashboards_done": {
+    "value": "Fertig",
+    "_ai": true
+  },
+  "dashboards_cancel": {
+    "value": "Abbrechen",
+    "_ai": true
+  },
+  "dashboards_apply": {
+    "value": "Übernehmen",
+    "_ai": true
+  },
+  "dashboards_close": {
+    "value": "Schließen",
+    "_ai": true
+  },
+  "dashboards_copy": {
+    "value": "Kopieren",
+    "_ai": true
+  },
+  "dashboards_add_card": {
+    "value": "Karte hinzufügen",
+    "_ai": true
+  },
+  "dashboards_more_actions": {
+    "value": "Weitere Aktionen",
+    "_ai": true
+  },
+  "dashboards_rename": {
+    "value": "Umbenennen",
+    "_ai": true
+  },
+  "dashboards_duplicate": {
+    "value": "Duplizieren",
+    "_ai": true
+  },
+  "dashboards_export_file": {
+    "value": "Datei exportieren",
+    "_ai": true
+  },
+  "dashboards_copy_code": {
+    "value": "Code kopieren",
+    "_ai": true
+  },
+  "dashboards_delete": {
+    "value": "Löschen",
+    "_ai": true
+  },
+  "dashboards_rename_prompt": {
+    "value": "Neuer Name für dieses Dashboard",
+    "_ai": true
+  },
+  "dashboards_name_create": {
+    "value": "Erstellen",
+    "_ai": true
+  },
+  "dashboards_name_save": {
+    "value": "Speichern",
+    "_ai": true
+  },
+  "dashboards_rename_title": {
+    "value": "Dashboard umbenennen",
+    "_ai": true
+  },
+  "dashboards_copy_name": {
+    "value": "{name} (Kopie)",
+    "_ai": true
+  },
+  "dashboards_delete_confirm": {
+    "value": "Das Dashboard \"{name}\" löschen? Das kann nicht rückgängig gemacht werden.",
+    "_ai": true
+  },
+  "dashboards_not_found": {
+    "value": "Dieses Dashboard gibt es nicht mehr.",
+    "_ai": true
+  },
+  "dashboards_load_failed": {
+    "value": "Das Dashboard konnte nicht geladen werden: {error}",
+    "_ai": true
+  },
+  "dashboards_save_failed": {
+    "value": "Das Dashboard konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "dashboards_create_failed": {
+    "value": "Das Dashboard konnte nicht erstellt werden",
+    "_ai": true
+  },
+  "dashboards_delete_failed": {
+    "value": "Das Dashboard konnte nicht gelöscht werden",
+    "_ai": true
+  },
+  "dashboards_code_failed": {
+    "value": "Der Code konnte nicht erstellt werden",
+    "_ai": true
+  },
+  "dashboards_code_title": {
+    "value": "Dashboard-Code",
+    "_ai": true
+  },
+  "dashboards_code_description": {
+    "value": "Füge diesen Code unter Importieren in einer anderen RTFM-EV-Installation ein. Kanalschlüssel sind nie enthalten.",
+    "_ai": true
+  },
+  "dashboards_code_copied": {
+    "value": "Code kopiert",
+    "_ai": true
+  },
+  "dashboards_code_copy_failed": {
+    "value": "Kopieren fehlgeschlagen. Markiere den Code und kopiere ihn selbst.",
+    "_ai": true
+  },
+  "dashboards_empty": {
+    "value": "Dieses Dashboard hat noch keine Karten. Drücke auf Bearbeiten, um welche hinzuzufügen.",
+    "_ai": true
+  },
+  "dashboards_empty_editing": {
+    "value": "Drücke auf Karte hinzufügen, um die erste Karte auf dieses Dashboard zu setzen.",
+    "_ai": true
+  },
+  "dashboards_edit_hint": {
+    "value": "Ziehe eine Karte an der Titelleiste und ändere die Größe an der Ecke, oder nutze die Knöpfe auf jeder Karte. Fertig speichert.",
+    "_ai": true
+  },
+  "dashboards_edit_hint_narrow": {
+    "value": "Auf einem kleinen Bildschirm kannst du die Reihenfolge und die Höhe der Karten ändern. Fertig speichert.",
+    "_ai": true
+  },
+  "dashboards_card_controls": {
+    "value": "{title} anordnen",
+    "_ai": true
+  },
+  "dashboards_move_up": {
+    "value": "{title} nach oben",
+    "_ai": true
+  },
+  "dashboards_move_down": {
+    "value": "{title} nach unten",
+    "_ai": true
+  },
+  "dashboards_move_left": {
+    "value": "{title} nach links",
+    "_ai": true
+  },
+  "dashboards_move_right": {
+    "value": "{title} nach rechts",
+    "_ai": true
+  },
+  "dashboards_wider": {
+    "value": "{title} breiter",
+    "_ai": true
+  },
+  "dashboards_narrower": {
+    "value": "{title} schmaler",
+    "_ai": true
+  },
+  "dashboards_taller": {
+    "value": "{title} höher",
+    "_ai": true
+  },
+  "dashboards_shorter": {
+    "value": "{title} niedriger",
+    "_ai": true
+  },
+  "dashboards_card_settings": {
+    "value": "Einstellungen für {title}",
+    "_ai": true
+  },
+  "dashboards_remove_card": {
+    "value": "{title} entfernen",
+    "_ai": true
+  },
+  "dashboards_settings_title": {
+    "value": "Einstellungen: {title}",
+    "_ai": true
+  },
+  "dashboards_catalog_title": {
+    "value": "Eine Karte hinzufügen",
+    "_ai": true
+  },
+  "dashboards_catalog_description": {
+    "value": "Wähle eine Karte. Sie wird unten eingefügt; verschiebe sie dann, wohin du willst.",
+    "_ai": true
+  },
+  "dashboards_family_core": {
+    "value": "Allgemein",
+    "_ai": true
+  },
+  "dashboards_family_mynode": {
+    "value": "Mein Knoten",
+    "_ai": true
+  },
+  "dashboards_family_app": {
+    "value": "Aus der App",
+    "_ai": true
+  },
+  "dashboards_family_entity": {
+    "value": "Knoten und Messwerte",
+    "_ai": true
+  },
+  "dashboards_unknown_card_title": {
+    "value": "Unbekannte Karte",
+    "_ai": true
+  },
+  "dashboards_unknown_card": {
+    "value": "Die Karte \"{type}\" wird von dieser Version von RTFM-EV nicht unterstützt. Sie bleibt erhalten und wird unverändert exportiert.",
+    "_ai": true
+  },
+  "dashboards_card_failed": {
+    "value": "Diese Karte konnte nicht angezeigt werden.",
+    "_ai": true
+  },
+  "dashboards_entity_metric_lpp": {
+    "value": "{name} (Kanal {channel})",
+    "_ai": true
+  },
+  "dashboards_entity_metric_battery_volts": {
+    "value": "Akku",
+    "_ai": true
+  },
+  "dashboards_entity_metric_noise_floor_dbm": {
+    "value": "Grundrauschen",
+    "_ai": true
+  },
+  "dashboards_entity_metric_airtime_tx_pct": {
+    "value": "TX-Sendezeit",
+    "_ai": true
+  },
+  "dashboards_entity_metric_airtime_rx_pct": {
+    "value": "RX-Empfangszeit",
+    "_ai": true
+  },
+  "dashboards_entity_metric_rx_errors": {
+    "value": "RX-Fehler",
+    "_ai": true
+  },
+  "dashboards_entity_metric_packets_per_hour": {
+    "value": "Pakete pro Stunde",
+    "_ai": true
+  },
+  "dashboards_entity_metric_last_rssi_dbm": {
+    "value": "Letzter RSSI (wie der Repeater ihn hörte)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_last_snr_db": {
+    "value": "Letztes SNR (wie der Repeater es hörte)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_packets_received": {
+    "value": "Empfangene Pakete (gesamt)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_packets_sent": {
+    "value": "Gesendete Pakete (gesamt)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_recv_errors": {
+    "value": "RX-Fehler (gesamt)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_uptime_seconds": {
+    "value": "Laufzeit",
+    "_ai": true
+  },
+  "dashboards_entity_metric_tx_queue_len": {
+    "value": "TX-Warteschlange",
+    "_ai": true
+  },
+  "dashboards_entity_metric_snr": {
+    "value": "SNR weitergeleiteter Pakete",
+    "_ai": true
+  },
+  "dashboards_entity_metric_rssi": {
+    "value": "RSSI weitergeleiteter Pakete",
+    "_ai": true
+  },
+  "dashboards_entity_metric_last_heard": {
+    "value": "Zuletzt gehört",
+    "_ai": true
+  },
+  "dashboards_entity_metric_open_events": {
+    "value": "Node-watch-Meldungen",
+    "_ai": true
+  },
+  "dashboards_entity_link_snmp": {
+    "value": "SNMP für diesen Knoten einrichten",
+    "_ai": true
+  },
+  "dashboards_entity_link_sensor": {
+    "value": "Sensor öffnen (Telemetrie-Push)",
+    "_ai": true
+  },
+  "dashboards_entity_link_contact_info": {
+    "value": "Knoten-Info öffnen (Telemetrie verfolgen, Node watch)",
+    "_ai": true
+  },
+  "dashboards_card_entity_value_title": {
+    "value": "Wert",
+    "_ai": true
+  },
+  "dashboards_card_entity_value_desc": {
+    "value": "Der neueste gespeicherte Messwert eines Knotens oder deines Funkgeräts, mit seinem Alter.",
+    "_ai": true
+  },
+  "dashboards_card_entity_gauge_title": {
+    "value": "Anzeige",
+    "_ai": true
+  },
+  "dashboards_card_entity_gauge_desc": {
+    "value": "Der neueste Messwert auf einer Skala, farbig außerhalb deiner Schwellen.",
+    "_ai": true
+  },
+  "dashboards_card_entity_graph_title": {
+    "value": "Diagramm",
+    "_ai": true
+  },
+  "dashboards_card_entity_graph_desc": {
+    "value": "Ein Messwert über den Zeitraum des Dashboards oder einen eigenen.",
+    "_ai": true
+  },
+  "dashboards_card_entity_status_title": null,
+  "dashboards_card_entity_status_desc": {
+    "value": "OK, Warnung oder veraltet, nach deinen Schwellen und dem Alter des neuesten Messwerts.",
+    "_ai": true
+  },
+  "dashboards_entity_own_radio": {
+    "value": "Eigenes Funkgerät",
+    "_ai": true
+  },
+  "dashboards_entity_unset": {
+    "value": "Wähle in den Einstellungen dieser Karte einen Knoten und einen Messwert.",
+    "_ai": true
+  },
+  "dashboards_entity_unknown_node": {
+    "value": "Knoten auf dieser Installation nicht bekannt: {name}",
+    "_ai": true
+  },
+  "dashboards_entity_unknown_node_hint": {
+    "value": "Bearbeite das Dashboard und wähle in den Einstellungen dieser Karte einen Knoten.",
+    "_ai": true
+  },
+  "dashboards_entity_unsupported": {
+    "value": "Dieser Messwert ist für diesen Knoten nicht verfügbar.",
+    "_ai": true
+  },
+  "dashboards_entity_no_data": {
+    "value": "Noch nichts gespeichert. Karten zeigen nur Daten, die RTFM-EV bereits sammelt; sie fragen nie einen Knoten.",
+    "_ai": true
+  },
+  "dashboards_entity_no_points": {
+    "value": "Keine Messwerte in diesem Zeitraum.",
+    "_ai": true
+  },
+  "dashboards_entity_status_ok": null,
+  "dashboards_entity_status_warn": {
+    "value": "Warnung",
+    "_ai": true
+  },
+  "dashboards_entity_status_stale": {
+    "value": "Veraltet",
+    "_ai": true
+  },
+  "dashboards_entity_search_nodes": {
+    "value": "Knoten suchen",
+    "_ai": true
+  },
+  "dashboards_entity_type_client": null,
+  "dashboards_entity_type_repeater": null,
+  "dashboards_entity_type_room": {
+    "value": "Raumserver",
+    "_ai": true
+  },
+  "dashboards_entity_type_sensor": null,
+  "dashboards_entity_picker_none": {
+    "value": "Kein Knoten passt.",
+    "_ai": true
+  },
+  "dashboards_entity_picker_more": {
+    "value": "{shown} von {total} angezeigt. Tippe, um die Liste einzugrenzen.",
+    "_ai": true
+  },
+  "dashboards_entity_metric": {
+    "value": "Messwert",
+    "_ai": true
+  },
+  "dashboards_entity_metric_choose": {
+    "value": "Messwert wählen",
+    "_ai": true
+  },
+  "dashboards_entity_source_own_radio": {
+    "value": "Eigenes Funkgerät",
+    "_ai": true
+  },
+  "dashboards_entity_source_contact_telemetry": {
+    "value": "Kontakttelemetrie (LPP)",
+    "_ai": true
+  },
+  "dashboards_entity_source_repeater_telemetry": {
+    "value": "Repeater-Telemetrie",
+    "_ai": true
+  },
+  "dashboards_entity_source_snmp": null,
+  "dashboards_entity_source_signal": {
+    "value": "Signal (weitergeleitete Pakete)",
+    "_ai": true
+  },
+  "dashboards_entity_source_contact": {
+    "value": "Kontakt",
+    "_ai": true
+  },
+  "dashboards_entity_source_node_watch": null,
+  "dashboards_entity_label": {
+    "value": "Beschriftung",
+    "_ai": true
+  },
+  "dashboards_entity_label_placeholder": {
+    "value": "Knoten · Messwert",
+    "_ai": true
+  },
+  "dashboards_entity_min": null,
+  "dashboards_entity_max": null,
+  "dashboards_entity_warn_below": {
+    "value": "Warnen unter",
+    "_ai": true
+  },
+  "dashboards_entity_warn_above": {
+    "value": "Warnen über",
+    "_ai": true
+  },
+  "dashboards_entity_stale_after": {
+    "value": "Veraltet nach (Minuten)",
+    "_ai": true
+  },
+  "dashboards_entity_time_range": {
+    "value": "Zeitraum",
+    "_ai": true
+  },
+  "dashboards_entity_time_range_follow": {
+    "value": "Dem Dashboard folgen",
+    "_ai": true
+  },
+  "dashboards_entity_card_label": null,
+  "nav_dashboards": null,
+  "dashboards_intro": {
+    "value": "Baue eigene Seiten aus Karten. Dashboards werden in dieser Installation gespeichert und sind für alle sichtbar, die sie öffnen. Nichts davon wird über Funk gesendet.",
+    "_ai": true
+  },
+  "dashboards_new": {
+    "value": "Neues Dashboard",
+    "_ai": true
+  },
+  "dashboards_new_prompt": {
+    "value": "Name des neuen Dashboards",
+    "_ai": true
+  },
+  "dashboards_import": {
+    "value": "Importieren",
+    "_ai": true
+  },
+  "dashboards_change_order": {
+    "value": "Reihenfolge ändern",
+    "_ai": true
+  },
+  "dashboards_move_up_list": {
+    "value": "Nach oben",
+    "_ai": true
+  },
+  "dashboards_move_down_list": {
+    "value": "Nach unten",
+    "_ai": true
+  },
+  "dashboards_none": {
+    "value": "Noch keine Dashboards. Erstelle eines mit Neues Dashboard oder importiere eines.",
+    "_ai": true
+  },
+  "dashboards_last_change": {
+    "value": "Geändert {when}",
+    "_ai": true
+  },
+  "dashboards_list_failed": {
+    "value": "Die Dashboards konnten nicht geladen werden: {error}",
+    "_ai": true
+  },
+  "dashboards_order_failed": {
+    "value": "Die Reihenfolge konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "dashboards_import_title": {
+    "value": "Ein Dashboard importieren",
+    "_ai": true
+  },
+  "dashboards_import_description": {
+    "value": "Aus einer Datei, die in einer RTFM-EV-Installation exportiert wurde, oder aus einem Dashboard-Code. Es wird als neues Dashboard hinzugefügt.",
+    "_ai": true
+  },
+  "dashboards_import_tab_file": {
+    "value": "Datei",
+    "_ai": true
+  },
+  "dashboards_import_tab_code": null,
+  "dashboards_import_file_label": {
+    "value": "Dashboard-Datei",
+    "_ai": true
+  },
+  "dashboards_import_code_label": {
+    "value": "Dashboard-Code",
+    "_ai": true
+  },
+  "dashboards_import_code_placeholder": {
+    "value": "Füge einen RTFMDASH1:-Code oder den Inhalt einer Dashboard-Datei ein",
+    "_ai": true
+  },
+  "dashboards_import_preview": {
+    "plural": {
+      "one": "{name}: {count} Karte",
+      "other": "{name}: {count} Karten"
+    },
+    "_ai": true
+  },
+  "dashboards_import_confirm": {
+    "value": "Dashboard importieren",
+    "_ai": true
+  },
+  "dashboards_import_error_format": {
+    "value": "Das ist kein RTFM-EV-Dashboard.",
+    "_ai": true
+  },
+  "dashboards_import_error_newer": {
+    "value": "Dieses Dashboard wurde mit einer neueren Version von RTFM-EV erstellt. Aktualisiere diese Installation, um es zu importieren.",
+    "_ai": true
+  },
+  "dashboards_import_error_invalid": {
+    "value": "Das ist keine gültige Dashboard-Datei und kein gültiger Code.",
+    "_ai": true
   }
 }

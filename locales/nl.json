@@ -32166,5 +32166,874 @@
   "push_route_watch_back_body": {
     "value": "{count} pakketten volgden de route in de laatste {hours} uur.",
     "_ai": true
+  },
+  "dashboards_card_note_title": {
+    "value": "Notitie",
+    "_ai": true
+  },
+  "dashboards_card_note_desc": {
+    "value": "Je eigen tekst, voor labels en geheugensteuntjes.",
+    "_ai": true
+  },
+  "dashboards_note_empty": {
+    "value": "Lege notitie. Bewerk het dashboard en open de kaartinstellingen om erin te schrijven.",
+    "_ai": true
+  },
+  "dashboards_note_text_label": {
+    "value": "Tekst",
+    "_ai": true
+  },
+  "dashboards_card_own_battery_title": {
+    "value": "Batterij (eigen radio)",
+    "_ai": true
+  },
+  "dashboards_card_own_battery_desc": {
+    "value": "Laatste batterijspanning van de verbonden radio.",
+    "_ai": true
+  },
+  "dashboards_card_no_data": {
+    "value": "Nog geen gegevens",
+    "_ai": true
+  },
+  "dashboards_card_mynode_identity_title": {
+    "value": "Node-identiteit",
+    "_ai": true
+  },
+  "dashboards_card_mynode_identity_desc": {
+    "value": "Naam, publieke sleutel, radio-instellingen, firmware en positie van je radio.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_activity_summary_desc": {
+    "value": "Pakketten, bytes en snelheden over het tijdvak.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_bytes_chart_desc": {
+    "value": "Bytes die je radio ontving, als staafdiagram.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_packets_chart_desc": {
+    "value": "Pakketten die je radio ontving, als staafdiagram.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_packet_types_chart_desc": {
+    "value": "Ontvangen pakketten gestapeld per pakkettype.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_snr_chart_desc": {
+    "value": "Gemiddelde SNR van ontvangen pakketten.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_rssi_chart_desc": {
+    "value": "Gemiddelde RSSI van ontvangen pakketten tegen de ruisvloer.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_noise_floor_chart_desc": {
+    "value": "De ruisvloer die je radio elke minuut meet.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_airtime_chart_desc": {
+    "value": "Ontvangst- en zendtijd als deel van de tijd. Verborgen als de radio niets meldt.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_rx_errors_chart_desc": {
+    "value": "Pakketten die de radio niet kon decoderen. Verborgen als de radio ze niet telt.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_battery_chart_desc": {
+    "value": "Accuspanning van je radio. Verborgen zonder metingen.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_stats_desc": {
+    "value": "Sessie- en databasestatistieken voor het tijdvak.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_session_breakdowns_desc": {
+    "value": "Pakkettypes, routemix, hops en signaal van deze sessie.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_live_signal_desc": {
+    "value": "RSSI van elk pakket van de laatste minuten tegen de ruisvloer.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_radar_desc": {
+    "value": "Nodes die je radio direct hoort, naar richting en afstand.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_neighbors_active_desc": {
+    "value": "Directe buren die het vaakst gehoord zijn.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_neighbors_strongest_desc": {
+    "value": "Directe buren met het sterkste signaal.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_details_desc": {
+    "value": "Radio-instellingen, model, firmware en verbinding.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_cli_console_desc": {
+    "value": "Voer commando's uit op je eigen radio. Ze draaien op de radio en gaan niet de lucht in.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_network_totals_desc": {
+    "value": "Totalen van pakketten, berichten en contacten.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_nodes_heard_desc": {
+    "value": "Nodes gehoord in het laatste uur, dag en week.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_busiest_channels_desc": {
+    "value": "Kanalen met de meeste berichten in de laatste 24 uur.",
+    "_ai": true
+  },
+  "dashboards_card_mynode_path_hash_width_desc": {
+    "value": "Aandeel 1-, 2- en 3-byte padhashes in de laatste 24 uur.",
+    "_ai": true
+  },
+  "dashboards_mynode_range_follow": {
+    "value": "Tijdvak van het dashboard volgen",
+    "_ai": true
+  },
+  "dashboards_mynode_range_own": {
+    "value": "Eigen tijdvak",
+    "_ai": true
+  },
+  "dashboards_reset": {
+    "value": "Standaard herstellen",
+    "_ai": true
+  },
+  "dashboards_reset_confirm": {
+    "value": "\"{name}\" terugzetten naar de standaardindeling? Je wijzigingen gaan verloren.",
+    "_ai": true
+  },
+  "dashboards_reset_failed": {
+    "value": "Dashboard kon niet worden hersteld",
+    "_ai": true
+  },
+  "dashboards_builtin_tag": {
+    "value": "Ingebouwd",
+    "_ai": true
+  },
+  "dashboards_card_error": {
+    "value": "Gegevens konden niet worden geladen",
+    "_ai": true
+  },
+  "dashboards_age_now": {
+    "value": "zojuist",
+    "_ai": true
+  },
+  "dashboards_age_minutes": {
+    "value": "{count} min geleden",
+    "_ai": true
+  },
+  "dashboards_age_hours": {
+    "value": "{count} u geleden",
+    "_ai": true
+  },
+  "dashboards_age_days": {
+    "value": "{count} d geleden",
+    "_ai": true
+  },
+  "dashboards_app_node_unknown": {
+    "value": "Node niet bekend op deze installatie",
+    "_ai": true
+  },
+  "dashboards_app_node_unknown_hint": null,
+  "dashboards_app_pick_in_settings": {
+    "value": "Druk op Bewerken en open dan de instellingen van deze kaart om een node te kiezen.",
+    "_ai": true
+  },
+  "dashboards_app_pick_in_settings_editing": {
+    "value": "Open de instellingen van deze kaart om een node te kiezen.",
+    "_ai": true
+  },
+  "dashboards_app_node_filter": {
+    "value": "Filter op naam of sleutel",
+    "_ai": true
+  },
+  "dashboards_app_node_none": {
+    "value": "Geen nodes om uit te kiezen.",
+    "_ai": true
+  },
+  "dashboards_app_window_label": {
+    "value": "Tijdbereik",
+    "_ai": true
+  },
+  "dashboards_app_window_dashboard": {
+    "value": "Zelfde als het dashboard",
+    "_ai": true
+  },
+  "dashboards_app_split_label": {
+    "value": "Verdelen op",
+    "_ai": true
+  },
+  "dashboards_app_trend_mode_label": {
+    "value": "Toon",
+    "_ai": true
+  },
+  "dashboards_app_pick_node": {
+    "value": "Kies een node in de instellingen van deze kaart.",
+    "_ai": true
+  },
+  "dashboards_app_snmp_no_poll": {
+    "value": "Nog geen SNMP-uitlezing opgeslagen",
+    "_ai": true
+  },
+  "dashboards_app_snmp_layout_label": {
+    "value": "Indeling",
+    "_ai": true
+  },
+  "dashboards_app_snmp_layout_list": {
+    "value": "Lijst",
+    "_ai": true
+  },
+  "dashboards_app_snmp_layout_dashboard": {
+    "value": "Dashboard (brede kaarten)",
+    "_ai": true
+  },
+  "dashboards_app_feed_pick": {
+    "value": "Kies een kanaal in de instellingen van deze kaart.",
+    "_ai": true
+  },
+  "dashboards_app_feed_repick": {
+    "value": "Privékanaal {name}: kies het opnieuw in de instellingen van deze kaart. Kanaalsleutels worden nooit gedeeld.",
+    "_ai": true
+  },
+  "dashboards_app_feed_missing": {
+    "value": "Kanaal {name} staat niet op deze installatie.",
+    "_ai": true
+  },
+  "dashboards_app_feed_empty": {
+    "value": "Nog geen berichten in dit kanaal",
+    "_ai": true
+  },
+  "dashboards_app_feed_channel_label": {
+    "value": "Kanaal",
+    "_ai": true
+  },
+  "dashboards_app_feed_channel_none": {
+    "value": "Kies een kanaal",
+    "_ai": true
+  },
+  "dashboards_app_feed_hide_label": {
+    "value": "Verbergen",
+    "_ai": true
+  },
+  "dashboards_app_map_no_location": {
+    "value": "Geen locatie bekend voor {name}",
+    "_ai": true
+  },
+  "dashboards_app_map_label": {
+    "value": "Kaart rond {name}",
+    "_ai": true
+  },
+  "dashboards_app_map_own": {
+    "value": "Eigen radio",
+    "_ai": true
+  },
+  "dashboards_app_map_node": {
+    "value": "Een node",
+    "_ai": true
+  },
+  "dashboards_app_map_target_label": {
+    "value": "Centreren op",
+    "_ai": true
+  },
+  "dashboards_app_map_zoom_label": null,
+  "dashboards_app_watch_none": {
+    "value": "Geen nodes gevolgd. Zet volgen aan op de contactpagina van een node.",
+    "_ai": true
+  },
+  "dashboards_app_watch_all_ok": {
+    "value": "Alle gevolgde nodes zijn OK",
+    "_ai": true
+  },
+  "dashboards_app_watch_only_alerts": {
+    "value": "Alleen nodes met meldingen",
+    "_ai": true
+  },
+  "dashboards_card_node_watch_title": null,
+  "dashboards_card_node_watch_desc": {
+    "value": "Gevolgde nodes en hun open meldingen (stil, lage batterij, SNR-daling).",
+    "_ai": true
+  },
+  "dashboards_card_map_title": {
+    "value": "Kaart",
+    "_ai": true
+  },
+  "dashboards_card_map_desc": {
+    "value": "Een kleine kaart rond je eigen radio of een node die je kiest.",
+    "_ai": true
+  },
+  "dashboards_card_channel_feed_title": {
+    "value": "Kanaalfeed",
+    "_ai": true
+  },
+  "dashboards_card_channel_feed_desc": {
+    "value": "De berichten van een kanaal, steeds bijgewerkt, zoals in een Mesh Deck-kolom. Alleen lezen; de kanaalsleutel wordt nooit geëxporteerd.",
+    "_ai": true
+  },
+  "dashboards_card_snmp_latest_title": {
+    "value": "SNMP-waarden",
+    "_ai": true
+  },
+  "dashboards_card_snmp_latest_desc": {
+    "value": "De nieuwste opgeslagen SNMP-uitlezing van één node. Leest alleen opgeslagen uitlezingen; vraagt zelf niets op.",
+    "_ai": true
+  },
+  "dashboards_card_mesh_packet_types_title": {
+    "value": "Pakkettypes",
+    "_ai": true
+  },
+  "dashboards_card_mesh_packet_types_desc": {
+    "value": "Mesh Health: ontvangen pakketten in de tijd per type, route of hashgrootte.",
+    "_ai": true
+  },
+  "dashboards_card_mesh_requests_title": {
+    "value": "Verzoekvolume",
+    "_ai": true
+  },
+  "dashboards_card_mesh_requests_desc": {
+    "value": "Mesh Health: flood- en directe verzoeken en hun antwoorden in de tijd.",
+    "_ai": true
+  },
+  "dashboards_card_mesh_filter_trend_title": {
+    "value": "Spam & bots-verloop",
+    "_ai": true
+  },
+  "dashboards_card_mesh_filter_trend_desc": {
+    "value": "Mesh Health: spam, misvormde, dubbele en botberichten in de tijd.",
+    "_ai": true
+  },
+  "dashboards_edit": {
+    "value": "Bewerken",
+    "_ai": true
+  },
+  "dashboards_done": {
+    "value": "Klaar",
+    "_ai": true
+  },
+  "dashboards_cancel": {
+    "value": "Annuleren",
+    "_ai": true
+  },
+  "dashboards_apply": {
+    "value": "Toepassen",
+    "_ai": true
+  },
+  "dashboards_close": {
+    "value": "Sluiten",
+    "_ai": true
+  },
+  "dashboards_copy": {
+    "value": "Kopiëren",
+    "_ai": true
+  },
+  "dashboards_add_card": {
+    "value": "Kaart toevoegen",
+    "_ai": true
+  },
+  "dashboards_more_actions": {
+    "value": "Meer acties",
+    "_ai": true
+  },
+  "dashboards_rename": {
+    "value": "Hernoemen",
+    "_ai": true
+  },
+  "dashboards_duplicate": {
+    "value": "Dupliceren",
+    "_ai": true
+  },
+  "dashboards_export_file": {
+    "value": "Bestand exporteren",
+    "_ai": true
+  },
+  "dashboards_copy_code": {
+    "value": "Code kopiëren",
+    "_ai": true
+  },
+  "dashboards_delete": {
+    "value": "Verwijderen",
+    "_ai": true
+  },
+  "dashboards_rename_prompt": {
+    "value": "Nieuwe naam voor dit dashboard",
+    "_ai": true
+  },
+  "dashboards_name_create": {
+    "value": "Aanmaken",
+    "_ai": true
+  },
+  "dashboards_name_save": {
+    "value": "Opslaan",
+    "_ai": true
+  },
+  "dashboards_rename_title": {
+    "value": "Dashboard hernoemen",
+    "_ai": true
+  },
+  "dashboards_copy_name": {
+    "value": "{name} (kopie)",
+    "_ai": true
+  },
+  "dashboards_delete_confirm": {
+    "value": "Het dashboard \"{name}\" verwijderen? Dit kan niet ongedaan worden gemaakt.",
+    "_ai": true
+  },
+  "dashboards_not_found": {
+    "value": "Dit dashboard bestaat niet meer.",
+    "_ai": true
+  },
+  "dashboards_load_failed": {
+    "value": "Het dashboard kon niet worden geladen: {error}",
+    "_ai": true
+  },
+  "dashboards_save_failed": {
+    "value": "Het dashboard kon niet worden opgeslagen",
+    "_ai": true
+  },
+  "dashboards_create_failed": {
+    "value": "Het dashboard kon niet worden aangemaakt",
+    "_ai": true
+  },
+  "dashboards_delete_failed": {
+    "value": "Het dashboard kon niet worden verwijderd",
+    "_ai": true
+  },
+  "dashboards_code_failed": {
+    "value": "De code kon niet worden gemaakt",
+    "_ai": true
+  },
+  "dashboards_code_title": {
+    "value": "Dashboardcode",
+    "_ai": true
+  },
+  "dashboards_code_description": {
+    "value": "Plak deze code bij Importeren op een andere RTFM-EV-installatie. Kanaalsleutels zitten er nooit in.",
+    "_ai": true
+  },
+  "dashboards_code_copied": {
+    "value": "Code gekopieerd",
+    "_ai": true
+  },
+  "dashboards_code_copy_failed": {
+    "value": "Kopiëren mislukt. Selecteer de code en kopieer hem zelf.",
+    "_ai": true
+  },
+  "dashboards_empty": {
+    "value": "Dit dashboard heeft nog geen kaarten. Druk op Bewerken om ze toe te voegen.",
+    "_ai": true
+  },
+  "dashboards_empty_editing": {
+    "value": "Druk op Kaart toevoegen om de eerste kaart op dit dashboard te zetten.",
+    "_ai": true
+  },
+  "dashboards_edit_hint": {
+    "value": "Sleep een kaart aan de titelbalk en wijzig de grootte vanuit de hoek, of gebruik de knoppen op elke kaart. Klaar slaat op.",
+    "_ai": true
+  },
+  "dashboards_edit_hint_narrow": {
+    "value": "Op een klein scherm kun je de volgorde en de hoogte van kaarten wijzigen. Klaar slaat op.",
+    "_ai": true
+  },
+  "dashboards_card_controls": {
+    "value": "{title} schikken",
+    "_ai": true
+  },
+  "dashboards_move_up": {
+    "value": "{title} omhoog",
+    "_ai": true
+  },
+  "dashboards_move_down": {
+    "value": "{title} omlaag",
+    "_ai": true
+  },
+  "dashboards_move_left": {
+    "value": "{title} naar links",
+    "_ai": true
+  },
+  "dashboards_move_right": {
+    "value": "{title} naar rechts",
+    "_ai": true
+  },
+  "dashboards_wider": {
+    "value": "{title} breder",
+    "_ai": true
+  },
+  "dashboards_narrower": {
+    "value": "{title} smaller",
+    "_ai": true
+  },
+  "dashboards_taller": {
+    "value": "{title} hoger",
+    "_ai": true
+  },
+  "dashboards_shorter": {
+    "value": "{title} lager",
+    "_ai": true
+  },
+  "dashboards_card_settings": {
+    "value": "Instellingen voor {title}",
+    "_ai": true
+  },
+  "dashboards_remove_card": {
+    "value": "{title} verwijderen",
+    "_ai": true
+  },
+  "dashboards_settings_title": {
+    "value": "Instellingen: {title}",
+    "_ai": true
+  },
+  "dashboards_catalog_title": {
+    "value": "Een kaart toevoegen",
+    "_ai": true
+  },
+  "dashboards_catalog_description": {
+    "value": "Kies een kaart. Die komt onderaan; zet hem daarna waar je wilt.",
+    "_ai": true
+  },
+  "dashboards_family_core": {
+    "value": "Algemeen",
+    "_ai": true
+  },
+  "dashboards_family_mynode": {
+    "value": "Mijn node",
+    "_ai": true
+  },
+  "dashboards_family_app": {
+    "value": "Uit de app",
+    "_ai": true
+  },
+  "dashboards_family_entity": {
+    "value": "Nodes en meetwaarden",
+    "_ai": true
+  },
+  "dashboards_unknown_card_title": {
+    "value": "Onbekende kaart",
+    "_ai": true
+  },
+  "dashboards_unknown_card": {
+    "value": "Kaart \"{type}\" wordt door deze versie van RTFM-EV niet ondersteund. Hij blijft bewaard en wordt ongewijzigd geëxporteerd.",
+    "_ai": true
+  },
+  "dashboards_card_failed": {
+    "value": "Deze kaart kon niet worden getoond.",
+    "_ai": true
+  },
+  "dashboards_entity_metric_lpp": {
+    "value": "{name} (kanaal {channel})",
+    "_ai": true
+  },
+  "dashboards_entity_metric_battery_volts": {
+    "value": "Batterij",
+    "_ai": true
+  },
+  "dashboards_entity_metric_noise_floor_dbm": {
+    "value": "Ruisvloer",
+    "_ai": true
+  },
+  "dashboards_entity_metric_airtime_tx_pct": {
+    "value": "TX-zendtijd",
+    "_ai": true
+  },
+  "dashboards_entity_metric_airtime_rx_pct": {
+    "value": "RX-ontvangsttijd",
+    "_ai": true
+  },
+  "dashboards_entity_metric_rx_errors": {
+    "value": "RX-fouten",
+    "_ai": true
+  },
+  "dashboards_entity_metric_packets_per_hour": {
+    "value": "Pakketten per uur",
+    "_ai": true
+  },
+  "dashboards_entity_metric_last_rssi_dbm": {
+    "value": "Laatste RSSI (zoals de repeater het hoorde)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_last_snr_db": {
+    "value": "Laatste SNR (zoals de repeater het hoorde)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_packets_received": {
+    "value": "Pakketten ontvangen (totaal)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_packets_sent": {
+    "value": "Pakketten verzonden (totaal)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_recv_errors": {
+    "value": "RX-fouten (totaal)",
+    "_ai": true
+  },
+  "dashboards_entity_metric_uptime_seconds": null,
+  "dashboards_entity_metric_tx_queue_len": {
+    "value": "TX-wachtrij",
+    "_ai": true
+  },
+  "dashboards_entity_metric_snr": {
+    "value": "SNR van doorgegeven pakketten",
+    "_ai": true
+  },
+  "dashboards_entity_metric_rssi": {
+    "value": "RSSI van doorgegeven pakketten",
+    "_ai": true
+  },
+  "dashboards_entity_metric_last_heard": {
+    "value": "Laatst gehoord",
+    "_ai": true
+  },
+  "dashboards_entity_metric_open_events": {
+    "value": "Node watch-meldingen",
+    "_ai": true
+  },
+  "dashboards_entity_link_snmp": {
+    "value": "SNMP instellen voor deze node",
+    "_ai": true
+  },
+  "dashboards_entity_link_sensor": {
+    "value": "Open de sensor (telemetrie-push)",
+    "_ai": true
+  },
+  "dashboards_entity_link_contact_info": {
+    "value": "Open de node-info (telemetrie volgen, Node watch)",
+    "_ai": true
+  },
+  "dashboards_card_entity_value_title": {
+    "value": "Waarde",
+    "_ai": true
+  },
+  "dashboards_card_entity_value_desc": {
+    "value": "De nieuwste opgeslagen meting van een node of je radio, met hoe oud die is.",
+    "_ai": true
+  },
+  "dashboards_card_entity_gauge_title": {
+    "value": "Meter",
+    "_ai": true
+  },
+  "dashboards_card_entity_gauge_desc": {
+    "value": "De nieuwste meting op een schaal, gekleurd buiten je drempels.",
+    "_ai": true
+  },
+  "dashboards_card_entity_graph_title": {
+    "value": "Grafiek",
+    "_ai": true
+  },
+  "dashboards_card_entity_graph_desc": {
+    "value": "Eén meetwaarde over de tijdsperiode van het dashboard of een eigen periode.",
+    "_ai": true
+  },
+  "dashboards_card_entity_status_title": null,
+  "dashboards_card_entity_status_desc": {
+    "value": "OK, waarschuwing of verouderd, op basis van je drempels en de leeftijd van de nieuwste meting.",
+    "_ai": true
+  },
+  "dashboards_entity_own_radio": {
+    "value": "Eigen radio",
+    "_ai": true
+  },
+  "dashboards_entity_unset": {
+    "value": "Kies een node en een meetwaarde in de instellingen van deze kaart.",
+    "_ai": true
+  },
+  "dashboards_entity_unknown_node": {
+    "value": "Node niet bekend op deze installatie: {name}",
+    "_ai": true
+  },
+  "dashboards_entity_unknown_node_hint": {
+    "value": "Bewerk het dashboard en kies een node in de instellingen van deze kaart.",
+    "_ai": true
+  },
+  "dashboards_entity_unsupported": {
+    "value": "Deze meetwaarde is niet beschikbaar voor deze node.",
+    "_ai": true
+  },
+  "dashboards_entity_no_data": {
+    "value": "Nog niets opgeslagen. Kaarten tonen alleen gegevens die RTFM-EV al verzamelt; ze vragen nooit iets aan een node.",
+    "_ai": true
+  },
+  "dashboards_entity_no_points": {
+    "value": "Geen metingen in deze tijdsperiode.",
+    "_ai": true
+  },
+  "dashboards_entity_status_ok": null,
+  "dashboards_entity_status_warn": {
+    "value": "Waarschuwing",
+    "_ai": true
+  },
+  "dashboards_entity_status_stale": {
+    "value": "Verouderd",
+    "_ai": true
+  },
+  "dashboards_entity_search_nodes": {
+    "value": "Nodes zoeken",
+    "_ai": true
+  },
+  "dashboards_entity_type_client": null,
+  "dashboards_entity_type_repeater": null,
+  "dashboards_entity_type_room": {
+    "value": "Roomserver",
+    "_ai": true
+  },
+  "dashboards_entity_type_sensor": null,
+  "dashboards_entity_picker_none": {
+    "value": "Geen node gevonden.",
+    "_ai": true
+  },
+  "dashboards_entity_picker_more": {
+    "value": "{shown} van {total} getoond. Typ om de lijst te verkleinen.",
+    "_ai": true
+  },
+  "dashboards_entity_metric": {
+    "value": "Meetwaarde",
+    "_ai": true
+  },
+  "dashboards_entity_metric_choose": {
+    "value": "Kies een meetwaarde",
+    "_ai": true
+  },
+  "dashboards_entity_source_own_radio": {
+    "value": "Eigen radio",
+    "_ai": true
+  },
+  "dashboards_entity_source_contact_telemetry": {
+    "value": "Contacttelemetrie (LPP)",
+    "_ai": true
+  },
+  "dashboards_entity_source_repeater_telemetry": {
+    "value": "Repeatertelemetrie",
+    "_ai": true
+  },
+  "dashboards_entity_source_snmp": null,
+  "dashboards_entity_source_signal": {
+    "value": "Signaal (doorgegeven pakketten)",
+    "_ai": true
+  },
+  "dashboards_entity_source_contact": null,
+  "dashboards_entity_source_node_watch": null,
+  "dashboards_entity_label": null,
+  "dashboards_entity_label_placeholder": {
+    "value": "Node · meetwaarde",
+    "_ai": true
+  },
+  "dashboards_entity_min": null,
+  "dashboards_entity_max": null,
+  "dashboards_entity_warn_below": {
+    "value": "Waarschuwen onder",
+    "_ai": true
+  },
+  "dashboards_entity_warn_above": {
+    "value": "Waarschuwen boven",
+    "_ai": true
+  },
+  "dashboards_entity_stale_after": {
+    "value": "Verouderd na (minuten)",
+    "_ai": true
+  },
+  "dashboards_entity_time_range": {
+    "value": "Tijdsperiode",
+    "_ai": true
+  },
+  "dashboards_entity_time_range_follow": {
+    "value": "Volg het dashboard",
+    "_ai": true
+  },
+  "dashboards_entity_card_label": null,
+  "nav_dashboards": null,
+  "dashboards_intro": {
+    "value": "Bouw je eigen pagina's uit kaarten. Dashboards worden op deze installatie opgeslagen en zijn zichtbaar voor iedereen die hem opent. Niets hiervan gaat via de radio.",
+    "_ai": true
+  },
+  "dashboards_new": {
+    "value": "Nieuw dashboard",
+    "_ai": true
+  },
+  "dashboards_new_prompt": {
+    "value": "Naam van het nieuwe dashboard",
+    "_ai": true
+  },
+  "dashboards_import": {
+    "value": "Importeren",
+    "_ai": true
+  },
+  "dashboards_change_order": {
+    "value": "Volgorde wijzigen",
+    "_ai": true
+  },
+  "dashboards_move_up_list": {
+    "value": "Omhoog",
+    "_ai": true
+  },
+  "dashboards_move_down_list": {
+    "value": "Omlaag",
+    "_ai": true
+  },
+  "dashboards_none": {
+    "value": "Nog geen dashboards. Maak er een met Nieuw dashboard, of importeer er een.",
+    "_ai": true
+  },
+  "dashboards_last_change": {
+    "value": "Gewijzigd {when}",
+    "_ai": true
+  },
+  "dashboards_list_failed": {
+    "value": "De dashboards konden niet worden geladen: {error}",
+    "_ai": true
+  },
+  "dashboards_order_failed": {
+    "value": "De volgorde kon niet worden opgeslagen",
+    "_ai": true
+  },
+  "dashboards_import_title": {
+    "value": "Een dashboard importeren",
+    "_ai": true
+  },
+  "dashboards_import_description": {
+    "value": "Uit een bestand dat op een RTFM-EV-installatie is geëxporteerd, of uit een dashboardcode. Het wordt toegevoegd als nieuw dashboard.",
+    "_ai": true
+  },
+  "dashboards_import_tab_file": {
+    "value": "Bestand",
+    "_ai": true
+  },
+  "dashboards_import_tab_code": null,
+  "dashboards_import_file_label": {
+    "value": "Dashboardbestand",
+    "_ai": true
+  },
+  "dashboards_import_code_label": {
+    "value": "Dashboardcode",
+    "_ai": true
+  },
+  "dashboards_import_code_placeholder": {
+    "value": "Plak een RTFMDASH1:-code of de inhoud van een dashboardbestand",
+    "_ai": true
+  },
+  "dashboards_import_preview": {
+    "plural": {
+      "one": "{name}: {count} kaart",
+      "other": "{name}: {count} kaarten"
+    },
+    "_ai": true
+  },
+  "dashboards_import_confirm": {
+    "value": "Dashboard importeren",
+    "_ai": true
+  },
+  "dashboards_import_error_format": {
+    "value": "Dit is geen RTFM-EV-dashboard.",
+    "_ai": true
+  },
+  "dashboards_import_error_newer": {
+    "value": "Dit dashboard is gemaakt met een nieuwere versie van RTFM-EV. Werk deze installatie bij om het te importeren.",
+    "_ai": true
+  },
+  "dashboards_import_error_invalid": {
+    "value": "Dit is geen geldig dashboardbestand of geldige dashboardcode.",
+    "_ai": true
   }
 }
