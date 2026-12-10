@@ -3368,6 +3368,10 @@
     "value": "Benutzerhandbuch",
     "_ai": true
   },
+  "nav_link": {
+    "value": "Verbindung",
+    "_ai": true
+  },
   "manual_contents_heading": {
     "value": "Inhalt",
     "_ai": true
@@ -4227,10 +4231,6 @@
   },
   "nav_packet_feed": {
     "value": "Paket-Feed",
-    "_ai": true
-  },
-  "nav_raw_packet_feed_name": {
-    "value": "Roher Paket-Feed",
     "_ai": true
   },
   "nav_repeaters_heading": {
@@ -5361,6 +5361,14 @@
   },
   "common_cancel": {
     "value": "Abbrechen",
+    "_ai": true
+  },
+  "common_confirm": {
+    "value": "Bestätigen",
+    "_ai": true
+  },
+  "confirm_dialog_title": {
+    "value": "Bist du sicher?",
     "_ai": true
   },
   "common_client": {
@@ -16832,6 +16840,10 @@
     "value": "Gruppe löschen",
     "_ai": true
   },
+  "openhop_group_delete_confirm": {
+    "value": "Gruppe löschen?",
+    "_ai": true
+  },
   "openhop_no_groups": {
     "value": "Noch keine Gruppen.",
     "_ai": true
@@ -16866,6 +16878,10 @@
   },
   "openhop_rule_delete": {
     "value": "Löschen",
+    "_ai": true
+  },
+  "openhop_rule_delete_confirm": {
+    "value": "Diese Regel löschen?",
     "_ai": true
   },
   "openhop_rule_up": {
@@ -17591,18 +17607,6 @@
     "value": "Keine Ergebnisse gefunden.",
     "_ai": true
   },
-  "command_tool_map_view": {
-    "value": "Kartenansicht",
-    "_ai": true
-  },
-  "command_tool_network_visualizer": {
-    "value": "Netzwerkvisualisierung",
-    "_ai": true
-  },
-  "command_tool_route_trace": {
-    "value": "Routen-Trace",
-    "_ai": true
-  },
   "command_group_favorite_contacts": {
     "value": "Favorisierte Kontakte",
     "_ai": true
@@ -17617,10 +17621,6 @@
   },
   "command_group_rooms": {
     "value": "Räume",
-    "_ai": true
-  },
-  "command_repeater_acl_login_suffix": {
-    "value": "(ACL-Login + alles laden)",
     "_ai": true
   },
   "search_input_placeholder": {
@@ -25176,6 +25176,14 @@
     "value": "Kein Bot",
     "_ai": true
   },
+  "chat_add_to_known_action": {
+    "value": "Zu „Bekannte Personen“ hinzufügen",
+    "_ai": true
+  },
+  "chat_add_to_known_toast": {
+    "value": "{name} steht jetzt bei „Bekannte Personen“",
+    "_ai": true
+  },
   "bot_lists_add_title": {
     "value": "{name} zu einer Botliste hinzufügen",
     "_ai": true
@@ -25608,6 +25616,30 @@
   },
   "settings_spam_guard_heading": {
     "value": "Spamschutz",
+    "_ai": true,
+    "_stale": true
+  },
+  "settings_save_failed": {
+    "value": "Einstellungen konnten nicht gespeichert werden",
+    "_ai": true
+  },
+  "settings_radio_confirm_save_reboot": {
+    "value": "Diese Funkeinstellungen speichern und das Funkgerät jetzt neu starten? Es ist offline, bis es wieder hochgefahren ist.",
+    "_ai": true
+  },
+  "settings_radio_confirm_set_private_key": {
+    "value": "Den privaten Schlüssel des Funkgeräts ersetzen und neu starten? Das ändert die Identität des Funkgeräts. Der aktuelle Schlüssel lässt sich ohne Kopie nicht wiederherstellen.",
+    "_ai": true
+  },
+  "settings_db_confirm_delete_undecrypted": {
+    "plural": {
+      "one": "Unentschlüsselte Pakete, die älter als {count} Tag sind, endgültig löschen? Sie können danach nie mehr entschlüsselt werden.",
+      "other": "Unentschlüsselte Pakete, die älter als {count} Tage sind, endgültig löschen? Sie können danach nie mehr entschlüsselt werden."
+    },
+    "_ai": true
+  },
+  "settings_db_confirm_purge_archival": {
+    "value": "Die Rohpaketdaten aller entschlüsselten Nachrichten löschen? Die Nachrichten bleiben, aber ihre Paketanalyse ist endgültig verloren.",
     "_ai": true
   },
   "settings_spam_guard_enabled_label": {
@@ -25691,7 +25723,7 @@
     "_ai": true
   },
   "spam_disabled_notice": {
-    "value": "Spam Guard ist ausgeschaltet, daher wird hier nur Botlisten angezeigt: Botlisten funktionieren auch ohne. Schalte Spam Guard in den Einstellungen unter Spamschutz ein, um die anderen Tabs zu sehen.",
+    "value": "Spam Guard ist ausgeschaltet, daher wird hier nur Botlisten angezeigt: Botlisten funktionieren auch ohne. Schalte Spam Guard in den Einstellungen unter Spam Guard ein, um die anderen Tabs zu sehen.",
     "_ai": true
   },
   "spam_mode_label": {
@@ -27388,6 +27420,18 @@
     "value": "Ein Neuling, dessen Funkgerät eine verstümmelte Nachricht sendet, zählt gegen den Repeater, über den sie kam.",
     "_ai": true
   },
+  "spam_set_learn_known_label": {
+    "value": "Bekannte Personen selbst lernen",
+    "_ai": true
+  },
+  "spam_set_learn_known_help": {
+    "value": "Spam Guard fügt jeden Namen hinzu, der eine echte Nachricht sendet, und zählt dessen Nachrichten, bis der Name bekannt ist. Aus: Es kommen keine neuen Namen hinzu und es werden keine Nachrichten gezählt. Namen, die schon auf der Liste stehen, bleiben, bis sie die eingestellte Anzahl Tage nicht gehört wurden oder du auf Vergessen klickst. Zu „Bekannte Personen“ hinzufügen bei einer Chatnachricht funktioniert weiterhin.",
+    "_ai": true
+  },
+  "spam_set_learn_known_risk": {
+    "value": "Aus: Neue Personen werden nie von selbst bekannt, daher gelten die Schutzmaßnahmen, die bekannte Personen durchlassen, nicht für sie, bis du sie hinzufügst.",
+    "_ai": true
+  },
   "spam_set_window_seconds_label": {
     "value": "Erkennungsfenster",
     "_ai": true
@@ -27654,6 +27698,10 @@
   },
   "spam_known_more": {
     "value": "Mehr zeigen ({count})",
+    "_ai": true
+  },
+  "spam_activity_known_added": {
+    "value": "{sender} von Hand zu „Bekannte Personen“ hinzugefügt",
     "_ai": true
   },
   "spam_activity_known_forgotten": {
@@ -33100,6 +33148,404 @@
   },
   "dashboards_import_error_invalid": {
     "value": "Das ist keine gültige Dashboard-Datei und kein gültiger Code.",
+    "_ai": true
+  },
+  "toast_cad_enabled": {
+    "value": "CAD eingeschaltet",
+    "_ai": true
+  },
+  "toast_cad_disabled": {
+    "value": "CAD ausgeschaltet",
+    "_ai": true
+  },
+  "toast_cad_toggle_failed": {
+    "value": "CAD konnte nicht umgeschaltet werden",
+    "_ai": true
+  },
+  "toast_favorite_update_failed": {
+    "value": "Favorit konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_mute_update_failed": {
+    "value": "Stummschaltung konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_geolocation_unavailable": {
+    "value": "Standortbestimmung ist nicht verfügbar",
+    "_ai": true
+  },
+  "chat_cad_toggle_aria": {
+    "value": "Kanalaktivitätserkennung ein- oder ausschalten",
+    "_ai": true
+  },
+  "chat_cad_title_unknown": {
+    "value": "CAD-Status unbekannt - klicken, um die Kanalaktivitätserkennung einzuschalten",
+    "_ai": true
+  },
+  "chat_cad_title_on": {
+    "value": "CAD an - prüft vor dem Senden auf Kanalaktivität; zum Ausschalten klicken",
+    "_ai": true
+  },
+  "chat_cad_title_off": {
+    "value": "CAD aus - klicken, um die Kanalaktivitätserkennung einzuschalten",
+    "_ai": true
+  },
+  "chat_share_location": {
+    "value": "Standort teilen",
+    "_ai": true
+  },
+  "chat_share_location_gps": {
+    "value": "Meine aktuelle GPS-Position",
+    "_ai": true
+  },
+  "common_loading_channel_registry": {
+    "value": "Kanalverzeichnis wird geladen...",
+    "_ai": true
+  },
+  "common_loading_node_analytics": {
+    "value": "Knotenanalyse wird geladen...",
+    "_ai": true
+  },
+  "common_loading_mesh_health": {
+    "value": "Mesh-Zustand wird geladen...",
+    "_ai": true
+  },
+  "login_banner_no_attempt": {
+    "value": "In dieser Ansicht wurde noch kein Anmeldeversuch am Server erfasst.",
+    "_ai": true
+  },
+  "login_banner_retry_password": {
+    "value": "Passwort-Anmeldung wiederholen",
+    "_ai": true
+  },
+  "repeater_neighbors_map_aria": {
+    "value": "Karte mit den Standorten der Repeater-Nachbarn",
+    "_ai": true
+  },
+  "repeater_neighbors_map_our_radio": {
+    "value": "Unser Funkgerät",
+    "_ai": true
+  },
+  "openhop_rule_unnamed": {
+    "value": "(unbenannt)",
+    "_ai": true
+  },
+  "openhop_transport_unscoped": {
+    "value": "(ohne Region)",
+    "_ai": true
+  },
+  "nav_channel_io_aria": {
+    "value": "Kanäle importieren oder exportieren",
+    "_ai": true
+  },
+  "nav_channel_io_title": {
+    "value": "Kanäle importieren / exportieren",
+    "_ai": true
+  },
+  "settings_radio_presets_sync_failed": {
+    "value": "Voreinstellungen konnten nicht synchronisiert werden",
+    "_ai": true
+  },
+  "settings_radio_presets_reset_failed": {
+    "value": "Voreinstellungen konnten nicht zurückgesetzt werden",
+    "_ai": true
+  },
+  "confirm_delete_channel": {
+    "value": "Diesen Kanal löschen? Der Nachrichtenverlauf bleibt erhalten.",
+    "_ai": true
+  },
+  "toast_channel_deleted": {
+    "value": "Kanal gelöscht",
+    "_ai": true
+  },
+  "toast_channel_delete_failed": {
+    "value": "Kanal konnte nicht gelöscht werden",
+    "_ai": true
+  },
+  "toast_contact_deleted_radio_kept": {
+    "value": "Kontakt gelöscht, aber das Funkgerät hat ihn behalten",
+    "_ai": true
+  },
+  "toast_contact_deleted": {
+    "value": "Kontakt gelöscht",
+    "_ai": true
+  },
+  "toast_contact_delete_failed": {
+    "value": "Kontakt konnte nicht gelöscht werden",
+    "_ai": true
+  },
+  "toast_blocked_key_update_failed": {
+    "value": "Blockierter Schlüssel konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_blocked_name_update_failed": {
+    "value": "Blockierter Name konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_tracked_telemetry_update_failed": {
+    "value": "Verfolgte Telemetrie konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_tracked_contact_telemetry_update_failed": {
+    "value": "Verfolgte Kontakttelemetrie konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_notifications_disabled_title": {
+    "value": "Benachrichtigungen deaktiviert",
+    "_ai": true
+  },
+  "toast_notifications_disabled_desc": {
+    "value": "Desktop-Benachrichtigungen sind für {label} aus.",
+    "_ai": true
+  },
+  "toast_notifications_blocked_desc": {
+    "value": "Dein Browser blockiert Desktop-Benachrichtigungen. Erlaube Benachrichtigungen in den Browser-Einstellungen und versuche es erneut. Auch ohne HTTPS oder mit einem nicht vertrauenswürdigen Zertifikat funktionieren Benachrichtigungen möglicherweise nicht zuverlässig.",
+    "_ai": true
+  },
+  "toast_notifications_enabled_desc": {
+    "value": "Desktop-Benachrichtigungen sind für {label} an.",
+    "_ai": true
+  },
+  "toast_notifications_denied_desc": {
+    "value": "Dein Browser hat Desktop-Benachrichtigungen abgelehnt. Erlaube Benachrichtigungen in den Browser-Einstellungen und versuche es erneut.",
+    "_ai": true
+  },
+  "toast_notifications_enabled_title": {
+    "value": "Benachrichtigungen aktiviert",
+    "_ai": true
+  },
+  "toast_notifications_enabled_warning_title": {
+    "value": "Benachrichtigungen mit Warnung aktiviert",
+    "_ai": true
+  },
+  "toast_notifications_http_desc": {
+    "value": "Desktop-Benachrichtigungen sind für diese Unterhaltung an, aber du verwendest HTTP statt HTTPS. Benachrichtigungen funktionieren wahrscheinlich nicht zuverlässig.",
+    "_ai": true
+  },
+  "toast_notifications_untrusted_desc": {
+    "value": "Desktop-Benachrichtigungen sind für diese Unterhaltung an, aber deine HTTPS-Verbindung ist nicht vertrauenswürdig, etwa wegen eines selbstsignierten Zertifikats. Je nach Browser kommen Benachrichtigungen nicht immer an.",
+    "_ai": true
+  },
+  "notifications_preview_title_contact": {
+    "value": "Neue Nachricht von {label}",
+    "_ai": true
+  },
+  "notifications_preview_title_channel": {
+    "value": "Neue Nachricht in {label}",
+    "_ai": true
+  },
+  "notifications_preview_body": {
+    "value": "So sehen Benachrichtigungen aus. Der Tab muss geöffnet bleiben, und auf Mobilgeräten sind sie nicht zuverlässig.",
+    "_ai": true
+  },
+  "toast_message_resent_new_timestamp": {
+    "value": "Nachricht mit neuem Zeitstempel erneut gesendet",
+    "_ai": true
+  },
+  "toast_message_resent": {
+    "value": "Nachricht erneut gesendet",
+    "_ai": true
+  },
+  "toast_resend_failed": {
+    "value": "Erneutes Senden fehlgeschlagen",
+    "_ai": true
+  },
+  "toast_regional_override_saved": {
+    "value": "Regionale Überschreibung gespeichert",
+    "_ai": true
+  },
+  "toast_regional_override_cleared": {
+    "value": "Regionale Überschreibung entfernt",
+    "_ai": true
+  },
+  "toast_regional_override_failed": {
+    "value": "Regionale Überschreibung konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_hop_width_override_saved": {
+    "value": "Überschreibung der Hop-Breite gespeichert",
+    "_ai": true
+  },
+  "toast_hop_width_override_cleared": {
+    "value": "Überschreibung der Hop-Breite entfernt",
+    "_ai": true
+  },
+  "toast_hop_width_override_failed": {
+    "value": "Überschreibung der Hop-Breite konnte nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_trace_started": {
+    "value": "Trace gestartet...",
+    "_ai": true
+  },
+  "toast_trace_complete": {
+    "value": "Trace abgeschlossen!",
+    "_ai": true
+  },
+  "toast_trace_complete_detail": {
+    "value": "Trace abgeschlossen! {detail}",
+    "_ai": true
+  },
+  "toast_trace_failed": {
+    "value": "Trace fehlgeschlagen",
+    "_ai": true
+  },
+  "toast_messages_load_failed": {
+    "value": "Nachrichten konnten nicht geladen werden",
+    "_ai": true
+  },
+  "toast_messages_load_older_failed": {
+    "value": "Ältere Nachrichten konnten nicht geladen werden",
+    "_ai": true
+  },
+  "toast_messages_load_newer_failed": {
+    "value": "Neuere Nachrichten konnten nicht geladen werden",
+    "_ai": true
+  },
+  "toast_message_jump_failed": {
+    "value": "Sprung zur Nachricht fehlgeschlagen",
+    "_ai": true
+  },
+  "toast_check_connection": {
+    "value": "Prüfe deine Verbindung",
+    "_ai": true
+  },
+  "toast_channel_not_found": {
+    "value": "Kanal nicht gefunden: {name}",
+    "_ai": true
+  },
+  "toast_contact_not_found": {
+    "value": "Kontakt nicht gefunden: {name}",
+    "_ai": true
+  },
+  "toast_push_enable_failed": {
+    "value": "Push-Benachrichtigungen konnten nicht aktiviert werden",
+    "_ai": true
+  },
+  "toast_push_check_allowed": {
+    "value": "Prüfe, ob Benachrichtigungen erlaubt sind",
+    "_ai": true
+  },
+  "toast_push_prefs_failed": {
+    "value": "Push-Einstellungen konnten nicht aktualisiert werden",
+    "_ai": true
+  },
+  "toast_push_test_sent": {
+    "value": "Testbenachrichtigung gesendet",
+    "_ai": true
+  },
+  "toast_push_test_failed": {
+    "value": "Testbenachrichtigung fehlgeschlagen",
+    "_ai": true
+  },
+  "toast_advert_sent": {
+    "value": "Advert gesendet",
+    "_ai": true
+  },
+  "toast_advert_sent_zero_hop": {
+    "value": "Zero-Hop-Advert gesendet",
+    "_ai": true
+  },
+  "toast_advert_failed": {
+    "value": "Advert konnte nicht gesendet werden",
+    "_ai": true
+  },
+  "toast_advert_failed_zero_hop": {
+    "value": "Zero-Hop-Advert konnte nicht gesendet werden",
+    "_ai": true
+  },
+  "toast_discovery_no_response": {
+    "value": "Keine Knoten in der Nähe haben geantwortet",
+    "_ai": true
+  },
+  "toast_discovery_found": {
+    "plural": {
+      "one": "{count} Knoten in der Nähe gefunden",
+      "other": "{count} Knoten in der Nähe gefunden"
+    },
+    "_ai": true
+  },
+  "toast_regions_no_repeaters": {
+    "value": "Keine Repeater verfügbar, um Regionen abzufragen",
+    "_ai": true
+  },
+  "toast_regions_none_reported": {
+    "value": "Keine Regionen gemeldet ({answered}/{queried} Repeater haben geantwortet)",
+    "_ai": true
+  },
+  "toast_regions_found": {
+    "plural": {
+      "one": "{count} Region von {answered}/{queried} Repeatern gefunden",
+      "other": "{count} Regionen von {answered}/{queried} Repeatern gefunden"
+    },
+    "_ai": true
+  },
+  "toast_regions_discover_failed": {
+    "value": "Regionen konnten nicht ermittelt werden",
+    "_ai": true
+  },
+  "toast_radio_connected_via": {
+    "value": "Verbunden über {info}",
+    "_ai": true
+  },
+  "toast_radio_disconnected": {
+    "value": "Funkgerät getrennt",
+    "_ai": true
+  },
+  "toast_login_request_failed": {
+    "value": "Anmeldeanfrage fehlgeschlagen",
+    "_ai": true
+  },
+  "toast_login_request_failed_desc": {
+    "value": "{message}. Das Dashboard bleibt verfügbar, aber Repeater-Aktionen können fehlschlagen, bis eine Anmeldung gelingt.",
+    "_ai": true
+  },
+  "toast_login_failed": {
+    "value": "Anmeldung fehlgeschlagen",
+    "_ai": true
+  },
+  "toast_login_confirmation_not_heard": {
+    "value": "Anmeldebestätigung nicht empfangen",
+    "_ai": true
+  },
+  "toast_login_not_confirmed": {
+    "value": "Anmeldung nicht bestätigt",
+    "_ai": true
+  },
+  "toast_repeater_login_not_confirmed": {
+    "value": "Repeater-Anmeldung nicht bestätigt",
+    "_ai": true
+  },
+  "toast_repeater_login_was_not_confirmed": {
+    "value": "Die Repeater-Anmeldung wurde nicht bestätigt",
+    "_ai": true
+  },
+  "toast_fetch_pane_failed": {
+    "value": "{pane} konnte nicht abgerufen werden",
+    "_ai": true
+  },
+  "toast_page_not_found": {
+    "value": "Seite nicht gefunden: {name}",
+    "_ai": true
+  },
+  "a11y_select_item": {
+    "value": "{name} auswählen",
+    "_ai": true
+  },
+  "cracker_wordlist_file_aria": {
+    "value": "Wortlistendatei",
+    "_ai": true
+  },
+  "openhop_plugin_settings_json_aria": {
+    "value": "Plugin-Einstellungen (JSON)",
+    "_ai": true
+  },
+  "partial_sync_candidate_aria": {
+    "value": "Treffer für {prefix}",
+    "_ai": true
+  },
+  "map_screensaver_reduced_motion": {
+    "value": "Dein System wünscht reduzierte Bewegung, daher startet der Bildschirmschoner nicht von selbst.",
     "_ai": true
   }
 }

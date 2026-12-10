@@ -3374,6 +3374,7 @@
     "value": "Gebruikershandleiding",
     "_ai": true
   },
+  "nav_link": null,
   "manual_contents_heading": {
     "value": "Inhoud",
     "_ai": true
@@ -4241,10 +4242,6 @@
   },
   "nav_packet_feed": {
     "value": "Pakketfeed",
-    "_ai": true
-  },
-  "nav_raw_packet_feed_name": {
-    "value": "Ruwe pakketfeed",
     "_ai": true
   },
   "nav_repeaters_heading": {
@@ -5384,6 +5381,14 @@
   },
   "common_cancel": {
     "value": "Annuleren",
+    "_ai": true
+  },
+  "common_confirm": {
+    "value": "Bevestigen",
+    "_ai": true
+  },
+  "confirm_dialog_title": {
+    "value": "Weet je het zeker?",
     "_ai": true
   },
   "common_client": {
@@ -16856,6 +16861,10 @@
     "value": "Groep verwijderen",
     "_ai": true
   },
+  "openhop_group_delete_confirm": {
+    "value": "Groep verwijderen?",
+    "_ai": true
+  },
   "openhop_no_groups": {
     "value": "Nog geen groepen.",
     "_ai": true
@@ -16890,6 +16899,10 @@
   },
   "openhop_rule_delete": {
     "value": "Verwijderen",
+    "_ai": true
+  },
+  "openhop_rule_delete_confirm": {
+    "value": "Deze regel verwijderen?",
     "_ai": true
   },
   "openhop_rule_up": {
@@ -17618,18 +17631,6 @@
     "value": "Geen resultaten gevonden.",
     "_ai": true
   },
-  "command_tool_map_view": {
-    "value": "Kaartweergave",
-    "_ai": true
-  },
-  "command_tool_network_visualizer": {
-    "value": "Netwerkvisualisatie",
-    "_ai": true
-  },
-  "command_tool_route_trace": {
-    "value": "Route-trace",
-    "_ai": true
-  },
   "command_group_favorite_contacts": {
     "value": "Favoriete contacten",
     "_ai": true
@@ -17644,10 +17645,6 @@
   },
   "command_group_rooms": {
     "value": "Kamers",
-    "_ai": true
-  },
-  "command_repeater_acl_login_suffix": {
-    "value": "(ACL-login + alles laden)",
     "_ai": true
   },
   "search_input_placeholder": {
@@ -25206,6 +25203,14 @@
     "value": "Geen bot",
     "_ai": true
   },
+  "chat_add_to_known_action": {
+    "value": "Toevoegen aan Bekende mensen",
+    "_ai": true
+  },
+  "chat_add_to_known_toast": {
+    "value": "{name} staat nu bij Bekende mensen",
+    "_ai": true
+  },
   "bot_lists_add_title": {
     "value": "{name} toevoegen aan een botlijst",
     "_ai": true
@@ -25638,6 +25643,30 @@
   },
   "settings_spam_guard_heading": {
     "value": "Spambescherming",
+    "_ai": true,
+    "_stale": true
+  },
+  "settings_save_failed": {
+    "value": "Instellingen opslaan mislukt",
+    "_ai": true
+  },
+  "settings_radio_confirm_save_reboot": {
+    "value": "Deze radio-instellingen opslaan en de radio nu herstarten? De radio is offline tot hij weer is opgestart.",
+    "_ai": true
+  },
+  "settings_radio_confirm_set_private_key": {
+    "value": "De privésleutel van de radio vervangen en herstarten? Dit verandert de identiteit van de radio. De huidige sleutel is niet terug te halen als je er geen kopie van hebt.",
+    "_ai": true
+  },
+  "settings_db_confirm_delete_undecrypted": {
+    "plural": {
+      "one": "Niet-ontsleutelde pakketten ouder dan {count} dag definitief verwijderen? Ze kunnen daarna nooit meer worden ontsleuteld.",
+      "other": "Niet-ontsleutelde pakketten ouder dan {count} dagen definitief verwijderen? Ze kunnen daarna nooit meer worden ontsleuteld."
+    },
+    "_ai": true
+  },
+  "settings_db_confirm_purge_archival": {
+    "value": "De ruwe pakketgegevens achter alle ontsleutelde berichten verwijderen? De berichten blijven, maar pakketanalyse ervan is voorgoed weg.",
     "_ai": true
   },
   "settings_spam_guard_enabled_label": {
@@ -25721,7 +25750,7 @@
     "_ai": true
   },
   "spam_disabled_notice": {
-    "value": "Spam Guard staat uit, dus hier staat alleen Botlijsten: botlijsten werken ook zonder. Zet Spam Guard aan in Instellingen, onder Spambescherming, voor de andere tabbladen.",
+    "value": "Spam Guard staat uit, dus hier staat alleen Botlijsten: botlijsten werken ook zonder. Zet Spam Guard aan in Instellingen, onder Spam Guard, voor de andere tabbladen.",
     "_ai": true
   },
   "spam_mode_label": {
@@ -27415,6 +27444,18 @@
     "value": "Een nieuwkomer wiens radio één verminkt bericht stuurt, telt mee tegen de repeater waar het doorheen kwam.",
     "_ai": true
   },
+  "spam_set_learn_known_label": {
+    "value": "Bekende mensen zelf laten leren",
+    "_ai": true
+  },
+  "spam_set_learn_known_help": {
+    "value": "Spam Guard voegt elke naam toe die een echt bericht stuurt en telt hun berichten tot de naam bekend is. Uit: er komen geen nieuwe namen bij en er worden geen berichten geteld. Namen die al op de lijst staan blijven staan tot ze het ingestelde aantal dagen niet zijn gehoord, of tot je op Vergeten klikt. Toevoegen aan Bekende mensen bij een chatbericht werkt nog steeds.",
+    "_ai": true
+  },
+  "spam_set_learn_known_risk": {
+    "value": "Uit: nieuwe mensen worden nooit uit zichzelf bekend, dus de bescherming die bekende mensen doorlaat geldt niet voor hen tot je ze zelf toevoegt.",
+    "_ai": true
+  },
   "spam_set_window_seconds_label": {
     "value": "Detectievenster",
     "_ai": true
@@ -27681,6 +27722,10 @@
   },
   "spam_known_more": {
     "value": "Meer tonen ({count})",
+    "_ai": true
+  },
+  "spam_activity_known_added": {
+    "value": "{sender} met de hand toegevoegd aan Bekende mensen",
     "_ai": true
   },
   "spam_activity_known_forgotten": {
@@ -33034,6 +33079,404 @@
   },
   "dashboards_import_error_invalid": {
     "value": "Dit is geen geldig dashboardbestand of geldige dashboardcode.",
+    "_ai": true
+  },
+  "toast_cad_enabled": {
+    "value": "CAD ingeschakeld",
+    "_ai": true
+  },
+  "toast_cad_disabled": {
+    "value": "CAD uitgeschakeld",
+    "_ai": true
+  },
+  "toast_cad_toggle_failed": {
+    "value": "CAD omschakelen mislukt",
+    "_ai": true
+  },
+  "toast_favorite_update_failed": {
+    "value": "Favoriet bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_mute_update_failed": {
+    "value": "Dempen bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_geolocation_unavailable": {
+    "value": "Geolocatie is niet beschikbaar",
+    "_ai": true
+  },
+  "chat_cad_toggle_aria": {
+    "value": "Kanaalactiviteitsdetectie aan of uit",
+    "_ai": true
+  },
+  "chat_cad_title_unknown": {
+    "value": "CAD-status onbekend - klik om kanaalactiviteitsdetectie in te schakelen",
+    "_ai": true
+  },
+  "chat_cad_title_on": {
+    "value": "CAD aan - controleert op kanaalactiviteit vóór het zenden; klik om uit te schakelen",
+    "_ai": true
+  },
+  "chat_cad_title_off": {
+    "value": "CAD uit - klik om kanaalactiviteitsdetectie in te schakelen",
+    "_ai": true
+  },
+  "chat_share_location": {
+    "value": "Locatie delen",
+    "_ai": true
+  },
+  "chat_share_location_gps": {
+    "value": "Mijn huidige GPS-positie",
+    "_ai": true
+  },
+  "common_loading_channel_registry": {
+    "value": "Kanaalregister laden...",
+    "_ai": true
+  },
+  "common_loading_node_analytics": {
+    "value": "Node-analyse laden...",
+    "_ai": true
+  },
+  "common_loading_mesh_health": {
+    "value": "Mesh-gezondheid laden...",
+    "_ai": true
+  },
+  "login_banner_no_attempt": {
+    "value": "In deze weergave is nog geen inlogpoging bij de server vastgelegd.",
+    "_ai": true
+  },
+  "login_banner_retry_password": {
+    "value": "Opnieuw inloggen met wachtwoord",
+    "_ai": true
+  },
+  "repeater_neighbors_map_aria": {
+    "value": "Kaart met de locaties van de buren van de repeater",
+    "_ai": true
+  },
+  "repeater_neighbors_map_our_radio": {
+    "value": "Onze radio",
+    "_ai": true
+  },
+  "openhop_rule_unnamed": {
+    "value": "(naamloos)",
+    "_ai": true
+  },
+  "openhop_transport_unscoped": {
+    "value": "(zonder regio)",
+    "_ai": true
+  },
+  "nav_channel_io_aria": {
+    "value": "Kanalen importeren of exporteren",
+    "_ai": true
+  },
+  "nav_channel_io_title": {
+    "value": "Kanalen importeren / exporteren",
+    "_ai": true
+  },
+  "settings_radio_presets_sync_failed": {
+    "value": "Kon de voorinstellingen niet synchroniseren",
+    "_ai": true
+  },
+  "settings_radio_presets_reset_failed": {
+    "value": "Kon de voorinstellingen niet herstellen",
+    "_ai": true
+  },
+  "confirm_delete_channel": {
+    "value": "Dit kanaal verwijderen? De berichtgeschiedenis blijft bewaard.",
+    "_ai": true
+  },
+  "toast_channel_deleted": {
+    "value": "Kanaal verwijderd",
+    "_ai": true
+  },
+  "toast_channel_delete_failed": {
+    "value": "Kanaal verwijderen mislukt",
+    "_ai": true
+  },
+  "toast_contact_deleted_radio_kept": {
+    "value": "Contact verwijderd, maar de radio heeft het bewaard",
+    "_ai": true
+  },
+  "toast_contact_deleted": {
+    "value": "Contact verwijderd",
+    "_ai": true
+  },
+  "toast_contact_delete_failed": {
+    "value": "Contact verwijderen mislukt",
+    "_ai": true
+  },
+  "toast_blocked_key_update_failed": {
+    "value": "Geblokkeerde sleutel bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_blocked_name_update_failed": {
+    "value": "Geblokkeerde naam bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_tracked_telemetry_update_failed": {
+    "value": "Gevolgde telemetrie bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_tracked_contact_telemetry_update_failed": {
+    "value": "Gevolgde contacttelemetrie bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_notifications_disabled_title": {
+    "value": "Meldingen uitgeschakeld",
+    "_ai": true
+  },
+  "toast_notifications_disabled_desc": {
+    "value": "Bureaubladmeldingen staan uit voor {label}.",
+    "_ai": true
+  },
+  "toast_notifications_blocked_desc": {
+    "value": "Je browser blokkeert bureaubladmeldingen. Sta meldingen toe in de browserinstellingen en probeer het opnieuw. Ook zonder HTTPS of met een niet-vertrouwd certificaat werken meldingen mogelijk niet betrouwbaar.",
+    "_ai": true
+  },
+  "toast_notifications_enabled_desc": {
+    "value": "Bureaubladmeldingen staan aan voor {label}.",
+    "_ai": true
+  },
+  "toast_notifications_denied_desc": {
+    "value": "Je browser heeft bureaubladmeldingen geweigerd. Sta meldingen toe in de browserinstellingen en probeer het opnieuw.",
+    "_ai": true
+  },
+  "toast_notifications_enabled_title": {
+    "value": "Meldingen ingeschakeld",
+    "_ai": true
+  },
+  "toast_notifications_enabled_warning_title": {
+    "value": "Meldingen ingeschakeld, met waarschuwing",
+    "_ai": true
+  },
+  "toast_notifications_http_desc": {
+    "value": "Bureaubladmeldingen staan aan voor dit gesprek, maar je gebruikt HTTP in plaats van HTTPS. Meldingen werken waarschijnlijk niet betrouwbaar.",
+    "_ai": true
+  },
+  "toast_notifications_untrusted_desc": {
+    "value": "Bureaubladmeldingen staan aan voor dit gesprek, maar je HTTPS-verbinding wordt niet vertrouwd, bijvoorbeeld door een zelfondertekend certificaat. Afhankelijk van je browser komen meldingen niet altijd aan.",
+    "_ai": true
+  },
+  "notifications_preview_title_contact": {
+    "value": "Nieuw bericht van {label}",
+    "_ai": true
+  },
+  "notifications_preview_title_channel": {
+    "value": "Nieuw bericht in {label}",
+    "_ai": true
+  },
+  "notifications_preview_body": {
+    "value": "Zo zien meldingen eruit. Het tabblad moet open blijven, en op mobiel zijn ze niet betrouwbaar.",
+    "_ai": true
+  },
+  "toast_message_resent_new_timestamp": {
+    "value": "Bericht opnieuw verzonden met nieuwe tijdstempel",
+    "_ai": true
+  },
+  "toast_message_resent": {
+    "value": "Bericht opnieuw verzonden",
+    "_ai": true
+  },
+  "toast_resend_failed": {
+    "value": "Opnieuw verzenden mislukt",
+    "_ai": true
+  },
+  "toast_regional_override_saved": {
+    "value": "Regio-instelling opgeslagen",
+    "_ai": true
+  },
+  "toast_regional_override_cleared": {
+    "value": "Regio-instelling gewist",
+    "_ai": true
+  },
+  "toast_regional_override_failed": {
+    "value": "Regio-instelling bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_hop_width_override_saved": {
+    "value": "Instelling voor hopbreedte opgeslagen",
+    "_ai": true
+  },
+  "toast_hop_width_override_cleared": {
+    "value": "Instelling voor hopbreedte gewist",
+    "_ai": true
+  },
+  "toast_hop_width_override_failed": {
+    "value": "Instelling voor hopbreedte bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_trace_started": {
+    "value": "Trace gestart...",
+    "_ai": true
+  },
+  "toast_trace_complete": {
+    "value": "Trace voltooid!",
+    "_ai": true
+  },
+  "toast_trace_complete_detail": {
+    "value": "Trace voltooid! {detail}",
+    "_ai": true
+  },
+  "toast_trace_failed": {
+    "value": "Trace mislukt",
+    "_ai": true
+  },
+  "toast_messages_load_failed": {
+    "value": "Berichten laden mislukt",
+    "_ai": true
+  },
+  "toast_messages_load_older_failed": {
+    "value": "Oudere berichten laden mislukt",
+    "_ai": true
+  },
+  "toast_messages_load_newer_failed": {
+    "value": "Nieuwere berichten laden mislukt",
+    "_ai": true
+  },
+  "toast_message_jump_failed": {
+    "value": "Naar bericht springen mislukt",
+    "_ai": true
+  },
+  "toast_check_connection": {
+    "value": "Controleer je verbinding",
+    "_ai": true
+  },
+  "toast_channel_not_found": {
+    "value": "Kanaal niet gevonden: {name}",
+    "_ai": true
+  },
+  "toast_contact_not_found": {
+    "value": "Contact niet gevonden: {name}",
+    "_ai": true
+  },
+  "toast_push_enable_failed": {
+    "value": "Pushmeldingen inschakelen mislukt",
+    "_ai": true
+  },
+  "toast_push_check_allowed": {
+    "value": "Controleer of meldingen zijn toegestaan",
+    "_ai": true
+  },
+  "toast_push_prefs_failed": {
+    "value": "Pushvoorkeuren bijwerken mislukt",
+    "_ai": true
+  },
+  "toast_push_test_sent": {
+    "value": "Testmelding verzonden",
+    "_ai": true
+  },
+  "toast_push_test_failed": {
+    "value": "Testmelding mislukt",
+    "_ai": true
+  },
+  "toast_advert_sent": {
+    "value": "Advertentie verzonden",
+    "_ai": true
+  },
+  "toast_advert_sent_zero_hop": {
+    "value": "Zero-hop-advertentie verzonden",
+    "_ai": true
+  },
+  "toast_advert_failed": {
+    "value": "Advertentie verzenden mislukt",
+    "_ai": true
+  },
+  "toast_advert_failed_zero_hop": {
+    "value": "Zero-hop-advertentie verzenden mislukt",
+    "_ai": true
+  },
+  "toast_discovery_no_response": {
+    "value": "Geen nodes in de buurt hebben gereageerd",
+    "_ai": true
+  },
+  "toast_discovery_found": {
+    "plural": {
+      "one": "{count} node in de buurt gevonden",
+      "other": "{count} nodes in de buurt gevonden"
+    },
+    "_ai": true
+  },
+  "toast_regions_no_repeaters": {
+    "value": "Geen repeaters beschikbaar om naar regio's te vragen",
+    "_ai": true
+  },
+  "toast_regions_none_reported": {
+    "value": "Geen regio's gemeld ({answered}/{queried} repeaters antwoordden)",
+    "_ai": true
+  },
+  "toast_regions_found": {
+    "plural": {
+      "one": "{count} regio gevonden via {answered}/{queried} repeaters",
+      "other": "{count} regio's gevonden via {answered}/{queried} repeaters"
+    },
+    "_ai": true
+  },
+  "toast_regions_discover_failed": {
+    "value": "Regio's zoeken mislukt",
+    "_ai": true
+  },
+  "toast_radio_connected_via": {
+    "value": "Verbonden via {info}",
+    "_ai": true
+  },
+  "toast_radio_disconnected": {
+    "value": "Radio niet meer verbonden",
+    "_ai": true
+  },
+  "toast_login_request_failed": {
+    "value": "Inlogverzoek mislukt",
+    "_ai": true
+  },
+  "toast_login_request_failed_desc": {
+    "value": "{message}. Het dashboard blijft beschikbaar, maar acties op de repeater kunnen mislukken totdat inloggen lukt.",
+    "_ai": true
+  },
+  "toast_login_failed": {
+    "value": "Inloggen mislukt",
+    "_ai": true
+  },
+  "toast_login_confirmation_not_heard": {
+    "value": "Bevestiging van inloggen niet ontvangen",
+    "_ai": true
+  },
+  "toast_login_not_confirmed": {
+    "value": "Inloggen niet bevestigd",
+    "_ai": true
+  },
+  "toast_repeater_login_not_confirmed": {
+    "value": "Inloggen op repeater niet bevestigd",
+    "_ai": true
+  },
+  "toast_repeater_login_was_not_confirmed": {
+    "value": "Inloggen op de repeater is niet bevestigd",
+    "_ai": true
+  },
+  "toast_fetch_pane_failed": {
+    "value": "{pane} ophalen mislukt",
+    "_ai": true
+  },
+  "toast_page_not_found": {
+    "value": "Pagina niet gevonden: {name}",
+    "_ai": true
+  },
+  "a11y_select_item": {
+    "value": "{name} selecteren",
+    "_ai": true
+  },
+  "cracker_wordlist_file_aria": {
+    "value": "Woordenlijstbestand",
+    "_ai": true
+  },
+  "openhop_plugin_settings_json_aria": {
+    "value": "Plugin-instellingen (JSON)",
+    "_ai": true
+  },
+  "partial_sync_candidate_aria": {
+    "value": "Overeenkomst voor {prefix}",
+    "_ai": true
+  },
+  "map_screensaver_reduced_motion": {
+    "value": "Je systeem vraagt om minder beweging, daarom start de screensaver niet vanzelf.",
     "_ai": true
   }
 }
