@@ -92,11 +92,13 @@
   "a11y_direct_trace": {
     "value": "Direct Trace",
     "_ai": true,
-    "_seeded": "2026-10-20"
+    "_seeded": "2026-10-20",
+    "_stale": true
   },
   "a11y_direct_trace_unavailable": {
     "value": "Direct Trace nicht verfügbar, bis der vollständige Kontaktschlüssel bekannt ist",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "a11y_notification_settings": {
     "value": "Benachrichtigungseinstellungen",
@@ -116,11 +118,13 @@
   },
   "a11y_path_discovery": {
     "value": "Pfaderkennung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "a11y_path_discovery_unavailable": {
     "value": "Pfaderkennung nicht verfügbar, bis der vollständige Kontaktschlüssel bekannt ist",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "a11y_reveal_channel_key": {
     "value": "Kanalschlüssel anzeigen",
@@ -215,7 +219,8 @@
   },
   "chat_direct_trace_description": {
     "value": "Direct Trace. Sendet eine direkte Trace-Probe an diesen Kontakt und zeigt Hin- und Rück-SNR an",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_emoji_bytes": {
     "plural": {
@@ -286,7 +291,8 @@
   },
   "chat_path_discovery_description": {
     "value": "Pfaderkennung. Sendet eine geroutete Probe und zeigt Hin- und Rückpfad an",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_remove_favorite_contact_desc": {
     "value": "Aus Favoriten entfernen. Favorisierte Kontakte bleiben für ACK-Unterstützung auf dem Funkgerät geladen.",
@@ -294,7 +300,8 @@
   },
   "chat_show_key": {
     "value": "Schlüssel anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_sort_alphabetically": {
     "value": "alphabetisch",
@@ -501,10 +508,6 @@
     "value": "Chats",
     "_ai": true,
     "_seeded": "2026-10-20"
-  },
-  "nav_tab_map": {
-    "value": "Karte",
-    "_ai": true
   },
   "nav_tab_more": {
     "value": "Mehr",
@@ -1037,11 +1040,13 @@
   },
   "node_busiest_channels": {
     "value": "Aktivste Kanäle",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_busiest_channels_24h": {
     "value": "Aktivste Kanäle (letzte 24h)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_bytes_label": {
     "value": "Bytes",
@@ -1050,7 +1055,8 @@
   },
   "node_chart_bytes_received": {
     "value": "Empfangene Bytes",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_chart_need_more_samples": {
     "value": "Weitere Messwerte erforderlich",
@@ -1062,15 +1068,18 @@
   },
   "node_chart_packets_by_type": {
     "value": "Pakete nach Typ",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_chart_rssi_title": {
     "value": "RSSI (Signalstärke)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_chart_snr_title": {
     "value": "SNR (Signal-Rausch-Verhältnis)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_count_percent": {
     "value": "{count} ({percent}%)",
@@ -1121,7 +1130,8 @@
   },
   "node_distinct_paths": {
     "value": "Eindeutige Pfade",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_distinct_senders": {
     "value": "eindeutige Absender",
@@ -1158,7 +1168,8 @@
   },
   "node_live_activity_heading": {
     "value": "Live-Aktivität",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_live_activity_summary": {
     "value": "{packets} Pakete · {bytes} Bytes · {pktRate} Pkt/s · {byteRate} Bytes/s · {avgBytes} Bytes/Pkt Ø",
@@ -1173,11 +1184,11 @@
     "_ai": true
   },
   "node_loading": {
-    "value": "Wird geladen…",
+    "value": "Wird geladen...",
     "_ai": true
   },
   "node_loading_db_stats": {
-    "value": "DB-Statistiken werden geladen…",
+    "value": "DB-Statistiken werden geladen...",
     "_ai": true
   },
   "node_neighbor_adverts_type_suffix": {
@@ -1203,7 +1214,8 @@
   },
   "node_network_totals_heading": {
     "value": "Netzwerk-Gesamtwerte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_no_db_stats": {
     "value": "Keine DB-Statistiken für dieses Zeitfenster",
@@ -1231,7 +1243,8 @@
   },
   "node_nodes_heard_heading": {
     "value": "Gehörte Nodes",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_page_title": {
     "value": "Mein Node",
@@ -1243,7 +1256,8 @@
   },
   "node_path_hash_width_24h_heading": {
     "value": "Pfad-Hash-Breite (letzte 24h)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_per_min_suffix": {
     "value": "{value} /Min",
@@ -1273,7 +1287,8 @@
   },
   "node_session_breakdown_heading": {
     "value": "Sitzungsaufschlüsselung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_session_packets_suffix": {
     "value": "{count} Pakete · {time}",
@@ -1354,7 +1369,8 @@
   },
   "node_total_packets_label": {
     "value": "Pakete gesamt",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_total_suffix": {
     "value": "{count} insgesamt",
@@ -1375,7 +1391,8 @@
   },
   "node_unnamed_node": {
     "value": "Unbenannter Node",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "node_value_bytes_compact": {
     "value": "{value} B",
@@ -3188,7 +3205,8 @@
   },
   "fleet_config_reported_nothing_stored": {
     "value": "Für diesen Node ist noch nichts gespeichert. Seine Einstellungen werden gespeichert, wenn du seine Repeater-Bereiche öffnest (Node-Info, Radioeinstellungen, Advert-Intervalle, Besitzerinfo, Regionen) oder wenn SNMP ihn abfragt.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "fleet_config_reported_no_public_key": {
     "value": "Dieses Gerät hat keinen öffentlichen Schlüssel, die App weiß also nicht, mit den Meldungen welches Nodes sie vergleichen soll.",
@@ -3585,7 +3603,8 @@
   },
   "mesh_health_stat_contacts_heard": {
     "value": "Gehörte Kontakte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_stat_sub_last_window": {
     "value": "letzte {window}",
@@ -3593,7 +3612,8 @@
   },
   "mesh_health_stat_high_alerts_label": {
     "value": "HOHE Warnungen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_stat_sub_threshold_adverts": {
     "value": "> {threshold} Flood-Adverts",
@@ -3601,7 +3621,8 @@
   },
   "mesh_health_stat_medium_alerts_label": {
     "value": "MITTLERE Warnungen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_stat_window_hours": {
     "value": "{hours}h",
@@ -3610,11 +3631,13 @@
   },
   "mesh_health_hop_distance_heading": {
     "value": "Hop-Entfernung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_hash_mode_heading": {
     "value": "Hash-Modus (Bytes/Hop)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_hop_direct": {
     "value": "Direkt",
@@ -3637,7 +3660,8 @@
   },
   "mesh_health_heatmap_heading": {
     "value": "Aktivität nach Tag & Stunde",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_relay_pairs_heading": {
     "value": "Häufigste Relaispaare (häufigste aufeinanderfolgende Hops in Advert-Pfaden)",
@@ -3722,11 +3746,13 @@
   },
   "mesh_health_col_last_heard": {
     "value": "Zuletzt gehört",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_col_first_heard": {
     "value": "Zuerst gehört",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_col_hops": {
     "value": "Hops",
@@ -3824,7 +3850,8 @@
   },
   "mesh_health_tab_prefix_collisions": {
     "value": "Präfix-Kollisionen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "relay_reception_intro": {
     "value": "Jedes geflutete Paket, das dieser Node gehört hat, und welches Relay jede Kopie mit welchem gemessenen SNR geliefert hat. Nur flood-geroutete Pakete werden erfasst; eine Kopie ohne Relay kam direkt vom Absender. Zellen zeigen das beste SNR dieses Relays (RSSI beim Überfahren), ×n bei mehreren Kopien.",
@@ -4253,6 +4280,34 @@
     "value": "Werkzeuge",
     "_ai": true
   },
+  "nav_group_chat_tools": {
+    "value": "Chat-Werkzeuge",
+    "_ai": true
+  },
+  "nav_group_map": {
+    "value": "Karte",
+    "_ai": true
+  },
+  "nav_group_monitor": {
+    "value": "Überwachung",
+    "_ai": true
+  },
+  "nav_group_packets": {
+    "value": "Pakete",
+    "_ai": true
+  },
+  "nav_group_network": {
+    "value": "Netzwerk und Geräte",
+    "_ai": true
+  },
+  "nav_group_protect": {
+    "value": "Schutz",
+    "_ai": true
+  },
+  "nav_group_library": {
+    "value": "Bibliothek",
+    "_ai": true
+  },
   "nav_live_packets_rate": {
     "value": "{rate}/min",
     "_ai": true,
@@ -4292,15 +4347,18 @@
   },
   "status_radio_connecting": {
     "value": "Funkgerät verbindet",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "status_radio_disconnected": {
     "value": "Funkgerät getrennt",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "status_radio_initializing": {
     "value": "Funkgerät initialisiert",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "status_radio_ok": {
     "value": "Funkgerät OK",
@@ -4308,7 +4366,8 @@
   },
   "status_radio_paused": {
     "value": "Funkgerät pausiert",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "status_reconnecting": {
     "value": "Erneut verbinden...",
@@ -4430,7 +4489,8 @@
   },
   "chat_add_channels": {
     "value": "Kanäle hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_analyze_packet_description": {
     "value": "Rohpaketanalyse auf Anfrage für ein nachrichtengebundenes archiviertes Paket.",
@@ -4450,7 +4510,8 @@
   },
   "chat_bulk_add_channel": {
     "value": "Kanäle in Masse hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_bulk_hashtag_description": {
     "value": "Füge mehrere Hashtag-Kanäle ein, um sie auf einmal hinzuzufügen",
@@ -4466,7 +4527,8 @@
   },
   "chat_channel_key_label": {
     "value": "Kanalschlüssel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_channel_name_and_key_required": {
     "value": "Kanalname und -schlüssel sind erforderlich",
@@ -4478,7 +4540,8 @@
   },
   "chat_channel_name_label": {
     "value": "Kanalname",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_channel_name_required": {
     "value": "Kanalname ist erforderlich",
@@ -4498,7 +4561,8 @@
   },
   "chat_create_and_add_another": {
     "value": "Erstellen & weiteren hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_enter_valid_channel_name": {
     "value": "Gib mindestens einen gültigen Kanalnamen ein",
@@ -4551,7 +4615,8 @@
   },
   "chat_hashtag_channel": {
     "value": "Hashtag-Kanal",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_invalid_channel_names": {
     "value": "Ungültige Kanalnamen: {names}",
@@ -4607,7 +4672,8 @@
   },
   "chat_new_conversation": {
     "value": "Neue Unterhaltung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_new_hashtag_description": {
     "value": "Einem öffentlichen Hashtag-Kanal beitreten",
@@ -4622,7 +4688,7 @@
     "_ai": true
   },
   "chat_hashtag_add_to_registry_aria": {
-    "value": "{channel} zum Kanalregister hinzufuegen",
+    "value": "{channel} zum Kanalregister hinzufügen",
     "_ai": true
   },
   "chat_hashtag_followed_title": {
@@ -5178,7 +5244,8 @@
   },
   "chat_private_channel": {
     "value": "Privater Kanal",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_radio_not_connected_placeholder": {
     "value": "Funkgerät nicht verbunden",
@@ -5439,7 +5506,8 @@
   },
   "common_public_key": {
     "value": "Öffentlicher Schlüssel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "common_repeater": {
     "value": "Repeater",
@@ -5448,7 +5516,8 @@
   },
   "common_room_server": {
     "value": "Raumserver",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "common_send": {
     "value": "Senden",
@@ -5528,7 +5597,8 @@
   },
   "contact_info_title": {
     "value": "Kontaktinfo",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_info_description": {
     "value": "Kontaktdetails und Aktionen",
@@ -5660,7 +5730,8 @@
   },
   "contact_name_first_in_use": {
     "value": "Name zuerst verwendet",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_prefix_only_banner": {
     "value": "Wir haben eine Nachricht von diesem Absender erhalten, kennen aber noch nicht seine vollständige Identität. Dieser Kontakt bleibt schreibgeschützt, bis seine Identität bestätigt ist - dies geschieht normalerweise automatisch bei der nächsten Ankündigung.",
@@ -5688,15 +5759,18 @@
   },
   "contact_last_seen": {
     "value": "Zuletzt gesehen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_first_heard": {
     "value": "Zuerst gehört",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_last_contacted": {
     "value": "Zuletzt kontaktiert",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_distance": {
     "value": "Entfernung",
@@ -5713,11 +5787,13 @@
   },
   "contact_learned_route": {
     "value": "Gelernte Route",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_hop_width": {
     "value": "Hop-Breite",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_clock": {
     "value": "Uhr",
@@ -7061,7 +7137,8 @@
   },
   "contact_recent_advert_paths": {
     "value": "Letzte Ankündigungspfade",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_direct_path": {
     "value": "(direkt)",
@@ -7189,7 +7266,8 @@
   },
   "contact_also_known_as": {
     "value": "Auch bekannt als",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_positions_heading": {
     "value": "Positionen",
@@ -7334,23 +7412,28 @@
   },
   "contact_direct_messages": {
     "value": "Direktnachrichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_channel_messages": {
     "value": "Kanalnachrichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_most_active_channels": {
     "value": "Aktivste Kanäle",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_messages_per_hour": {
     "value": "Nachrichten pro Stunde",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_messages_per_week": {
     "value": "Nachrichten pro Woche",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_7_day_avg": {
     "value": "7-Tage-Ø",
@@ -7426,11 +7509,13 @@
   },
   "contact_stop_tracking_telemetry": {
     "value": "Telemetrie-Verfolgung stoppen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_track_telemetry_interval": {
     "value": "Telemetrie im Intervall verfolgen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "a11y_messages_per_hour": {
     "value": "Nachrichten pro Stunde",
@@ -7442,7 +7527,8 @@
   },
   "channel_info_title": {
     "value": "Kanalinfo",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_info_description": {
     "value": "Kanaldetails und Statistiken",
@@ -7455,11 +7541,13 @@
   },
   "channel_type_private_key": {
     "value": "Privater Schlüssel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_on_radio": {
     "value": "Auf Funkgerät",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_groups_heading": {
     "value": "Gruppen",
@@ -7471,11 +7559,13 @@
   },
   "channel_message_activity": {
     "value": "Nachrichtenaktivität",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_last_hour": {
     "value": "Letzte Stunde",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_last_48h": {
     "value": "Letzte 48 Std.",
@@ -7487,23 +7577,28 @@
   },
   "channel_all_time": {
     "value": "Gesamt",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_unique_senders": {
     "value": "Eindeutige Absender",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_first_message": {
     "value": "Erste Nachricht",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_hop_byte_widths_24h": {
     "value": "Hop-Byte-Breiten (24 Std.)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_top_senders_24h": {
     "value": "Top-Absender (24 Std.)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_not_found": {
     "value": "Kanal nicht gefunden",
@@ -7570,7 +7665,8 @@
   },
   "channel_bulk_add_complete": {
     "value": "Massenhinzufügung abgeschlossen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_bulk_review_rooms": {
     "value": "Überprüfen Sie unten die neu hinzugefügten Räume.",
@@ -7582,7 +7678,8 @@
   },
   "channel_already_present": {
     "value": "Bereits vorhanden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_ctrl_click_hint": {
     "value": "Strg+Klick auf einen Raum öffnet ihn in einem neuen Tab.",
@@ -8259,10 +8356,6 @@
   },
   "settings_reading_font_help": {
     "value": "Eine Schrift, die leichter zu lesen ist, zum Beispiel bei Legasthenie. Ersetzt die Textschrift des Themes in diesem Browser; Code und Paketdaten behalten ihre Festbreitenschrift.",
-    "_ai": true
-  },
-  "settings_local_device_only_note": {
-    "value": "Diese Einstellungen gelten nur für dieses Gerät/diesen Browser.",
     "_ai": true
   },
   "settings_radio_unavailable": {
@@ -10439,7 +10532,7 @@
     "_ai": true
   },
   "partial_sync_loading": {
-    "value": "Teilbekannte Knoten werden gescannt…",
+    "value": "Teilbekannte Knoten werden gescannt...",
     "_ai": true
   },
   "partial_sync_no_proposals": {
@@ -10479,7 +10572,7 @@
     "_ai": true
   },
   "partial_sync_apply_button_loading": {
-    "value": "Wird angewendet…",
+    "value": "Wird angewendet...",
     "_ai": true
   },
   "partial_sync_toast_applied": {
@@ -12928,11 +13021,13 @@
   },
   "repeater_advert_intervals_title": {
     "value": "Advert-Intervalle",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_airtime_factor_label": {
     "value": "Airtime-Faktor",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_battery_label": {
     "value": "Batterie",
@@ -12948,7 +13043,8 @@
   },
   "repeater_confirm_reboot": {
     "value": "Neustart bestätigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_console_error_response": {
     "value": "(Fehler) {message}",
@@ -13008,7 +13104,8 @@
   },
   "repeater_debug_flags_label": {
     "value": "Debug-Flags",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_direct_label": {
     "value": "Direkt",
@@ -13036,7 +13133,8 @@
   },
   "repeater_duty_cycle_limit_label": {
     "value": "Duty-Cycle-Limit",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_fetched_at": {
     "value": "Abgerufen {time} ({relative})",
@@ -13075,7 +13173,8 @@
   },
   "repeater_flood_advert": {
     "value": "Flood-Advert",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_flood_direct_dups": {
     "value": "{flood} Flood / {direct} Direkt",
@@ -13088,7 +13187,8 @@
   },
   "repeater_guest_password_label": {
     "value": "Gastpasswort",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_history_explanation_after_endpoint": {
     "value": "), oder wenn der Repeater für periodisches Telemetrie-Polling angemeldet ist; in diesem Fall wird der Repeater automatisch nach Metriken abgefragt. Die Abrufhäufigkeit kann konfiguriert werden unter",
@@ -13112,7 +13212,8 @@
   },
   "repeater_last_heard_header": {
     "value": "Zuletzt gehört",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_last_rssi_label": {
     "value": "Letzter RSSI",
@@ -13129,11 +13230,13 @@
   },
   "repeater_load_all": {
     "value": "Alles laden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_local_advert_label": {
     "value": "Lokaler Advert",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_logging_in": {
     "value": "Anmelden...",
@@ -13157,11 +13260,13 @@
   },
   "repeater_lpp_sensors_title": {
     "value": "LPP-Sensoren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_max_flood_hops_label": {
     "value": "Max. Flood-Hops",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_metric_voltage": {
     "value": "Spannung",
@@ -13241,11 +13346,13 @@
   },
   "repeater_node_info_title": {
     "value": "Node-Info",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_noise_floor_label": {
     "value": "Rauschgrenze",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_not_fetched": {
     "value": "<nicht abgerufen>",
@@ -13273,7 +13380,8 @@
   },
   "repeater_notifications_on": {
     "value": "Benachrichtigungen an",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_opt_in_tracking_button": {
     "value": "Repeater für periodisches Metrik-Tracking anmelden",
@@ -13293,7 +13401,8 @@
   },
   "repeater_owner_info_title": {
     "value": "Besitzerinfo",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_packets_avg_rx_tx": {
     "value": "(Ø {rxPerMin} rx/min / {txPerMin} tx/min)",
@@ -13322,7 +13431,8 @@
   },
   "repeater_radio_settings_title": {
     "value": "Radioeinstellungen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_reboot": {
     "value": "Neustart",
@@ -13334,7 +13444,8 @@
   },
   "repeater_refresh_advert_intervals": {
     "value": "Advert-Intervalle aktualisieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_refresh_title": {
     "value": "{title} aktualisieren",
@@ -13418,23 +13529,28 @@
   },
   "repeater_repeat_mode_label": {
     "value": "Wiederholmodus",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_retry_existing_access_login": {
     "value": "Anmeldung mit vorhandenem Zugriff erneut versuchen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_retry_password_login": {
     "value": "Passwort-Anmeldung erneut versuchen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_rx_airtime_label": {
     "value": "RX-Airtime",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_rx_errors_label": {
     "value": "RX-Fehler",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_rx_tx_counts": {
     "value": "{rx} rx / {tx} tx",
@@ -13447,7 +13563,8 @@
   },
   "repeater_series_error_rate": {
     "value": "Fehlerrate",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_series_received": {
     "value": "Empfangen",
@@ -13467,11 +13584,13 @@
   },
   "repeater_sync_clock": {
     "value": "Uhr synchronisieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_telemetry_history_title": {
     "value": "Telemetrieverlauf",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_config_history_title": {
     "value": "Verlauf",
@@ -13524,15 +13643,18 @@
   },
   "repeater_tx_airtime_label": {
     "value": "TX-Airtime",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_tx_power_label": {
     "value": "TX-Leistung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_tx_queue_label": {
     "value": "TX-Warteschlange",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_updating": {
     "value": "Wird aktualisiert...",
@@ -13548,11 +13670,13 @@
   },
   "repeater_zero_hop_advert": {
     "value": "Zero-Hop-Advert",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "room_hide_tools": {
     "value": "Tools ausblenden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "room_login_confirmed_toast": {
     "value": "Anmeldung vom Room-Server bestätigt.",
@@ -13596,11 +13720,13 @@
   },
   "room_show_tools": {
     "value": "Tools anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "room_sync_now": {
     "value": "Jetzt synchronisieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "room_syncing": {
     "value": "Synchronisiere...",
@@ -13624,7 +13750,8 @@
   },
   "room_resync_history_hint": {
     "value": "Fehlen Beiträge, die Jetzt synchronisieren nicht zurückbringt? Verlauf neu abrufen lässt den Room-Server jeden Beitrag, den er noch gespeichert hat, erneut senden (bis zu 32). Beiträge, die du schon hast, werden nicht doppelt gespeichert. Das kostet die Sendezeit all dieser Beiträge, also nur verwenden, wenn Beiträge fehlen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "room_resync_started_toast": {
     "value": "Der Room wurde nach seinen gespeicherten Beiträgen gefragt. Fehlende kommen in den nächsten Minuten an.",
@@ -13636,10 +13763,11 @@
   },
   "room_tools_title": {
     "value": "Room-Server-Tools",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_filter_hex_placeholder": {
-    "value": "Nach Hex filtern…",
+    "value": "Nach Hex filtern...",
     "_ai": true
   },
   "packet_filter_hex_aria": {
@@ -13655,7 +13783,7 @@
     "_ai": true
   },
   "packet_search_placeholder": {
-    "value": "Nachrichten oder Regeln suchen…",
+    "value": "Nachrichten oder Regeln suchen...",
     "_ai": true
   },
   "packet_search_aria": {
@@ -13895,15 +14023,18 @@
   },
   "packet_show_filters_button": {
     "value": "Filter anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_show_stats_button": {
     "value": "Statistiken anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_hide_stats_button": {
     "value": "Statistiken ausblenden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_sound": {
     "value": "Ton",
@@ -13985,19 +14116,23 @@
   },
   "packet_stat_unique_sources": {
     "value": "Eindeutige Quellen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_stat_decrypt_rate": {
     "value": "Entschlüsselungsrate",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_stat_path_diversity": {
     "value": "Pfaddiversität",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_stat_strongest_neighbor": {
     "value": "Stärkster Nachbar",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_stat_median_rssi": {
     "value": "Median-RSSI",
@@ -14076,39 +14211,48 @@
   },
   "packet_traffic_timeline": {
     "value": "Verkehrszeitachse",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_types_title": {
     "value": "Pakettypen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_route_mix_title": {
     "value": "Routen-Mix",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_hop_profile_title": {
     "value": "Hop-Profil",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_hop_byte_width_title": {
     "value": "Hop-Byte-Breite",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_signal_distribution_title": {
     "value": "Signalverteilung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_most_heard_neighbors_title": {
     "value": "Am häufigsten gehörte Nachbarn",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_strongest_recent_neighbors_title": {
     "value": "Stärkste aktuelle Nachbarn",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_newest_heard_neighbors_title": {
     "value": "Neueste gehörte Nachbarn",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_empty_no_packets_window": {
     "value": "Noch keine Pakete in diesem Zeitfenster.",
@@ -14151,7 +14295,8 @@
   },
   "packet_details_title": {
     "value": "Paketdetails",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_details_description": {
     "value": "Detaillierte Byte- und Feldaufschlüsselung für das ausgewählte rohe Paket.",
@@ -14167,7 +14312,8 @@
   },
   "packet_signal_label_last_hop": {
     "value": "Signal letzter Hop",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_signal_label": {
     "value": "Signal",
@@ -14364,7 +14510,8 @@
   },
   "packet_hex_input_label": {
     "value": "Paket-Hex",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "packet_hex_input_placeholder": {
     "value": "Hex eines rohen Pakets hier einfügen...",
@@ -14649,7 +14796,7 @@
     "_ai": true
   },
   "map_telemetry_history_loading": {
-    "value": "Verlauf wird geladen…",
+    "value": "Verlauf wird geladen...",
     "_ai": true
   },
   "map_telemetry_history_none": {
@@ -14695,7 +14842,8 @@
   },
   "map_popup_favorite": {
     "value": "Favorit",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "map_popup_route_flood": {
     "value": "Flood-Route",
@@ -15921,7 +16069,8 @@
   },
   "visualizer_packet_details_title": {
     "value": "Paketdetails",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "visualizer_packet_details_description": {
     "value": "Detaillierte Byte- und Feldaufschlüsselung für das ausgewählte Rohpaket.",
@@ -16069,7 +16218,8 @@
   },
   "visualizer_controls_clear_reset_button": {
     "value": "Löschen & zurücksetzen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "visualizer_controls_nodes_stat": {
     "value": "Knoten: {count}",
@@ -16081,15 +16231,18 @@
   },
   "visualizer_legend_packet_advertisement": {
     "value": "Ankündigung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "visualizer_legend_packet_group_text": {
     "value": "Gruppennachricht",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "visualizer_legend_packet_direct_message": {
     "value": "Direktnachricht",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "visualizer_legend_packet_acknowledgment": {
     "value": "Bestätigung",
@@ -16173,22 +16326,6 @@
     "value": "Funkgerät",
     "_ai": true,
     "_seeded": "2026-10-20"
-  },
-  "settings_section_local": {
-    "value": "Lokale Konfiguration",
-    "_ai": true
-  },
-  "settings_section_radio_app": {
-    "value": "Radio-App-Verwaltung",
-    "_ai": true
-  },
-  "settings_section_database": {
-    "value": "Datenbank",
-    "_ai": true
-  },
-  "settings_section_fanout": {
-    "value": "MQTT & Automatisierung",
-    "_ai": true
   },
   "settings_section_wardrive": null,
   "settings_section_openhop": {
@@ -17010,15 +17147,11 @@
     "_ai": true
   },
   "settings_section_about": {
-    "value": "Über",
-    "_ai": true
-  },
-  "settings_section_handy_info": {
-    "value": "Praktische Infos",
+    "value": "Info und Links",
     "_ai": true
   },
   "settings_section_map": {
-    "value": "Karte",
+    "value": "Karte und Standort",
     "_ai": true
   },
   "settings_map_home_heading": {
@@ -17743,7 +17876,7 @@
     "_ai": true
   },
   "cracker_wordlist_delete": {
-    "value": "Loeschen",
+    "value": "Löschen",
     "_ai": true
   },
   "cracker_wordlist_upload_label": {
@@ -18025,7 +18158,8 @@
   },
   "cracker_historical_progress": {
     "value": "Gespeicherte Nachrichten: {pending} wartend, {found} gefunden, {failed} nicht gefunden. Drücke Kanäle finden zum Starten.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "cracker_historical_backfill_off": {
     "value": "\"Historische Pakete entschlüsseln, wenn Schlüssel gefunden wird\" ist aus: ein gefundener Kanal entschlüsselt seine anderen gespeicherten Nachrichten dann nicht.",
@@ -18336,11 +18470,13 @@
   },
   "cracker_button_stop": {
     "value": "Suche stoppen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "cracker_button_gpu_unavailable": {
     "value": "GPU nicht verfügbar",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "cracker_button_loading_dictionary": {
     "value": "Wörterbuch wird geladen...",
@@ -18348,7 +18484,8 @@
   },
   "cracker_button_find_channels": {
     "value": "Kanäle finden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "cracker_status_pending": {
     "value": "Ausstehend:",
@@ -18372,7 +18509,8 @@
   },
   "cracker_phase_word_pairs": {
     "value": "Wortpaare",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "cracker_phase_bruteforce": {
     "value": "Brute-Force",
@@ -18380,7 +18518,8 @@
   },
   "cracker_phase_public_key": {
     "value": "Öffentlicher Schlüssel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "cracker_phase_length_suffix": {
     "value": " - Länge {length}",
@@ -18656,7 +18795,8 @@
   },
   "trace_repeater_hops_heading": {
     "value": "Repeater-Hops",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "trace_repeater_prefix_label": {
     "value": "Repeater-Präfix",
@@ -18940,7 +19080,7 @@
     "_ai": true
   },
   "channel_registry_notes_placeholder": {
-    "value": "Weitere Notizen…",
+    "value": "Weitere Notizen...",
     "_ai": true
   },
   "channel_registry_notes_placeholder_add": {
@@ -18949,7 +19089,8 @@
   },
   "channel_registry_last_heard_label": {
     "value": "Zuletzt gehört",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_registry_added_label": {
     "value": "Hinzugefügt",
@@ -18990,7 +19131,8 @@
   },
   "channel_registry_add_channel_title": {
     "value": "Kanal hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_registry_channel_name_required": {
     "value": "Kanalname *",
@@ -19006,7 +19148,8 @@
   },
   "channel_registry_add_channel_button": {
     "value": "Kanal hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_registry_title": {
     "value": "Kanalregister",
@@ -19014,7 +19157,8 @@
   },
   "channel_registry_explainer": {
     "value": "Dein lokaler Katalog bekannter Kanäle (entdeckt, importiert oder synchronisiert). Dies ist eine Referenzliste, nicht die von der App überwachten Kanäle. Nutze \"Zu Kanälen hinzufügen\", um einen zu überwachen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_registry_channel_count": {
     "plural": {
@@ -19073,7 +19217,8 @@
   },
   "channel_registry_add_to_channels_button": {
     "value": "Zu Kanälen hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_registry_add_to_channels_button_selected": {
     "value": "Hinzufügen ({count})",
@@ -19217,7 +19362,7 @@
     "_ai": true
   },
   "catalog_loading": {
-    "value": "Katalog wird geladen…",
+    "value": "Katalog wird geladen...",
     "_ai": true
   },
   "catalog_pick_country_hint": {
@@ -19365,7 +19510,7 @@
     "_ai": true
   },
   "channel_registry_search_placeholder": {
-    "value": "Kanäle, Tags, Notizen durchsuchen…",
+    "value": "Kanäle, Tags, Notizen durchsuchen...",
     "_ai": true
   },
   "channel_registry_filter_all_status": {
@@ -19616,7 +19761,7 @@
     "_ai": true
   },
   "channel_io_importing": {
-    "value": "Wird importiert…",
+    "value": "Wird importiert...",
     "_ai": true
   },
   "channel_io_import_count": {
@@ -19660,7 +19805,7 @@
     "_ai": true
   },
   "community_scan_decoding": {
-    "value": "Bild wird gelesen…",
+    "value": "Bild wird gelesen...",
     "_ai": true
   },
   "community_scan_found": {
@@ -19704,7 +19849,7 @@
     "_ai": true
   },
   "community_joining": {
-    "value": "Beitreten…",
+    "value": "Beitreten...",
     "_ai": true
   },
   "community_toast_joined": {
@@ -19724,7 +19869,7 @@
     "_ai": true
   },
   "community_loading": {
-    "value": "Laden…",
+    "value": "Laden...",
     "_ai": true
   },
   "community_short_id": {
@@ -19855,7 +20000,8 @@
   },
   "path_modal_title_status": {
     "value": "Nachrichtenstatus",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "message_details_title": null,
   "message_details_sent": {
@@ -19972,15 +20118,18 @@
   },
   "path_modal_route_map_title": {
     "value": "Routenkarte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_modal_route_map_title_numbered": {
     "value": "Routenkarte Pfad {n}",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_modal_route_map_title_all": {
     "value": "Alle {count} Routen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_modal_route_map_dialog_description": {
     "value": "Karte mit bekannten Knotenpositionen entlang dieser Nachrichtenroute.",
@@ -20107,11 +20256,13 @@
   },
   "path_discovery_forward_path_label": {
     "value": "Vorwärtspfad",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_discovery_return_path_label": {
     "value": "Rückpfad",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_discovery_running": {
     "value": "Läuft...",
@@ -20135,7 +20286,8 @@
   },
   "path_override_title": {
     "value": "Routing-Override",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_override_description": {
     "value": "Lege eine erzwungene Route für diesen Kontakt fest. Lasse das Feld leer, um die Override zu löschen und auf die gelernte Route oder Flood zurückzufallen, bis ein neuer Pfad gehört wird.",
@@ -20159,11 +20311,13 @@
   },
   "path_override_force_flood_button": {
     "value": "Flood erzwingen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_override_force_direct_button": {
     "value": "Direkt erzwingen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_override_force_route_button": {
     "value": "Routung über {route} erzwingen",
@@ -20187,7 +20341,8 @@
   },
   "region_override_title": {
     "value": "Regionale Override",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "region_override_description": {
     "value": "Kanalspezifisches regionales Routing ändert vorübergehend den Flood-Scope der Radio vor dem Senden und stellt ihn danach wieder her. Dies kann das Senden von Kanalnachrichten merklich verlangsamen. Wähle einen der drei Modi unten: auf eine Region beschränken, ohne Scope erzwingen (normale Flood, deine globale Region ignorierend), oder die globale Einstellung übernehmen.",
@@ -20279,7 +20434,8 @@
   },
   "path_hash_override_title": {
     "value": "Pfad-Hopbreite-Override",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_hash_override_description": {
     "value": "Überschreibt den Path-Hash-Modus für diesen Kanal. Breitere Hop-Identifier verbessern die Repeater-Unterscheidung, verlängern aber die Sendezeit und verhindern, dass Nutzer mit alter (<1.14) Firmware die Nachricht empfangen.",
@@ -20372,7 +20528,8 @@
   },
   "bulkdelete_confirm_deletion_title": {
     "value": "Löschung bestätigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "bulkdelete_select_description": {
     "value": "Wähle Kontakte zum Löschen aus. Der Nachrichtenverlauf bleibt erhalten und zugänglich, falls ein Kontakt erneut hinzugefügt wird, erscheint aber nicht mehr in der Seitenleiste.",
@@ -20976,7 +21133,7 @@
     "_ai": true
   },
   "settings_radio_auto_add_mentioned_label": {
-    "value": "Erwaehnte Kanaele automatisch zum Register hinzufuegen",
+    "value": "Erwähnte Kanäle automatisch zum Register hinzufügen",
     "_ai": true
   },
   "settings_radio_auto_add_mentioned_desc": {
@@ -20999,7 +21156,7 @@
     "_ai": true
   },
   "chat_pick_on_map": {
-    "value": "Auf Karte auswählen…",
+    "value": "Auf Karte auswählen...",
     "_ai": true
   },
   "chat_team_beacon_heading": {
@@ -21030,7 +21187,8 @@
   },
   "repeater_settings_editor_title": {
     "value": "Einstellungen bearbeiten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_settings_editor_note": {
     "value": "Jede Änderung wird per Funk als ein CLI-Befehl an den Repeater gesendet und danach zurückgelesen. Erfordert eine Admin-Anmeldung.",
@@ -22715,7 +22873,7 @@
     "_ai": true
   },
   "radio_identity_loading": {
-    "value": "Funkgeräte werden geladen…",
+    "value": "Funkgeräte werden geladen...",
     "_ai": true
   },
   "radio_identity_heading": {
@@ -22858,7 +23016,8 @@
   },
   "mesh_health_tab_power_outage": {
     "value": "Stromausfall",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_tab_spam_bots": {
     "value": "Spam und Bots",
@@ -24507,7 +24666,8 @@
   },
   "buddy_tour_conversations_text": {
     "value": "Favoriten, Kanäle und Kontakte stehen hier in Abschnitten, die du einklappen kannst. Ungelesene Nachrichten erscheinen als Zähler. Mit der Schaltfläche neben Hinzufügen ordnest du Abschnitte neu oder blendest sie aus.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "buddy_tour_chat_title": {
     "value": "Ein Chat",
@@ -28498,11 +28658,11 @@
     "_ai": true
   },
   "share_making_image": {
-    "value": "Das Bild wird erstellt…",
+    "value": "Das Bild wird erstellt...",
     "_ai": true
   },
   "share_making_animation": {
-    "value": "Die Animation wird erstellt…",
+    "value": "Die Animation wird erstellt...",
     "_ai": true
   },
   "share_animation_failed": {
@@ -30081,7 +30241,7 @@
     "_ai": true
   },
   "wardrive_cov_target_loading": {
-    "value": "Absender werden geladen…",
+    "value": "Absender werden geladen...",
     "_ai": true
   },
   "wardrive_cov_range_5m": {
@@ -30256,7 +30416,7 @@
     "_ai": true
   },
   "wardrive_cov_loading": {
-    "value": "Karte wird geladen…",
+    "value": "Karte wird geladen...",
     "_ai": true
   },
   "wardrive_cov_failed": {
@@ -30477,11 +30637,11 @@
     "_ai": true
   },
   "wardrive_cov_locate_failed": {
-    "value": "Punkte konnten nicht geladen werden, neuer Versuch…",
+    "value": "Punkte konnten nicht geladen werden, neuer Versuch...",
     "_ai": true
   },
   "wardrive_cov_locate_loading": {
-    "value": "Orten…",
+    "value": "Orten...",
     "_ai": true
   },
   "wardrive_cov_list": {
@@ -30564,7 +30724,7 @@
     "_ai": true
   },
   "wardrive_cov_heard_making": {
-    "value": "Karte wird erstellt…",
+    "value": "Karte wird erstellt...",
     "_ai": true
   },
   "wardrive_cov_settings": {
@@ -33216,7 +33376,8 @@
   },
   "login_banner_retry_password": {
     "value": "Passwort-Anmeldung wiederholen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_neighbors_map_aria": {
     "value": "Karte mit den Standorten der Repeater-Nachbarn",
@@ -33224,7 +33385,8 @@
   },
   "repeater_neighbors_map_our_radio": {
     "value": "Unser Funkgerät",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "openhop_rule_unnamed": {
     "value": "(unbenannt)",
@@ -33440,7 +33602,8 @@
   },
   "toast_advert_sent": {
     "value": "Advert gesendet",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "toast_advert_sent_zero_hop": {
     "value": "Zero-Hop-Advert gesendet",
@@ -33546,6 +33709,295 @@
   },
   "map_screensaver_reduced_motion": {
     "value": "Dein System wünscht reduzierte Bewegung, daher startet der Bildschirmschoner nicht von selbst.",
+    "_ai": true
+  },
+  "settings_section_connection": {
+    "value": "Verbindung",
+    "_ai": true
+  },
+  "settings_section_chat": {
+    "value": "Nachrichten und Chat",
+    "_ai": true
+  },
+  "settings_section_notifications": {
+    "value": "Benachrichtigungen und Ton",
+    "_ai": true
+  },
+  "settings_section_contacts": {
+    "value": "Kontakte und Kanäle",
+    "_ai": true
+  },
+  "settings_section_protection": {
+    "value": "Schutz",
+    "_ai": true
+  },
+  "settings_section_appearance": {
+    "value": "Darstellung und Barrierefreiheit",
+    "_ai": true
+  },
+  "settings_section_integrations": {
+    "value": "Integrationen",
+    "_ai": true
+  },
+  "settings_section_data": {
+    "value": "Daten und Speicher",
+    "_ai": true
+  },
+  "settings_block_radio_firmware": {
+    "value": "Firmware-Funktionen",
+    "_ai": true
+  },
+  "settings_block_chat_display": {
+    "value": "Chat-Anzeige",
+    "_ai": true
+  },
+  "settings_block_units_formats": {
+    "value": "Einheiten und Koordinaten",
+    "_ai": true
+  },
+  "settings_block_status_display": {
+    "value": "Statusleiste",
+    "_ai": true
+  },
+  "settings_block_fanout": {
+    "value": "MQTT und Automatisierung",
+    "_ai": true
+  },
+  "settings_block_handy_info": {
+    "value": "Links und externe Werkzeuge",
+    "_ai": true
+  },
+  "settings_scope_browser": {
+    "value": "Dieser Browser",
+    "_ai": true
+  },
+  "settings_scope_server": null,
+  "settings_scope_radio": {
+    "value": "Funkgerät",
+    "_ai": true
+  },
+  "settings_scope_browser_desc": {
+    "value": "Nur in diesem Browser gespeichert. Andere Browser und Geräte behalten ihren eigenen Wert.",
+    "_ai": true
+  },
+  "settings_scope_server_desc": {
+    "value": "Auf dem RTFM-EV-Server gespeichert. Gilt für jeden Browser, der diese App öffnet.",
+    "_ai": true
+  },
+  "settings_scope_radio_desc": {
+    "value": "Auf dem verbundenen Funkgerät gespeichert.",
+    "_ai": true
+  },
+  "settings_save_state_saving": {
+    "value": "Speichern...",
+    "_ai": true
+  },
+  "settings_save_state_saved": {
+    "value": "Gespeichert",
+    "_ai": true
+  },
+  "settings_save_state_failed": {
+    "value": "Speichern fehlgeschlagen",
+    "_ai": true
+  },
+  "settings_search_placeholder": {
+    "value": "Einstellungen durchsuchen",
+    "_ai": true
+  },
+  "settings_search_aria": {
+    "value": "Einstellungen nach Name oder Beschreibung durchsuchen",
+    "_ai": true
+  },
+  "settings_search_clear": {
+    "value": "Suche löschen",
+    "_ai": true
+  },
+  "settings_search_no_results": {
+    "value": "Keine Einstellungen passen zu \"{query}\".",
+    "_ai": true
+  },
+  "settings_unsaved_title": {
+    "value": "Ungespeicherte Änderungen",
+    "_ai": true
+  },
+  "settings_unsaved_description": {
+    "value": "Dieser Bereich hat noch nicht gespeicherte Änderungen. Verlassen und die Änderungen verwerfen?",
+    "_ai": true
+  },
+  "settings_unsaved_discard": {
+    "value": "Änderungen verwerfen",
+    "_ai": true
+  },
+  "settings_unsaved_stay": {
+    "value": "Weiter bearbeiten",
+    "_ai": true
+  },
+  "settings_search_result_count": {
+    "plural": {
+      "one": "{count} Einstellung gefunden",
+      "other": "{count} Einstellungen gefunden"
+    },
+    "_ai": true
+  },
+  "notifications_message_title_contact": {
+    "value": "Neue Nachricht von {label}",
+    "_ai": true
+  },
+  "notifications_message_title_channel": {
+    "value": "Neue Nachricht in {label}",
+    "_ai": true
+  },
+  "visualizer_time_just_now": {
+    "value": "gerade eben",
+    "_ai": true
+  },
+  "visualizer_time_seconds_ago": {
+    "value": "vor {s}s",
+    "_ai": true
+  },
+  "visualizer_time_minutes_ago": {
+    "value": "vor {m}m",
+    "_ai": true
+  },
+  "visualizer_time_minutes_seconds_ago": {
+    "value": "vor {m}m {s}s",
+    "_ai": true
+  },
+  "login_attempt_method_password": {
+    "value": "Passwort",
+    "_ai": true
+  },
+  "login_attempt_method_existing": {
+    "value": "bestehender-Zugriff",
+    "_ai": true
+  },
+  "login_attempt_confirmed_repeater": {
+    "value": "Anmeldung vom Repeater bestätigt.",
+    "_ai": true
+  },
+  "login_attempt_confirmed_room": {
+    "value": "Anmeldung vom Raumserver bestätigt.",
+    "_ai": true
+  },
+  "login_attempt_confirmed_later": {
+    "value": "Anmeldung durch eine spätere, beantwortete Anfrage bestätigt.",
+    "_ai": true
+  },
+  "login_attempt_unconfirmed_summary": {
+    "value": "Die Anmeldung konnte nicht bestätigt werden.",
+    "_ai": true
+  },
+  "login_attempt_not_confirmed_summary": {
+    "value": "Anmeldung wurde nicht bestätigt.",
+    "_ai": true
+  },
+  "login_attempt_send_failed_summary": {
+    "value": "Die Anmeldeanfrage konnte nicht gesendet werden.",
+    "_ai": true
+  },
+  "login_attempt_no_reply_repeater": {
+    "value": "Nach dem Anmeldeversuch ({method}) kam keine Bestätigung vom Repeater.",
+    "_ai": true
+  },
+  "login_attempt_no_reply_room": {
+    "value": "Nach dem Anmeldeversuch ({method}) kam keine Bestätigung vom Raumserver.",
+    "_ai": true
+  },
+  "login_attempt_refused_repeater": {
+    "value": "Der Repeater hat geantwortet, den Anmeldeversuch ({method}) aber nicht bestätigt.",
+    "_ai": true
+  },
+  "login_attempt_refused_room": {
+    "value": "Der Raumserver hat geantwortet, den Anmeldeversuch ({method}) aber nicht bestätigt.",
+    "_ai": true
+  },
+  "login_attempt_never_acked_repeater": {
+    "value": "Der Repeater hat den Anmeldeversuch ({method}) nie quittiert. {message}",
+    "_ai": true
+  },
+  "login_attempt_never_acked_room": {
+    "value": "Der Raumserver hat den Anmeldeversuch ({method}) nie quittiert. {message}",
+    "_ai": true
+  },
+  "channel_type_public": {
+    "value": "Öffentlich",
+    "_ai": true
+  },
+  "map_loading": {
+    "value": "Karte wird geladen...",
+    "_ai": true
+  },
+  "shortcuts_title": {
+    "value": "Tastenkürzel",
+    "_ai": true
+  },
+  "shortcuts_description": {
+    "value": "Tastenkürzel, die in dieser App funktionieren.",
+    "_ai": true
+  },
+  "shortcuts_group_general": {
+    "value": "Überall",
+    "_ai": true
+  },
+  "shortcuts_group_chat": null,
+  "shortcuts_group_map": {
+    "value": "Wiedergabeleiste der Karte",
+    "_ai": true
+  },
+  "shortcuts_group_console": {
+    "value": "Repeater-Konsole",
+    "_ai": true
+  },
+  "shortcuts_help": {
+    "value": "Diese Liste anzeigen",
+    "_ai": true
+  },
+  "shortcuts_palette": {
+    "value": "Befehlspalette öffnen",
+    "_ai": true
+  },
+  "shortcuts_sidebar": {
+    "value": "Seitenleiste ein- oder ausklappen",
+    "_ai": true
+  },
+  "shortcuts_escape": {
+    "value": "Dialog oder Menü schließen",
+    "_ai": true
+  },
+  "shortcuts_send": {
+    "value": "Nachricht senden",
+    "_ai": true
+  },
+  "shortcuts_newline": {
+    "value": "Neue Zeile",
+    "_ai": true
+  },
+  "shortcuts_bulk_channel": {
+    "value": "Auf der Schaltfläche für ein neues Gespräch: mehrere Kanäle hinzufügen öffnen",
+    "_ai": true
+  },
+  "shortcuts_play_pause": {
+    "value": "Abspielen oder anhalten",
+    "_ai": true
+  },
+  "shortcuts_seek": {
+    "value": "Zurück- oder vorspringen",
+    "_ai": true
+  },
+  "shortcuts_live": {
+    "value": "Zurück zu Live",
+    "_ai": true
+  },
+  "shortcuts_history": {
+    "value": "Vorheriger oder nächster Befehl",
+    "_ai": true
+  },
+  "shortcuts_key_click": {
+    "value": "Klick",
+    "_ai": true
+  },
+  "shortcuts_key_space": {
+    "value": "Leertaste",
     "_ai": true
   }
 }
