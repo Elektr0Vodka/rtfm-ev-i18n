@@ -31,7 +31,8 @@
   },
   "nav_back_to_chat": {
     "value": "Zurück zum Chat",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_skip_to_content": {
     "value": "Zum Inhalt springen",
@@ -470,7 +471,8 @@
   },
   "nav_add_channel_contact": {
     "value": "Kanal/Kontakt hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_back_to_top": {
     "value": "Zurück nach oben",
@@ -490,7 +492,8 @@
   },
   "nav_contact_groups_heading": {
     "value": "Kontaktgruppen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_contact_groups_empty": {
     "value": "Noch keine Gruppen. Erstelle unten eine.",
@@ -519,31 +522,38 @@
   },
   "nav_favorite_channels": {
     "value": "Favorisierte Kanäle",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_companions": {
     "value": "Favorisierte Companions",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_contacts": {
     "value": "Favorisierte Kontakte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_repeaters": {
     "value": "Favorisierte Repeater",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_room_servers": {
     "value": "Favorisierte Room-Server",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_sensors": {
     "value": "Favorisierte Sensoren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorites_order": {
     "value": "Favoriten-Reihenfolge",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_group_create": {
     "value": "Gruppe erstellen",
@@ -581,17 +591,27 @@
     "value": "Nach oben verschieben",
     "_ai": true
   },
+  "nav_move_group_down": {
+    "value": "Gruppe {group} nach unten verschieben",
+    "_ai": true
+  },
+  "nav_move_group_up": {
+    "value": "Gruppe {group} nach oben verschieben",
+    "_ai": true
+  },
   "nav_reset_to_defaults": {
     "value": "Auf Standard zurücksetzen",
     "_ai": true
   },
   "nav_section_order": {
     "value": "Abschnittsreihenfolge",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_tool_order": {
     "value": "Werkzeugreihenfolge",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_contacts_heading": {
     "value": "Kontakte",
@@ -1650,6 +1670,10 @@
   },
   "nav_mesh_trends": {
     "value": "Mesh-Trends",
+    "_ai": true
+  },
+  "nav_watches": {
+    "value": "Beobachtung",
     "_ai": true
   },
   "nav_mesh_discovery": {
@@ -4260,13 +4284,30 @@
     "value": "Paket-Feed",
     "_ai": true
   },
+  "nav_packets": {
+    "value": "Pakete",
+    "_ai": true
+  },
+  "packets_tab_feed": {
+    "value": "Live-Feed",
+    "_ai": true
+  },
+  "packets_tab_history": {
+    "value": "Verlauf",
+    "_ai": true
+  },
+  "packets_tab_analyze": {
+    "value": "Analysieren",
+    "_ai": true
+  },
   "nav_repeaters_heading": {
     "value": "Repeater",
     "_ai": true
   },
   "nav_room_servers_heading": {
     "value": "Raumserver",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_settings_local_link": {
     "value": "Einstellungen → Lokal",
@@ -4293,7 +4334,7 @@
     "_ai": true
   },
   "nav_group_packets": {
-    "value": "Pakete",
+    "value": "Paket-Tools",
     "_ai": true
   },
   "nav_group_network": {
@@ -4306,6 +4347,10 @@
   },
   "nav_group_library": {
     "value": "Bibliothek",
+    "_ai": true
+  },
+  "nav_contact_manager": {
+    "value": "Kontaktübersicht",
     "_ai": true
   },
   "nav_live_packets_rate": {
@@ -7747,7 +7792,8 @@
   },
   "settings_about_report_bug": {
     "value": "Fehler melden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_about_changelog": {
     "value": "Änderungsprotokoll",
@@ -7835,7 +7881,8 @@
   },
   "settings_push_heading": {
     "value": "Web-Push-Benachrichtigungen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_push_not_supported": {
     "value": "Push-Benachrichtigungen werden von diesem Browser nicht unterstützt.",
@@ -7859,7 +7906,8 @@
   },
   "settings_push_subscribe_browser": {
     "value": "Diesen Browser abonnieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_push_enabled_conversations": {
     "value": "Unterhaltungen mit aktiviertem Push",
@@ -7875,7 +7923,8 @@
   },
   "settings_push_registered_devices": {
     "value": "Registrierte Geräte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_push_unknown_device": {
     "value": "Unbekanntes Gerät",
@@ -7915,7 +7964,8 @@
   },
   "settings_color_scheme": {
     "value": "Farbschema",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_customisation": {
     "value": "Personalisierung",
@@ -8001,7 +8051,8 @@
   },
   "settings_local_label_heading": {
     "value": "Lokales Label",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_local_label_placeholder": {
     "value": "z. B. Homebase, Feldfunkgerät 2",
@@ -8021,7 +8072,8 @@
   },
   "settings_auth_redirect_heading": {
     "value": "Weiterleitung zur Anmeldung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_auth_redirect_placeholder": {
     "value": "z. B. /login oder https://auth.example.com/",
@@ -8041,7 +8093,8 @@
   },
   "settings_distance_units_label": {
     "value": "Entfernungseinheiten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_distance_units_description": {
     "value": "Legt fest, wie Entfernungen in der gesamten App angezeigt werden.",
@@ -8074,7 +8127,8 @@
   },
   "settings_date_time_format_label": {
     "value": "Datums- und Zeitformat",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_date_time_format_description": {
     "value": "Legt fest, wie Datum und Uhrzeit in der gesamten App angezeigt werden.",
@@ -8092,13 +8146,10 @@
     "value": "24-Stunden, tt/mm/jjjj",
     "_ai": true
   },
-  "settings_ui_tweaks_heading": {
-    "value": "UI-Anpassungen",
-    "_ai": true
-  },
   "settings_reopen_last_label": {
     "value": "Letzte Unterhaltung erneut öffnen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_reopen_last_description": {
     "value": "Öffnet automatisch den zuletzt geöffneten Kanal oder Kontakt, wenn die App über die blanke URL geladen wird.",
@@ -8106,7 +8157,8 @@
   },
   "settings_auto_focus_label": {
     "value": "Nachrichteneingabe automatisch fokussieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_auto_focus_description": {
     "value": "Setzt den Cursor beim Wechseln der Unterhaltung in das Nachrichtenfeld. Nur Desktop.",
@@ -8114,7 +8166,8 @@
   },
   "settings_battery_percent_label": {
     "value": "Akkuprozentsatz anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_battery_percent_description": {
     "value": "Zeigt den Akkuprozentsatz des Funkgeräts in der Statusleiste an. Die Daten werden alle 60 Sekunden aktualisiert und können nach dem Verbinden bis zu einer Minute brauchen, um zu erscheinen.",
@@ -8122,7 +8175,8 @@
   },
   "settings_battery_voltage_label": {
     "value": "Akkuspannung anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_battery_voltage_description": {
     "value": "Zeigt die Akkuspannung des Funkgeräts in der Statusleiste an (in mV). Die Daten werden alle 60 Sekunden aktualisiert und können nach dem Verbinden bis zu einer Minute brauchen, um zu erscheinen.",
@@ -8130,7 +8184,8 @@
   },
   "settings_battery_chemistry_label": {
     "value": "Akkuchemie",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_battery_chemistry_description": {
     "value": "Globaler Standard zur Umrechnung von Millivolt in einen Prozentsatz (Statusleiste, Mein Knoten, Telemetriekarte). Ein Knoten kann dies in seinen Kontaktinfos überschreiben.",
@@ -8157,7 +8212,8 @@
   },
   "settings_status_dot_label": {
     "value": "Statuspunkt-Glitzern",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_status_dot_description": {
     "value": "Lässt den Verbindungsstatuspunkt beim Eintreffen von Paketen farbig aufleuchten: Blau für Kanal, Lila für Direktnachricht, Cyan für Advert, Dunkelgrün für sonstiges.",
@@ -8165,7 +8221,8 @@
   },
   "settings_render_rich_payloads_label": {
     "value": "MeshCore Open GIFs & Reaktionen anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_render_rich_payloads_desc_1": {
     "value": "MeshCore-Open-Clients senden GIFs und Emoji-Reaktionen als codierten Text (z. B.",
@@ -8253,7 +8310,8 @@
   },
   "settings_path_hop_width_label": {
     "value": "Pfad-Hop-Breite anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_path_hop_width_desc_1": {
     "value": "Fügt die Kennungsbreite pro Hop dem Hop-Anzahl-Badge bei empfangenen Nachrichten hinzu - z. B.",
@@ -8265,7 +8323,8 @@
   },
   "settings_text_replace_label": {
     "value": "Beim Tippen ersetzen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_text_replace_description": {
     "value": "Ersetzt automatisch Zeichen, während du im Nachrichtenfeld tippst. Definiere Ersetzungen als JSON-Objekt, das Quelltext den Ersetzungen zuordnet.",
@@ -8281,11 +8340,13 @@
   },
   "settings_reset_to_default": {
     "value": "Auf Standard zurücksetzen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_font_size_label": {
     "value": "Relative Schriftgröße",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_font_size_slider_aria": {
     "value": "Schieberegler für relative Schriftgröße",
@@ -8368,7 +8429,8 @@
   },
   "settings_db_overview_heading": {
     "value": "Datenbankübersicht",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_size_label": {
     "value": "Datenbankgröße",
@@ -8391,7 +8453,8 @@
   },
   "settings_db_cleanup_heading": {
     "value": "Speicherbereinigung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_retention_heading": {
     "value": "Datenaufbewahrung",
@@ -9822,7 +9885,8 @@
   },
   "settings_db_delete_undecrypted_heading": {
     "value": "Unentschlüsselte Pakete löschen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_delete_undecrypted_desc": {
     "value": "Löscht dauerhaft gespeicherte Rohpakete, die noch nicht entschlüsselt wurden. Diese werden aufbewahrt, falls du später den richtigen Schlüssel erhältst - einmal gelöscht, können diese Nachrichten nie wiederhergestellt werden.",
@@ -9838,7 +9902,8 @@
   },
   "settings_db_purge_archival_heading": {
     "value": "Archivierte Rohpakete bereinigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_purge_archival_desc": {
     "value": "Löscht die Rohpaketbytes hinter Nachrichten, die bereits entschlüsselt und im Chat sichtbar sind. Dies spart Platz, entfernt aber die Paketanalyse-Verfügbarkeit für diese Nachrichten. Es hat keinen Einfluss auf angezeigte Nachrichten oder zukünftige Entschlüsselung.",
@@ -9850,11 +9915,13 @@
   },
   "settings_db_purge_archival_button": {
     "value": "Archivierte Pakete bereinigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_dm_decryption_heading": {
     "value": "DM-Entschlüsselung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_auto_decrypt_label": {
     "value": "Historische DMs automatisch entschlüsseln, wenn neuer Kontakt eine Ankündigung sendet",
@@ -9862,7 +9929,8 @@
   },
   "settings_db_auto_decrypt_desc": {
     "value": "Wenn aktiviert, versucht der Server automatisch, gespeicherte DM-Pakete zu entschlüsseln, wenn ein neuer Kontakt eine Ankündigung sendet. Dies kann bei großen Paketrückständen zu kurzen Verzögerungen führen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_toast_invalid_retention_title": {
     "value": "Ungültige Aufbewahrungstage",
@@ -9913,7 +9981,8 @@
   },
   "settings_meshcomod_cad_label": {
     "value": "CAD (Kanalaktivitätserkennung)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_meshcomod_cad_supported_desc": {
     "value": "Scannt vor jeder Übertragung die Kanalaktivität und verschiebt sie, wenn der Kanal belegt ist.",
@@ -10201,7 +10270,8 @@
   },
   "settings_openhop_token_label": {
     "value": "API-Token",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_openhop_token_placeholder": {
     "value": "Leer lassen, um das aktuelle Token zu behalten",
@@ -10229,7 +10299,8 @@
   },
   "settings_radio_details_heading": {
     "value": "Radiodetails",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_updated_just_now": {
     "value": "Gerade aktualisiert",
@@ -10249,7 +10320,8 @@
   },
   "settings_radio_stat_tx_queue": {
     "value": "TX-Warteschlange",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_errors": {
     "value": "Fehler",
@@ -10257,7 +10329,8 @@
   },
   "settings_radio_stat_noise_floor": {
     "value": "Rauschgrenze",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_last_rssi": {
     "value": "Letzter RSSI",
@@ -10269,19 +10342,23 @@
   },
   "settings_radio_stat_tx_airtime": {
     "value": "TX-Sendezeit",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_rx_airtime": {
     "value": "RX-Sendezeit",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_packets_received": {
     "value": "Empfangene Pakete",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_packets_sent": {
     "value": "Gesendete Pakete",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_flood_tx": {
     "value": "Flood TX",
@@ -10637,7 +10714,8 @@
   },
   "settings_radio_region_sync_button": {
     "value": "Regionen synchronisieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_region_sync_button_loading": {
     "value": "Wird synchronisiert...",
@@ -10680,7 +10758,8 @@
       "one": "{count} Region hinzugefügt - Nachrichteneinstellungen überprüfen und speichern",
       "other": "{count} Regionen hinzugefügt - Nachrichteneinstellungen überprüfen und speichern"
     },
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_toast_export_with_key": {
     "value": "Export mit privatem Schlüssel erstellt",
@@ -10720,7 +10799,8 @@
   },
   "settings_radio_stop_trying": {
     "value": "Versuche abbrechen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_status_connected": {
     "value": "Verbunden",
@@ -10805,11 +10885,13 @@
   },
   "settings_radio_name_label": {
     "value": "Funkgerätename",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_private_key_label": {
     "value": "Privaten Schlüssel setzen (nur schreiben)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_private_key_placeholder": {
     "value": "64-stelliger hexadezimaler privater Schlüssel",
@@ -10817,15 +10899,18 @@
   },
   "settings_radio_setting_rebooting": {
     "value": "Wird gesetzt und neu gestartet...",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_set_private_key_reboot": {
     "value": "Privaten Schlüssel setzen und neu starten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_parameters_heading": {
     "value": "Funkparameter",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_preset_label": {
     "value": "Voreinstellung",
@@ -10845,23 +10930,28 @@
   },
   "settings_radio_spreading_factor_label": {
     "value": "Spreizfaktor",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_coding_rate_label": {
     "value": "Coderate",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_tx_power_label": {
     "value": "TX-Leistung (dBm)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_max_tx_power_label": {
     "value": "Max. TX-Leistung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_path_hash_mode_label": {
     "value": "Pfad-Hash-Modus",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_path_hash_1byte": {
     "value": "1 Byte - bis zu 63 Hops (Standard)",
@@ -10877,7 +10967,8 @@
   },
   "settings_radio_compat_warning_heading": {
     "value": "Kompatibilitätswarnung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_compat_warning_desc": {
     "value": "ALLE Knoten entlang der Route einer Nachricht - dein Funkgerät, jeder Repeater und der Empfänger - müssen Firmware ausführen, die den gewählten Modus unterstützt. Nachrichten mit 2-Byte- oder 3-Byte-Hops werden von jedem Knoten mit älterer Firmware verworfen.",
@@ -10893,7 +10984,8 @@
   },
   "settings_radio_use_my_location": {
     "value": "Meinen Standort verwenden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_latitude_label": {
     "value": "Breitengrad",
@@ -10905,7 +10997,8 @@
   },
   "settings_radio_advert_location_source_label": {
     "value": "Standortquelle für Werbung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_location_off": {
     "value": "Aus",
@@ -10913,7 +11006,8 @@
   },
   "settings_radio_location_include": {
     "value": "Knotenstandort einbeziehen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_advert_location_desc": {
     "value": "Companion-Radio-Firmware unterscheidet hier nicht zwischen gespeicherten Koordinaten und Live-GPS. Wenn aktiviert, enthalten Werbenachrichten den aktuellen Standortstatus des Knotens. Das können die zuletzt über RemoteTerm gesetzten Koordinaten sein oder Live-GPS-Koordinaten, falls der Knoten diese selbst bereits aktualisiert. RemoteTerm kann GPS am Knoten nicht über die Schnittstellenbibliothek aktivieren.",
@@ -10921,7 +11015,8 @@
   },
   "settings_radio_telemetry_heading": {
     "value": "Telemetrie-Freigabe",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_telemetry_deny": {
     "value": "Verweigern",
@@ -10933,7 +11028,8 @@
   },
   "settings_radio_telemetry_allow_all": {
     "value": "Alle erlauben",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_telemetry_desc": {
     "value": "Steuert, was dieses Funkgerät teilt, wenn andere Knoten dessen Telemetrie anfordern. „{deny}“ blockiert alle Anfragen, „{perContact}“ nutzt kontaktbezogene Berechtigungsflags auf dem Funkgerät, und „{allowAll}“ teilt mit jedem Anfragenden.",
@@ -10941,7 +11037,8 @@
   },
   "settings_radio_telemetry_base_label": {
     "value": "Akku & Basis",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_telemetry_location_label": {
     "value": "Standort",
@@ -10949,7 +11046,8 @@
   },
   "settings_radio_telemetry_env_label": {
     "value": "Umgebungssensoren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_saving": {
     "value": "Wird gespeichert...",
@@ -10957,7 +11055,8 @@
   },
   "settings_radio_save_config_button": {
     "value": "Radiokonfiguration speichern",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_rebooting": {
     "value": "Wird neu gestartet...",
@@ -10965,7 +11064,8 @@
   },
   "settings_radio_save_config_reboot_button": {
     "value": "Radiokonfiguration speichern und neu starten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_reboot_note": {
     "value": "Einige Einstellungen erfordern bei manchen Funkgeräten einen Neustart, um wirksam zu werden.",
@@ -10973,11 +11073,13 @@
   },
   "settings_radio_export_config_button": {
     "value": "Konfiguration exportieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_import_reboot_button": {
     "value": "Importieren und neu starten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_export_import_note": {
     "value": "Export speichert die aktuelle Serverkonfiguration als JSON-Datei. Import lädt eine Konfigurationsdatei, wendet sie an und startet das Funkgerät neu.",
@@ -10989,7 +11091,8 @@
   },
   "settings_radio_extra_ack_label": {
     "value": "Zusätzliche direkte ACK-Übertragung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_extra_ack_desc": {
     "value": "Wenn aktiviert, sendet das Funkgerät vor der normalen ACK für empfangene Direktnachrichten eine zusätzliche direkte ACK-Übertragung. Dies ist ein Empfangsverhalten auf Firmware-Ebene, keine RemoteTerm-Wiederholungseinstellung.",
@@ -11005,7 +11108,8 @@
   },
   "settings_radio_auto_resend_label": {
     "value": "Unbeantwortete Kanalnachrichten automatisch erneut senden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_auto_resend_desc": {
     "value": "Wenn aktiviert, werden ausgehende Kanalnachrichten, die innerhalb von 6 Sekunden kein Echo erhalten, automatisch einmal erneut gesendet (bytegenau, innerhalb des 30-Sekunden-Dedup-Fensters). Repeater, die das Original bereits gehört haben, ignorieren das Duplikat. Diese Funktion erzeugt KEINE doppelt gesendeten/duplizierten Nachrichten.",
@@ -11013,7 +11117,8 @@
   },
   "settings_radio_flood_scope_label": {
     "value": "Flood-Bereich / Region",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_flood_scope_placeholder": {
     "value": "MeineRegion",
@@ -11053,7 +11158,8 @@
   },
   "settings_radio_known_regions_label": {
     "value": "Bekannte Regionen (zur Dekodierung)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_known_regions_placeholder": {
     "value": "nl-gr\nde-by\nMeineRegion",
@@ -11073,11 +11179,13 @@
   },
   "settings_radio_discover_regions_button": {
     "value": "Regionen ermitteln",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_discover_regions_desc": {
     "value": "Fragt nahegelegene Repeater, welche Regionen sie fluten, damit du sie zu den bekannten Regionen (Einstellungen > Radio) hinzufügen kannst. Nutzt Repeater aus deiner letzten Mesh-Erkennungsrunde, falls verfügbar, sonst deine zuletzt gesehenen Repeater. Nur Repeater in direkter Reichweite antworten, und dies zeigt nur flood-erlaubte Regionen (keine blockierten).",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_not_connected": {
     "value": "Funkgerät nicht verbunden",
@@ -11099,7 +11207,8 @@
   },
   "settings_radio_add_known_regions_button": {
     "value": "Zu bekannten Regionen hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_no_regions_reported": {
     "value": "Es wurden keine flood-erlaubten Regionen gemeldet.",
@@ -11107,7 +11216,8 @@
   },
   "settings_radio_max_contacts_label": {
     "value": "Max. Kontakte auf dem Funkgerät",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_max_contacts_desc": {
     "value": "Konfigurierte Kontaktkapazität des Funkgeräts. Favoriten werden zuerst neu geladen, danach füllt die Hintergrundwartung bis auf etwa 80 % dieses Werts auf und entlädt, sobald die Auslastung etwa 95 % erreicht.",
@@ -11131,15 +11241,18 @@
   },
   "settings_radio_save_messaging_button": {
     "value": "Nachrichteneinstellungen speichern",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_advertising_heading": {
     "value": "Werbung & Erkennung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_advert_interval_label": {
     "value": "Periodisches Werbeintervall",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_hours_off_suffix": {
     "value": "Stunden (0 = aus)",
@@ -11151,11 +11264,13 @@
   },
   "settings_radio_save_advert_interval_button": {
     "value": "Werbeintervall speichern",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_send_advert_heading": {
     "value": "Werbenachricht senden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_send_advert_desc": {
     "value": "Flood-Werbenachrichten verbreiten sich über Repeater. Zero-Hop-Werbenachrichten sind rein lokal und verbrauchen weniger Sendezeit.",
@@ -11163,11 +11278,13 @@
   },
   "settings_radio_send_flood_button": {
     "value": "Flood-Werbenachricht senden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_send_zerohop_button": {
     "value": "Zero-Hop-Werbenachricht senden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_mesh_discovery_desc": {
     "value": "Ermittle nahegelegene Knotentypen, die derzeit auf Mesh-Erkennungsanfragen reagieren: Repeater und Sensoren.",
@@ -11175,15 +11292,18 @@
   },
   "settings_radio_discover_repeaters_button": {
     "value": "Repeater ermitteln",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_discover_sensors_button": {
     "value": "Sensoren ermitteln",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_discover_both_button": {
     "value": "Beide ermitteln",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_listening": {
     "value": "Wird abgehört...",
@@ -11221,7 +11341,8 @@
   },
   "settings_radio_import_key_dialog_title": {
     "value": "Import enthält privaten Schlüssel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_import_key_dialog_desc": {
     "value": "Diese Konfigurationsdatei enthält einen privaten Schlüssel. Das Importieren ändert die Identität deines Funkgeräts - dein Funkgerät erhält einen neuen öffentlichen Schlüssel, und andere Knoten sehen es als ein anderes Gerät. Dies kann ohne den ursprünglichen Schlüssel nicht rückgängig gemacht werden.",
@@ -11229,7 +11350,8 @@
   },
   "settings_radio_import_key_confirm_button": {
     "value": "Konfiguration und Schlüssel importieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_toast_save_failed": {
     "value": "Einstellung konnte nicht gespeichert werden",
@@ -11237,7 +11359,8 @@
   },
   "settings_radioapp_tracked_repeater_heading": {
     "value": "Verfolgte Repeater-Telemetrie",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_tracked_repeater_desc": {
     "value": "Repeater, die sich für die automatische Telemetrieerfassung angemeldet haben, werden in einem festen Intervall abgefragt. Um den Mesh-Verkehr zu begrenzen, deckelt die App die Telemetrie auf 24 Prüfungen pro Tag über alle verfolgten Repeater hinweg - weniger verfolgte Repeater erlauben also kürzere Intervalle, und mehr verfolgte Repeater erzwingen längere. Bis zu {max} Repeater können gleichzeitig verfolgt werden ({tracked} / {max} Plätze belegt).",
@@ -11348,7 +11471,8 @@
   },
   "settings_radioapp_tracked_contact_heading": {
     "value": "Verfolgte Kontakt-Telemetrie",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_tracked_contact_desc": {
     "value": "Nicht-Repeater-Kontakte (Companions, Rooms, Sensoren) können ebenfalls für periodische LPP-Telemetrieerfassung (Akku, Sensoren, GPS) verfolgt werden. Bis zu 8 Kontakte können verfolgt werden. Die tägliche Prüfobergrenze wird mit verfolgten Repeatern geteilt - das Hinzufügen von Kontakten kann das Intervall nach oben verschieben.",
@@ -11360,15 +11484,415 @@
   },
   "settings_radioapp_contact_mgmt_heading": {
     "value": "Kontaktverwaltung",
+    "_ai": true,
+    "_stale": true
+  },
+  "settings_contacts_page_heading": {
+    "value": "Blockierte Kontakte, Massenlöschung und Namenssuche",
+    "_ai": true
+  },
+  "settings_contacts_page_desc": {
+    "value": "Die Sperrliste, die Massenlöschung und die Namenssuche für unbenannte Kontakte sind jetzt auf der Seite Kontaktübersicht, neben der vollständigen Kontaktliste.",
+    "_ai": true
+  },
+  "settings_contacts_page_button": {
+    "value": "Kontaktübersicht öffnen",
+    "_ai": true
+  },
+  "contacts_page_subtitle": {
+    "value": "Alle Kontakte, die die App kennt, mit Massenaktionen und Export",
+    "_ai": true
+  },
+  "contacts_page_count": {
+    "value": "{shown} von {total}",
+    "_ai": true
+  },
+  "contacts_page_add": {
+    "value": "Kontakt hinzufügen",
+    "_ai": true
+  },
+  "contacts_page_import_link": {
+    "value": "Link importieren",
+    "_ai": true
+  },
+  "contacts_page_maintenance_button": {
+    "value": "Blockiert und Aufräumen",
+    "_ai": true
+  },
+  "contacts_page_maintenance_title": {
+    "value": "Blockiert und Aufräumen",
+    "_ai": true
+  },
+  "contacts_page_maintenance_desc": {
+    "value": "Schlüssel und Namen entsperren, Kontakte nach Datum löschen oder Namen für unbenannte Kontakte suchen.",
+    "_ai": true
+  },
+  "contacts_page_search_placeholder": {
+    "value": "Name oder Schlüssel suchen",
+    "_ai": true
+  },
+  "contacts_page_filter_type": {
+    "value": "Typ",
+    "_ai": true
+  },
+  "contacts_page_filter_type_all": {
+    "value": "Alle Typen",
+    "_ai": true
+  },
+  "contacts_page_filter_state": {
+    "value": "Status",
+    "_ai": true
+  },
+  "contacts_page_state_all": {
+    "value": "Jeder Status",
+    "_ai": true
+  },
+  "contacts_page_state_favorite": {
+    "value": "Favoriten",
+    "_ai": true
+  },
+  "contacts_page_state_not_favorite": {
+    "value": "Kein Favorit",
+    "_ai": true
+  },
+  "contacts_page_state_blocked": {
+    "value": "Blockiert",
+    "_ai": true
+  },
+  "contacts_page_state_not_blocked": {
+    "value": "Nicht blockiert",
+    "_ai": true
+  },
+  "contacts_page_state_on_radio": {
+    "value": "Auf dem Funkgerät",
+    "_ai": true
+  },
+  "contacts_page_state_not_on_radio": {
+    "value": "Nicht auf dem Funkgerät",
+    "_ai": true
+  },
+  "contacts_page_state_pinned": {
+    "value": "Fest auf dem Funkgerät",
+    "_ai": true
+  },
+  "contacts_page_state_excluded": {
+    "value": "Nur App",
+    "_ai": true
+  },
+  "contacts_page_filter_group": {
+    "value": "Gruppe",
+    "_ai": true
+  },
+  "contacts_page_group_all": {
+    "value": "Alle Gruppen",
+    "_ai": true
+  },
+  "contacts_page_group_none": {
+    "value": "In keiner Gruppe",
+    "_ai": true
+  },
+  "contacts_page_export_selected": {
+    "plural": {
+      "one": "{count} ausgewählten exportieren",
+      "other": "{count} ausgewählte exportieren"
+    },
+    "_ai": true
+  },
+  "contacts_page_export_filtered": {
+    "plural": {
+      "one": "{count} angezeigten exportieren",
+      "other": "{count} angezeigte exportieren"
+    },
+    "_ai": true
+  },
+  "contacts_page_exported": {
+    "plural": {
+      "one": "{count} Kontakt exportiert",
+      "other": "{count} Kontakte exportiert"
+    },
+    "_ai": true
+  },
+  "contacts_page_bulk_toolbar": {
+    "value": "Massenaktionen",
+    "_ai": true
+  },
+  "contacts_page_selected": {
+    "plural": {
+      "one": "{count} ausgewählt",
+      "other": "{count} ausgewählt"
+    },
+    "_ai": true
+  },
+  "contacts_page_clear_selection": {
+    "value": "Auswahl aufheben",
+    "_ai": true
+  },
+  "contacts_page_select_all": {
+    "plural": {
+      "one": "Alle {count} angezeigten auswählen",
+      "other": "Alle {count} angezeigten auswählen"
+    },
+    "_ai": true
+  },
+  "contacts_page_select_row": {
+    "value": "{name} auswählen",
+    "_ai": true
+  },
+  "contacts_page_sort_label": {
+    "value": "Sortieren nach",
+    "_ai": true
+  },
+  "contacts_page_action_favorite": {
+    "value": "Favorit",
+    "_ai": true
+  },
+  "contacts_page_action_unfavorite": {
+    "value": "Kein Favorit",
+    "_ai": true
+  },
+  "contacts_page_action_block": {
+    "value": "Blockieren",
+    "_ai": true
+  },
+  "contacts_page_action_unblock": {
+    "value": "Entsperren",
+    "_ai": true
+  },
+  "contacts_page_action_delete": {
+    "value": "Löschen",
+    "_ai": true
+  },
+  "contacts_page_action_group_add": {
+    "value": "Zu {group} hinzufügen",
+    "_ai": true
+  },
+  "contacts_page_action_group_remove": {
+    "value": "Aus {group} entfernen",
+    "_ai": true
+  },
+  "contacts_page_action_policy": {
+    "value": "Auf dem Funkgerät: {policy}",
+    "_ai": true
+  },
+  "contacts_page_group_add_label": {
+    "value": "Zu Gruppe hinzufügen...",
+    "_ai": true
+  },
+  "contacts_page_group_remove_label": {
+    "value": "Aus Gruppe entfernen...",
+    "_ai": true
+  },
+  "contacts_page_policy_label": {
+    "value": "Auf dem Funkgerät...",
+    "_ai": true
+  },
+  "contacts_page_policy_auto": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "contacts_page_policy_pinned": {
+    "value": "Fest",
+    "_ai": true
+  },
+  "contacts_page_policy_excluded": {
+    "value": "Nur App",
+    "_ai": true
+  },
+  "contacts_page_apply": {
+    "value": "Anwenden",
+    "_ai": true
+  },
+  "contacts_page_confirm_favorite_title": {
+    "plural": {
+      "one": "{count} Kontakt als Favorit markieren?",
+      "other": "{count} Kontakte als Favoriten markieren?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_favorite_desc": {
+    "value": "Favoriten werden auch in die Kontaktliste des Funkgeräts geladen (eine Änderung am eigenen Funkgerät; nichts wird gesendet). Das Funkgerät fasst nur begrenzt Kontakte, andere können daher entfernt werden.",
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_title": {
+    "plural": {
+      "one": "Für {count} Kontakt auf {policy} setzen?",
+      "other": "Für {count} Kontakte auf {policy} setzen?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_auto": {
+    "value": "Die App wählt wieder selbst, welche Kontakte in der Kontaktliste des Funkgeräts stehen (Favoriten und letzte Aktivität). Das ändert die Kontaktliste des Funkgeräts bei der nächsten Synchronisierung; nichts wird gesendet.",
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_pinned": {
+    "value": "Diese Kontakte bleiben immer in der Kontaktliste des Funkgeräts, bis sie voll ist. Andere können bei der nächsten Synchronisierung entfernt werden. Nichts wird gesendet.",
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_excluded": {
+    "value": "Diese Kontakte bleiben nur in der App und werden bei der nächsten Synchronisierung aus der Kontaktliste des Funkgeräts entfernt. Direktnachrichten an sie erhalten dann keine Zustellbestätigung vom Funkgerät. Nichts wird gesendet.",
+    "_ai": true
+  },
+  "contacts_page_confirm_block_title": {
+    "plural": {
+      "one": "{count} Kontakt blockieren?",
+      "other": "{count} Kontakte blockieren?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_block_desc": {
+    "value": "Ihre Nachrichten werden in der App ausgeblendet. Die Kontaktliste des Funkgeräts ändert sich nicht. Entsperren geht hier oder unter Blockiert und Aufräumen.",
+    "_ai": true
+  },
+  "contacts_page_confirm_delete_title": {
+    "plural": {
+      "one": "{count} Kontakt löschen?",
+      "other": "{count} Kontakte löschen?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_delete_desc": {
+    "value": "Kontakte, die auf dem Funkgerät geladen sind, werden auch aus dessen Kontaktliste entfernt. Das lässt sich nicht rückgängig machen; ein Kontakt kommt mit seinem nächsten gehörten Advert zurück.",
+    "_ai": true
+  },
+  "contacts_page_progress": {
+    "value": "{action}: {done} von {total}",
+    "_ai": true
+  },
+  "contacts_page_bulk_done": {
+    "plural": {
+      "one": "{action}: {count} Kontakt erledigt",
+      "other": "{action}: {count} Kontakte erledigt"
+    },
+    "_ai": true
+  },
+  "contacts_page_bulk_partial": {
+    "value": "{action}: {failed} von {total} fehlgeschlagen",
+    "_ai": true
+  },
+  "contacts_page_col_name": null,
+  "contacts_page_col_type": {
+    "value": "Typ",
+    "_ai": true
+  },
+  "contacts_page_col_key": {
+    "value": "Öffentlicher Schlüssel",
+    "_ai": true
+  },
+  "contacts_page_col_last_heard": {
+    "value": "Zuletzt gehört",
+    "_ai": true
+  },
+  "contacts_page_col_first_heard": {
+    "value": "Zuerst gehört",
+    "_ai": true
+  },
+  "contacts_page_col_hops": null,
+  "contacts_page_col_on_radio": {
+    "value": "Auf Funkgerät",
+    "_ai": true
+  },
+  "contacts_page_col_favorite": {
+    "value": "Favorit",
+    "_ai": true
+  },
+  "contacts_page_col_favorite_short": null,
+  "contacts_page_col_blocked": {
+    "value": "Blockiert",
+    "_ai": true
+  },
+  "contacts_page_col_groups": {
+    "value": "Gruppen",
+    "_ai": true
+  },
+  "contacts_page_col_actions": {
+    "value": "Aktionen",
+    "_ai": true
+  },
+  "contacts_page_never": {
+    "value": "Nie",
+    "_ai": true
+  },
+  "contacts_page_flood": null,
+  "contacts_page_on_radio_yes": {
+    "value": "Auf Funkgerät",
+    "_ai": true
+  },
+  "contacts_page_hops_count": {
+    "plural": {
+      "one": "{count} Hop",
+      "other": "{count} Hops"
+    },
+    "_ai": true
+  },
+  "contacts_page_copy_key": {
+    "value": "Öffentlichen Schlüssel von {name} kopieren",
+    "_ai": true
+  },
+  "contacts_page_key_copied": {
+    "value": "Öffentlicher Schlüssel kopiert",
+    "_ai": true
+  },
+  "contacts_page_key_copy_failed": {
+    "value": "Schlüssel konnte nicht kopiert werden",
+    "_ai": true
+  },
+  "contacts_page_advertised_as": {
+    "value": "Sendet Advert als {name}",
+    "_ai": true
+  },
+  "contacts_page_empty": {
+    "value": "Noch keine Kontakte.",
+    "_ai": true
+  },
+  "contacts_page_no_match": {
+    "value": "Keine Kontakte passen zu diesen Filtern.",
+    "_ai": true
+  },
+  "contacts_page_rename_row": {
+    "value": "{name} umbenennen",
+    "_ai": true
+  },
+  "contacts_page_rename_title": {
+    "value": "Kontakt umbenennen",
+    "_ai": true
+  },
+  "contacts_page_rename_desc": {
+    "value": "Ein eigener Name nur in dieser App. Er wird nie gesendet, Adverts ändern ihn nicht, und Erwähnungen und Antworten verwenden weiter den gesendeten Namen.",
+    "_ai": true
+  },
+  "contacts_page_rename_advertised": {
+    "value": "Gesendeter Name: {name}",
+    "_ai": true
+  },
+  "contacts_page_no_advertised_name": {
+    "value": "noch nicht gehört",
+    "_ai": true
+  },
+  "contacts_page_rename_label": {
+    "value": "Eigener Name",
+    "_ai": true
+  },
+  "contacts_page_rename_clear": {
+    "value": "Gesendeten Namen verwenden",
+    "_ai": true
+  },
+  "contacts_page_rename_save": {
+    "value": "Speichern",
+    "_ai": true
+  },
+  "contacts_page_rename_failed": {
+    "value": "Kontakt konnte nicht umbenannt werden",
     "_ai": true
   },
   "settings_radioapp_block_discovery_heading": {
     "value": "Erkennung neuer Knotentypen blockieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_block_discovery_desc": {
     "value": "Angehakte Typen werden ignoriert, wenn sie über eine Werbenachricht gehört werden. Bestehende Kontakte dieser Typen werden weiterhin aktualisiert. Dies betrifft nicht manuell oder per DM hinzugefügte Kontakte.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_block_clients": {
     "value": "Clients blockieren",
@@ -11404,15 +11928,18 @@
   },
   "settings_radioapp_new_types_blocked": {
     "value": "Neue {types}, die über eine Werbenachricht gehört werden, werden nicht zu deiner Kontaktliste hinzugefügt.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_require_location_heading": {
     "value": "Neue Knoten ohne Standort überspringen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_require_location_desc": {
     "value": "Markierte Typen werden nur hinzugefügt, wenn ihr Advert einen Standort enthält (0,0 zählt als keiner). Bestehende Kontakte werden weiterhin aktualisiert, und ein übersprungener Knoten wird hinzugefügt, sobald er mit Standort advertet. Das gilt auch für Knoten, die das Funkgerät selbst in seine Kontaktliste aufgenommen hat. Manuelles Hinzufügen und Favoriten auf dem Funkgerät sind nicht betroffen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_require_location_clients": {
     "value": "Clients ohne Standort überspringen",
@@ -11432,7 +11959,8 @@
   },
   "settings_radioapp_blocked_contacts_heading": {
     "value": "Blockierte Kontakte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_blocked_contacts_desc": {
     "value": "Blockierte Kontakte werden in der Seitenleiste ausgeblendet. Das Blockieren verbirgt Nachrichten nur in der Oberfläche - MQTT-Weiterleitung und andere Integrationen sind davon nicht betroffen. Nachrichten bleiben gespeichert und erscheinen wieder, wenn die Blockierung aufgehoben wird.",
@@ -11444,7 +11972,8 @@
   },
   "settings_radioapp_blocked_keys_label": {
     "value": "Blockierte Schlüssel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_unblock_button": {
     "value": "Blockierung aufheben",
@@ -11508,11 +12037,13 @@
   },
   "settings_radioapp_blocked_names_label": {
     "value": "Blockierte Namen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_bulk_delete_heading": {
     "value": "Kontakte in Massen löschen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_bulk_delete_desc": {
     "value": "Entferne mehrere Kontakte oder Repeater auf einmal. Nützlich, um Spam oder unerwünschte Knoten aufzuräumen. Der Nachrichtenverlauf bleibt erhalten.",
@@ -11520,11 +12051,13 @@
   },
   "settings_radioapp_open_bulk_delete_button": {
     "value": "Massenlöschung öffnen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_bulk_delete_channels_heading": {
     "value": "Kanäle in Massen löschen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_bulk_delete_channels_desc": {
     "value": "Entferne mehrere überwachte Kanäle auf einmal. Nützlich, um einen versehentlichen Massenimport aufzuräumen. Der Nachrichtenverlauf bleibt erhalten.",
@@ -11532,7 +12065,8 @@
   },
   "settings_radioapp_open_bulk_delete_channels_button": {
     "value": "Massenlöschung öffnen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_type_private_mqtt": {
     "value": "Privates MQTT",
@@ -11540,7 +12074,8 @@
   },
   "settings_fanout_type_community_sharing": {
     "value": "Community-Sharing",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_type_home_assistant": {
     "value": "Home Assistant",
@@ -11564,7 +12099,8 @@
   },
   "settings_fanout_type_map_upload": {
     "value": "Karten-Upload",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_type_mqtt_ha_discovery": {
     "value": "Home Assistant MQTT Discovery",
@@ -11578,7 +12114,8 @@
   },
   "settings_fanout_section_private_forwarding": {
     "value": "Private Weiterleitung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_section_automation": {
     "value": "Automatisierung",
@@ -11759,7 +12296,8 @@
   },
   "settings_fanout_create_integration_title": {
     "value": "Integration erstellen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_no_integration_types": {
     "value": "Derzeit sind keine Integrationstypen verfügbar.",
@@ -11807,7 +12345,8 @@
   },
   "settings_fanout_broker_host_label": {
     "value": "Broker-Host",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_broker_host_placeholder": {
     "value": "z. B. 192.168.1.100",
@@ -11815,7 +12354,8 @@
   },
   "settings_fanout_broker_port_label": {
     "value": "Broker-Port",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_username_label": {
     "value": "Benutzername",
@@ -11840,7 +12380,8 @@
   },
   "settings_fanout_topic_prefix_label": {
     "value": "Topic-Präfix",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_kind_local_radio_state": {
     "value": "Lokaler Funkstatus",
@@ -11954,7 +12495,8 @@
   },
   "settings_fanout_ha_contact_update_desc": {
     "value": "- aktualisiert passiv, wenn Advertisements mit GPS gehört werden, sowie aus jeder GPS-Messung in der CayenneLPP-Telemetrie des Kontakts. Für einen Kontakt dargestellt; für jeden ausgewählten Kontakt wird ein Tracker erstellt.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_entity_lat_lon": {
     "value": "- Breitengrad/Längengrad (plus Höhe, falls von der Telemetrie bereitgestellt)",
@@ -12022,7 +12564,8 @@
   },
   "settings_fanout_ha_gps_tracked_contacts_heading": {
     "value": "GPS-verfolgte Kontakte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_gps_tracked_contacts_desc_prefix": {
     "value": "Jeder ausgewählte Kontakt wird zu einem",
@@ -12030,7 +12573,8 @@
   },
   "settings_fanout_ha_gps_tracked_contacts_desc_suffix": {
     "value": "in HA, das aktualisiert wird, sobald ein Advertisement mit GPS-Koordinaten gehört wird. Nützlich zum Verfolgen mobiler Knoten auf einem HA-Kartendashboard.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_remove_item_aria": {
     "value": "{name} entfernen",
@@ -12050,7 +12594,8 @@
   },
   "settings_fanout_ha_telemetry_tracked_repeaters_heading": {
     "value": "Telemetrie-verfolgte Repeater",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_telemetry_tracked_repeaters_desc": {
     "value": "Jeder ausgewählte Repeater wird zu einem HA-Gerät mit Sensoren für Batteriespannung, RSSI, SNR, Rauschpegel, Paketanzahl und Betriebszeit. Die Daten werden aktualisiert, sobald Telemetrie gesammelt wird (automatische Erfassung erfolgt alle ~8 Stunden oder beim manuellen Abruf über das Dashboard). Nur Repeater, die bereits in der Liste für die automatische Telemetrie-Verfolgung stehen, erscheinen hier (fügen Sie neue Repeater hinzu, indem Sie sich beim Repeater anmelden und unten auf der Seite teilnehmen).",
@@ -12066,7 +12611,8 @@
   },
   "settings_fanout_ha_message_events_heading": {
     "value": "Nachrichtenereignisse",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_message_events_fire_prefix": {
     "value": "Übereinstimmende Nachrichten lösen eine",
@@ -12110,7 +12656,8 @@
   },
   "settings_fanout_auth_username_password": {
     "value": "Benutzername / Passwort",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_auth_hint_letsmesh": {
     "value": "LetsMesh verwendet",
@@ -12122,7 +12669,8 @@
   },
   "settings_fanout_websocket_path_label": {
     "value": "WebSocket-Pfad",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_websocket_path_hint_prefix": {
     "value": "Standardmäßig",
@@ -12138,7 +12686,8 @@
   },
   "settings_fanout_token_audience_label": {
     "value": "Token-Audience",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_token_audience_hint": {
     "value": "Standardmäßig der Broker-Host, wenn leer",
@@ -12146,7 +12695,8 @@
   },
   "settings_fanout_owner_email_label": {
     "value": "E-Mail des Eigentümers (optional)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_owner_email_hint": {
     "value": "Wird verwendet, um Ihren Knoten beim Community-Aggregator zu beanspruchen",
@@ -12158,7 +12708,8 @@
   },
   "settings_fanout_region_code_iata_label": {
     "value": "Regionscode (IATA)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_iata_placeholder": {
     "value": "z. B. DEN, LAX, NYC",
@@ -12170,7 +12721,8 @@
   },
   "settings_fanout_packet_topic_template_label": {
     "value": "Paket-Topic-Vorlage",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_topic_template_hint_prefix": {
     "value": "Verwenden Sie",
@@ -12186,7 +12738,8 @@
   },
   "settings_fanout_map_upload_desc_prefix": {
     "value": "Lädt automatisch gehörte Repeater- und Room-Server-Advertisements hoch zu",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_upload_desc_key_prefix": {
     "value": "Erfordert, dass der private Schlüssel des Funkgeräts verfügbar ist (Firmware muss",
@@ -12198,7 +12751,8 @@
   },
   "settings_fanout_map_dry_run_status": {
     "value": "Testlauf ist {status}.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_status_on": {
     "value": "EIN",
@@ -12218,7 +12772,8 @@
   },
   "settings_fanout_map_dry_run_label": {
     "value": "Testlauf (nur Protokollierung, keine Uploads)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_dry_run_desc": {
     "value": "Wenn aktiviert, werden Upload-Payloads auf INFO-Ebene protokolliert, aber nicht gesendet. Deaktivieren Sie dies, sobald Sie bestätigt haben, dass die protokollierte Ausgabe korrekt aussieht.",
@@ -12238,11 +12793,13 @@
   },
   "settings_fanout_map_enable_geofence_label": {
     "value": "Geofence aktivieren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_enable_geofence_desc": {
     "value": "Lädt nur Knoten hoch, deren Standort innerhalb des konfigurierten Radius der eigenen Position Ihres Funkgeräts liegt. Hilft, Knoten mit falschen oder gefälschten Koordinaten auszuschließen. Verwendet den in den Funkgeräteeinstellungen festgelegten Breiten-/Längengrad.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_no_lat_lon_prefix": {
     "value": "Für Ihr Funkgerät ist derzeit kein Breiten-/Längengrad konfiguriert. Geofencing wird stillschweigend übersprungen, bis Koordinaten festgelegt sind unter",
@@ -12259,7 +12816,8 @@
   },
   "settings_fanout_map_geofence_center_suffix": {
     "value": "als Geofence-Mittelpunkt. Aktualisieren Sie die Koordinaten in den Funkgeräteeinstellungen, um den Mittelpunkt zu verschieben.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_radius_km_label": {
     "value": "Radius (km)",
@@ -12292,7 +12850,8 @@
   },
   "settings_fanout_scope_heading": {
     "value": "Nachrichtenumfang",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_forward_raw_packets_label": {
     "value": "Rohe Pakete weiterleiten",
@@ -12408,7 +12967,8 @@
   },
   "settings_fanout_message_format_heading": {
     "value": "Nachrichtenformat",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_apprise_markdown_formatting_label": {
     "value": "Markdown-Formatierung",
@@ -12509,11 +13069,13 @@
   },
   "settings_fanout_http_method_label": {
     "value": "HTTP-Methode",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_hmac_signing_heading": {
     "value": "HMAC-Signierung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_hmac_signing_desc_prefix": {
     "value": "Wenn ein Geheimnis festgelegt ist, enthält jede Anfrage eine HMAC-SHA256-Signatur des JSON-Bodys im angegebenen Header (z. B.",
@@ -12526,7 +13088,8 @@
   },
   "settings_fanout_hmac_secret_label": {
     "value": "HMAC-Geheimnis",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_hmac_secret_placeholder": {
     "value": "Leer lassen, um die Signierung zu deaktivieren",
@@ -12534,11 +13097,13 @@
   },
   "settings_fanout_signature_header_name_label": {
     "value": "Name des Signatur-Headers",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_extra_headers_json_label": {
     "value": "Zusätzliche Header (JSON)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_desc": {
     "value": "Senden Sie übereinstimmende Mesh-Ereignisse an eine Amazon SQS-Warteschlange zur dauerhaften Verarbeitung durch Worker, Lambdas oder nachgelagerte Automatisierung.",
@@ -12567,7 +13132,8 @@
   },
   "settings_fanout_sqs_static_credentials_heading": {
     "value": "Statische Anmeldeinformationen (optional)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_static_credentials_desc": {
     "value": "Leer lassen, um die normale AWS-Anmeldeinformationskette des Servers zu verwenden.",
@@ -12575,15 +13141,18 @@
   },
   "settings_fanout_sqs_access_key_id_label": {
     "value": "Zugriffsschlüssel-ID",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_secret_access_key_label": {
     "value": "Geheimer Zugriffsschlüssel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_session_token_label": {
     "value": "Sitzungstoken (optional)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_toast_integration_disabled": {
     "value": "Integration deaktiviert",
@@ -12647,11 +13216,13 @@
   },
   "settings_fanout_save_as_enabled": {
     "value": "Als aktiviert speichern",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_save_as_disabled": {
     "value": "Als deaktiviert speichern",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_saving": {
     "value": "Speichern...",
@@ -12663,15 +13234,18 @@
   },
   "settings_fanout_add_integration_button": {
     "value": "Integration hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_integration_error_title": {
     "value": "Fehler bei {name}",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_integration_error_default_title": {
     "value": "Integrationsfehler",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_error_dialog_desc": {
     "value": "Zuletzt für diese Integration gespeicherter Backend-Fehler.",
@@ -12740,7 +13314,8 @@
   },
   "settings_fanout_mqtt_broker_heading": {
     "value": "MQTT-Broker",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_search_channels_placeholder": {
     "plural": {
@@ -12794,15 +13369,18 @@
   },
   "settings_statistics_direct_messages_label": {
     "value": "Direktnachrichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_channel_messages_label": {
     "value": "Kanalnachrichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_sent_outgoing_label": {
     "value": "Gesendet (ausgehend)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_activity_heading": {
     "value": "Aktivität",
@@ -12852,7 +13430,8 @@
   },
   "settings_statistics_mqtt_title": {
     "value": "MQTT-Broker",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_mqtt_broker": {
     "value": "Broker",
@@ -12894,11 +13473,13 @@
   },
   "settings_statistics_packets_per_hour_heading": {
     "value": "Pakete pro Stunde (72h)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_path_hash_width_heading": {
     "value": "Pfad-Hash-Breite (24h)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_path_hash_parsed": {
     "value": "Geparste gespeicherte Rohpakete der letzten 24 Stunden: {count}",
@@ -12925,7 +13506,8 @@
   },
   "settings_statistics_noise_floor_label": {
     "value": "Rauschgrenze",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_messages_tooltip_value": {
     "value": "{count} Nachrichten",
@@ -12937,11 +13519,13 @@
   },
   "settings_statistics_busiest_channels_heading": {
     "value": "Aktivste Kanäle (24h)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_noise_floor_heading": {
     "value": "Rauschgrenze (24h)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_noise_floor_latest_reading": {
     "value": "Letzte Messung: {value} dBm",
@@ -12973,7 +13557,8 @@
   },
   "settings_statistics_region_scope_heading": {
     "value": "Regionsbereich (24h)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_region_scope_desc": {
     "value": "Wie viel lokaler Verkehr regionales Flood-Scoping verwendet. Verkehr umfasst alle gehörten Kanalnachrichten, einschließlich Kanäle, für die Sie keinen Schlüssel haben; Absender zählt nur Kanäle, die Sie entschlüsseln können, daher verwenden die beiden unterschiedliche Nenner und stimmen nicht überein.",
@@ -17443,7 +18028,8 @@
   },
   "settings_handy_analyzers_heading": {
     "value": "Externe Node-Analyzer",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_analyzers_desc": {
     "value": "Übernehmen fügt den Analyzer hinzu, sodass Node-Abfragen aus Kontakten und Paketen geöffnet werden.",
@@ -17451,7 +18037,8 @@
   },
   "settings_handy_sync_heading": {
     "value": "Synchronisationsquellen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_sync_desc": {
     "value": "Übernehmen setzt die zugehörige Synchronisations-URL, die der Datenbankbereich verwendet.",
@@ -17459,7 +18046,8 @@
   },
   "settings_handy_links_heading": {
     "value": "Referenzlinks",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_sync_region_label": {
     "value": "Regionen-Scopes",
@@ -17742,15 +18330,18 @@
   },
   "command_group_favorite_contacts": {
     "value": "Favorisierte Kontakte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "command_group_favorite_repeaters": {
     "value": "Favorisierte Repeater",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "command_group_favorite_channels": {
     "value": "Favorisierte Kanäle",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "command_group_rooms": {
     "value": "Räume",
@@ -20373,7 +20964,8 @@
   },
   "settings_ollama_heading": {
     "value": "Zusammenfassungen ungelesener Kanalnachrichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_ollama_description": {
     "value": "Beim Öffnen eines Kanals mit ungelesenen Nachrichten kann eine kurze Zusammenfassung angezeigt werden, geschrieben von einem Modell auf einem Ollama-Server, den du selbst betreibst. Der RTFM-EV-Server ruft Ollama auf, daher muss die Adresse unten vom Server aus erreichbar sein, nicht von diesem Browser. Standardmäßig aus; deine Kanalnachrichten werden an diesen Server gesendet, wenn es eingeschaltet ist. Die Aktion Übersetzen an einer Nachricht nutzt denselben Server und dasselbe Modell: Der Text der Nachricht, die du übersetzt, wird dorthin gesendet.",
@@ -20728,7 +21320,8 @@
   },
   "settings_db_wordlist_heading": {
     "value": "Kanalfinder-Wortliste",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_wordlist_sync_button": {
     "value": "Jetzt synchronisieren",
@@ -20804,7 +21397,8 @@
   },
   "settings_db_analyzer_heading": {
     "value": "Externe Analyzer",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_analyzer_desc_prefix": {
     "value": "Websites, die du aus dem Infobereich eines Kontakts oder Kanals öffnen kannst, um sie nachzuschlagen. Verwende",
@@ -21126,7 +21720,8 @@
   },
   "settings_radio_show_mention_ticker_label": {
     "value": "Erwähnungsticker anzeigen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_show_mention_ticker_desc": {
     "value": "Wenn aktiviert, erscheint ein Lauftext oben im Nachrichtenbereich, sobald dein Name in einem Kanal @erwähnt wird, den du gerade nicht ansiehst. Ein Klick auf die Erwähnung springt zu dieser Nachricht, ohne den Kanal als gelesen zu markieren.",
@@ -21936,7 +22531,8 @@
   },
   "settings_host_repeater_acl_favorites": {
     "value": "Favoriten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_min_hash": {
     "value": "Minimale Pfad-Hash-Größe (Bytes)",
@@ -24328,7 +24924,8 @@
   },
   "nav_knowledge_base": {
     "value": "Wissensdatenbank",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "knowledge_base_desc": {
     "value": "Deine eigene Sammlung nützlicher Links. Verwendet die Links aus Einstellungen > Praktische Infos > Links; das Buch-Symbol dort fügt einen Link hinzu oder entfernt ihn.",
@@ -24344,19 +24941,23 @@
   },
   "settings_handy_kb_add_aria": {
     "value": "{name} zur Wissensdatenbank hinzufügen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_kb_remove_aria": {
     "value": "{name} aus der Wissensdatenbank entfernen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_toast_kb_added": {
     "value": "Zur Wissensdatenbank hinzugefügt",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_toast_kb_removed": {
     "value": "Aus der Wissensdatenbank entfernt",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_edit_in_registry": {
     "value": "Im Kanalregister bearbeiten",
@@ -24449,7 +25050,7 @@
     "_ai": true
   },
   "buddy_tip_raw": {
-    "value": "Das ist der Paket-Feed: jedes Paket, das dein Funkgerät hört, wo möglich dekodiert.",
+    "value": "Pakete: der Live-Feed jedes Pakets, das dein Funkgerät hört, der gespeicherte Verlauf und die Paketanalyse, jeweils als Tab.",
     "_ai": true
   },
   "buddy_tip_map": {
@@ -24472,6 +25073,10 @@
     "value": "Das Kanalregister verwaltet bekannte Kanäle und ihre Schlüssel.",
     "_ai": true
   },
+  "buddy_tip_contacts": {
+    "value": "Alle Kontakte in einer Tabelle: suchen, sortieren, mehrere auswählen und gemeinsam bearbeiten. Nichts hier sendet etwas über Funk.",
+    "_ai": true
+  },
   "buddy_tip_node": {
     "value": "Das ist dein eigener Knoten. Hier findest du die Daten deines Funkgeräts.",
     "_ai": true
@@ -24482,6 +25087,10 @@
   },
   "buddy_tip_mesh_trends": {
     "value": "Mesh-Trends zeigt, wie sich das Mesh im Lauf der Zeit verändert.",
+    "_ai": true
+  },
+  "buddy_tip_watches": {
+    "value": "Beobachtung behält die gewählten Knoten im Auge und listet ihre Meldungen.",
     "_ai": true
   },
   "buddy_tip_mesh_discovery": {
@@ -24506,7 +25115,8 @@
   },
   "buddy_tip_knowledge_base": {
     "value": "Die Wissensdatenbank sammelt nützliche Links.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "buddy_tip_settings": {
     "value": "Sieht aus, als würdest du Einstellungen ändern. Einstellungen unter Lokale Konfiguration gelten nur für diesen Browser.",
@@ -28263,7 +28873,8 @@
   },
   "nav_lan_scan": {
     "value": "Netzwerkscan",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_wardrive": null,
   "wardrive_reports_page_intro": {
@@ -28339,7 +28950,8 @@
   },
   "buddy_tip_lan_scan": {
     "value": "Der Netzwerkscan sucht MeshCore-Geräte in deinem WLAN oder kabelgebundenen Netzwerk. Das Funkgerät wird nie benutzt.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "lan_scan_intro": {
     "value": "Finde MeshCore-Geräte in deinem lokalen Netzwerk. Der Server prüft jede Adresse über das Netzwerk; über Funk wird nichts gesendet.",
@@ -31995,6 +32607,50 @@
     "value": "(kein Push: zu schnell erneut)",
     "_ai": true
   },
+  "settings_node_watch_open_watches": {
+    "value": "Beobachtung öffnen",
+    "_ai": true
+  },
+  "settings_node_watch_open_watches_hint": {
+    "value": "Beobachtete Knoten, ihre Regeln und letzte Meldungen stehen auf der Seite Beobachtung (Überwachung).",
+    "_ai": true
+  },
+  "watches_subtitle": {
+    "value": "Meldungen für beobachtete Knoten, aus bereits empfangenen Daten. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "watches_node_intro": {
+    "value": "Meldungen für beobachtete Knoten: zu lange still, Akku schwach oder ein schwächeres Signal. Füge unten einen Knoten hinzu oder tu es auf seiner Kontaktseite. Alle 5 Minuten anhand bereits empfangener Daten geprüft; es wird nichts gesendet.",
+    "_ai": true
+  },
+  "watches_node_edit": {
+    "value": "Regeln bearbeiten",
+    "_ai": true
+  },
+  "watches_node_done": {
+    "value": "Fertig",
+    "_ai": true
+  },
+  "watches_node_add_label": {
+    "value": "Weiteren Knoten beobachten",
+    "_ai": true
+  },
+  "watches_node_add_placeholder": {
+    "value": "Knotenname oder vollständiger öffentlicher Schlüssel",
+    "_ai": true
+  },
+  "watches_node_add_no_match": {
+    "value": "Kein einzelner Knoten hat diesen Namen. Wähle einen aus der Liste oder füge den vollständigen öffentlichen Schlüssel ein.",
+    "_ai": true
+  },
+  "watches_route_intro": {
+    "value": "Route watch verfolgt einen Pfad durch das Mesh und warnt, wenn darüber kein Verkehr mehr läuft. Es ist ein Tab von Mesh Health.",
+    "_ai": true
+  },
+  "watches_route_open": {
+    "value": "Route watch öffnen",
+    "_ai": true
+  },
   "settings_buddy_group_watch": {
     "value": "Beobachtete Knoten und Routen",
     "_ai": true
@@ -32090,6 +32746,7 @@
     "_ai": true
   },
   "mesh_health_tab_route_watch": null,
+  "mesh_health_tab_trends": null,
   "route_watch_intro": {
     "value": "Beobachte eine Route aus zwei oder mehr Relays (Repeater oder Room Server) in Reihenfolge. Alle 5 Minuten prüft der Server die Paketpfade, die unser Funkgerät bereits gespeichert hat: Eine Route ist gesund, wenn im Fenster genug Pakete ihr gefolgt sind. Passiv: Es wird nichts gesendet. Unser Funkgerät ist der einzige Beobachter, daher zeigt eine Route außerhalb seiner Reichweite Keine Abdeckung.",
     "_ai": true
@@ -33370,6 +34027,10 @@
     "value": "Mesh-Zustand wird geladen...",
     "_ai": true
   },
+  "common_loading_watches": {
+    "value": "Beobachtung wird geladen...",
+    "_ai": true
+  },
   "login_banner_no_attempt": {
     "value": "In dieser Ansicht wurde noch kein Anmeldeversuch am Server erfasst.",
     "_ai": true
@@ -33998,6 +34659,10 @@
   },
   "shortcuts_key_space": {
     "value": "Leertaste",
+    "_ai": true
+  },
+  "wardrive_cov_more_filters": {
+    "value": "Ansicht, Gruppe und Funkgerät",
     "_ai": true
   }
 }

@@ -30,7 +30,8 @@
   },
   "nav_back_to_chat": {
     "value": "Terug naar chat",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_skip_to_content": {
     "value": "Naar inhoud springen",
@@ -465,7 +466,7 @@
     "_ai": true
   },
   "nav_add_channel_contact": {
-    "value": "Kanaal/Contact toevoegen",
+    "value": "Kanaal/contact toevoegen",
     "_ai": true
   },
   "nav_back_to_top": {
@@ -486,7 +487,8 @@
   },
   "nav_contact_groups_heading": {
     "value": "Contactgroepen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_contact_groups_empty": {
     "value": "Nog geen groepen. Maak er hieronder een aan.",
@@ -515,31 +517,38 @@
   },
   "nav_favorite_channels": {
     "value": "Favoriete kanalen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_companions": {
     "value": "Favoriete companions",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_contacts": {
     "value": "Favoriete contacten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_repeaters": {
     "value": "Favoriete repeaters",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_room_servers": {
     "value": "Favoriete roomservers",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorite_sensors": {
     "value": "Favoriete sensoren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_favorites_order": {
     "value": "Favorietenvolgorde",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_group_create": {
     "value": "Groep aanmaken",
@@ -577,17 +586,27 @@
     "value": "Omhoog verplaatsen",
     "_ai": true
   },
+  "nav_move_group_down": {
+    "value": "Groep {group} omlaag verplaatsen",
+    "_ai": true
+  },
+  "nav_move_group_up": {
+    "value": "Groep {group} omhoog verplaatsen",
+    "_ai": true
+  },
   "nav_reset_to_defaults": {
     "value": "Standaardwaarden herstellen",
     "_ai": true
   },
   "nav_section_order": {
     "value": "Sectievolgorde",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_tool_order": {
     "value": "Gereedschapsvolgorde",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_contacts_heading": {
     "value": "Contacten",
@@ -1645,6 +1664,10 @@
   },
   "nav_mesh_trends": {
     "value": "Mesh-trends",
+    "_ai": true
+  },
+  "nav_watches": {
+    "value": "Volglijst",
     "_ai": true
   },
   "nav_mesh_discovery": {
@@ -4254,6 +4277,19 @@
     "value": "Pakketfeed",
     "_ai": true
   },
+  "nav_packets": {
+    "value": "Pakketten",
+    "_ai": true
+  },
+  "packets_tab_feed": null,
+  "packets_tab_history": {
+    "value": "Geschiedenis",
+    "_ai": true
+  },
+  "packets_tab_analyze": {
+    "value": "Analyseren",
+    "_ai": true
+  },
   "nav_repeaters_heading": {
     "value": "Repeaters",
     "_ai": true,
@@ -4261,7 +4297,8 @@
   },
   "nav_room_servers_heading": {
     "value": "Roomservers",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_settings_local_link": {
     "value": "Instellingen → Lokaal",
@@ -4288,7 +4325,7 @@
     "_ai": true
   },
   "nav_group_packets": {
-    "value": "Pakketten",
+    "value": "Pakkettools",
     "_ai": true
   },
   "nav_group_network": {
@@ -4301,6 +4338,10 @@
   },
   "nav_group_library": {
     "value": "Bibliotheek",
+    "_ai": true
+  },
+  "nav_contact_manager": {
+    "value": "Contactenoverzicht",
     "_ai": true
   },
   "nav_live_packets_rate": {
@@ -7738,7 +7779,8 @@
   },
   "settings_about_report_bug": {
     "value": "Een bug melden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_about_changelog": {
     "value": "Wijzigingslog",
@@ -7826,7 +7868,8 @@
   },
   "settings_push_heading": {
     "value": "Web Push-meldingen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_push_not_supported": {
     "value": "Pushmeldingen worden niet ondersteund door deze browser.",
@@ -7850,7 +7893,8 @@
   },
   "settings_push_subscribe_browser": {
     "value": "Deze browser abonneren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_push_enabled_conversations": {
     "value": "Gesprekken met push ingeschakeld",
@@ -7866,7 +7910,8 @@
   },
   "settings_push_registered_devices": {
     "value": "Geregistreerde apparaten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_push_unknown_device": {
     "value": "Onbekend apparaat",
@@ -7906,7 +7951,8 @@
   },
   "settings_color_scheme": {
     "value": "Kleurenschema",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_customisation": {
     "value": "Personalisatie",
@@ -7992,7 +8038,8 @@
   },
   "settings_local_label_heading": {
     "value": "Lokaal label",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_local_label_placeholder": {
     "value": "bijv. Thuisbasis, Veldradio 2",
@@ -8012,7 +8059,8 @@
   },
   "settings_auth_redirect_heading": {
     "value": "Doorsturen naar aanmelden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_auth_redirect_placeholder": {
     "value": "bijv. /login of https://auth.example.com/",
@@ -8032,7 +8080,8 @@
   },
   "settings_distance_units_label": {
     "value": "Afstandseenheden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_distance_units_description": {
     "value": "Bepaalt hoe afstanden in de hele app worden weergegeven.",
@@ -8065,7 +8114,8 @@
   },
   "settings_date_time_format_label": {
     "value": "Datum- en tijdnotatie",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_date_time_format_description": {
     "value": "Bepaalt hoe datums en tijden in de hele app worden weergegeven.",
@@ -8083,13 +8133,10 @@
     "value": "24-uurs, dd/mm/jjjj",
     "_ai": true
   },
-  "settings_ui_tweaks_heading": {
-    "value": "UI-aanpassingen",
-    "_ai": true
-  },
   "settings_reopen_last_label": {
     "value": "Laatste gesprek opnieuw openen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_reopen_last_description": {
     "value": "Open automatisch het laatst geopende kanaal of contact wanneer de app op de kale URL laadt.",
@@ -8097,7 +8144,8 @@
   },
   "settings_auto_focus_label": {
     "value": "Berichtinvoer automatisch focussen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_auto_focus_description": {
     "value": "Plaats de cursor in het berichtveld bij het wisselen van gesprek. Alleen desktop.",
@@ -8105,7 +8153,8 @@
   },
   "settings_battery_percent_label": {
     "value": "Batterijpercentage tonen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_battery_percent_description": {
     "value": "Toon het batterijpercentage van de radio in de statusbalk. Gegevens worden elke 60 seconden bijgewerkt en kunnen tot een minuut duren voordat ze verschijnen na het verbinden.",
@@ -8113,7 +8162,8 @@
   },
   "settings_battery_voltage_label": {
     "value": "Batterijspanning tonen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_battery_voltage_description": {
     "value": "Toon de batterijspanning van de radio in de statusbalk (in mV). Gegevens worden elke 60 seconden bijgewerkt en kunnen tot een minuut duren voordat ze verschijnen na het verbinden.",
@@ -8121,7 +8171,8 @@
   },
   "settings_battery_chemistry_label": {
     "value": "Batterijchemie",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_battery_chemistry_description": {
     "value": "Algemene standaard om millivolt om te rekenen naar een percentage (statusbalk, Mijn node, telemetriekaart). Een node kan dit overschrijven in zijn contactinfo.",
@@ -8148,7 +8199,8 @@
   },
   "settings_status_dot_label": {
     "value": "Statuspuntje glinstert",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_status_dot_description": {
     "value": "Laat het verbindingsstatuspuntje oplichten in kleur wanneer pakketten binnenkomen: blauw voor kanaal, paars voor DM, cyaan voor advertentie, donkergroen voor overig.",
@@ -8156,7 +8208,8 @@
   },
   "settings_render_rich_payloads_label": {
     "value": "MeshCore Open-GIF's en reacties weergeven",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_render_rich_payloads_desc_1": {
     "value": "MeshCore Open-clients sturen GIF's en emoji-reacties als gecodeerde tekst (bijv.",
@@ -8244,7 +8297,8 @@
   },
   "settings_path_hop_width_label": {
     "value": "Padhopbreedte tonen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_path_hop_width_desc_1": {
     "value": "Voeg de per-hop identifierbreedte toe aan het hop-aantal-label op ontvangen berichten - bijv.",
@@ -8256,7 +8310,8 @@
   },
   "settings_text_replace_label": {
     "value": "Vervangen tijdens het typen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_text_replace_description": {
     "value": "Vervang automatisch tekens terwijl je typt in het berichtveld. Definieer vervangingen als een JSON-object dat brontekst koppelt aan de vervangingen.",
@@ -8272,11 +8327,13 @@
   },
   "settings_reset_to_default": {
     "value": "Terugzetten naar standaard",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_font_size_label": {
     "value": "Relatieve lettergrootte",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_font_size_slider_aria": {
     "value": "Schuifregelaar relatieve lettergrootte",
@@ -8359,7 +8416,8 @@
   },
   "settings_db_overview_heading": {
     "value": "Database-overzicht",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_size_label": {
     "value": "Databasegrootte",
@@ -8382,7 +8440,8 @@
   },
   "settings_db_cleanup_heading": {
     "value": "Opslagopschoning",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_retention_heading": {
     "value": "Databewaring",
@@ -9775,7 +9834,8 @@
   },
   "settings_db_delete_undecrypted_heading": {
     "value": "Onontsleutelde pakketten verwijderen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_delete_undecrypted_desc": {
     "value": "Verwijdert permanent opgeslagen ruwe pakketten die nog niet zijn ontsleuteld. Deze worden bewaard voor het geval je later de juiste sleutel verkrijgt - eenmaal verwijderd, kunnen deze berichten nooit meer worden hersteld.",
@@ -9791,7 +9851,8 @@
   },
   "settings_db_purge_archival_heading": {
     "value": "Archiefpakketten opschonen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_purge_archival_desc": {
     "value": "Verwijdert de ruwe pakketbytes achter berichten die al zijn ontsleuteld en zichtbaar zijn in de chat. Dit bespaart ruimte, maar verwijdert de pakketanalyse-mogelijkheid voor die berichten. Het heeft geen invloed op weergegeven berichten of toekomstige ontsleuteling.",
@@ -9803,11 +9864,13 @@
   },
   "settings_db_purge_archival_button": {
     "value": "Archiefpakketten opschonen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_dm_decryption_heading": {
     "value": "DM-ontsleuteling",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_auto_decrypt_label": {
     "value": "Historische DM's automatisch ontsleutelen wanneer nieuw contact adverteert",
@@ -9815,7 +9878,8 @@
   },
   "settings_db_auto_decrypt_desc": {
     "value": "Indien ingeschakeld, probeert de server automatisch opgeslagen DM-pakketten te ontsleutelen wanneer een nieuw contact een advertentie verstuurt. Dit kan korte vertragingen veroorzaken bij grote pakketachterstanden.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_toast_invalid_retention_title": {
     "value": "Ongeldig aantal bewaardagen",
@@ -9865,7 +9929,7 @@
     "_seeded": "2026-10-20"
   },
   "settings_meshcomod_cad_label": {
-    "value": "CAD (Kanaalactiviteitsdetectie)",
+    "value": "CAD (kanaalactiviteitsdetectie)",
     "_ai": true
   },
   "settings_meshcomod_cad_supported_desc": {
@@ -10153,7 +10217,8 @@
   },
   "settings_openhop_token_label": {
     "value": "API-token",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_openhop_token_placeholder": {
     "value": "Laat leeg om het huidige token te behouden",
@@ -10181,7 +10246,8 @@
   },
   "settings_radio_details_heading": {
     "value": "Radiodetails",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_updated_just_now": {
     "value": "Zojuist bijgewerkt",
@@ -10202,7 +10268,8 @@
   },
   "settings_radio_stat_tx_queue": {
     "value": "TX-wachtrij",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_errors": {
     "value": "Fouten",
@@ -10210,7 +10277,8 @@
   },
   "settings_radio_stat_noise_floor": {
     "value": "Ruisvloer",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_last_rssi": {
     "value": "Laatste RSSI",
@@ -10222,18 +10290,20 @@
   },
   "settings_radio_stat_tx_airtime": {
     "value": "TX-zendtijd",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_rx_airtime": {
     "value": "RX-zendtijd",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_stat_packets_received": {
-    "value": "Pakketten Ontvangen",
+    "value": "Pakketten ontvangen",
     "_ai": true
   },
   "settings_radio_stat_packets_sent": {
-    "value": "Pakketten Verzonden",
+    "value": "Pakketten verzonden",
     "_ai": true
   },
   "settings_radio_stat_flood_tx": {
@@ -10591,7 +10661,8 @@
   },
   "settings_radio_region_sync_button": {
     "value": "Regio's synchroniseren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_region_sync_button_loading": {
     "value": "Bezig met synchroniseren...",
@@ -10634,7 +10705,8 @@
       "one": "{count} regio toegevoegd - controleer en sla berichtinstellingen op",
       "other": "{count} regio's toegevoegd - controleer en sla berichtinstellingen op"
     },
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_toast_export_with_key": {
     "value": "Export gegenereerd met privésleutel",
@@ -10674,7 +10746,8 @@
   },
   "settings_radio_stop_trying": {
     "value": "Stoppen met proberen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_status_connected": {
     "value": "Verbonden",
@@ -10761,11 +10834,13 @@
   },
   "settings_radio_name_label": {
     "value": "Radionaam",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_private_key_label": {
     "value": "Privésleutel instellen (alleen schrijven)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_private_key_placeholder": {
     "value": "64-tekens hexadecimale privésleutel",
@@ -10773,15 +10848,17 @@
   },
   "settings_radio_setting_rebooting": {
     "value": "Instellen en herstarten...",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_set_private_key_reboot": {
-    "value": "Privésleutel Instellen en Herstarten",
+    "value": "Privésleutel instellen en herstarten",
     "_ai": true
   },
   "settings_radio_parameters_heading": {
     "value": "Radioparameters",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_preset_label": {
     "value": "Voorinstelling",
@@ -10802,23 +10879,28 @@
   },
   "settings_radio_spreading_factor_label": {
     "value": "Spreidingsfactor",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_coding_rate_label": {
     "value": "Coderingssnelheid",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_tx_power_label": {
     "value": "TX-vermogen (dBm)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_max_tx_power_label": {
     "value": "Max TX-vermogen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_path_hash_mode_label": {
     "value": "Padhash-modus",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_path_hash_1byte": {
     "value": "1 byte - tot 63 hops (standaard)",
@@ -10834,7 +10916,8 @@
   },
   "settings_radio_compat_warning_heading": {
     "value": "Compatibiliteitswaarschuwing",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_compat_warning_desc": {
     "value": "ALLE nodes langs het pad van een bericht - jouw radio, elke repeater en de ontvanger - moeten firmware draaien die de geselecteerde modus ondersteunt. Berichten die met 2-byte of 3-byte hops worden verzonden, worden door elke node met oudere firmware verworpen.",
@@ -10849,7 +10932,7 @@
     "_ai": true
   },
   "settings_radio_use_my_location": {
-    "value": "Mijn Locatie Gebruiken",
+    "value": "Mijn locatie gebruiken",
     "_ai": true
   },
   "settings_radio_latitude_label": {
@@ -10861,7 +10944,7 @@
     "_ai": true
   },
   "settings_radio_advert_location_source_label": {
-    "value": "Bron van Advertentielocatie",
+    "value": "Bron van advertentielocatie",
     "_ai": true
   },
   "settings_radio_location_off": {
@@ -10869,7 +10952,7 @@
     "_ai": true
   },
   "settings_radio_location_include": {
-    "value": "Nodelocatie Opnemen",
+    "value": "Nodelocatie opnemen",
     "_ai": true
   },
   "settings_radio_advert_location_desc": {
@@ -10877,7 +10960,7 @@
     "_ai": true
   },
   "settings_radio_telemetry_heading": {
-    "value": "Telemetrie Delen",
+    "value": "Telemetrie delen",
     "_ai": true
   },
   "settings_radio_telemetry_deny": {
@@ -10885,11 +10968,11 @@
     "_ai": true
   },
   "settings_radio_telemetry_per_contact": {
-    "value": "Per Contact",
+    "value": "Per contact",
     "_ai": true
   },
   "settings_radio_telemetry_allow_all": {
-    "value": "Alles Toestaan",
+    "value": "Alles toestaan",
     "_ai": true
   },
   "settings_radio_telemetry_desc": {
@@ -10897,7 +10980,7 @@
     "_ai": true
   },
   "settings_radio_telemetry_base_label": {
-    "value": "Batterij & Basis",
+    "value": "Batterij & basis",
     "_ai": true
   },
   "settings_radio_telemetry_location_label": {
@@ -10906,14 +10989,15 @@
   },
   "settings_radio_telemetry_env_label": {
     "value": "Omgevingssensoren",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radio_saving": {
     "value": "Opslaan...",
     "_ai": true
   },
   "settings_radio_save_config_button": {
-    "value": "Radioconfiguratie Opslaan",
+    "value": "Radioconfiguratie opslaan",
     "_ai": true
   },
   "settings_radio_rebooting": {
@@ -10921,7 +11005,7 @@
     "_ai": true
   },
   "settings_radio_save_config_reboot_button": {
-    "value": "Radioconfiguratie Opslaan en Herstarten",
+    "value": "Radioconfiguratie opslaan en herstarten",
     "_ai": true
   },
   "settings_radio_reboot_note": {
@@ -10929,11 +11013,11 @@
     "_ai": true
   },
   "settings_radio_export_config_button": {
-    "value": "Configuratie Exporteren",
+    "value": "Configuratie exporteren",
     "_ai": true
   },
   "settings_radio_import_reboot_button": {
-    "value": "Importeren en Herstarten",
+    "value": "Importeren en herstarten",
     "_ai": true
   },
   "settings_radio_export_import_note": {
@@ -10945,7 +11029,7 @@
     "_ai": true
   },
   "settings_radio_extra_ack_label": {
-    "value": "Extra Directe ACK-transmissie",
+    "value": "Extra directe ACK-transmissie",
     "_ai": true
   },
   "settings_radio_extra_ack_desc": {
@@ -10961,7 +11045,7 @@
     "_ai": true
   },
   "settings_radio_auto_resend_label": {
-    "value": "Onbeantwoorde Kanaalberichten Automatisch Opnieuw Verzenden",
+    "value": "Onbeantwoorde kanaalberichten automatisch opnieuw verzenden",
     "_ai": true
   },
   "settings_radio_auto_resend_desc": {
@@ -10969,7 +11053,7 @@
     "_ai": true
   },
   "settings_radio_flood_scope_label": {
-    "value": "Flood-bereik / Regio",
+    "value": "Flood-bereik / regio",
     "_ai": true
   },
   "settings_radio_flood_scope_placeholder": {
@@ -11009,7 +11093,7 @@
     "_ai": true
   },
   "settings_radio_known_regions_label": {
-    "value": "Bekende Regio's (voor decodering)",
+    "value": "Bekende regio's (voor decodering)",
     "_ai": true
   },
   "settings_radio_known_regions_placeholder": {
@@ -11029,11 +11113,11 @@
     "_ai": true
   },
   "settings_radio_discover_regions_button": {
-    "value": "Regio's Ontdekken",
+    "value": "Regio's ontdekken",
     "_ai": true
   },
   "settings_radio_discover_regions_desc": {
-    "value": "Vraagt nabije repeaters welke regio's zij floodden, zodat je ze kunt toevoegen aan Bekende Regio's (Instellingen > Radio). Gebruikt repeaters van je laatste mesh-detectieronde indien beschikbaar, anders je meest recent geziene repeaters. Alleen repeaters binnen direct bereik antwoorden, en dit toont alleen flood-toegestane regio's (niet geblokkeerde).",
+    "value": "Vraagt nabije repeaters welke regio's zij floodden, zodat je ze kunt toevoegen aan Bekende regio's (Instellingen > Radio). Gebruikt repeaters van je laatste mesh-detectieronde indien beschikbaar, anders je meest recent geziene repeaters. Alleen repeaters binnen direct bereik antwoorden, en dit toont alleen flood-toegestane regio's (niet geblokkeerde).",
     "_ai": true
   },
   "settings_radio_not_connected": {
@@ -11055,7 +11139,7 @@
     "_ai": true
   },
   "settings_radio_add_known_regions_button": {
-    "value": "Toevoegen aan Bekende Regio's",
+    "value": "Toevoegen aan bekende regio's",
     "_ai": true
   },
   "settings_radio_no_regions_reported": {
@@ -11063,7 +11147,7 @@
     "_ai": true
   },
   "settings_radio_max_contacts_label": {
-    "value": "Max Contacten op Radio",
+    "value": "Max contacten op radio",
     "_ai": true
   },
   "settings_radio_max_contacts_desc": {
@@ -11087,15 +11171,15 @@
     "_ai": true
   },
   "settings_radio_save_messaging_button": {
-    "value": "Berichtinstellingen Opslaan",
+    "value": "Berichtinstellingen opslaan",
     "_ai": true
   },
   "settings_radio_advertising_heading": {
-    "value": "Adverteren & Ontdekken",
+    "value": "Adverteren & ontdekken",
     "_ai": true
   },
   "settings_radio_advert_interval_label": {
-    "value": "Periodiek Advertentie-interval",
+    "value": "Periodiek advertentie-interval",
     "_ai": true
   },
   "settings_radio_hours_off_suffix": {
@@ -11107,11 +11191,11 @@
     "_ai": true
   },
   "settings_radio_save_advert_interval_button": {
-    "value": "Advertentie-interval Opslaan",
+    "value": "Advertentie-interval opslaan",
     "_ai": true
   },
   "settings_radio_send_advert_heading": {
-    "value": "Advertentie Verzenden",
+    "value": "Advertentie verzenden",
     "_ai": true
   },
   "settings_radio_send_advert_desc": {
@@ -11119,11 +11203,11 @@
     "_ai": true
   },
   "settings_radio_send_flood_button": {
-    "value": "Flood-advertentie Verzenden",
+    "value": "Flood-advertentie verzenden",
     "_ai": true
   },
   "settings_radio_send_zerohop_button": {
-    "value": "Zero-Hop-advertentie Verzenden",
+    "value": "Zero-hop-advertentie verzenden",
     "_ai": true
   },
   "settings_radio_mesh_discovery_desc": {
@@ -11131,15 +11215,15 @@
     "_ai": true
   },
   "settings_radio_discover_repeaters_button": {
-    "value": "Repeaters Ontdekken",
+    "value": "Repeaters ontdekken",
     "_ai": true
   },
   "settings_radio_discover_sensors_button": {
-    "value": "Sensoren Ontdekken",
+    "value": "Sensoren ontdekken",
     "_ai": true
   },
   "settings_radio_discover_both_button": {
-    "value": "Beide Ontdekken",
+    "value": "Beide ontdekken",
     "_ai": true
   },
   "settings_radio_listening": {
@@ -11177,7 +11261,7 @@
     "_ai": true
   },
   "settings_radio_import_key_dialog_title": {
-    "value": "Import bevat Privésleutel",
+    "value": "Import bevat privésleutel",
     "_ai": true
   },
   "settings_radio_import_key_dialog_desc": {
@@ -11185,7 +11269,7 @@
     "_ai": true
   },
   "settings_radio_import_key_confirm_button": {
-    "value": "Configuratie en Sleutel Importeren",
+    "value": "Configuratie en sleutel importeren",
     "_ai": true
   },
   "settings_radioapp_toast_save_failed": {
@@ -11193,7 +11277,7 @@
     "_ai": true
   },
   "settings_radioapp_tracked_repeater_heading": {
-    "value": "Gevolgde Repeatertelemetrie",
+    "value": "Gevolgde repeatertelemetrie",
     "_ai": true
   },
   "settings_radioapp_tracked_repeater_desc": {
@@ -11304,7 +11388,7 @@
     "_ai": true
   },
   "settings_radioapp_tracked_contact_heading": {
-    "value": "Gevolgde Contacttelemetrie",
+    "value": "Gevolgde contacttelemetrie",
     "_ai": true
   },
   "settings_radioapp_tracked_contact_desc": {
@@ -11317,30 +11401,420 @@
   },
   "settings_radioapp_contact_mgmt_heading": {
     "value": "Contactbeheer",
+    "_ai": true,
+    "_stale": true
+  },
+  "settings_contacts_page_heading": {
+    "value": "Geblokkeerde contacten, bulk verwijderen en namen opzoeken",
+    "_ai": true
+  },
+  "settings_contacts_page_desc": {
+    "value": "De lijst met geblokkeerde contacten, bulk verwijderen en het opzoeken van namen staan nu op de pagina Contactenoverzicht, naast de volledige contactlijst.",
+    "_ai": true
+  },
+  "settings_contacts_page_button": {
+    "value": "Contactenoverzicht openen",
+    "_ai": true
+  },
+  "contacts_page_subtitle": {
+    "value": "Elk contact dat de app kent, met bulkacties en export",
+    "_ai": true
+  },
+  "contacts_page_count": {
+    "value": "{shown} van {total}",
+    "_ai": true
+  },
+  "contacts_page_add": {
+    "value": "Contact toevoegen",
+    "_ai": true
+  },
+  "contacts_page_import_link": {
+    "value": "Link importeren",
+    "_ai": true
+  },
+  "contacts_page_maintenance_button": {
+    "value": "Geblokkeerd en opruimen",
+    "_ai": true
+  },
+  "contacts_page_maintenance_title": {
+    "value": "Geblokkeerd en opruimen",
+    "_ai": true
+  },
+  "contacts_page_maintenance_desc": {
+    "value": "Sleutels en namen deblokkeren, contacten op datum verwijderen of namen opzoeken voor contacten zonder naam.",
+    "_ai": true
+  },
+  "contacts_page_search_placeholder": {
+    "value": "Zoek op naam of sleutel",
+    "_ai": true
+  },
+  "contacts_page_filter_type": null,
+  "contacts_page_filter_type_all": {
+    "value": "Alle types",
+    "_ai": true
+  },
+  "contacts_page_filter_state": {
+    "value": "Status",
+    "_ai": true
+  },
+  "contacts_page_state_all": {
+    "value": "Elke status",
+    "_ai": true
+  },
+  "contacts_page_state_favorite": {
+    "value": "Favorieten",
+    "_ai": true
+  },
+  "contacts_page_state_not_favorite": {
+    "value": "Geen favoriet",
+    "_ai": true
+  },
+  "contacts_page_state_blocked": {
+    "value": "Geblokkeerd",
+    "_ai": true
+  },
+  "contacts_page_state_not_blocked": {
+    "value": "Niet geblokkeerd",
+    "_ai": true
+  },
+  "contacts_page_state_on_radio": {
+    "value": "Op radio",
+    "_ai": true
+  },
+  "contacts_page_state_not_on_radio": {
+    "value": "Niet op radio",
+    "_ai": true
+  },
+  "contacts_page_state_pinned": {
+    "value": "Vast op radio",
+    "_ai": true
+  },
+  "contacts_page_state_excluded": {
+    "value": "Alleen app",
+    "_ai": true
+  },
+  "contacts_page_filter_group": {
+    "value": "Groep",
+    "_ai": true
+  },
+  "contacts_page_group_all": {
+    "value": "Alle groepen",
+    "_ai": true
+  },
+  "contacts_page_group_none": {
+    "value": "In geen groep",
+    "_ai": true
+  },
+  "contacts_page_export_selected": {
+    "plural": {
+      "one": "{count} geselecteerd exporteren",
+      "other": "{count} geselecteerd exporteren"
+    },
+    "_ai": true
+  },
+  "contacts_page_export_filtered": {
+    "plural": {
+      "one": "{count} getoond exporteren",
+      "other": "{count} getoond exporteren"
+    },
+    "_ai": true
+  },
+  "contacts_page_exported": {
+    "plural": {
+      "one": "{count} contact geëxporteerd",
+      "other": "{count} contacten geëxporteerd"
+    },
+    "_ai": true
+  },
+  "contacts_page_bulk_toolbar": {
+    "value": "Bulkacties",
+    "_ai": true
+  },
+  "contacts_page_selected": {
+    "plural": {
+      "one": "{count} geselecteerd",
+      "other": "{count} geselecteerd"
+    },
+    "_ai": true
+  },
+  "contacts_page_clear_selection": {
+    "value": "Selectie wissen",
+    "_ai": true
+  },
+  "contacts_page_select_all": {
+    "plural": {
+      "one": "Alle {count} getoonde selecteren",
+      "other": "Alle {count} getoonde selecteren"
+    },
+    "_ai": true
+  },
+  "contacts_page_select_row": {
+    "value": "{name} selecteren",
+    "_ai": true
+  },
+  "contacts_page_sort_label": {
+    "value": "Sorteren op",
+    "_ai": true
+  },
+  "contacts_page_action_favorite": {
+    "value": "Favoriet",
+    "_ai": true
+  },
+  "contacts_page_action_unfavorite": {
+    "value": "Geen favoriet",
+    "_ai": true
+  },
+  "contacts_page_action_block": {
+    "value": "Blokkeren",
+    "_ai": true
+  },
+  "contacts_page_action_unblock": {
+    "value": "Deblokkeren",
+    "_ai": true
+  },
+  "contacts_page_action_delete": {
+    "value": "Verwijderen",
+    "_ai": true
+  },
+  "contacts_page_action_group_add": {
+    "value": "Toevoegen aan {group}",
+    "_ai": true
+  },
+  "contacts_page_action_group_remove": {
+    "value": "Verwijderen uit {group}",
+    "_ai": true
+  },
+  "contacts_page_action_policy": {
+    "value": "Op radio: {policy}",
+    "_ai": true
+  },
+  "contacts_page_group_add_label": {
+    "value": "Aan groep toevoegen...",
+    "_ai": true
+  },
+  "contacts_page_group_remove_label": {
+    "value": "Uit groep verwijderen...",
+    "_ai": true
+  },
+  "contacts_page_policy_label": {
+    "value": "Op radio...",
+    "_ai": true
+  },
+  "contacts_page_policy_auto": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "contacts_page_policy_pinned": {
+    "value": "Vast",
+    "_ai": true
+  },
+  "contacts_page_policy_excluded": {
+    "value": "Alleen app",
+    "_ai": true
+  },
+  "contacts_page_apply": {
+    "value": "Toepassen",
+    "_ai": true
+  },
+  "contacts_page_confirm_favorite_title": {
+    "plural": {
+      "one": "{count} contact als favoriet markeren?",
+      "other": "{count} contacten als favoriet markeren?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_favorite_desc": {
+    "value": "Favorieten worden ook in de contactlijst van de radio geladen (een wijziging op je eigen radio; er gaat niets de lucht in). De radio heeft beperkt plek, dus andere contacten kunnen eraf gaan.",
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_title": {
+    "plural": {
+      "one": "{count} contact op radio zetten als: {policy}?",
+      "other": "{count} contacten op radio zetten als: {policy}?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_auto": {
+    "value": "De app kiest weer zelf welke contacten in de contactlijst van de radio staan (favorieten en recente activiteit). Dit wijzigt de contactlijst van de radio bij de volgende sync; er gaat niets de lucht in.",
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_pinned": {
+    "value": "Deze contacten blijven altijd in de contactlijst van de radio, tot die vol is. Andere contacten kunnen er bij de volgende sync af gaan. Er gaat niets de lucht in.",
+    "_ai": true
+  },
+  "contacts_page_confirm_policy_excluded": {
+    "value": "Deze contacten blijven alleen in de app en gaan bij de volgende sync uit de contactlijst van de radio. Directe berichten aan hen krijgen dan geen ontvangstbevestiging van de radio. Er gaat niets de lucht in.",
+    "_ai": true
+  },
+  "contacts_page_confirm_block_title": {
+    "plural": {
+      "one": "{count} contact blokkeren?",
+      "other": "{count} contacten blokkeren?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_block_desc": {
+    "value": "Hun berichten worden in de app verborgen. De contactlijst van de radio verandert niet. Je kunt ze hier of onder Geblokkeerd en opruimen weer deblokkeren.",
+    "_ai": true
+  },
+  "contacts_page_confirm_delete_title": {
+    "plural": {
+      "one": "{count} contact verwijderen?",
+      "other": "{count} contacten verwijderen?"
+    },
+    "_ai": true
+  },
+  "contacts_page_confirm_delete_desc": {
+    "value": "Contacten die op de radio staan, worden ook uit de contactlijst van de radio verwijderd. Dit kan niet ongedaan worden; een contact komt terug zodra de volgende advert wordt gehoord.",
+    "_ai": true
+  },
+  "contacts_page_progress": {
+    "value": "{action}: {done} van {total}",
+    "_ai": true
+  },
+  "contacts_page_bulk_done": {
+    "plural": {
+      "one": "{action}: {count} contact klaar",
+      "other": "{action}: {count} contacten klaar"
+    },
+    "_ai": true
+  },
+  "contacts_page_bulk_partial": {
+    "value": "{action}: {failed} van {total} mislukt",
+    "_ai": true
+  },
+  "contacts_page_col_name": {
+    "value": "Naam",
+    "_ai": true
+  },
+  "contacts_page_col_type": null,
+  "contacts_page_col_key": {
+    "value": "Publieke sleutel",
+    "_ai": true
+  },
+  "contacts_page_col_last_heard": {
+    "value": "Laatst gehoord",
+    "_ai": true
+  },
+  "contacts_page_col_first_heard": {
+    "value": "Eerst gehoord",
+    "_ai": true
+  },
+  "contacts_page_col_hops": null,
+  "contacts_page_col_on_radio": {
+    "value": "Op radio",
+    "_ai": true
+  },
+  "contacts_page_col_favorite": {
+    "value": "Favoriet",
+    "_ai": true
+  },
+  "contacts_page_col_favorite_short": null,
+  "contacts_page_col_blocked": {
+    "value": "Geblokkeerd",
+    "_ai": true
+  },
+  "contacts_page_col_groups": {
+    "value": "Groepen",
+    "_ai": true
+  },
+  "contacts_page_col_actions": {
+    "value": "Acties",
+    "_ai": true
+  },
+  "contacts_page_never": {
+    "value": "Nooit",
+    "_ai": true
+  },
+  "contacts_page_flood": null,
+  "contacts_page_on_radio_yes": {
+    "value": "Op radio",
+    "_ai": true
+  },
+  "contacts_page_hops_count": null,
+  "contacts_page_copy_key": {
+    "value": "Publieke sleutel van {name} kopiëren",
+    "_ai": true
+  },
+  "contacts_page_key_copied": {
+    "value": "Publieke sleutel gekopieerd",
+    "_ai": true
+  },
+  "contacts_page_key_copy_failed": {
+    "value": "Kopiëren van de sleutel mislukt",
+    "_ai": true
+  },
+  "contacts_page_advertised_as": {
+    "value": "Adverteert als {name}",
+    "_ai": true
+  },
+  "contacts_page_empty": {
+    "value": "Nog geen contacten.",
+    "_ai": true
+  },
+  "contacts_page_no_match": {
+    "value": "Geen contacten voor deze filters.",
+    "_ai": true
+  },
+  "contacts_page_rename_row": {
+    "value": "{name} hernoemen",
+    "_ai": true
+  },
+  "contacts_page_rename_title": {
+    "value": "Contact hernoemen",
+    "_ai": true
+  },
+  "contacts_page_rename_desc": {
+    "value": "Een eigen naam, alleen in deze app. Hij gaat nooit de lucht in, adverts wijzigen hem niet, en vermeldingen en antwoorden blijven de geadverteerde naam gebruiken.",
+    "_ai": true
+  },
+  "contacts_page_rename_advertised": {
+    "value": "Geadverteerde naam: {name}",
+    "_ai": true
+  },
+  "contacts_page_no_advertised_name": {
+    "value": "nog niet gehoord",
+    "_ai": true
+  },
+  "contacts_page_rename_label": {
+    "value": "Eigen naam",
+    "_ai": true
+  },
+  "contacts_page_rename_clear": {
+    "value": "Geadverteerde naam gebruiken",
+    "_ai": true
+  },
+  "contacts_page_rename_save": {
+    "value": "Opslaan",
+    "_ai": true
+  },
+  "contacts_page_rename_failed": {
+    "value": "Hernoemen van het contact mislukt",
     "_ai": true
   },
   "settings_radioapp_block_discovery_heading": {
-    "value": "Detectie van Nieuwe Nodetypen Blokkeren",
+    "value": "Detectie van nieuwe nodetypen blokkeren",
     "_ai": true
   },
   "settings_radioapp_block_discovery_desc": {
     "value": "Aangevinkte typen worden genegeerd wanneer ze via een advertentie worden gehoord. Bestaande contacten van deze typen worden nog steeds bijgewerkt. Dit heeft geen invloed op contacten die handmatig of via DM zijn toegevoegd.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_block_clients": {
-    "value": "Clients Blokkeren",
+    "value": "Clients blokkeren",
     "_ai": true
   },
   "settings_radioapp_block_repeaters": {
-    "value": "Repeaters Blokkeren",
+    "value": "Repeaters blokkeren",
     "_ai": true
   },
   "settings_radioapp_block_room_servers": {
-    "value": "Roomservers Blokkeren",
+    "value": "Roomservers blokkeren",
     "_ai": true
   },
   "settings_radioapp_block_sensors": {
-    "value": "Sensoren Blokkeren",
+    "value": "Sensoren blokkeren",
     "_ai": true
   },
   "settings_radioapp_type_clients": {
@@ -11363,15 +11837,18 @@
   },
   "settings_radioapp_new_types_blocked": {
     "value": "Nieuwe {types} die via een advertentie worden gehoord, worden niet aan je contactenlijst toegevoegd.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_require_location_heading": {
     "value": "Nieuwe nodes zonder locatie overslaan",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_require_location_desc": {
     "value": "Aangevinkte types worden alleen toegevoegd als hun advert een locatie bevat (0,0 telt als geen). Bestaande contacten worden nog steeds bijgewerkt, en een overgeslagen node wordt toegevoegd zodra hij een advert met locatie stuurt. Dit geldt ook voor nodes die de radio zelf aan zijn contactlijst heeft toegevoegd. Handmatig toevoegen en favorieten op de radio worden niet beïnvloed.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_radioapp_require_location_clients": {
     "value": "Clients zonder locatie overslaan",
@@ -11390,7 +11867,7 @@
     "_ai": true
   },
   "settings_radioapp_blocked_contacts_heading": {
-    "value": "Geblokkeerde Contacten",
+    "value": "Geblokkeerde contacten",
     "_ai": true
   },
   "settings_radioapp_blocked_contacts_desc": {
@@ -11402,7 +11879,7 @@
     "_ai": true
   },
   "settings_radioapp_blocked_keys_label": {
-    "value": "Geblokkeerde Sleutels",
+    "value": "Geblokkeerde sleutels",
     "_ai": true
   },
   "settings_radioapp_unblock_button": {
@@ -11466,11 +11943,11 @@
     "_ai": true
   },
   "settings_radioapp_blocked_names_label": {
-    "value": "Geblokkeerde Namen",
+    "value": "Geblokkeerde namen",
     "_ai": true
   },
   "settings_radioapp_bulk_delete_heading": {
-    "value": "Contacten in Bulk Verwijderen",
+    "value": "Contacten in bulk verwijderen",
     "_ai": true
   },
   "settings_radioapp_bulk_delete_desc": {
@@ -11478,11 +11955,11 @@
     "_ai": true
   },
   "settings_radioapp_open_bulk_delete_button": {
-    "value": "Bulkverwijdering Openen",
+    "value": "Bulkverwijdering openen",
     "_ai": true
   },
   "settings_radioapp_bulk_delete_channels_heading": {
-    "value": "Kanalen in Bulk Verwijderen",
+    "value": "Kanalen in bulk verwijderen",
     "_ai": true
   },
   "settings_radioapp_bulk_delete_channels_desc": {
@@ -11490,7 +11967,7 @@
     "_ai": true
   },
   "settings_radioapp_open_bulk_delete_channels_button": {
-    "value": "Bulkverwijdering Openen",
+    "value": "Bulkverwijdering openen",
     "_ai": true
   },
   "settings_fanout_type_private_mqtt": {
@@ -11499,7 +11976,8 @@
   },
   "settings_fanout_type_community_sharing": {
     "value": "Community delen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_type_home_assistant": {
     "value": "Home Assistant",
@@ -11523,7 +12001,8 @@
   },
   "settings_fanout_type_map_upload": {
     "value": "Kaartupload",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_type_mqtt_ha_discovery": {
     "value": "Home Assistant MQTT Discovery",
@@ -11537,7 +12016,8 @@
   },
   "settings_fanout_section_private_forwarding": {
     "value": "Privé-doorsturen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_section_automation": {
     "value": "Automatisering",
@@ -11721,7 +12201,8 @@
   },
   "settings_fanout_create_integration_title": {
     "value": "Integratie maken",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_no_integration_types": {
     "value": "Er zijn momenteel geen integratietypen beschikbaar.",
@@ -11769,7 +12250,8 @@
   },
   "settings_fanout_broker_host_label": {
     "value": "Broker-host",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_broker_host_placeholder": {
     "value": "bijv. 192.168.1.100",
@@ -11777,7 +12259,8 @@
   },
   "settings_fanout_broker_port_label": {
     "value": "Broker-poort",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_username_label": {
     "value": "Gebruikersnaam",
@@ -11801,7 +12284,8 @@
   },
   "settings_fanout_topic_prefix_label": {
     "value": "Topic-voorvoegsel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_kind_local_radio_state": {
     "value": "Lokale radiostatus",
@@ -11917,7 +12401,8 @@
   },
   "settings_fanout_ha_contact_update_desc": {
     "value": "- werkt passief bij wanneer advertenties met gps worden gehoord, en vanuit elke gps-meting in de CayenneLPP-telemetrie van het contact. Getoond voor één contact; er wordt een tracker aangemaakt voor elk geselecteerd contact.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_entity_lat_lon": {
     "value": "- breedtegraad/lengtegraad (plus hoogte indien telemetrie dit levert)",
@@ -11985,7 +12470,8 @@
   },
   "settings_fanout_ha_gps_tracked_contacts_heading": {
     "value": "GPS-gevolgde contacten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_gps_tracked_contacts_desc_prefix": {
     "value": "Elk geselecteerd contact wordt een",
@@ -11993,7 +12479,8 @@
   },
   "settings_fanout_ha_gps_tracked_contacts_desc_suffix": {
     "value": "in HA, bijgewerkt telkens wanneer een advertentie met gps-coördinaten wordt gehoord. Handig voor het volgen van mobiele nodes op een HA-kaartdashboard.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_remove_item_aria": {
     "value": "{name} verwijderen",
@@ -12013,7 +12500,8 @@
   },
   "settings_fanout_ha_telemetry_tracked_repeaters_heading": {
     "value": "Telemetrie-gevolgde repeaters",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_telemetry_tracked_repeaters_desc": {
     "value": "Elke geselecteerde repeater wordt een HA-apparaat met sensoren voor batterijspanning, RSSI, SNR, ruisvloer, pakketaantallen en uptime. Gegevens worden bijgewerkt telkens wanneer telemetrie wordt verzameld (automatisch verzamelen gebeurt elke ~8 uur, of bij handmatig ophalen via het dashboard). Alleen repeaters die al in de lijst voor automatische telemetrie-tracking staan, verschijnen hier (voeg nieuwe repeaters toe door in te loggen op de repeater en onderaan de pagina deel te nemen).",
@@ -12029,7 +12517,8 @@
   },
   "settings_fanout_ha_message_events_heading": {
     "value": "Berichtgebeurtenissen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_ha_message_events_fire_prefix": {
     "value": "Overeenkomende berichten activeren een",
@@ -12072,7 +12561,7 @@
     "_ai": true
   },
   "settings_fanout_auth_username_password": {
-    "value": "Gebruikersnaam / Wachtwoord",
+    "value": "Gebruikersnaam / wachtwoord",
     "_ai": true
   },
   "settings_fanout_auth_hint_letsmesh": {
@@ -12085,7 +12574,8 @@
   },
   "settings_fanout_websocket_path_label": {
     "value": "WebSocket-pad",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_websocket_path_hint_prefix": {
     "value": "Standaard",
@@ -12101,7 +12591,8 @@
   },
   "settings_fanout_token_audience_label": {
     "value": "Token-audience",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_token_audience_hint": {
     "value": "Standaard de broker-host wanneer leeg",
@@ -12109,7 +12600,8 @@
   },
   "settings_fanout_owner_email_label": {
     "value": "E-mail eigenaar (optioneel)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_owner_email_hint": {
     "value": "Wordt gebruikt om uw node te claimen op de community-aggregator",
@@ -12121,7 +12613,8 @@
   },
   "settings_fanout_region_code_iata_label": {
     "value": "Regiocode (IATA)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_iata_placeholder": {
     "value": "bijv. DEN, LAX, NYC",
@@ -12133,7 +12626,8 @@
   },
   "settings_fanout_packet_topic_template_label": {
     "value": "Pakket-topicsjabloon",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_topic_template_hint_prefix": {
     "value": "Gebruik",
@@ -12149,7 +12643,8 @@
   },
   "settings_fanout_map_upload_desc_prefix": {
     "value": "Upload automatisch gehoorde repeater- en roomserver-advertenties naar",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_upload_desc_key_prefix": {
     "value": "Vereist dat de privésleutel van de radio beschikbaar is (firmware moet",
@@ -12161,7 +12656,8 @@
   },
   "settings_fanout_map_dry_run_status": {
     "value": "Dry run is {status}.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_status_on": {
     "value": "AAN",
@@ -12181,7 +12677,8 @@
   },
   "settings_fanout_map_dry_run_label": {
     "value": "Dry run (alleen loggen, geen uploads)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_dry_run_desc": {
     "value": "Indien ingeschakeld, worden upload-payloads gelogd op INFO-niveau maar niet verzonden. Schakel uit zodra u heeft bevestigd dat de gelogde uitvoer er correct uitziet.",
@@ -12201,11 +12698,13 @@
   },
   "settings_fanout_map_enable_geofence_label": {
     "value": "Geofence inschakelen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_enable_geofence_desc": {
     "value": "Upload alleen nodes waarvan de locatie binnen de geconfigureerde straal van de positie van uw eigen radio valt. Helpt nodes met valse of vervalste coördinaten uit te sluiten. Gebruikt de breedte-/lengtegraad die is ingesteld in Radio-instellingen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_no_lat_lon_prefix": {
     "value": "Uw radio heeft momenteel geen breedte-/lengtegraad geconfigureerd. Geofencing wordt stilzwijgend overgeslagen totdat coördinaten zijn ingesteld in",
@@ -12222,7 +12721,8 @@
   },
   "settings_fanout_map_geofence_center_suffix": {
     "value": "als geofence-middelpunt. Werk de coördinaten bij in Radio-instellingen om het middelpunt te verplaatsen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_map_radius_km_label": {
     "value": "Straal (km)",
@@ -12254,7 +12754,8 @@
   },
   "settings_fanout_scope_heading": {
     "value": "Berichtbereik",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_forward_raw_packets_label": {
     "value": "Ruwe pakketten doorsturen",
@@ -12370,7 +12871,8 @@
   },
   "settings_fanout_message_format_heading": {
     "value": "Berichtformaat",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_apprise_markdown_formatting_label": {
     "value": "Markdown-opmaak",
@@ -12471,11 +12973,13 @@
   },
   "settings_fanout_http_method_label": {
     "value": "HTTP-methode",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_hmac_signing_heading": {
     "value": "HMAC-ondertekening",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_hmac_signing_desc_prefix": {
     "value": "Wanneer een geheim is ingesteld, bevat elk verzoek een HMAC-SHA256-handtekening van de JSON-body in de opgegeven header (bijv.",
@@ -12488,7 +12992,8 @@
   },
   "settings_fanout_hmac_secret_label": {
     "value": "HMAC-geheim",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_hmac_secret_placeholder": {
     "value": "Laat leeg om ondertekening uit te schakelen",
@@ -12496,11 +13001,13 @@
   },
   "settings_fanout_signature_header_name_label": {
     "value": "Naam handtekeningheader",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_extra_headers_json_label": {
     "value": "Extra headers (JSON)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_desc": {
     "value": "Verstuur overeenkomende mesh-gebeurtenissen naar een Amazon SQS-wachtrij voor duurzame verwerking door workers, Lambdas of downstream-automatisering.",
@@ -12528,7 +13035,8 @@
   },
   "settings_fanout_sqs_static_credentials_heading": {
     "value": "Statische referenties (optioneel)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_static_credentials_desc": {
     "value": "Laat leeg om de normale AWS-referentieketen van de server te gebruiken.",
@@ -12536,15 +13044,18 @@
   },
   "settings_fanout_sqs_access_key_id_label": {
     "value": "Toegangssleutel-ID",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_secret_access_key_label": {
     "value": "Geheime toegangssleutel",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_sqs_session_token_label": {
     "value": "Sessietoken (optioneel)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_toast_integration_disabled": {
     "value": "Integratie uitgeschakeld",
@@ -12608,11 +13119,13 @@
   },
   "settings_fanout_save_as_enabled": {
     "value": "Opslaan als ingeschakeld",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_save_as_disabled": {
     "value": "Opslaan als uitgeschakeld",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_saving": {
     "value": "Opslaan...",
@@ -12624,15 +13137,18 @@
   },
   "settings_fanout_add_integration_button": {
     "value": "Integratie toevoegen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_integration_error_title": {
     "value": "Fout bij {name}",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_integration_error_default_title": {
     "value": "Integratiefout",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_error_dialog_desc": {
     "value": "Meest recente backend-fout die voor deze integratie is bewaard.",
@@ -12700,7 +13216,8 @@
   },
   "settings_fanout_mqtt_broker_heading": {
     "value": "MQTT-broker",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_search_channels_placeholder": {
     "plural": {
@@ -12755,15 +13272,18 @@
   },
   "settings_statistics_direct_messages_label": {
     "value": "Directe berichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_channel_messages_label": {
     "value": "Kanaalberichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_sent_outgoing_label": {
     "value": "Verzonden (uitgaand)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_activity_heading": {
     "value": "Activiteit",
@@ -12812,7 +13332,8 @@
   },
   "settings_statistics_mqtt_title": {
     "value": "MQTT-brokers",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_mqtt_broker": {
     "value": "Broker",
@@ -12854,11 +13375,13 @@
   },
   "settings_statistics_packets_per_hour_heading": {
     "value": "Pakketten per uur (72u)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_path_hash_width_heading": {
     "value": "Padhash-breedte (24u)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_path_hash_parsed": {
     "value": "Geparste opgeslagen ruwe pakketten van de afgelopen 24 uur: {count}",
@@ -12885,7 +13408,8 @@
   },
   "settings_statistics_noise_floor_label": {
     "value": "Ruisvloer",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_messages_tooltip_value": {
     "value": "{count} berichten",
@@ -12897,11 +13421,13 @@
   },
   "settings_statistics_busiest_channels_heading": {
     "value": "Drukste kanalen (24u)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_noise_floor_heading": {
     "value": "Ruisvloer (24u)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_noise_floor_latest_reading": {
     "value": "Laatste meting: {value} dBm",
@@ -12933,7 +13459,8 @@
   },
   "settings_statistics_region_scope_heading": {
     "value": "Regiobereik (24u)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_statistics_region_scope_desc": {
     "value": "Hoeveel lokaal verkeer gebruikmaakt van regionale flood-scoping. Verkeer omvat alle gehoorde kanaalberichten, inclusief kanalen waarvoor u geen sleutel hebt; afzenders telt alleen kanalen die u kunt ontsleutelen, dus de twee gebruiken verschillende noemers en komen niet overeen.",
@@ -17425,7 +17952,7 @@
     "_ai": true
   },
   "settings_handy_analyzers_heading": {
-    "value": "Externe Node-Analyzers",
+    "value": "Externe node-analyzers",
     "_ai": true
   },
   "settings_handy_analyzers_desc": {
@@ -17434,7 +17961,8 @@
   },
   "settings_handy_sync_heading": {
     "value": "Synchronisatiebronnen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_sync_desc": {
     "value": "Toepassen stelt de bijbehorende synchronisatie-URL in die de Database-sectie gebruikt.",
@@ -17442,7 +17970,8 @@
   },
   "settings_handy_links_heading": {
     "value": "Referentielinks",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_sync_region_label": {
     "value": "Regio-scopes",
@@ -17728,15 +18257,18 @@
   },
   "command_group_favorite_contacts": {
     "value": "Favoriete contacten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "command_group_favorite_repeaters": {
     "value": "Favoriete repeaters",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "command_group_favorite_channels": {
     "value": "Favoriete kanalen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "command_group_rooms": {
     "value": "Kamers",
@@ -20364,7 +20896,8 @@
   },
   "settings_ollama_heading": {
     "value": "Samenvattingen van ongelezen kanaalberichten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_ollama_description": {
     "value": "Bij het openen van een kanaal met ongelezen berichten kan een korte samenvatting worden getoond, geschreven door een model op een Ollama-server die je zelf draait. De RTFM-EV-server roept Ollama aan, dus het adres hieronder moet bereikbaar zijn vanaf de server, niet vanaf deze browser. Standaard uit; je kanaalberichten worden naar die server gestuurd als dit aan staat. De actie Vertalen op een bericht gebruikt dezelfde server en hetzelfde model: de tekst van het bericht dat je vertaalt wordt erheen gestuurd.",
@@ -20719,7 +21252,8 @@
   },
   "settings_db_wordlist_heading": {
     "value": "Woordenlijst kanaalzoeker",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_wordlist_sync_button": {
     "value": "Nu synchroniseren",
@@ -20795,7 +21329,8 @@
   },
   "settings_db_analyzer_heading": {
     "value": "Externe analyzers",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_analyzer_desc_prefix": {
     "value": "Sites die je vanuit het infopaneel van een contact of kanaal kunt openen om ze op te zoeken. Gebruik",
@@ -21117,7 +21652,7 @@
     "_ai": true
   },
   "settings_radio_show_mention_ticker_label": {
-    "value": "Vermeldingsticker Tonen",
+    "value": "Vermeldingsticker tonen",
     "_ai": true
   },
   "settings_radio_show_mention_ticker_desc": {
@@ -21926,7 +22461,8 @@
   },
   "settings_host_repeater_acl_favorites": {
     "value": "Favorieten",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_min_hash": {
     "value": "Minimale pad-hashgrootte (bytes)",
@@ -24312,7 +24848,8 @@
   },
   "nav_knowledge_base": {
     "value": "Kennisbank",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "knowledge_base_desc": {
     "value": "Je eigen verzameling handige links. Gebruikt de links uit Instellingen > Handige Info > Links; met het boekpictogram daar voeg je een link toe of haal je hem weg.",
@@ -24328,19 +24865,23 @@
   },
   "settings_handy_kb_add_aria": {
     "value": "{name} toevoegen aan de Kennisbank",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_kb_remove_aria": {
     "value": "{name} verwijderen uit de Kennisbank",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_toast_kb_added": {
     "value": "Toegevoegd aan de Kennisbank",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_handy_toast_kb_removed": {
     "value": "Verwijderd uit de Kennisbank",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "channel_edit_in_registry": {
     "value": "Bewerken in Kanaalregister",
@@ -24433,7 +24974,7 @@
     "_ai": true
   },
   "buddy_tip_raw": {
-    "value": "Dit is de pakketfeed: elk pakket dat je radio hoort, gedecodeerd waar dat kan.",
+    "value": "Pakketten: de live feed van elk pakket dat je radio hoort, de opgeslagen geschiedenis en de pakketanalyse, elk een tabblad.",
     "_ai": true
   },
   "buddy_tip_map": {
@@ -24456,6 +24997,10 @@
     "value": "Het Kanaalregister houdt bekende kanalen en hun sleutels bij.",
     "_ai": true
   },
+  "buddy_tip_contacts": {
+    "value": "Al je contacten in een tabel: zoeken, sorteren, er meerdere selecteren en ze in een keer aanpassen. Niets hier verstuurt iets via de radio.",
+    "_ai": true
+  },
   "buddy_tip_node": {
     "value": "Dit is je eigen node. Hier vind je de gegevens van je radio.",
     "_ai": true
@@ -24466,6 +25011,10 @@
   },
   "buddy_tip_mesh_trends": {
     "value": "Mesh-trends laat zien hoe de mesh verandert in de tijd.",
+    "_ai": true
+  },
+  "buddy_tip_watches": {
+    "value": "De volglijst houdt de nodes die je kiest in de gaten en toont hun meldingen.",
     "_ai": true
   },
   "buddy_tip_mesh_discovery": {
@@ -24490,7 +25039,8 @@
   },
   "buddy_tip_knowledge_base": {
     "value": "De Kennisbank verzamelt handige links.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "buddy_tip_settings": {
     "value": "Het lijkt erop dat je instellingen aanpast. Instellingen onder Lokale configuratie gelden alleen voor deze browser.",
@@ -28250,7 +28800,8 @@
   },
   "nav_lan_scan": {
     "value": "Netwerkscan",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_wardrive": null,
   "wardrive_reports_page_intro": {
@@ -28326,7 +28877,8 @@
   },
   "buddy_tip_lan_scan": {
     "value": "Netwerkscan zoekt MeshCore-apparaten op je wifi of bekabelde netwerk. De radio wordt nooit gebruikt.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "lan_scan_intro": {
     "value": "Vind MeshCore-apparaten op je lokale netwerk. De server controleert elk adres via het netwerk; er gaat niets via de radio.",
@@ -31896,6 +32448,50 @@
     "value": "(geen push: te snel opnieuw)",
     "_ai": true
   },
+  "settings_node_watch_open_watches": {
+    "value": "Volglijst openen",
+    "_ai": true
+  },
+  "settings_node_watch_open_watches_hint": {
+    "value": "Gevolgde nodes, hun regels en recente meldingen staan op de pagina Volglijst (Bewaking).",
+    "_ai": true
+  },
+  "watches_subtitle": {
+    "value": "Meldingen voor nodes die je volgt, uit al gehoorde gegevens. Er wordt niets verzonden.",
+    "_ai": true
+  },
+  "watches_node_intro": {
+    "value": "Meldingen voor nodes die je volgt: te lang stil, batterij laag of een zwakker signaal. Voeg hieronder een node toe of doe het op de contactpagina. Elke 5 minuten gecontroleerd op al gehoorde gegevens; er wordt niets verzonden.",
+    "_ai": true
+  },
+  "watches_node_edit": {
+    "value": "Regels bewerken",
+    "_ai": true
+  },
+  "watches_node_done": {
+    "value": "Klaar",
+    "_ai": true
+  },
+  "watches_node_add_label": {
+    "value": "Nog een node volgen",
+    "_ai": true
+  },
+  "watches_node_add_placeholder": {
+    "value": "Nodenaam of volledige publieke sleutel",
+    "_ai": true
+  },
+  "watches_node_add_no_match": {
+    "value": "Geen enkele node heeft precies deze naam. Kies er een uit de lijst of plak de volledige publieke sleutel.",
+    "_ai": true
+  },
+  "watches_route_intro": {
+    "value": "Route watch volgt een pad door de mesh en waarschuwt als er geen verkeer meer over gaat. Het is een tabblad van Mesh Health.",
+    "_ai": true
+  },
+  "watches_route_open": {
+    "value": "Route watch openen",
+    "_ai": true
+  },
   "settings_buddy_group_watch": {
     "value": "Gevolgde nodes en routes",
     "_ai": true
@@ -31988,6 +32584,7 @@
     "_ai": true
   },
   "mesh_health_tab_route_watch": null,
+  "mesh_health_tab_trends": null,
   "route_watch_intro": {
     "value": "Bewaak een route van twee of meer relays (repeaters of room servers) in volgorde. Elke 5 minuten bekijkt de server de pakketpaden die onze radio al heeft opgeslagen: een route is gezond als er genoeg pakketten langs kwamen in het venster. Passief: er wordt niets verzonden. Onze radio is de enige waarnemer, dus een route buiten ons bereik toont Geen dekking.",
     "_ai": true
@@ -33262,6 +33859,10 @@
     "value": "Mesh-gezondheid laden...",
     "_ai": true
   },
+  "common_loading_watches": {
+    "value": "Volglijst laden...",
+    "_ai": true
+  },
   "login_banner_no_attempt": {
     "value": "In deze weergave is nog geen inlogpoging bij de server vastgelegd.",
     "_ai": true
@@ -33887,6 +34488,10 @@
   },
   "shortcuts_key_space": {
     "value": "Spatie",
+    "_ai": true
+  },
+  "wardrive_cov_more_filters": {
+    "value": "Weergave, groep en radio",
     "_ai": true
   }
 }
