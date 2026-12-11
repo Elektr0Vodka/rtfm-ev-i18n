@@ -3726,6 +3726,14 @@
     "value": "Volgende ›",
     "_ai": true
   },
+  "mesh_health_pagination_first": {
+    "value": "Eerste pagina",
+    "_ai": true
+  },
+  "mesh_health_pagination_last": {
+    "value": "Laatste pagina",
+    "_ai": true
+  },
   "mesh_health_no_contacts_message": {
     "value": "Geen contacten gehoord in de laatste {window}.",
     "_ai": true
@@ -10290,12 +10298,16 @@
     "value": "{count} nodes in cache, laatst gesynchroniseerd {when}",
     "_ai": true
   },
+  "settings_external_map_status_from": {
+    "value": "{count} nodes in cache van {source}, laatst gesynchroniseerd {when}",
+    "_ai": true
+  },
   "settings_external_map_never_synced": {
     "value": "Nog geen nodes gesynchroniseerd. Gebruik Nu synchroniseren.",
     "_ai": true
   },
   "settings_external_map_desc": {
-    "value": "Haalt een nodelijst op en toont gelokaliseerde nodes als aparte kaartlaag (schakel Analyzer-nodes in op de kaart). map.meshcore.io toont nodes wereldwijd (ongeveer 50 MB, de standaard); een analyzer-feed is enkele MB. Wordt server-side opgehaald.",
+    "value": "Haalt een nodelijst op en toont de nodes met locatie als aparte kaartlaag (zet Analyzer-nodes aan op de kaart). De server haalt de lijst op. De analyzer voor routecontroles en pakketopzoekingen stel je in onder Gegevens en opslag > Externe analyzers.",
     "_ai": true
   },
   "settings_external_map_source_label": {
@@ -10303,23 +10315,31 @@
     "_ai": true
   },
   "settings_external_map_source_meshcore_map": {
-    "value": "map.meshcore.io (standaard)",
+    "value": "MeshCore-kaart (standaard)",
     "_ai": true
   },
   "settings_external_map_source_analyzer": {
-    "value": "Analyzer (URL hieronder)",
+    "value": "Analyzer (eigen URL)",
+    "_ai": true
+  },
+  "settings_external_map_meshcore_map_desc": {
+    "value": "Importeert alle nodes van de MeshCore-kaart (map.meshcore.io/api/v1/nodes). De lijst is wereldwijd en groot: ongeveer 20 MB download en 60 MB uitgepakt per sync, en de server heeft tijdens het importeren enkele honderden MB geheugen nodig.",
     "_ai": true
   },
   "settings_external_map_url_label": {
-    "value": "Analyzer-URL (ook gebruikt voor routecontroles en pakketopzoekingen)",
+    "value": "URL van de nodelijst van de analyzer",
+    "_ai": true
+  },
+  "settings_external_map_analyzer_desc": {
+    "value": "Importeert de nodelijst van een MeshCore Analyzer, meestal het adres dat eindigt op /api/nodes.",
     "_ai": true
   },
   "settings_external_map_synced": {
-    "value": "{count} analyzer-nodes gesynchroniseerd",
+    "value": "{count} nodes gesynchroniseerd",
     "_ai": true
   },
   "settings_external_map_sync_failed": {
-    "value": "Synchroniseren van analyzer-nodes mislukt",
+    "value": "Nodes synchroniseren mislukt",
     "_ai": true
   },
   "settings_antennas_label": {
@@ -15642,15 +15662,36 @@
     "value": "Zoeken",
     "_ai": true
   },
-  "map_2d": {
-    "value": "2D",
-    "_ai": true,
-    "_seeded": "2026-10-20"
+  "map_search_no_match": {
+    "value": "Geen node met een locatie past bij \"{query}\".",
+    "_ai": true
   },
-  "map_3d": {
-    "value": "3D",
-    "_ai": true,
-    "_seeded": "2026-10-20"
+  "map_search_count": {
+    "plural": {
+      "one": "{count} gevonden node",
+      "other": "{count} gevonden nodes"
+    },
+    "_ai": true
+  },
+  "map_search_results": {
+    "value": "Zoekresultaten",
+    "_ai": true
+  },
+  "map_search_hidden_show": {
+    "value": "Verborgen door een filter, toch tonen",
+    "_ai": true
+  },
+  "map_search_more": {
+    "value": "Nog {count}, typ meer van de naam",
+    "_ai": true
+  },
+  "map_3d_view": {
+    "value": "3D-weergave",
+    "_ai": true
+  },
+  "map_buildings_zoom_hint": {
+    "value": "3D-gebouwen (zoom in om ze te zien)",
+    "_ai": true
   },
   "map_buildings_label": {
     "value": "3D-gebouwen",
@@ -15754,6 +15795,10 @@
     "value": "Filters",
     "_ai": true,
     "_seeded": "2026-10-20"
+  },
+  "map_group_active": {
+    "value": "{label}, {count} actief: {list}",
+    "_ai": true
   },
   "map_group_overlays": {
     "value": "Overlays",
@@ -18017,8 +18062,78 @@
     "value": "Woordparen proberen",
     "_ai": true
   },
-  "cracker_turbo_mode_label": {
-    "value": "Turbomodus (experimenteel)",
+  "cracker_perf_button": {
+    "value": "Prestaties",
+    "_ai": true
+  },
+  "cracker_perf_gpu": null,
+  "cracker_perf_gpu_auto": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "cracker_perf_gpu_off": {
+    "value": "Uit (alleen CPU)",
+    "_ai": true
+  },
+  "cracker_perf_gpu_help": {
+    "value": "Automatisch gebruikt de GPU via WebGPU als de browser dat biedt, en anders CPU-workers. Uit zoekt altijd met CPU-workers: veel trager, maar de videokaart blijft vrij.",
+    "_ai": true
+  },
+  "cracker_perf_gpu_missing": {
+    "value": "WebGPU is niet beschikbaar in deze browser, dus de finder gebruikt CPU-workers.",
+    "_ai": true
+  },
+  "cracker_perf_intensity": {
+    "value": "GPU-intensiteit",
+    "_ai": true
+  },
+  "cracker_perf_intensity_light": {
+    "value": "Licht",
+    "_ai": true
+  },
+  "cracker_perf_intensity_normal": {
+    "value": "Normaal",
+    "_ai": true
+  },
+  "cracker_perf_intensity_turbo": null,
+  "cracker_perf_intensity_help": {
+    "value": "Hoe lang elke GPU-batch mag duren: Licht 0,25 s houdt het scherm vloeiend, Normaal 1 s is de standaard, Turbo 10 s is het snelst maar kan de computer laten haperen of de GPU-driver laten herstarten. Alleen voor de GPU; een wijziging geldt vanaf het volgende pakket.",
+    "_ai": true
+  },
+  "cracker_perf_workers": {
+    "value": "CPU-workers",
+    "_ai": true
+  },
+  "cracker_perf_workers_auto": {
+    "value": "Automatisch ({count})",
+    "_ai": true
+  },
+  "cracker_perf_workers_help": {
+    "value": "Hoeveel achtergrondthreads zoeken als de GPU uit staat of ontbreekt. Automatisch gebruikt er één minder dan de {cores} logische kernen die deze browser meldt. Niet gebruikt terwijl de GPU zoekt.",
+    "_ai": true
+  },
+  "cracker_perf_engine_label": {
+    "value": "Volgende zoektocht draait op:",
+    "_ai": true
+  },
+  "cracker_perf_engine_gpu": null,
+  "cracker_perf_engine_workers": null,
+  "cracker_perf_engine_none": {
+    "value": "niets (geen WebGPU en geen Web Workers)",
+    "_ai": true
+  },
+  "cracker_perf_reset": {
+    "value": "Standaardwaarden herstellen",
+    "_ai": true
+  },
+  "cracker_perf_running_note": {
+    "value": "GPU- en worker-instellingen zijn vergrendeld terwijl de finder zoekt; stop hem om ze te wijzigen.",
+    "_ai": true
+  },
+  "cracker_perf_readout_gpu": null,
+  "cracker_perf_readout_workers": null,
+  "cracker_webgpu_unavailable_workers": {
+    "value": "WebGPU niet beschikbaar: de finder zoekt in plaats daarvan met CPU-workers, wat veel trager is.",
     "_ai": true
   },
   "cracker_sync_from_channels_label": {
@@ -18772,7 +18887,7 @@
     "_ai": true
   },
   "cracker_explanation_turbo_mode_suffix": {
-    "value": "duwt je GPU naar het maximum (streefdoorlooptijd van 10s) en kan zorgen voor snellere zoekacties en/of systeeminstabiliteit.",
+    "value": "(GPU-intensiteit Turbo, onder Prestaties) duwt je GPU naar het maximum (streefdoorlooptijd van 10s) en kan zorgen voor snellere zoekacties en/of systeeminstabiliteit.",
     "_ai": true
   },
   "cracker_channel_finder_unavailable_desc": {
@@ -20984,6 +21099,14 @@
     "value": "Externe analyzers",
     "_ai": true,
     "_stale": true
+  },
+  "settings_db_analyzer_lookup_label": {
+    "value": "Analyzer voor routecontroles en pakketopzoekingen",
+    "_ai": true
+  },
+  "settings_db_analyzer_lookup_desc": {
+    "value": "Controleer met analyzer bij de routes van een contact en Vraag onder Wie hoorde dit sturen hun verzoek naar deze MeshCore Analyzer, alleen als je op de knop drukt. Leeg betekent https://meshcore-analyzer.eu.",
+    "_ai": true
   },
   "settings_db_analyzer_desc_prefix": {
     "value": "Sites die je vanuit het infopaneel van een contact of kanaal kunt openen om ze op te zoeken. Gebruik",
@@ -34115,6 +34238,301 @@
     "value": "Opslaan",
     "_ai": true
   },
+  "reach_title": {
+    "value": "Bereikverwachting",
+    "_ai": true
+  },
+  "reach_close": {
+    "value": "Bereikverwachting sluiten",
+    "_ai": true
+  },
+  "reach_collapse": {
+    "value": "Instellingen verbergen",
+    "_ai": true
+  },
+  "reach_expand": {
+    "value": "Instellingen tonen",
+    "_ai": true
+  },
+  "reach_band_good": {
+    "value": "Goed",
+    "_ai": true
+  },
+  "reach_band_fair": {
+    "value": "Redelijk",
+    "_ai": true
+  },
+  "reach_band_weak": {
+    "value": "Zwak",
+    "_ai": true
+  },
+  "reach_band_out": {
+    "value": "Buiten bereik: niet getekend",
+    "_ai": true
+  },
+  "reach_range_from": {
+    "value": "{db} dB en meer",
+    "_ai": true
+  },
+  "reach_range_between": {
+    "value": "{from} tot {to} dB",
+    "_ai": true
+  },
+  "reach_sensitivity_line": {
+    "value": "Marge boven de gevoeligheid van de ontvanger: {dbm} dBm bij SF{sf} / {bw} kHz",
+    "_ai": true
+  },
+  "reach_sensitivity_unknown": {
+    "value": "Geen gevoeligheid voor deze instellingen: kies SF 5 tot 12 en een bandbreedte.",
+    "_ai": true
+  },
+  "reach_disclaimer": {
+    "value": "Theoretische verwachting op basis van alleen het terrein: geen gebouwen of bomen, niet gemeten. Eén hop vanaf de locatie.",
+    "_ai": true
+  },
+  "reach_terrain_credit": {
+    "value": "Terrein: {source}, ongeveer {metres} m per cel",
+    "_ai": true
+  },
+  "reach_hint": {
+    "value": "Klik op de kaart of een node om de locatie te kiezen, of vul hieronder coördinaten in.",
+    "_ai": true
+  },
+  "reach_progress": {
+    "value": "Voortgang verwachting",
+    "_ai": true
+  },
+  "reach_status_terrain": {
+    "value": "Terrein laden: {done} van {total} tegels",
+    "_ai": true
+  },
+  "reach_status_preview": {
+    "value": "Snelle voorvertoning: {pct}%",
+    "_ai": true
+  },
+  "reach_status_full": {
+    "value": "Verfijnen: {pct}%",
+    "_ai": true
+  },
+  "reach_status_canceled": {
+    "value": "Geannuleerd.",
+    "_ai": true
+  },
+  "reach_status_done": {
+    "value": "Klaar in {seconds} s ({tiles} terreintegels, zoom {zoom}).",
+    "_ai": true
+  },
+  "reach_run_again": {
+    "value": "Opnieuw uitvoeren",
+    "_ai": true
+  },
+  "reach_retry": {
+    "value": "Opnieuw proberen",
+    "_ai": true
+  },
+  "reach_error_terrain": {
+    "value": "Terreingegevens konden niet worden geladen, dus er is geen verwachting. Daarvoor zijn de hoogtetegels van internet nodig (of je eigen tegelbron in Instellingen). Controleer de verbinding en probeer het opnieuw.",
+    "_ai": true
+  },
+  "reach_error_other": {
+    "value": "De verwachting kon niet worden berekend.",
+    "_ai": true
+  },
+  "reach_ahn_note": {
+    "value": "Zichtlijn staat op AHN; deze verwachting gebruikt de wereldwijde terreintegels (AHN voor een gebied wordt nog niet ondersteund).",
+    "_ai": true
+  },
+  "reach_site": {
+    "value": "Locatie",
+    "_ai": true
+  },
+  "reach_site_none": {
+    "value": "Nog geen locatie.",
+    "_ai": true
+  },
+  "reach_site_ground": {
+    "value": "Grond op de locatie: {metres} m (terreintegels)",
+    "_ai": true
+  },
+  "reach_coords_label": {
+    "value": "Coördinaten van de locatie",
+    "_ai": true
+  },
+  "reach_coords_placeholder": {
+    "value": "Breedtegraad, lengtegraad",
+    "_ai": true
+  },
+  "reach_coords_apply": {
+    "value": "Zetten",
+    "_ai": true
+  },
+  "reach_coords_invalid": {
+    "value": "Vul breedte- en lengtegraad in decimale graden in, bijv. 52.1, 5.2",
+    "_ai": true
+  },
+  "reach_node_search": {
+    "value": "Zoek een node",
+    "_ai": true
+  },
+  "reach_my_radio": {
+    "value": "Mijn radio",
+    "_ai": true
+  },
+  "reach_heights": {
+    "value": "Antennehoogtes",
+    "_ai": true
+  },
+  "reach_tx_height": {
+    "value": "Antenne locatie boven grond (m)",
+    "_ai": true
+  },
+  "reach_rx_height": {
+    "value": "Ontvanger boven grond (m)",
+    "_ai": true
+  },
+  "reach_radio": null,
+  "reach_preset": {
+    "value": "Voorinstelling",
+    "_ai": true
+  },
+  "reach_freq": {
+    "value": "Frequentie (MHz)",
+    "_ai": true
+  },
+  "reach_bw": {
+    "value": "Bandbreedte (kHz)",
+    "_ai": true
+  },
+  "reach_sf": null,
+  "reach_cr": null,
+  "reach_tx_power": {
+    "value": "Zendvermogen (dBm)",
+    "_ai": true
+  },
+  "reach_cr_note": {
+    "value": "Coding rate verandert de verwachting niet (het levert geen gevoeligheid op).",
+    "_ai": true
+  },
+  "reach_antennas": {
+    "value": "Antennes en kabels",
+    "_ai": true
+  },
+  "reach_tx_gain": {
+    "value": "Antenneversterking locatie (dBi)",
+    "_ai": true
+  },
+  "reach_tx_cable": {
+    "value": "Kabelverlies locatie (dB)",
+    "_ai": true
+  },
+  "reach_rx_gain": {
+    "value": "Antenneversterking ontvanger (dBi)",
+    "_ai": true
+  },
+  "reach_rx_cable": {
+    "value": "Kabelverlies ontvanger (dB)",
+    "_ai": true
+  },
+  "reach_gain_note": {
+    "value": "Versterkingen beginnen op 0 dBi zodat de verwachting niet te mooi uitvalt: vul je eigen antennes in.",
+    "_ai": true
+  },
+  "reach_radius": {
+    "value": "Straal",
+    "_ai": true
+  },
+  "reach_sensitivity": {
+    "value": "gevoeligheid",
+    "_ai": true
+  },
+  "reach_results": {
+    "value": "Resultaat",
+    "_ai": true
+  },
+  "reach_stats_line": {
+    "value": "{reachable} van het gebied binnen bereik, verste punt {farthest}",
+    "_ai": true
+  },
+  "reach_preview_note": {
+    "value": "voorvertoning, wordt verfijnd",
+    "_ai": true
+  },
+  "reach_stat_reachable": {
+    "value": "van het gebied binnen bereik",
+    "_ai": true
+  },
+  "reach_stat_farthest": {
+    "value": "verste punt binnen bereik",
+    "_ai": true
+  },
+  "reach_nodes": {
+    "value": "Bekende nodes binnen de straal",
+    "_ai": true
+  },
+  "reach_nodes_none": {
+    "value": "Geen bekende nodes met een locatie binnen de straal.",
+    "_ai": true
+  },
+  "reach_nodes_more": {
+    "plural": {
+      "one": "en nog {count}",
+      "other": "en nog {count}"
+    },
+    "_ai": true
+  },
+  "reach_nodes_note": {
+    "value": "Marge op de positie van elke node voor de ontvangerhoogte hierboven; de nodes die op de kaart staan tellen mee.",
+    "_ai": true
+  },
+  "reach_studies": {
+    "value": "Opgeslagen studies",
+    "_ai": true
+  },
+  "reach_study_name": {
+    "value": "Naam van de studie",
+    "_ai": true
+  },
+  "reach_study_saved": {
+    "value": "Studie opgeslagen in deze browser",
+    "_ai": true
+  },
+  "reach_study_save_failed": {
+    "value": "De studie kon niet in deze browser worden opgeslagen",
+    "_ai": true
+  },
+  "reach_study_load": {
+    "value": "Laden",
+    "_ai": true
+  },
+  "reach_study_delete_confirm": {
+    "value": "De studie \"{name}\" uit deze browser verwijderen?",
+    "_ai": true
+  },
+  "reach_studies_none": {
+    "value": "Nog geen opgeslagen studies.",
+    "_ai": true
+  },
+  "reach_studies_note": {
+    "value": "Studies bewaren alleen de instellingen, in deze browser, niet de kaart.",
+    "_ai": true
+  },
+  "reach_share": {
+    "value": "Delen als afbeelding",
+    "_ai": true
+  },
+  "reach_card_hidden_title": {
+    "value": "Verwachting voor één locatie",
+    "_ai": true
+  },
+  "reach_card_settings": {
+    "value": "SF{sf} / {bw} kHz, {power} dBm, antenne {tx} m, ontvanger {rx} m",
+    "_ai": true
+  },
+  "reach_card_note": {
+    "value": "Verwachting alleen op basis van terrein, niet gemeten",
+    "_ai": true
+  },
+  "reach_node_row": null,
   "chat_list_title": null,
   "chat_list_collapse": {
     "value": "Chatlijst inklappen",

@@ -3738,6 +3738,14 @@
     "value": "Weiter ›",
     "_ai": true
   },
+  "mesh_health_pagination_first": {
+    "value": "Erste Seite",
+    "_ai": true
+  },
+  "mesh_health_pagination_last": {
+    "value": "Letzte Seite",
+    "_ai": true
+  },
   "mesh_health_no_contacts_message": {
     "value": "Keine Kontakte in den letzten {window} gehört.",
     "_ai": true
@@ -10344,12 +10352,16 @@
     "value": "{count} Knoten im Cache, zuletzt synchronisiert {when}",
     "_ai": true
   },
+  "settings_external_map_status_from": {
+    "value": "{count} Knoten im Cache von {source}, zuletzt synchronisiert {when}",
+    "_ai": true
+  },
   "settings_external_map_never_synced": {
     "value": "Noch keine Knoten synchronisiert. Nutze Jetzt synchronisieren.",
     "_ai": true
   },
   "settings_external_map_desc": {
-    "value": "Lädt ein Knotenverzeichnis und zeigt verortete Knoten als eigene Kartenebene (Analyzer-Knoten auf der Karte einschalten). map.meshcore.io listet Knoten weltweit (etwa 50 MB, der Standard); ein Analyzer-Feed ist mehrere MB groß. Serverseitig geladen.",
+    "value": "Lädt ein Knotenverzeichnis und zeigt die Knoten mit Standort als eigene Kartenebene (Analyzer-Knoten auf der Karte einschalten). Der Server lädt die Liste. Den Analyzer für Routenprüfungen und Paketabfragen stellst du unter Daten und Speicher > Externe Analyzer ein.",
     "_ai": true
   },
   "settings_external_map_source_label": {
@@ -10357,23 +10369,31 @@
     "_ai": true
   },
   "settings_external_map_source_meshcore_map": {
-    "value": "map.meshcore.io (Standard)",
+    "value": "MeshCore-Karte (Standard)",
     "_ai": true
   },
   "settings_external_map_source_analyzer": {
-    "value": "Analyzer (URL unten)",
+    "value": "Analyzer (eigene URL)",
+    "_ai": true
+  },
+  "settings_external_map_meshcore_map_desc": {
+    "value": "Importiert alle Knoten der MeshCore-Karte (map.meshcore.io/api/v1/nodes). Die Liste ist weltweit und groß: etwa 20 MB Download und 60 MB entpackt pro Synchronisierung, und der Server braucht beim Import einige hundert MB Arbeitsspeicher.",
     "_ai": true
   },
   "settings_external_map_url_label": {
-    "value": "Analyzer-URL (auch für Routenprüfungen und Paketabfragen)",
+    "value": "URL der Knotenliste des Analyzers",
+    "_ai": true
+  },
+  "settings_external_map_analyzer_desc": {
+    "value": "Importiert die Knotenliste eines MeshCore Analyzers, meist die Adresse mit /api/nodes am Ende.",
     "_ai": true
   },
   "settings_external_map_synced": {
-    "value": "{count} Analyzer-Knoten synchronisiert",
+    "value": "{count} Knoten synchronisiert",
     "_ai": true
   },
   "settings_external_map_sync_failed": {
-    "value": "Synchronisieren der Analyzer-Knoten fehlgeschlagen",
+    "value": "Knoten konnten nicht synchronisiert werden",
     "_ai": true
   },
   "settings_antennas_label": {
@@ -15733,15 +15753,36 @@
     "value": "Suche",
     "_ai": true
   },
-  "map_2d": {
-    "value": "2D",
-    "_ai": true,
-    "_seeded": "2026-10-20"
+  "map_search_no_match": {
+    "value": "Kein Knoten mit Standort passt zu \"{query}\".",
+    "_ai": true
   },
-  "map_3d": {
-    "value": "3D",
-    "_ai": true,
-    "_seeded": "2026-10-20"
+  "map_search_count": {
+    "plural": {
+      "one": "{count} passender Knoten",
+      "other": "{count} passende Knoten"
+    },
+    "_ai": true
+  },
+  "map_search_results": {
+    "value": "Suchergebnisse",
+    "_ai": true
+  },
+  "map_search_hidden_show": {
+    "value": "Durch einen Filter ausgeblendet, trotzdem zeigen",
+    "_ai": true
+  },
+  "map_search_more": {
+    "value": "{count} weitere, mehr vom Namen eingeben",
+    "_ai": true
+  },
+  "map_3d_view": {
+    "value": "3D-Ansicht",
+    "_ai": true
+  },
+  "map_buildings_zoom_hint": {
+    "value": "3D-Gebäude (zum Anzeigen hineinzoomen)",
+    "_ai": true
   },
   "map_buildings_label": {
     "value": "3D-Gebäude",
@@ -15843,6 +15884,10 @@
   },
   "map_group_filters": {
     "value": "Filter",
+    "_ai": true
+  },
+  "map_group_active": {
+    "value": "{label}, {count} aktiv: {list}",
     "_ai": true
   },
   "map_group_overlays": {
@@ -18094,8 +18139,87 @@
     "value": "Wortpaare ausprobieren",
     "_ai": true
   },
-  "cracker_turbo_mode_label": {
-    "value": "Turbo-Modus (experimentell)",
+  "cracker_perf_button": {
+    "value": "Leistung",
+    "_ai": true
+  },
+  "cracker_perf_gpu": null,
+  "cracker_perf_gpu_auto": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "cracker_perf_gpu_off": {
+    "value": "Aus (nur CPU)",
+    "_ai": true
+  },
+  "cracker_perf_gpu_help": {
+    "value": "Automatisch nutzt die GPU über WebGPU, wenn der Browser es anbietet, sonst CPU-Worker. Aus sucht immer mit CPU-Workern: viel langsamer, aber die Grafikkarte bleibt frei.",
+    "_ai": true
+  },
+  "cracker_perf_gpu_missing": {
+    "value": "WebGPU ist in diesem Browser nicht verfügbar, daher nutzt der Finder CPU-Worker.",
+    "_ai": true
+  },
+  "cracker_perf_intensity": {
+    "value": "GPU-Intensität",
+    "_ai": true
+  },
+  "cracker_perf_intensity_light": {
+    "value": "Leicht",
+    "_ai": true
+  },
+  "cracker_perf_intensity_normal": null,
+  "cracker_perf_intensity_turbo": null,
+  "cracker_perf_intensity_help": {
+    "value": "Wie lange jeder GPU-Durchlauf dauern darf: Leicht 0,25 s hält den Bildschirm flüssig, Normal 1 s ist der Standard, Turbo 10 s ist am schnellsten, kann den Computer aber ruckeln oder den GPU-Treiber neu starten lassen. Nur für die GPU; eine Änderung gilt ab dem nächsten Paket.",
+    "_ai": true
+  },
+  "cracker_perf_workers": {
+    "value": "CPU-Worker",
+    "_ai": true
+  },
+  "cracker_perf_workers_auto": {
+    "value": "Automatisch ({count})",
+    "_ai": true
+  },
+  "cracker_perf_workers_help": {
+    "value": "Wie viele Hintergrund-Threads suchen, wenn die GPU aus ist oder fehlt. Automatisch nutzt einen weniger als die {cores} logischen Kerne, die dieser Browser meldet. Wird nicht genutzt, solange die GPU sucht.",
+    "_ai": true
+  },
+  "cracker_perf_engine_label": {
+    "value": "Nächste Suche läuft auf:",
+    "_ai": true
+  },
+  "cracker_perf_engine_gpu": null,
+  "cracker_perf_engine_workers": {
+    "plural": {
+      "one": "CPU, {count} Worker",
+      "other": "CPU, {count} Worker"
+    },
+    "_ai": true
+  },
+  "cracker_perf_engine_none": {
+    "value": "nichts (kein WebGPU und keine Web Worker)",
+    "_ai": true
+  },
+  "cracker_perf_reset": {
+    "value": "Auf Standard zurücksetzen",
+    "_ai": true
+  },
+  "cracker_perf_running_note": {
+    "value": "GPU- und Worker-Einstellungen sind gesperrt, solange der Finder sucht; stoppe ihn, um sie zu ändern.",
+    "_ai": true
+  },
+  "cracker_perf_readout_gpu": null,
+  "cracker_perf_readout_workers": {
+    "plural": {
+      "one": "CPU, {count} Worker",
+      "other": "CPU, {count} Worker"
+    },
+    "_ai": true
+  },
+  "cracker_webgpu_unavailable_workers": {
+    "value": "WebGPU nicht verfügbar: Der Finder sucht stattdessen mit CPU-Workern, was viel langsamer ist.",
     "_ai": true
   },
   "cracker_sync_from_channels_label": {
@@ -18850,7 +18974,7 @@
     "_ai": true
   },
   "cracker_explanation_turbo_mode_suffix": {
-    "value": "treibt deine GPU bis ans Limit (Ziel-Dispatchzeit von 10s) und kann zu schnellerer Suche und/oder Systeminstabilität führen.",
+    "value": "(GPU-Intensität Turbo, unter Leistung) treibt deine GPU bis ans Limit (Ziel-Dispatchzeit von 10s) und kann zu schnellerer Suche und/oder Systeminstabilität führen.",
     "_ai": true
   },
   "cracker_channel_finder_unavailable_desc": {
@@ -21056,6 +21180,14 @@
     "value": "Externe Analyzer",
     "_ai": true,
     "_stale": true
+  },
+  "settings_db_analyzer_lookup_label": {
+    "value": "Analyzer für Routenprüfungen und Paketabfragen",
+    "_ai": true
+  },
+  "settings_db_analyzer_lookup_desc": {
+    "value": "Mit Analyzer prüfen bei den Routen eines Kontakts und Fragen unter Wer hat das gehört senden ihre Anfrage an diesen MeshCore Analyzer, nur wenn du die Schaltfläche drückst. Leer bedeutet https://meshcore-analyzer.eu.",
+    "_ai": true
   },
   "settings_db_analyzer_desc_prefix": {
     "value": "Websites, die du aus dem Infobereich eines Kontakts oder Kanals öffnen kannst, um sie nachzuschlagen. Verwende",
@@ -34293,6 +34425,307 @@
     "value": "Speichern",
     "_ai": true
   },
+  "reach_title": {
+    "value": "Reichweitenprognose",
+    "_ai": true
+  },
+  "reach_close": {
+    "value": "Reichweitenprognose schließen",
+    "_ai": true
+  },
+  "reach_collapse": {
+    "value": "Einstellungen ausblenden",
+    "_ai": true
+  },
+  "reach_expand": {
+    "value": "Einstellungen anzeigen",
+    "_ai": true
+  },
+  "reach_band_good": {
+    "value": "Gut",
+    "_ai": true
+  },
+  "reach_band_fair": {
+    "value": "Mittel",
+    "_ai": true
+  },
+  "reach_band_weak": {
+    "value": "Schwach",
+    "_ai": true
+  },
+  "reach_band_out": {
+    "value": "Außer Reichweite: nicht gezeichnet",
+    "_ai": true
+  },
+  "reach_range_from": {
+    "value": "ab {db} dB",
+    "_ai": true
+  },
+  "reach_range_between": {
+    "value": "{from} bis {to} dB",
+    "_ai": true
+  },
+  "reach_sensitivity_line": {
+    "value": "Reserve über der Empfängerempfindlichkeit: {dbm} dBm bei SF{sf} / {bw} kHz",
+    "_ai": true
+  },
+  "reach_sensitivity_unknown": {
+    "value": "Keine Empfindlichkeit für diese Einstellungen: SF 5 bis 12 und eine Bandbreite wählen.",
+    "_ai": true
+  },
+  "reach_disclaimer": {
+    "value": "Theoretische Prognose nur aus dem Gelände: keine Gebäude oder Bäume, nicht gemessen. Ein Hop vom Standort.",
+    "_ai": true
+  },
+  "reach_terrain_credit": {
+    "value": "Gelände: {source}, etwa {metres} m pro Zelle",
+    "_ai": true
+  },
+  "reach_hint": {
+    "value": "Auf die Karte oder einen Knoten klicken, um den Standort zu setzen, oder unten Koordinaten eingeben.",
+    "_ai": true
+  },
+  "reach_progress": {
+    "value": "Fortschritt der Prognose",
+    "_ai": true
+  },
+  "reach_status_terrain": {
+    "value": "Gelände laden: {done} von {total} Kacheln",
+    "_ai": true
+  },
+  "reach_status_preview": {
+    "value": "Schnelle Vorschau: {pct}%",
+    "_ai": true
+  },
+  "reach_status_full": {
+    "value": "Verfeinern: {pct}%",
+    "_ai": true
+  },
+  "reach_status_canceled": {
+    "value": "Abgebrochen.",
+    "_ai": true
+  },
+  "reach_status_done": {
+    "value": "Fertig in {seconds} s ({tiles} Geländekacheln, Zoom {zoom}).",
+    "_ai": true
+  },
+  "reach_run_again": {
+    "value": "Erneut ausführen",
+    "_ai": true
+  },
+  "reach_retry": {
+    "value": "Erneut versuchen",
+    "_ai": true
+  },
+  "reach_error_terrain": {
+    "value": "Geländedaten konnten nicht geladen werden, daher gibt es keine Prognose. Dafür werden die Höhenkacheln aus dem Internet benötigt (oder eine eigene Kachelquelle in den Einstellungen). Verbindung prüfen und erneut versuchen.",
+    "_ai": true
+  },
+  "reach_error_other": {
+    "value": "Die Prognose konnte nicht berechnet werden.",
+    "_ai": true
+  },
+  "reach_ahn_note": {
+    "value": "Sichtlinie ist auf AHN gestellt; diese Prognose nutzt die weltweiten Geländekacheln (AHN für eine Fläche wird noch nicht unterstützt).",
+    "_ai": true
+  },
+  "reach_site": {
+    "value": "Standort",
+    "_ai": true
+  },
+  "reach_site_none": {
+    "value": "Noch kein Standort.",
+    "_ai": true
+  },
+  "reach_site_ground": {
+    "value": "Boden am Standort: {metres} m (Geländekacheln)",
+    "_ai": true
+  },
+  "reach_coords_label": {
+    "value": "Koordinaten des Standorts",
+    "_ai": true
+  },
+  "reach_coords_placeholder": {
+    "value": "Breite, Länge",
+    "_ai": true
+  },
+  "reach_coords_apply": {
+    "value": "Setzen",
+    "_ai": true
+  },
+  "reach_coords_invalid": {
+    "value": "Breite und Länge in Dezimalgrad eingeben, z. B. 52.1, 5.2",
+    "_ai": true
+  },
+  "reach_node_search": {
+    "value": "Knoten suchen",
+    "_ai": true
+  },
+  "reach_my_radio": {
+    "value": "Mein Funkgerät",
+    "_ai": true
+  },
+  "reach_heights": {
+    "value": "Antennenhöhen",
+    "_ai": true
+  },
+  "reach_tx_height": {
+    "value": "Antenne am Standort über Grund (m)",
+    "_ai": true
+  },
+  "reach_rx_height": {
+    "value": "Empfänger über Grund (m)",
+    "_ai": true
+  },
+  "reach_radio": {
+    "value": "Funk",
+    "_ai": true
+  },
+  "reach_preset": {
+    "value": "Voreinstellung",
+    "_ai": true
+  },
+  "reach_freq": {
+    "value": "Frequenz (MHz)",
+    "_ai": true
+  },
+  "reach_bw": {
+    "value": "Bandbreite (kHz)",
+    "_ai": true
+  },
+  "reach_sf": {
+    "value": "Spreizfaktor",
+    "_ai": true
+  },
+  "reach_cr": {
+    "value": "Coderate",
+    "_ai": true
+  },
+  "reach_tx_power": {
+    "value": "Sendeleistung (dBm)",
+    "_ai": true
+  },
+  "reach_cr_note": {
+    "value": "Die Coderate ändert die Prognose nicht (sie bringt keine Empfindlichkeit).",
+    "_ai": true
+  },
+  "reach_antennas": {
+    "value": "Antennen und Kabel",
+    "_ai": true
+  },
+  "reach_tx_gain": {
+    "value": "Antennengewinn Standort (dBi)",
+    "_ai": true
+  },
+  "reach_tx_cable": {
+    "value": "Kabelverlust Standort (dB)",
+    "_ai": true
+  },
+  "reach_rx_gain": {
+    "value": "Antennengewinn Empfänger (dBi)",
+    "_ai": true
+  },
+  "reach_rx_cable": {
+    "value": "Kabelverlust Empfänger (dB)",
+    "_ai": true
+  },
+  "reach_gain_note": {
+    "value": "Gewinne beginnen bei 0 dBi, damit die Prognose nicht schönt: eigene Antennen eintragen.",
+    "_ai": true
+  },
+  "reach_radius": null,
+  "reach_sensitivity": {
+    "value": "Empfindlichkeit",
+    "_ai": true
+  },
+  "reach_results": {
+    "value": "Ergebnis",
+    "_ai": true
+  },
+  "reach_stats_line": {
+    "value": "{reachable} der Fläche in Reichweite, am weitesten {farthest}",
+    "_ai": true
+  },
+  "reach_preview_note": {
+    "value": "Vorschau, wird verfeinert",
+    "_ai": true
+  },
+  "reach_stat_reachable": {
+    "value": "der Fläche in Reichweite",
+    "_ai": true
+  },
+  "reach_stat_farthest": {
+    "value": "entferntester Punkt in Reichweite",
+    "_ai": true
+  },
+  "reach_nodes": {
+    "value": "Bekannte Knoten im Radius",
+    "_ai": true
+  },
+  "reach_nodes_none": {
+    "value": "Keine bekannten Knoten mit Standort im Radius.",
+    "_ai": true
+  },
+  "reach_nodes_more": {
+    "plural": {
+      "one": "und {count} weiterer",
+      "other": "und {count} weitere"
+    },
+    "_ai": true
+  },
+  "reach_nodes_note": {
+    "value": "Reserve an der Position jedes Knotens für die Empfängerhöhe oben; es zählen die Knoten auf der Karte.",
+    "_ai": true
+  },
+  "reach_studies": {
+    "value": "Gespeicherte Studien",
+    "_ai": true
+  },
+  "reach_study_name": {
+    "value": "Name der Studie",
+    "_ai": true
+  },
+  "reach_study_saved": {
+    "value": "Studie in diesem Browser gespeichert",
+    "_ai": true
+  },
+  "reach_study_save_failed": {
+    "value": "Die Studie konnte in diesem Browser nicht gespeichert werden",
+    "_ai": true
+  },
+  "reach_study_load": {
+    "value": "Laden",
+    "_ai": true
+  },
+  "reach_study_delete_confirm": {
+    "value": "Die Studie \"{name}\" aus diesem Browser löschen?",
+    "_ai": true
+  },
+  "reach_studies_none": {
+    "value": "Noch keine gespeicherten Studien.",
+    "_ai": true
+  },
+  "reach_studies_note": {
+    "value": "Studien speichern nur die Einstellungen, in diesem Browser, nicht die Karte.",
+    "_ai": true
+  },
+  "reach_share": {
+    "value": "Als Bild teilen",
+    "_ai": true
+  },
+  "reach_card_hidden_title": {
+    "value": "Prognose für einen Standort",
+    "_ai": true
+  },
+  "reach_card_settings": {
+    "value": "SF{sf} / {bw} kHz, {power} dBm, Antenne {tx} m, Empfänger {rx} m",
+    "_ai": true
+  },
+  "reach_card_note": {
+    "value": "Prognose nur aus dem Gelände, nicht gemessen",
+    "_ai": true
+  },
+  "reach_node_row": null,
   "chat_list_title": null,
   "chat_list_collapse": {
     "value": "Chatliste einklappen",
