@@ -15007,8 +15007,12 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "map_since_label": {
-    "value": "Seit",
+  "map_time_window_label": {
+    "value": "Zeitfenster",
+    "_ai": true
+  },
+  "map_time_window_help": {
+    "value": "Knoten, geteilte Standorte, Baken, Tracker und Relay-Signal zeigen, was in diesem Fenster empfangen wurde. Verbindungen nutzen es auch, außer sie haben ein eigenes Fenster (Einstellungen von Verbindungen). Geschätzte Standorte nutzen immer die letzten 24 Stunden.",
     "_ai": true
   },
   "map_custom_button": {
@@ -15565,6 +15569,10 @@
     "value": "{count} geschätzt auf der Karte.",
     "_ai": true
   },
+  "map_guessed_locations_window": {
+    "value": "Letzte 24 Stunden, nicht das Zeitfenster.",
+    "_ai": true
+  },
   "map_antennas_label": {
     "value": "Antennenmasten (NL)",
     "_ai": true
@@ -15894,6 +15902,18 @@
     "value": "Norden und Neigung zurücksetzen",
     "_ai": true
   },
+  "map_copy_link": {
+    "value": "Kartenlink kopieren",
+    "_ai": true
+  },
+  "map_copy_link_done": {
+    "value": "Kartenlink kopiert, mit den eingeschalteten Ebenen.",
+    "_ai": true
+  },
+  "map_copy_link_failed": {
+    "value": "Kartenlink konnte nicht kopiert werden.",
+    "_ai": true
+  },
   "map_home": {
     "value": "Startansicht",
     "_ai": true
@@ -15961,6 +15981,10 @@
   },
   "map_layer_nova": {
     "value": "Nova (dunkel)",
+    "_ai": true
+  },
+  "map_layer_auto": {
+    "value": "Automatisch (folgt dem Farbthema)",
     "_ai": true
   },
   "map_layer_ofm_positron": {
@@ -16037,7 +16061,11 @@
     "_ai": true
   },
   "map_link_age_follow": {
-    "value": "Wie Zeitfilter der Knoten",
+    "value": "Wie das Zeitfenster der Karte",
+    "_ai": true
+  },
+  "map_link_window_chip": {
+    "value": "Verbindungen: {value}",
     "_ai": true
   },
   "map_link_age_from_aria": {
@@ -30859,24 +30887,8 @@
     "value": "Ignorierliste leeren",
     "_ai": true
   },
-  "wardrive_cov_zoom_in": {
-    "value": "Vergrößern",
-    "_ai": true
-  },
-  "wardrive_cov_zoom_out": {
-    "value": "Verkleinern",
-    "_ai": true
-  },
   "wardrive_cov_north": {
     "value": "Norden oben",
-    "_ai": true
-  },
-  "wardrive_cov_view_2d": {
-    "value": "Ansicht: 2D",
-    "_ai": true
-  },
-  "wardrive_cov_view_3d": {
-    "value": "Ansicht: 3D",
     "_ai": true
   },
   "wardrive_cov_points": {
@@ -30970,10 +30982,6 @@
   },
   "wardrive_cov_open_hint": {
     "value": "Alles, was dein Konto sehen darf: wo Nodes gehört wurden und wie gut, von jedem Fahrer, mit dem du teilst.",
-    "_ai": true
-  },
-  "wardrive_cov_rail": {
-    "value": "Kartensteuerung",
     "_ai": true
   },
   "wardrive_cov_nodepos_off": {

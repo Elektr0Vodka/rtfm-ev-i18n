@@ -14916,8 +14916,12 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "map_since_label": {
-    "value": "Sinds",
+  "map_time_window_label": {
+    "value": "Tijdvenster",
+    "_ai": true
+  },
+  "map_time_window_help": {
+    "value": "Nodes, gedeelde locaties, bakens, trackers en relay-signaal tonen wat in dit venster is gehoord. Verbindingen gebruiken het ook, tenzij ze een eigen venster hebben (instellingen van Verbindingen). Geraden locaties gebruiken altijd de laatste 24 uur.",
     "_ai": true
   },
   "map_custom_button": {
@@ -15474,6 +15478,10 @@
     "value": "{count} geraden op de kaart.",
     "_ai": true
   },
+  "map_guessed_locations_window": {
+    "value": "Laatste 24 uur, niet het tijdvenster.",
+    "_ai": true
+  },
   "map_antennas_label": {
     "value": "Antennemasten (NL)",
     "_ai": true
@@ -15804,6 +15812,18 @@
     "value": "Noorden en kanteling herstellen",
     "_ai": true
   },
+  "map_copy_link": {
+    "value": "Kaartlink kopiëren",
+    "_ai": true
+  },
+  "map_copy_link_done": {
+    "value": "Kaartlink gekopieerd, met de lagen die aan staan.",
+    "_ai": true
+  },
+  "map_copy_link_failed": {
+    "value": "Kaartlink kopiëren is mislukt.",
+    "_ai": true
+  },
   "map_home": {
     "value": "Startweergave",
     "_ai": true
@@ -15869,6 +15889,10 @@
   },
   "map_layer_nova": {
     "value": "Nova (donker)",
+    "_ai": true
+  },
+  "map_layer_auto": {
+    "value": "Automatisch (volgt het thema)",
     "_ai": true
   },
   "map_layer_ofm_positron": {
@@ -15945,7 +15969,11 @@
     "_ai": true
   },
   "map_link_age_follow": {
-    "value": "Zelfde als tijdfilter nodes",
+    "value": "Zelfde als het tijdvenster van de kaart",
+    "_ai": true
+  },
+  "map_link_window_chip": {
+    "value": "Verbindingen: {value}",
     "_ai": true
   },
   "map_link_age_from_aria": {
@@ -30732,24 +30760,8 @@
     "value": "Negeerlijst wissen",
     "_ai": true
   },
-  "wardrive_cov_zoom_in": {
-    "value": "Inzoomen",
-    "_ai": true
-  },
-  "wardrive_cov_zoom_out": {
-    "value": "Uitzoomen",
-    "_ai": true
-  },
   "wardrive_cov_north": {
     "value": "Noorden boven",
-    "_ai": true
-  },
-  "wardrive_cov_view_2d": {
-    "value": "Weergave: 2D",
-    "_ai": true
-  },
-  "wardrive_cov_view_3d": {
-    "value": "Weergave: 3D",
     "_ai": true
   },
   "wardrive_cov_points": {
@@ -30840,10 +30852,6 @@
   },
   "wardrive_cov_open_hint": {
     "value": "Alles wat je account mag zien: waar nodes gehoord zijn en hoe goed, door elke rijder met wie je deelt.",
-    "_ai": true
-  },
-  "wardrive_cov_rail": {
-    "value": "Kaartknoppen",
     "_ai": true
   },
   "wardrive_cov_nodepos_off": {
