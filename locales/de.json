@@ -643,7 +643,7 @@
     "_ai": true
   },
   "buddy_tip_bookmarks": {
-    "value": "Nachrichten mit Lesezeichen, neueste zuerst. Klicke darauf, um dorthin zu springen, füge eine Notiz hinzu oder exportiere alle.",
+    "value": "Nachrichten mit Lesezeichen, standardmäßig neueste zuerst. Klicke darauf, um dorthin zu springen, füge eine Notiz hinzu oder exportiere alle.",
     "_ai": true
   },
   "nav_meshdeck": null,
@@ -833,6 +833,38 @@
     "value": "Nach neuester Nachricht",
     "_ai": true
   },
+  "list_sort_by": {
+    "value": "Sortieren nach",
+    "_ai": true
+  },
+  "list_sort_time": {
+    "value": "Zeit",
+    "_ai": true
+  },
+  "list_sort_bookmarked": {
+    "value": "Lesezeichen gesetzt",
+    "_ai": true
+  },
+  "list_sort_message": {
+    "value": "Nachrichtenzeit",
+    "_ai": true
+  },
+  "list_sort_conversation": {
+    "value": "Unterhaltung",
+    "_ai": true
+  },
+  "list_sort_sender": {
+    "value": "Absender",
+    "_ai": true
+  },
+  "list_sort_az": {
+    "value": "A bis Z",
+    "_ai": true
+  },
+  "list_sort_za": {
+    "value": "Z bis A",
+    "_ai": true
+  },
   "meshdeck_empty": {
     "value": "Noch keine Nachrichten.",
     "_ai": true
@@ -957,7 +989,7 @@
     "_ai": true
   },
   "buddy_tip_mentions": {
-    "value": "Jede Nachricht, in der du erwähnt wirst, neueste zuerst. Klicke darauf, um dorthin zu springen.",
+    "value": "Jede Nachricht, in der du erwähnt wirst, standardmäßig neueste zuerst. Klicke darauf, um dorthin zu springen.",
     "_ai": true
   },
   "nav_node_map": {
@@ -7253,7 +7285,7 @@
     "_ai": true
   },
   "contact_positions_note": {
-    "value": "Angekündigte Positionen, auf etwa 11 m gerundet, neueste zuerst.",
+    "value": "Angekündigte Positionen, auf etwa 11 m gerundet, standardmäßig neueste zuerst.",
     "_ai": true
   },
   "contact_beacons_heading": {
@@ -7261,7 +7293,7 @@
     "_ai": true
   },
   "contact_beacons_note": {
-    "value": "MeshCore-TEAM-Positionsbaken, die dieser Knoten in Kanälen gesendet hat, denen du folgst, neueste zuerst. Die Baken-Ebene der Karte kann sie als Spur zeichnen.",
+    "value": "MeshCore-TEAM-Positionsbaken, die dieser Knoten in Kanälen gesendet hat, denen du folgst, standardmäßig neueste zuerst. Die Baken-Ebene der Karte kann sie als Spur zeichnen.",
     "_ai": true
   },
   "contact_tracker_fixes_heading": {
@@ -7269,7 +7301,7 @@
     "_ai": true
   },
   "contact_tracker_fixes_note": {
-    "value": "Schnelle GPS-Baken, die dieser Knoten mit MeshCore SAR gesendet hat, neueste zuerst. Die Tracker-Ebene der Karte kann sie als Spur zeichnen.",
+    "value": "Schnelle GPS-Baken, die dieser Knoten mit MeshCore SAR gesendet hat, standardmäßig neueste zuerst. Die Tracker-Ebene der Karte kann sie als Spur zeichnen.",
     "_ai": true
   },
   "contact_beacons_show_all": {
@@ -27023,7 +27055,7 @@
     "_ai": true
   },
   "spam_messages_desc": {
-    "value": "Kanalnachrichten, die Spam Guard gelesen hat, neueste zuerst, mit den erkannten Signalen.",
+    "value": "Kanalnachrichten, die Spam Guard gelesen hat, standardmäßig neueste zuerst, mit den erkannten Signalen.",
     "_ai": true
   },
   "spam_messages_empty": {

@@ -638,7 +638,7 @@
     "_ai": true
   },
   "buddy_tip_bookmarks": {
-    "value": "Berichten met een bladwijzer, nieuwste eerst. Klik erop om ernaartoe te springen, voeg een notitie toe of exporteer ze allemaal.",
+    "value": "Berichten met een bladwijzer, standaard nieuwste eerst. Klik erop om ernaartoe te springen, voeg een notitie toe of exporteer ze allemaal.",
     "_ai": true
   },
   "nav_meshdeck": null,
@@ -828,6 +828,38 @@
     "value": "Op nieuwste bericht",
     "_ai": true
   },
+  "list_sort_by": {
+    "value": "Sorteren op",
+    "_ai": true
+  },
+  "list_sort_time": {
+    "value": "Tijd",
+    "_ai": true
+  },
+  "list_sort_bookmarked": {
+    "value": "Bladwijzer gezet",
+    "_ai": true
+  },
+  "list_sort_message": {
+    "value": "Berichttijd",
+    "_ai": true
+  },
+  "list_sort_conversation": {
+    "value": "Gesprek",
+    "_ai": true
+  },
+  "list_sort_sender": {
+    "value": "Afzender",
+    "_ai": true
+  },
+  "list_sort_az": {
+    "value": "A tot Z",
+    "_ai": true
+  },
+  "list_sort_za": {
+    "value": "Z tot A",
+    "_ai": true
+  },
   "meshdeck_empty": {
     "value": "Nog geen berichten.",
     "_ai": true
@@ -952,7 +984,7 @@
     "_ai": true
   },
   "buddy_tip_mentions": {
-    "value": "Elk bericht waarin je wordt vermeld, nieuwste eerst. Klik erop om ernaartoe te springen.",
+    "value": "Elk bericht waarin je wordt vermeld, standaard nieuwste eerst. Klik erop om ernaartoe te springen.",
     "_ai": true
   },
   "nav_node_map": {
@@ -7251,7 +7283,7 @@
     "_ai": true
   },
   "contact_positions_note": {
-    "value": "Geadverteerde posities, afgerond op ongeveer 11 m, nieuwste eerst.",
+    "value": "Geadverteerde posities, afgerond op ongeveer 11 m, standaard nieuwste eerst.",
     "_ai": true
   },
   "contact_beacons_heading": {
@@ -7259,7 +7291,7 @@
     "_ai": true
   },
   "contact_beacons_note": {
-    "value": "MeshCore TEAM-positiebakens die deze node stuurde in kanalen die je volgt, nieuwste eerst. De Bakens-laag op de kaart kan ze als spoor tekenen.",
+    "value": "MeshCore TEAM-positiebakens die deze node stuurde in kanalen die je volgt, standaard nieuwste eerst. De Bakens-laag op de kaart kan ze als spoor tekenen.",
     "_ai": true
   },
   "contact_tracker_fixes_heading": {
@@ -7267,7 +7299,7 @@
     "_ai": true
   },
   "contact_tracker_fixes_note": {
-    "value": "Snelle GPS-bakens die deze node met MeshCore SAR verstuurde, nieuwste eerst. De Trackers-laag op de kaart kan ze als spoor tekenen.",
+    "value": "Snelle GPS-bakens die deze node met MeshCore SAR verstuurde, standaard nieuwste eerst. De Trackers-laag op de kaart kan ze als spoor tekenen.",
     "_ai": true
   },
   "contact_beacons_show_all": {
@@ -26933,7 +26965,7 @@
     "_ai": true
   },
   "spam_messages_desc": {
-    "value": "Kanaalberichten die Spam Guard heeft gelezen, nieuwste eerst, met de signalen die het zag.",
+    "value": "Kanaalberichten die Spam Guard heeft gelezen, standaard nieuwste eerst, met de signalen die het zag.",
     "_ai": true
   },
   "spam_messages_empty": {
