@@ -34781,7 +34781,7 @@
   },
   "reach_node_row": null,
   "reach_disclaimer_ahn": {
-    "value": "Theoretische verwachting op basis van terrein, gebouwen en bomen (AHN, alleen Nederland), niet gemeten. Eén hop vanaf de locatie; muren en verlies binnenshuis zitten er niet in.",
+    "value": "Theoretische verwachting op basis van terrein, gebouwen en bomen (AHN, alleen Nederland), niet gemeten. Eén hop vanaf de locatie; ontvangers tellen als buiten, dus muren en verlies binnenshuis bij de ontvanger zitten er niet in.",
     "_ai": true
   },
   "reach_card_note_ahn": {
@@ -34806,6 +34806,10 @@
   },
   "reach_site_ground_from": {
     "value": "Grond op de locatie: {metres} m ({source}). De antennehoogte telt vanaf hier.",
+    "_ai": true
+  },
+  "reach_site_indoors": {
+    "value": "De antenne zit onder het dak (of de boom) op dit punt en telt dus als binnen: het eigen gebouw is geen obstakel en er komt {entry} dB verlies door de gevel bij (ITU-R P.2109). Kies hieronder het dak voor een antenne op het dak.",
     "_ai": true
   },
   "reach_ground_ahn": {
@@ -34833,7 +34837,7 @@
     "_ai": true
   },
   "reach_terrain_ahn_note": {
-    "value": "Alleen Nederland: AHN-oppervlaktehoogtes met gebouwen en bomen, 2 tot 5 m per cel, straal tot 5 km. Ontvangers staan op het maaiveld; zet de antenne van de locatie boven de grond (kies hieronder het dak). In dichte binnensteden, en naast hoge gebouwen, overschat het het verlies: alle gebouwen op een pad worden één vervangende rand en reflecties zitten er niet in.",
+    "value": "Alleen Nederland: AHN-oppervlaktehoogtes met gebouwen en bomen, 2 tot 5 m per cel, straal tot 5 km. Ontvangers staan op het maaiveld; zet de antenne van de locatie boven de grond (kies hieronder het dak). Een antenne onder het dak op zijn eigen punt telt als binnen. Alleen buiging over daken zit erin, geen signaal door straten of reflecties, dus met de antenne onder de daken eromheen valt de verwachting aan de lage kant uit.",
     "_ai": true
   },
   "reach_terrain_ahn_outside": {
