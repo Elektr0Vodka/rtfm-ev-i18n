@@ -10889,5 +10889,13 @@
   "settings_chat_list_description": null,
   "nav_customize_chats_in_column": null,
   "buddy_tour_conversations_column_text": null,
-  "nav_search_tools": null
+  "nav_search_tools": null,
+  "nav_rail_finder_running": null,
+  "settings_collapsed_sidebar_label": null,
+  "settings_collapsed_sidebar_groups": null,
+  "settings_collapsed_sidebar_tools": null,
+  "settings_collapsed_sidebar_description": null,
+  "buddy_tour_tools_groups_text": null,
+  "buddy_tour_my_node_group_text": null,
+  "buddy_tour_guide_group_text": null
 }

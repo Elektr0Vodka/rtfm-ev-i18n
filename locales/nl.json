@@ -35181,5 +35181,37 @@
   "nav_search_tools": {
     "value": "Hulpmiddelen zoeken...",
     "_ai": true
+  },
+  "nav_rail_finder_running": {
+    "value": "{name}, Kanaalzoeker is actief",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_label": {
+    "value": "Ingeklapte zijbalk",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_groups": {
+    "value": "Groepen",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_tools": {
+    "value": "Elk hulpmiddel",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_description": {
+    "value": "Wat de zijbalk voor de hulpmiddelen toont als hij is ingeklapt. Groepen: één pictogram per groep, met een menu van de hulpmiddelen erin. Elk hulpmiddel: één pictogram per hulpmiddel. Opgeslagen in deze browser.",
+    "_ai": true
+  },
+  "buddy_tour_tools_groups_text": {
+    "value": "Elk pictogram is een groep hulpmiddelen. Klik erop om de pagina’s te zien, zoals Mijn node, Meshgezondheid, Pakketten en Berichten zoeken. Klap de zijbalk uit om ze allemaal bij naam te zien.",
+    "_ai": true
+  },
+  "buddy_tour_my_node_group_text": {
+    "value": "Dit is je eigen node. Op deze pagina vind je de gegevens van je radio. Als de zijbalk is ingeklapt, staat Mijn node in het menu van dit pictogram.",
+    "_ai": true
+  },
+  "buddy_tour_guide_group_text": {
+    "value": "De gebruikershandleiding legt alles uitgebreider uit. Als de zijbalk is ingeklapt, staat hij in het menu van dit pictogram. Van daaruit kun je deze rondleiding opnieuw starten. Dat was de rondleiding. Veel plezier!",
+    "_ai": true
   }
 }

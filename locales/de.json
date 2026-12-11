@@ -35377,5 +35377,37 @@
   "nav_search_tools": {
     "value": "Werkzeuge durchsuchen...",
     "_ai": true
+  },
+  "nav_rail_finder_running": {
+    "value": "{name}, Kanalfinder läuft",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_label": {
+    "value": "Eingeklappte Seitenleiste",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_groups": {
+    "value": "Gruppen",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_tools": {
+    "value": "Jedes Werkzeug",
+    "_ai": true
+  },
+  "settings_collapsed_sidebar_description": {
+    "value": "Was die Seitenleiste für die Werkzeuge zeigt, wenn sie eingeklappt ist. Gruppen: ein Symbol pro Gruppe, mit einem Menü ihrer Werkzeuge. Jedes Werkzeug: ein Symbol pro Werkzeug. Wird in diesem Browser gespeichert.",
+    "_ai": true
+  },
+  "buddy_tour_tools_groups_text": {
+    "value": "Jedes Symbol ist eine Gruppe von Werkzeugen. Klicke darauf, um ihre Seiten zu sehen, etwa Mein Knoten, Mesh-Zustand, Pakete und Nachrichtensuche. Klappe die Seitenleiste aus, um alle mit Namen zu sehen.",
+    "_ai": true
+  },
+  "buddy_tour_my_node_group_text": {
+    "value": "Das ist dein eigener Knoten. Auf dieser Seite findest du die Daten deines Funkgeräts. Bei eingeklappter Seitenleiste steht Mein Knoten im Menü dieses Symbols.",
+    "_ai": true
+  },
+  "buddy_tour_guide_group_text": {
+    "value": "Das Benutzerhandbuch erklärt alles ausführlicher. Bei eingeklappter Seitenleiste steht es im Menü dieses Symbols. Von dort kannst du diese Tour erneut starten. Das war die Tour. Viel Spaß!",
+    "_ai": true
   }
 }
