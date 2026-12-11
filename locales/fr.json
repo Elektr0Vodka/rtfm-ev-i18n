@@ -14,7 +14,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "a11y_back_to_conversations": null,
   "a11y_navigation": null,
   "a11y_sidebar_navigation": null,
   "nav_settings_heading": {
@@ -22,7 +21,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "nav_back_to_chat": null,
   "nav_skip_to_content": null,
   "common_loading_search": null,
   "common_loading_settings": null,
@@ -36,7 +34,6 @@
     "_seeded": "2026-10-20"
   },
   "a11y_click_to_copy": null,
-  "a11y_click_to_copy_public_key": null,
   "a11y_conversations_nav": null,
   "a11y_copy_channel_key": {
     "value": "Copier la clé du canal",
@@ -70,8 +67,6 @@
   },
   "a11y_set_path_hop_width_override": null,
   "a11y_set_regional_override": null,
-  "a11y_switch_to_classic_theme": null,
-  "a11y_switch_to_light_theme": null,
   "a11y_open_theme_settings": null,
   "a11y_unread_count": null,
   "a11y_total_count": null,
@@ -204,7 +199,6 @@
   "nav_expand_sidebar": null,
   "nav_favorite_channels": null,
   "nav_favorite_companions": null,
-  "nav_favorite_contacts": null,
   "nav_favorite_repeaters": null,
   "nav_favorite_room_servers": null,
   "nav_favorite_sensors": null,
@@ -341,7 +335,6 @@
   "chat_bookmark_note_action": null,
   "chat_bookmark_note_label": null,
   "chat_bookmark_note_placeholder": null,
-  "chat_bookmark_note_save": null,
   "chat_bookmarked_title": null,
   "chat_filter_bookmarked_only": null,
   "chat_filter_bookmarked_only_hint": null,
@@ -362,11 +355,6 @@
   "node_radar_zoom_in": null,
   "node_radar_zoom_out": null,
   "node_radar_zoom_level": null,
-  "node_apply": {
-    "value": "Appliquer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "node_avg_prefix": null,
   "node_battery_voltage_percent": null,
   "node_best_rssi": null,
@@ -380,8 +368,6 @@
   "node_chart_rssi_title": null,
   "node_chart_snr_title": null,
   "node_count_percent": null,
-  "node_custom_from": null,
-  "node_custom_to": null,
   "node_detail_bandwidth": null,
   "node_detail_frequency": {
     "value": "Fréquence",
@@ -430,7 +416,6 @@
   "node_no_session_data": null,
   "node_no_signal_data_window": null,
   "node_nodes_heard_heading": null,
-  "node_page_title": null,
   "node_path_bearing_pct": null,
   "node_path_hash_width_24h_heading": null,
   "node_per_min_suffix": null,
@@ -496,10 +481,6 @@
   "node_value_mhz": null,
   "node_value_sf": null,
   "node_value_v_compact": null,
-  "node_window_1d": null,
-  "node_window_1h": null,
-  "node_window_1y": null,
-  "node_window_20m": null,
   "time_range_1m": null,
   "time_range_5m": null,
   "time_range_10m": null,
@@ -548,13 +529,9 @@
   "node_chart_rx_errors_stat": null,
   "node_chart_rx_errors_tooltip": null,
   "node_chart_rx_errors_note": null,
-  "node_window_30d": null,
-  "node_window_6h": null,
-  "node_window_7d": null,
   "node_window_custom_range": null,
   "node_window_last": null,
   "nav_mesh_health": null,
-  "nav_mesh_trends": null,
   "nav_watches": null,
   "nav_mesh_discovery": null,
   "nav_snmp": null,
@@ -636,11 +613,6 @@
   "fleet_asset_new_title": null,
   "fleet_asset_back": null,
   "fleet_asset_load_failed": null,
-  "fleet_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "fleet_saving": null,
   "fleet_saved": null,
   "fleet_save_failed": null,
@@ -1231,11 +1203,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "mesh_health_col_adverts": {
-    "value": "Adverts",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "mesh_health_col_direct": {
     "value": "Messages privés",
     "_ai": true,
@@ -1383,10 +1350,10 @@
   "mesh_health_pc_width_1b": null,
   "mesh_health_pc_width_2b": null,
   "mesh_health_pc_width_3b": null,
+  "mesh_health_pc_width_label": null,
   "mesh_health_pc_stat_total": null,
   "mesh_health_pc_stat_colliding_prefixes": null,
   "mesh_health_pc_stat_colliding_nodes": null,
-  "mesh_health_pc_col_prefix": null,
   "mesh_health_pc_col_nodes": null,
   "mesh_health_pc_empty": null,
   "mesh_health_pc_empty_cell": null,
@@ -2011,11 +1978,6 @@
   "snmp_ask_unsupported": null,
   "snmp_ask_no_reply": null,
   "snmp_ask_failed": null,
-  "snmp_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "snmp_saving": null,
   "snmp_edit": {
     "value": "Modifier",
@@ -2148,7 +2110,8 @@
   "snmp_group_neighbours": {
     "value": "Voisins",
     "_ai": true,
-    "_seeded": "2026-10-20"
+    "_seeded": "2026-10-20",
+    "_stale": true
   },
   "snmp_field_battery_mv": {
     "value": "Batterie",
@@ -2187,7 +2150,8 @@
   "snmp_field_neighbour_count": {
     "value": "Voisins",
     "_ai": true,
-    "_seeded": "2026-10-20"
+    "_seeded": "2026-10-20",
+    "_stale": true
   },
   "snmp_intro_companion": null,
   "snmp_companion_host_note": null,
@@ -2871,7 +2835,6 @@
   "settings_wardrive_brokers_where_label": null,
   "settings_wardrive_brokers_where_region": null,
   "settings_wardrive_brokers_remove_body": null,
-  "settings_wardrive_brokers_remove_cancel": null,
   "settings_wardrive_brokers_remove_confirm": null,
   "settings_wardrive_brokers_remove_title": null,
   "settings_wardrive_brokers_remove": null,
@@ -2896,18 +2859,7 @@
   "settings_wardrive_calibration_save": null,
   "settings_wardrive_calibration_desc": null,
   "wardrive_page_title": null,
-  "wardrive_map_heading": null,
-  "wardrive_map_show": null,
-  "wardrive_map_hide": null,
-  "wardrive_map_window": null,
-  "wardrive_map_window_24h": null,
-  "wardrive_map_window_7d": null,
-  "wardrive_map_window_30d": null,
   "wardrive_map_loading": null,
-  "wardrive_map_empty": null,
-  "wardrive_map_truncated": null,
-  "wardrive_map_counts": null,
-  "wardrive_map_legend": null,
   "wardrive_map_unknown": null,
   "wardrive_popup_heard": null,
   "wardrive_popup_driver": null,
@@ -2916,7 +2868,6 @@
   "wardrive_popup_signal": null,
   "wardrive_popup_packet": null,
   "wardrive_popup_hops": null,
-  "wardrive_popup_heard_via": null,
   "wardrive_popup_position": null,
   "wardrive_popup_hash": null,
   "wardrive_popup_published": null,
@@ -2924,7 +2875,6 @@
   "wardrive_popup_route_flood": null,
   "wardrive_popup_route_direct": null,
   "wardrive_popup_bytes": null,
-  "wardrive_map_aria": null,
   "wardrive_map_all_users": null,
   "wardrive_map_all_groups": null,
   "wardrive_map_user": null,
@@ -2973,7 +2923,6 @@
   "wardrive_page_drive_heading": null,
   "wardrive_page_start": null,
   "wardrive_page_stop": null,
-  "wardrive_page_start_needs": null,
   "wardrive_page_heard": null,
   "wardrive_page_stored": null,
   "wardrive_page_no_position": null,
@@ -3308,11 +3257,6 @@
   "settings_openhop_token_desc": null,
   "settings_openhop_status_configured": null,
   "settings_openhop_status_unconfigured": null,
-  "settings_openhop_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "settings_openhop_save_failed": null,
   "settings_radio_details_heading": null,
   "settings_radio_updated_just_now": null,
@@ -3761,7 +3705,6 @@
   "contacts_page_no_advertised_name": null,
   "contacts_page_rename_label": null,
   "contacts_page_rename_clear": null,
-  "contacts_page_rename_save": null,
   "contacts_page_rename_failed": null,
   "settings_radioapp_block_discovery_heading": null,
   "settings_radioapp_block_discovery_desc": null,
@@ -4587,7 +4530,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "packet_filters_active_count": null,
   "packet_filters_modal_title": null,
   "packet_filters_modal_description": null,
   "packet_filter_types_section": null,
@@ -4598,7 +4540,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "packet_filter_select_none": null,
   "packet_group_by_hash_label": null,
   "packet_group_by_hash_description": null,
   "packet_fold_copies": null,
@@ -4640,9 +4581,6 @@
     "_seeded": "2026-10-20"
   },
   "packet_collecting_stats_since": null,
-  "packet_show_filters_button": null,
-  "packet_show_stats_button": null,
-  "packet_hide_stats_button": null,
   "packet_sound": null,
   "packet_sound_tip": null,
   "packet_sound_volume": null,
@@ -4654,11 +4592,6 @@
   "packet_sound_needs_gesture_tip": null,
   "packet_coverage_label": null,
   "packet_window_label": null,
-  "packet_stats_window_aria": null,
-  "packet_window_1m": null,
-  "packet_window_5m": null,
-  "packet_window_10m": null,
-  "packet_window_30m": null,
   "packet_window_session": {
     "value": "Session",
     "_ai": true,
@@ -4797,23 +4730,12 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "map_packet_legend_ad": null,
-  "map_packet_legend_ch": null,
   "map_packet_legend_dm": {
     "value": "DM",
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "map_packet_legend_ack": null,
-  "map_repeater_legend": null,
-  "map_since_group_aria": null,
   "map_since_label": null,
-  "map_preset_7d": null,
-  "map_preset_all": {
-    "value": "Tous",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "map_custom_button": {
     "value": "Personnalisé",
     "_ai": true,
@@ -4874,13 +4796,9 @@
   },
   "map_external_node_source": null,
   "map_discover_nodes_help": null,
-  "map_aria_label": null,
   "map_open_conversation_title": null,
   "map_last_heard": null,
   "map_never_heard": null,
-  "map_telemetry_battery": null,
-  "map_telemetry_temperature": null,
-  "map_telemetry_age": null,
   "map_telemetry_show_history": null,
   "map_telemetry_hide_history": null,
   "map_telemetry_history_loading": null,
@@ -5077,36 +4995,12 @@
   "map_guessed_locations_confidence_low": null,
   "map_guessed_locations_anchor_self": null,
   "map_guessed_locations_confidence_low_self": null,
-  "map_contact_count": null,
-  "map_nodes_discovered_live": null,
-  "map_showing_heard": null,
-  "map_plus_focused_contact": null,
-  "map_since_any_time": null,
-  "map_since_absolute": null,
-  "map_since_relative": null,
-  "map_since_window_1h": {
-    "value": "1 heure",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "map_since_window_1d": {
-    "value": "24 heures",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "map_since_window_3d": null,
-  "map_since_window_7d": {
-    "value": "7 jours",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "map_tile_layer_light": null,
   "map_tile_layer_darkgray": null,
   "map_tile_layer_lightgray": null,
   "map_tile_layer_topographic": null,
   "map_tile_layer_natgeo": null,
   "map_tile_layer_satellite": null,
-  "map_layers": null,
   "map_basemap_label": null,
   "map_legend": null,
   "map_search": {
@@ -5116,7 +5010,6 @@
   },
   "map_2d": null,
   "map_3d": null,
-  "map_tilt_label": null,
   "map_buildings_label": null,
   "map_screensaver_label": null,
   "map_screensaver_enable": null,
@@ -5436,7 +5329,6 @@
   "openhop_config_validate": null,
   "openhop_config_valid": null,
   "openhop_config_invalid": null,
-  "openhop_config_warnings": null,
   "openhop_config_radio_title": null,
   "openhop_config_radio_preset": null,
   "openhop_config_radio_preset_placeholder": null,
@@ -5518,11 +5410,6 @@
     "_seeded": "2026-10-20"
   },
   "openhop_plugin_logs_empty": null,
-  "openhop_plugin_settings_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "openhop_plugin_settings_save_restart": null,
   "openhop_plugin_settings_saved": null,
   "openhop_plugin_settings_invalid_json": null,
@@ -5534,8 +5421,6 @@
     "_seeded": "2026-10-20"
   },
   "openhop_catalogue_installed": null,
-  "openhop_catalogue_category": null,
-  "openhop_catalogue_repo": null,
   "openhop_catalogue_refresh": null,
   "openhop_progress_installing": null,
   "openhop_progress_done": null,
@@ -5661,7 +5546,6 @@
   "openhop_groups_heading": null,
   "openhop_channel_hashes": null,
   "openhop_pubkeys": null,
-  "openhop_group_new": null,
   "openhop_group_id": null,
   "openhop_group_name": {
     "value": "Nom",
@@ -5721,11 +5605,6 @@
   "openhop_rule_body_order_hint": null,
   "openhop_rule_use_group": null,
   "openhop_rule_save": null,
-  "openhop_rule_cancel": {
-    "value": "Annuler",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "openhop_rule_prob": null,
   "openhop_rule_prob_hint": null,
   "openhop_rule_throttle": null,
@@ -5827,11 +5706,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "settings_tiles_download_cancel": {
-    "value": "Annuler",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "settings_tiles_download_failed": null,
   "settings_tiles_download_progress": null,
   "settings_tiles_download_state_idle": null,
@@ -5845,7 +5719,6 @@
   "settings_handy_analyzers_desc": null,
   "settings_handy_sync_heading": null,
   "settings_handy_sync_desc": null,
-  "settings_handy_links_heading": null,
   "settings_handy_sync_region_label": null,
   "settings_handy_sync_registry_label": null,
   "settings_handy_link_dutch_settings_label": null,
@@ -5942,16 +5815,6 @@
   "settings_handy_field_packet_tpl": null,
   "settings_handy_field_channel_tpl": null,
   "settings_handy_field_api_tpl": null,
-  "settings_handy_cancel": {
-    "value": "Annuler",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "settings_handy_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "settings_handy_err_label": null,
   "settings_handy_err_url": null,
   "settings_handy_err_category": null,
@@ -5983,7 +5846,6 @@
   "search_no_results_for": null,
   "search_loading": null,
   "search_load_more": null,
-  "cracker_max_length_label": null,
   "cracker_retry_failed_label": null,
   "cracker_decrypt_historical_label": null,
   "cracker_decrypt_historical_note_with_count": null,
@@ -6101,7 +5963,6 @@
   "chat_words_live_status": null,
   "chat_words_last_run": null,
   "chat_words_live_help": null,
-  "chat_words_save": null,
   "chat_words_saved": null,
   "chat_words_save_failed": null,
   "chat_words_target_label": null,
@@ -6376,11 +6237,6 @@
   "channel_registry_recommended": null,
   "channel_registry_private_title": null,
   "channel_registry_private_label": null,
-  "channel_registry_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "channel_registry_geo_detected": null,
   "channel_registry_geo_vr_label": null,
   "channel_registry_auto_fill": null,
@@ -6410,8 +6266,6 @@
   "channel_registry_export_a_button": null,
   "channel_registry_add_to_channels_button": null,
   "channel_registry_add_to_channels_button_selected": null,
-  "channel_registry_add_to_channels_title_all": null,
-  "channel_registry_add_to_channels_title_filtered": null,
   "channel_registry_add_to_channels_title_selected": null,
   "channel_registry_add_to_channels_none": null,
   "channel_registry_add_to_channels_error": null,
@@ -6870,11 +6724,6 @@
     "_seeded": "2026-10-20"
   },
   "settings_db_analyzer_edit_aria": null,
-  "settings_db_analyzer_save_button": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "settings_db_analyzer_save_aria": null,
   "settings_db_analyzer_cancel_aria": null,
   "settings_db_analyzer_edit_name_aria": null,
@@ -7437,11 +7286,6 @@
   "settings_host_repeater_arm_ack": null,
   "settings_host_repeater_arm_confirm_button": null,
   "settings_host_repeater_arming": null,
-  "settings_host_repeater_arm_cancel": {
-    "value": "Annuler",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "settings_host_repeater_armed_toast": null,
   "settings_host_repeater_arm_failed": null,
   "settings_host_repeater_disarmed_toast": null,
@@ -7476,16 +7320,6 @@
   },
   "channel_sets_channels_label": null,
   "channel_sets_filter_placeholder": null,
-  "channel_sets_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "channel_sets_cancel": {
-    "value": "Annuler",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "channel_sets_edit": {
     "value": "Modifier",
     "_ai": true,
@@ -7552,11 +7386,6 @@
   "radio_identity_carry_owned": null,
   "radio_identity_carry_note": null,
   "radio_identity_carry_help": null,
-  "radio_identity_confirm": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "radio_identity_loading": null,
   "radio_identity_heading": null,
   "radio_identity_settings_desc": null,
@@ -7619,6 +7448,7 @@
   "mesh_health_tab_loops": null,
   "mesh_health_tab_scope_audit": null,
   "loop_finder_kind_loop": null,
+  "loop_finder_kind_filter_label": null,
   "loop_finder_kind_probable": null,
   "loop_finder_kind_possible": null,
   "loop_finder_kind_loop_hint": null,
@@ -7751,6 +7581,7 @@
   "mesh_filter_bots_difference": null,
   "mesh_filter_trend_heading": null,
   "mesh_filter_trend_counts": null,
+  "mesh_filter_trend_mode_label": null,
   "mesh_filter_trend_share": {
     "value": "Partager",
     "_ai": true,
@@ -8100,12 +7931,9 @@
   "buddy_tip_contacts": null,
   "buddy_tip_node": null,
   "buddy_tip_mesh_health": null,
-  "buddy_tip_mesh_trends": null,
   "buddy_tip_watches": null,
   "buddy_tip_mesh_discovery": null,
   "buddy_tip_snmp": null,
-  "buddy_tip_analyze": null,
-  "buddy_tip_packet_history": null,
   "buddy_tip_manual": null,
   "buddy_tip_knowledge_base": null,
   "buddy_tip_settings": null,
@@ -8154,8 +7982,10 @@
   "buddy_tour_radio_text": null,
   "buddy_tour_sidebar_title": null,
   "buddy_tour_sidebar_text": null,
+  "buddy_tour_sidebar_rail_text": null,
   "buddy_tour_conversations_title": null,
   "buddy_tour_conversations_text": null,
+  "buddy_tour_conversations_rail_text": null,
   "buddy_tour_chat_title": null,
   "buddy_tour_chat_text": null,
   "buddy_tour_chat_header_title": null,
@@ -8371,11 +8201,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "bot_lists_cancel": {
-    "value": "Annuler",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "bot_lists_added_toast": null,
   "bot_lists_not_a_bot_toast": null,
   "settings_bot_lists_heading": null,
@@ -8495,11 +8320,6 @@
     "_seeded": "2026-10-20"
   },
   "bot_list_dialog_remove": null,
-  "bot_list_dialog_save": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "bot_list_dialog_close": {
     "value": "Fermer",
     "_ai": true,
@@ -8823,11 +8643,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "spam_profiles_rename_cancel": {
-    "value": "Annuler",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "spam_profiles_delete": {
     "value": "Supprimer",
     "_ai": true,
@@ -8845,11 +8660,6 @@
   "spam_profile_apply_protect_warning": null,
   "spam_profile_apply_confirm": {
     "value": "Appliquer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "spam_profile_apply_cancel": {
-    "value": "Annuler",
     "_ai": true,
     "_seeded": "2026-10-20"
   },
@@ -9195,11 +9005,6 @@
   "gateway_radio_restarts": null,
   "gateway_radio_waiting_first_connect": null,
   "gateway_add_radio": null,
-  "gateway_save_radio": {
-    "value": "Enregistrer",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "gateway_field_connection": {
     "value": "Connexion",
     "_ai": true,
@@ -9452,7 +9257,6 @@
   "share_insecure_note": null,
   "share_frame_open": null,
   "share_frame_use": null,
-  "share_frame_cancel": null,
   "share_frame_fit": null,
   "share_frame_map_aria": null,
   "share_hide_position": null,
@@ -9574,8 +9378,6 @@
   "perf_load_error": null,
   "perf_loading": null,
   "perf_state_ok": null,
-  "perf_state_degraded": null,
-  "perf_state_critical": null,
   "perf_more_reasons": null,
   "perf_reason_loop_overdue": null,
   "perf_reason_loop_failing": null,
@@ -9887,16 +9689,9 @@
   "wardrive_cov_ignored": null,
   "wardrive_cov_loading": null,
   "wardrive_cov_failed": null,
-  "wardrive_cov_popup_signal": null,
-  "wardrive_cov_popup_driver": null,
-  "wardrive_cov_popup_radio": null,
   "wardrive_cov_popup_id": null,
   "wardrive_cov_popup_role": null,
-  "wardrive_cov_popup_packet": null,
   "wardrive_cov_popup_channel": null,
-  "wardrive_cov_popup_hops": null,
-  "wardrive_cov_popup_heard": null,
-  "wardrive_cov_popup_position": null,
   "wardrive_cov_popup_guess": null,
   "wardrive_cov_popup_no_sender": null,
   "wardrive_cov_ignore_id": null,
@@ -10045,7 +9840,6 @@
   "temp_radio_start": null,
   "temp_radio_save_new_normal": null,
   "temp_radio_restore_now": null,
-  "temp_radio_cancel": null,
   "temp_radio_error_freq": null,
   "temp_radio_error_bw": null,
   "temp_radio_error_sf": null,
@@ -10148,7 +9942,6 @@
   "antenna_test_rf_warning": null,
   "antenna_test_not_connected": null,
   "antenna_test_start": null,
-  "antenna_test_cancel": null,
   "antenna_test_running": null,
   "antenna_test_cancelled": null,
   "antenna_test_failed": null,
@@ -10401,9 +10194,7 @@
   "route_watch_preview_not_heard": null,
   "route_watch_preview_no_days": null,
   "route_watch_preview_days": null,
-  "route_watch_save": null,
   "route_watch_preview": null,
-  "route_watch_cancel": null,
   "path_modal_watch_route_button": null,
   "path_modal_watch_route_title": null,
   "path_modal_watch_route_added": null,
@@ -10506,7 +10297,6 @@
   "dashboards_card_mesh_filter_trend_desc": null,
   "dashboards_edit": null,
   "dashboards_done": null,
-  "dashboards_cancel": null,
   "dashboards_apply": null,
   "dashboards_close": null,
   "dashboards_copy": null,
@@ -10519,7 +10309,6 @@
   "dashboards_delete": null,
   "dashboards_rename_prompt": null,
   "dashboards_name_create": null,
-  "dashboards_name_save": null,
   "dashboards_rename_title": null,
   "dashboards_copy_name": null,
   "dashboards_delete_confirm": null,
@@ -10819,5 +10608,10 @@
   "shortcuts_history": null,
   "shortcuts_key_click": null,
   "shortcuts_key_space": null,
-  "wardrive_cov_more_filters": null
+  "wardrive_cov_more_filters": null,
+  "nav_tool_off_spam_guard": null,
+  "nav_tool_off_wardrive": null,
+  "chat_dm_empty_hint": null,
+  "common_action_failed": null,
+  "common_save": null
 }

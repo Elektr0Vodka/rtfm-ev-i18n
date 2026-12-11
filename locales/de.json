@@ -12,10 +12,6 @@
     "value": "Einstellungen",
     "_ai": true
   },
-  "a11y_back_to_conversations": {
-    "value": "Zurück zu den Unterhaltungen",
-    "_ai": true
-  },
   "a11y_navigation": {
     "value": "Navigation",
     "_ai": true,
@@ -28,11 +24,6 @@
   "nav_settings_heading": {
     "value": "Einstellungen",
     "_ai": true
-  },
-  "nav_back_to_chat": {
-    "value": "Zurück zum Chat",
-    "_ai": true,
-    "_stale": true
   },
   "nav_skip_to_content": {
     "value": "Zum Inhalt springen",
@@ -68,10 +59,6 @@
   },
   "a11y_click_to_copy": {
     "value": "Klicken zum Kopieren",
-    "_ai": true
-  },
-  "a11y_click_to_copy_public_key": {
-    "value": "Klicken, um öffentlichen Schlüssel zu kopieren",
     "_ai": true
   },
   "a11y_conversations_nav": {
@@ -141,14 +128,6 @@
   },
   "a11y_set_regional_override": {
     "value": "Regionalen Override festlegen",
-    "_ai": true
-  },
-  "a11y_switch_to_classic_theme": {
-    "value": "Zum klassischen Design wechseln",
-    "_ai": true
-  },
-  "a11y_switch_to_light_theme": {
-    "value": "Zum hellen Design wechseln",
     "_ai": true
   },
   "a11y_open_theme_settings": {
@@ -390,7 +369,8 @@
   },
   "picture_send_palette": {
     "value": "Farben",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "picture_send_encoding": {
     "value": "Wird kodiert...",
@@ -398,7 +378,8 @@
   },
   "picture_send_too_large": {
     "value": "Dieses Bild passt nicht in {budget} Bytes, auch nicht sehr klein. Versuche weniger Farben oder ein einfacheres Bild.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "picture_send_preview": {
     "value": "Vorschau des Bildes, wie es gesendet wird",
@@ -527,11 +508,6 @@
   },
   "nav_favorite_companions": {
     "value": "Favorisierte Companions",
-    "_ai": true,
-    "_stale": true
-  },
-  "nav_favorite_contacts": {
-    "value": "Favorisierte Kontakte",
     "_ai": true,
     "_stale": true
   },
@@ -956,10 +932,6 @@
     "value": "Warum du dir das merkst (optional)",
     "_ai": true
   },
-  "chat_bookmark_note_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "chat_bookmarked_title": {
     "value": "Lesezeichen",
     "_ai": true
@@ -1041,10 +1013,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "node_apply": {
-    "value": "Anwenden",
-    "_ai": true
-  },
   "node_avg_prefix": {
     "value": "Ø {value}",
     "_ai": true
@@ -1105,14 +1073,6 @@
     "value": "{count} ({percent}%)",
     "_ai": true,
     "_seeded": "2026-10-20"
-  },
-  "node_custom_from": {
-    "value": "Von",
-    "_ai": true
-  },
-  "node_custom_to": {
-    "value": "bis",
-    "_ai": true
   },
   "node_detail_bandwidth": {
     "value": "Bandbreite",
@@ -1265,10 +1225,6 @@
     "value": "Gehörte Nodes",
     "_ai": true,
     "_stale": true
-  },
-  "node_page_title": {
-    "value": "Mein Node",
-    "_ai": true
   },
   "node_path_bearing_pct": {
     "value": "{percent} mit Pfad",
@@ -1474,26 +1430,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "node_window_1d": {
-    "value": "1T",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "node_window_1h": {
-    "value": "1h",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "node_window_1y": {
-    "value": "1J",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "node_window_20m": {
-    "value": "20min",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "time_range_1m": {
     "value": "1min",
     "_ai": true,
@@ -1641,21 +1577,6 @@
     "value": "Pakete, deren Empfang das Funkgerät begonnen hat, aber nicht dekodieren konnte (CRC- oder Header-Fehler), aus den Paketstatistiken des Companions. Benötigt Firmware v1.12 oder neuer. Auf OpenHop-Knoten stammt dies stattdessen aus dem CRC-Fehlerverlauf des Funkgeräts über die OpenHop-API, die dafür konfiguriert sein muss.",
     "_ai": true
   },
-  "node_window_30d": {
-    "value": "30T",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "node_window_6h": {
-    "value": "6h",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "node_window_7d": {
-    "value": "7T",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "node_window_custom_range": {
     "value": "Benutzerdefinierter Zeitraum",
     "_ai": true
@@ -1666,10 +1587,6 @@
   },
   "nav_mesh_health": {
     "value": "Mesh-Zustand",
-    "_ai": true
-  },
-  "nav_mesh_trends": {
-    "value": "Mesh-Trends",
     "_ai": true
   },
   "nav_watches": {
@@ -1811,7 +1728,8 @@
   },
   "fleet_field_org_serial": {
     "value": "Seriennummer der Organisation",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "fleet_field_hw_serial": {
     "value": "Hardware-Seriennummer",
@@ -1873,10 +1791,6 @@
   },
   "fleet_asset_load_failed": {
     "value": "Dieses Gerät konnte nicht geladen werden: {error}",
-    "_ai": true
-  },
-  "fleet_save": {
-    "value": "Speichern",
     "_ai": true
   },
   "fleet_saving": {
@@ -2321,7 +2235,8 @@
   },
   "fleet_vault_export_hint": {
     "value": "Die Exportdatei enthält jedes Geheimnis, verschlüsselt mit einer Passphrase, die du für diese Datei wählst. Der Import speichert die Geheimnisse bei den Geräten mit demselben öffentlichen Schlüssel oder derselben Seriennummer der Organisation.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "fleet_vault_export_passphrase": {
     "value": "Passphrase der Datei",
@@ -3746,11 +3661,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "mesh_health_col_adverts": {
-    "value": "Adverts",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "mesh_health_col_direct": {
     "value": "Direkt",
     "_ai": true
@@ -4130,6 +4040,10 @@
     "value": "3 Byte",
     "_ai": true
   },
+  "mesh_health_pc_width_label": {
+    "value": "Präfixbreite",
+    "_ai": true
+  },
   "mesh_health_pc_stat_total": {
     "value": "Knoten mit vollem Schlüssel",
     "_ai": true
@@ -4140,10 +4054,6 @@
   },
   "mesh_health_pc_stat_colliding_nodes": {
     "value": "Knoten in Kollisionen",
-    "_ai": true
-  },
-  "mesh_health_pc_col_prefix": {
-    "value": "Präfix",
     "_ai": true
   },
   "mesh_health_pc_col_nodes": {
@@ -4168,7 +4078,8 @@
   },
   "mesh_health_pc_matrix_note": {
     "value": "Jede Zelle ist eine Erste-Byte-Gruppe; die Farbe zeigt die schlimmste Kollision darin bei dieser Breite. Klicke auf eine Zelle, um die Liste unten zu filtern.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_pc_legend_available": {
     "value": "Verfügbar",
@@ -4950,7 +4861,8 @@
   },
   "settings_chat_parse_pubkeys_desc": {
     "value": "64-stellige öffentliche Schlüssel erkennen und einem Kontakt oder einer Analyzer-Suche zuordnen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_chat_parse_coordinates_label": {
     "value": "Koordinaten erkennen",
@@ -5722,7 +5634,7 @@
     "_ai": true
   },
   "chat_analyzer_lookup_choose_title": {
-    "value": "Im Analyzer nachschlagen: öffnet die Kontaktinfo, in der jede eingerichtete Website steht",
+    "value": "Analyzer in der Kontaktinfo auswählen",
     "_ai": true
   },
   "packet_lookup_sender_label": {
@@ -6093,10 +6005,6 @@
     "value": "Abfrage fehlgeschlagen: {error}",
     "_ai": true
   },
-  "snmp_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "snmp_saving": {
     "value": "Wird gespeichert...",
     "_ai": true
@@ -6393,7 +6301,8 @@
   },
   "snmp_group_neighbours": {
     "value": "Nachbarn",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "snmp_field_battery_mv": {
     "value": "Akku",
@@ -6517,7 +6426,8 @@
   },
   "snmp_field_neighbour_count": {
     "value": "Nachbarn",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "snmp_intro_companion": {
     "value": "Einen Companion über dein Netzwerk abfragen. Schalte seinen SNMP-Agent mit set snmp on ein (meshcomod-Firmware) und gib seine IP-Adresse oder seinen Hostnamen ein. Dieser Server muss ihn per UDP erreichen können.",
@@ -7969,7 +7879,8 @@
   },
   "settings_customisation": {
     "value": "Personalisierung",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_crt_effects_legend": {
     "value": "CRT-Bildschirmeffekte",
@@ -7997,11 +7908,13 @@
   },
   "settings_crt_map_tint": {
     "value": "Karte in der CRT-Farbe einfaerben",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_crt_map_tint_hint": {
     "value": "Faerbt die Nova-Dark-Kartenebene passend zur gewaehlten Phosphorfarbe. Gilt nur, solange Nova Dark die gewaehlte Kartenebene ist.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_branding_heading": {
     "value": "Branding",
@@ -8010,7 +7923,8 @@
   },
   "settings_branding_description": {
     "value": "Passe den App-Namen und das Symbol in der oberen Leiste und im Browser-Tab an. Fuer alle mit dieser Instanz verbundenen Geraete gemeinsam.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_branding_name_label": {
     "value": "App-Name",
@@ -8290,7 +8204,8 @@
   },
   "settings_chat_markup_desc": {
     "value": "Zeigt Textformatierung, die andere Apps senden (etwa MeshCore Open): **fett**, __kursiv__, _unterstrichen_, ~~durchgestrichen~~, ```mono``` und Farbtags wie [r]rot[/r], dazu Zitat-Antworten als Zitat über der Antwort. Ausschalten, um Nachrichten genau wie empfangen zu sehen, mit allen Zeichen. Standardmäßig aktiviert.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "chat_quote_not_found": {
     "value": "Zitierte Nachricht hier nicht gefunden",
@@ -8370,7 +8285,8 @@
   },
   "settings_cvd_mode_label": {
     "value": "Farbenblind-Modus",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_cvd_mode_off": {
     "value": "Aus",
@@ -8390,7 +8306,8 @@
   },
   "settings_cvd_mode_help": {
     "value": "Ersetzt Status-, Karten- und Diagrammfarben durch Farben, die diese Art des Farbsehens unterscheiden kann. Funktioniert mit jedem Theme, nur für diesen Browser.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_reading_font_label": {
     "value": "Leseschrift",
@@ -8736,10 +8653,6 @@
     "value": "Fahrer hören innerhalb von 10 Minuten auf, an {name} weiterzuleiten. Was sie schon gesendet haben, bleibt beim Broker.",
     "_ai": true
   },
-  "settings_wardrive_brokers_remove_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "settings_wardrive_brokers_remove_confirm": {
     "value": "Broker entfernen",
     "_ai": true
@@ -8827,54 +8740,14 @@
   },
   "settings_wardrive_calibration_desc": {
     "value": "Wird zu jedem RSSI addiert, den die Wardrive-Seite einfärbt (-30 bis 30), für Funkgeräte, die zu hoch oder zu niedrig messen. Angezeigte, gespeicherte und weitergeleitete Werte bleiben gemessen. Fahrer stellen ihr eigenes Dämpfungsglied auf der Seite ein.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "wardrive_page_title": null,
-  "wardrive_map_heading": {
-    "value": "Karte",
-    "_ai": true
-  },
-  "wardrive_map_show": {
-    "value": "Karte zeigen",
-    "_ai": true
-  },
-  "wardrive_map_hide": {
-    "value": "Karte ausblenden",
-    "_ai": true
-  },
-  "wardrive_map_window": {
-    "value": "Zeitfenster",
-    "_ai": true
-  },
-  "wardrive_map_window_24h": {
-    "value": "Letzte 24 Stunden",
-    "_ai": true
-  },
-  "wardrive_map_window_7d": {
-    "value": "Letzte 7 Tage",
-    "_ai": true
-  },
-  "wardrive_map_window_30d": {
-    "value": "Letzte 30 Tage",
-    "_ai": true
-  },
   "wardrive_map_loading": {
     "value": "Wird geladen",
     "_ai": true
   },
-  "wardrive_map_empty": {
-    "value": "In diesem Zeitfenster ist noch nichts gespeichert.",
-    "_ai": true
-  },
-  "wardrive_map_truncated": {
-    "value": "Nur die neuesten Empfänge werden gezeigt.",
-    "_ai": true
-  },
-  "wardrive_map_counts": {
-    "value": "{obs} Empfänge, {tracks} Track-Intervalle",
-    "_ai": true
-  },
-  "wardrive_map_legend": null,
   "wardrive_map_unknown": {
     "value": "unbekannt",
     "_ai": true
@@ -8901,10 +8774,6 @@
     "_ai": true
   },
   "wardrive_popup_hops": null,
-  "wardrive_popup_heard_via": {
-    "value": "Gehört über",
-    "_ai": true
-  },
   "wardrive_popup_position": null,
   "wardrive_popup_hash": null,
   "wardrive_popup_published": {
@@ -8928,10 +8797,6 @@
       "one": "{count} Byte",
       "other": "{count} Bytes"
     },
-    "_ai": true
-  },
-  "wardrive_map_aria": {
-    "value": "Wardrive-Karte",
     "_ai": true
   },
   "wardrive_map_all_users": {
@@ -9109,10 +8974,6 @@
   },
   "wardrive_page_stop": {
     "value": "Fahrt beenden",
-    "_ai": true
-  },
-  "wardrive_page_start_needs": {
-    "value": "Zum Starten: anmelden, ein Funkgerät deines Kontos verbinden und eine Position wählen.",
     "_ai": true
   },
   "wardrive_page_heard": {
@@ -9360,7 +9221,8 @@
   },
   "wardrive_page_hud_offset_title": {
     "value": "Farben liegen {offset} dB neben dem gemessenen Wert (Kalibrierung und Dämpfungsglied)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "wardrive_page_hud_trend_warmer": {
     "value": "Wärmer: {delta} dB stärker als die drei Messungen davor",
@@ -9380,7 +9242,8 @@
   },
   "wardrive_page_attenuator_hint": {
     "value": "Sitzt ein Dämpfungsglied zwischen Funkgerät und Antenne, wähle seinen Wert: Farben, Sechsecke und Säulen rechnen den Verlust wieder hinzu. Die angezeigten Zahlen und der Ton bleiben gemessen; Gespeichertes und Weitergeleitetes ändert sich nicht.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "wardrive_page_attenuator_none": {
     "value": "Keins",
@@ -9664,7 +9527,8 @@
   },
   "wardrive_page_filters_desc": {
     "value": "Was Karte, Log und HUD zeigen. Alle zeigt alles im Zeitfenster und graut aus, was die Filter weglassen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "wardrive_page_filters_window": {
     "value": "Zeitfenster",
@@ -10287,10 +10151,6 @@
   },
   "settings_openhop_status_unconfigured": {
     "value": "Noch nicht konfiguriert.",
-    "_ai": true
-  },
-  "settings_openhop_save": {
-    "value": "Speichern",
     "_ai": true
   },
   "settings_openhop_save_failed": {
@@ -11876,10 +11736,6 @@
     "value": "Gesendeten Namen verwenden",
     "_ai": true
   },
-  "contacts_page_rename_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "contacts_page_rename_failed": {
     "value": "Kontakt konnte nicht umbenannt werden",
     "_ai": true
@@ -12763,7 +12619,7 @@
     "_ai": true
   },
   "settings_fanout_map_dry_run_on_desc": {
-    "value": "Es werden keine Uploads gesendet. Überprüfen Sie die Backend-Protokolle, um sicherzustellen, dass die Payload korrekt aussieht, bevor Sie das Live-Senden aktivieren.",
+    "value": "Es werden keine Uploads gesendet. Überprüfen Sie die Backend-Protokolle (Log-Level DEBUG zeigt die vollständige Payload), um sicherzustellen, dass sie korrekt aussieht, bevor Sie das Live-Senden aktivieren.",
     "_ai": true
   },
   "settings_fanout_map_dry_run_off_desc": {
@@ -12776,7 +12632,7 @@
     "_stale": true
   },
   "settings_fanout_map_dry_run_desc": {
-    "value": "Wenn aktiviert, werden Upload-Payloads auf INFO-Ebene protokolliert, aber nicht gesendet. Deaktivieren Sie dies, sobald Sie bestätigt haben, dass die protokollierte Ausgabe korrekt aussieht.",
+    "value": "Wenn aktiviert, wird nichts gesendet: Jeder Upload wird auf INFO-Ebene protokolliert, die vollständige Payload auf DEBUG-Ebene. Deaktivieren Sie dies, sobald Sie bestätigt haben, dass die protokollierte Ausgabe korrekt aussieht.",
     "_ai": true
   },
   "settings_fanout_map_api_url_label": {
@@ -13788,7 +13644,7 @@
     "_ai": true
   },
   "repeater_history_explanation_link_label": {
-    "value": "Einstellungen → Radio-App-Verwaltung",
+    "value": "Einstellungen → Kontakte und Kanäle",
     "_ai": true
   },
   "repeater_history_no_data": {
@@ -14477,10 +14333,6 @@
     "value": "Filter",
     "_ai": true
   },
-  "packet_filters_active_count": {
-    "value": "{count} aktiv",
-    "_ai": true
-  },
   "packet_filters_modal_title": {
     "value": "Paketfilter",
     "_ai": true
@@ -14503,10 +14355,6 @@
   },
   "packet_filter_done": {
     "value": "Fertig",
-    "_ai": true
-  },
-  "packet_filter_select_none": {
-    "value": "nichts auswählen",
     "_ai": true
   },
   "packet_group_by_hash_label": {
@@ -14606,21 +14454,6 @@
     "value": "Statistiken werden erfasst seit {timestamp}",
     "_ai": true
   },
-  "packet_show_filters_button": {
-    "value": "Filter anzeigen",
-    "_ai": true,
-    "_stale": true
-  },
-  "packet_show_stats_button": {
-    "value": "Statistiken anzeigen",
-    "_ai": true,
-    "_stale": true
-  },
-  "packet_hide_stats_button": {
-    "value": "Statistiken ausblenden",
-    "_ai": true,
-    "_stale": true
-  },
   "packet_sound": {
     "value": "Ton",
     "_ai": true
@@ -14665,26 +14498,6 @@
   },
   "packet_window_label": {
     "value": "Zeitfenster",
-    "_ai": true
-  },
-  "packet_stats_window_aria": {
-    "value": "Statistik-Zeitfenster",
-    "_ai": true
-  },
-  "packet_window_1m": {
-    "value": "1 Min",
-    "_ai": true
-  },
-  "packet_window_5m": {
-    "value": "5 Min",
-    "_ai": true
-  },
-  "packet_window_10m": {
-    "value": "10 Min",
-    "_ai": true
-  },
-  "packet_window_30m": {
-    "value": "30 Min",
     "_ai": true
   },
   "packet_window_session": {
@@ -15153,46 +14966,13 @@
     "value": "älter",
     "_ai": true
   },
-  "map_packet_legend_ad": {
-    "value": "Ad",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "map_packet_legend_ch": {
-    "value": "Ch",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
   "map_packet_legend_dm": {
     "value": "DM",
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "map_packet_legend_ack": {
-    "value": "ACK",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "map_repeater_legend": {
-    "value": "Repeater",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "map_since_group_aria": {
-    "value": "Knoten anzeigen, gehört seit",
-    "_ai": true
-  },
   "map_since_label": {
     "value": "Seit",
-    "_ai": true
-  },
-  "map_preset_7d": {
-    "value": "7 T",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "map_preset_all": {
-    "value": "Alle",
     "_ai": true
   },
   "map_custom_button": {
@@ -15344,10 +15124,6 @@
     "value": "Passiver Filter: zeigt nur Knoten, die seit dem Einschalten in Live-Paketen gehört wurden. Es wird nichts gesendet oder angefragt.",
     "_ai": true
   },
-  "map_aria_label": {
-    "value": "Karte mit Standorten der Mesh-Knoten",
-    "_ai": true
-  },
   "map_open_conversation_title": {
     "value": "Unterhaltung mit {name} öffnen",
     "_ai": true
@@ -15358,18 +15134,6 @@
   },
   "map_never_heard": {
     "value": "Von diesem Server nie gehört",
-    "_ai": true
-  },
-  "map_telemetry_battery": {
-    "value": "Batterie: {value}",
-    "_ai": true
-  },
-  "map_telemetry_temperature": {
-    "value": "Temperatur: {value}",
-    "_ai": true
-  },
-  "map_telemetry_age": {
-    "value": "Telemetrie vor {age}",
     "_ai": true
   },
   "map_telemetry_show_history": {
@@ -15436,7 +15200,8 @@
   },
   "map_popup_route_direct": {
     "value": "Direkter Nachbar",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "map_popup_route_hops": {
     "plural": {
@@ -15765,7 +15530,8 @@
   },
   "map_guessed_locations_help": {
     "value": "Geschätzte Positionen für Knoten ohne gesendeten oder manuellen Standort, basierend auf dem/den nächstgelegenen lokalisierten Repeater(n) in ihren bekannten Advert-Pfaden, oder dem Standort deines eigenen Funkgeräts für direkt gehörte Knoten. Auf jeder Zoomstufe sichtbar, für Knoten, die in den letzten 24 Stunden empfangen wurden, beschriftet wie andere Knoten (Karteneinstellung Beschriftungen). Wird nie gespeichert, exportiert oder irgendwohin gesendet.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "map_guessed_locations_count": {
     "value": "{count} geschätzt auf der Karte.",
@@ -15887,7 +15653,8 @@
   },
   "map_relay_signal_help": {
     "value": "Ringe um die Relays, die im gewählten Zeitfenster geflutete Pakete an dein Funkgerät weitergaben. Farbe = durchschnittlicher SNR, den dein Funkgerät gemessen hat (Bernstein niedrig, Blau mittel, Grün hoch); Größe = empfangene Kopien. Dieselben Daten wie Mesh Health > Empfang je Relay; standardmäßig 48 h gespeichert.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "map_relay_signal_count": {
     "value": "{count} Relays auf der Karte.",
@@ -15925,56 +15692,6 @@
     "value": "Geringere Zuverlässigkeit: nur direkt gehört, kann also überall in Funkreichweite deines Funkgeräts sein",
     "_ai": true
   },
-  "map_contact_count": {
-    "plural": {
-      "one": "{count} Kontakt",
-      "other": "{count} Kontakte"
-    },
-    "_ai": true
-  },
-  "map_nodes_discovered_live": {
-    "plural": {
-      "one": "{count} Knoten aus Live-Verkehr entdeckt",
-      "other": "{count} Knoten aus Live-Verkehr entdeckt"
-    },
-    "_ai": true
-  },
-  "map_showing_heard": {
-    "value": "Zeigt {contacts} gehört {since}{plusFocused}",
-    "_ai": true
-  },
-  "map_plus_focused_contact": {
-    "value": " plus den fokussierten Kontakt",
-    "_ai": true
-  },
-  "map_since_any_time": {
-    "value": "zu jeder Zeit",
-    "_ai": true
-  },
-  "map_since_absolute": {
-    "value": "seit {date}",
-    "_ai": true
-  },
-  "map_since_relative": {
-    "value": "in den letzten {window}",
-    "_ai": true
-  },
-  "map_since_window_1h": {
-    "value": "1 Stunde",
-    "_ai": true
-  },
-  "map_since_window_1d": {
-    "value": "24 Stunden",
-    "_ai": true
-  },
-  "map_since_window_3d": {
-    "value": "3 Tagen",
-    "_ai": true
-  },
-  "map_since_window_7d": {
-    "value": "7 Tagen",
-    "_ai": true
-  },
   "map_tile_layer_light": {
     "value": "Hell (OpenStreetMap)",
     "_ai": true
@@ -16000,10 +15717,6 @@
     "value": "Satellit (Esri)",
     "_ai": true
   },
-  "map_layers": {
-    "value": "Ebenen",
-    "_ai": true
-  },
   "map_basemap_label": {
     "value": "Basiskarte",
     "_ai": true
@@ -16025,10 +15738,6 @@
     "value": "3D",
     "_ai": true,
     "_seeded": "2026-10-20"
-  },
-  "map_tilt_label": {
-    "value": "Neigung (3D)",
-    "_ai": true
   },
   "map_buildings_label": {
     "value": "3D-Gebäude",
@@ -16060,7 +15769,8 @@
   },
   "map_screensaver_help": {
     "value": "Umkreisen kreist um den ausgewählten Knoten (offenes Popup) oder die Kartenmitte. Überflug gleitet zwischen empfangenen Knoten auf der Karte. Jede Maus-, Tasten- oder Toucheingabe beendet ihn und stellt deine Ansicht wieder her.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "map_node_size_label": {
     "value": "Punktgröße",
@@ -16983,10 +16693,6 @@
     "value": "Konfiguration hat {{count}} Fehler.",
     "_ai": true
   },
-  "openhop_config_warnings": {
-    "value": "{{count}} Warnung(en).",
-    "_ai": true
-  },
   "openhop_config_radio_title": {
     "value": "Funkparameter",
     "_ai": true
@@ -17199,10 +16905,6 @@
     "value": "Keine Protokollausgabe.",
     "_ai": true
   },
-  "openhop_plugin_settings_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "openhop_plugin_settings_save_restart": {
     "value": "Speichern und neu starten",
     "_ai": true
@@ -17230,15 +16932,6 @@
   "openhop_catalogue_installed": {
     "value": "Installiert",
     "_ai": true
-  },
-  "openhop_catalogue_category": {
-    "value": "Kategorie",
-    "_ai": true
-  },
-  "openhop_catalogue_repo": {
-    "value": "Repository",
-    "_ai": true,
-    "_seeded": "2026-10-20"
   },
   "openhop_catalogue_refresh": {
     "value": "Katalog aktualisieren",
@@ -17425,7 +17118,8 @@
   },
   "openhop_scopes_title": {
     "value": "Nachbar-Scopes",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "openhop_scopes_served": {
     "value": "Angebotene Scopes",
@@ -17433,7 +17127,8 @@
   },
   "openhop_scopes_pubkey": {
     "value": "Öffentlicher Schlüssel des Nachbarn (64 Hex)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "openhop_scopes_query": {
     "value": "Scopes abfragen",
@@ -17482,7 +17177,8 @@
   },
   "openhop_mqtt_publish": {
     "value": "Nachbarn jetzt veröffentlichen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "openhop_mqtt_publish_note": {
     "value": "Das Veröffentlichen startet einen Erkennungs- und Publikationszyklus, der Minuten dauert.",
@@ -17539,10 +17235,6 @@
   },
   "openhop_pubkeys": {
     "value": "Pubkey-Gruppen",
-    "_ai": true
-  },
-  "openhop_group_new": {
-    "value": "Neue Gruppe",
     "_ai": true
   },
   "openhop_group_id": {
@@ -17685,10 +17377,6 @@
   },
   "openhop_rule_save": {
     "value": "Regel speichern",
-    "_ai": true
-  },
-  "openhop_rule_cancel": {
-    "value": "Abbrechen",
     "_ai": true
   },
   "openhop_rule_prob": {
@@ -17986,10 +17674,6 @@
     "value": "Herunterladen",
     "_ai": true
   },
-  "settings_tiles_download_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "settings_tiles_download_failed": {
     "value": "Gebietsdownload fehlgeschlagen",
     "_ai": true
@@ -18012,7 +17696,8 @@
   },
   "settings_tiles_download_state_cancelled": {
     "value": "Abgebrochen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_tiles_download_state_error": {
     "value": "Fehler",
@@ -18043,11 +17728,6 @@
   "settings_handy_sync_desc": {
     "value": "Übernehmen setzt die zugehörige Synchronisations-URL, die der Datenbankbereich verwendet.",
     "_ai": true
-  },
-  "settings_handy_links_heading": {
-    "value": "Referenzlinks",
-    "_ai": true,
-    "_stale": true
   },
   "settings_handy_sync_region_label": {
     "value": "Regionen-Scopes",
@@ -18276,14 +17956,6 @@
     "value": "Node-API-URL-Vorlage ({pubkey}, optional, JSON-Endpunkt für die Namensauflösung)",
     "_ai": true
   },
-  "settings_handy_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
-  "settings_handy_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "settings_handy_err_label": {
     "value": "Bezeichnung ist erforderlich",
     "_ai": true
@@ -18393,10 +18065,6 @@
   },
   "search_load_more": {
     "value": "Weitere Ergebnisse laden",
-    "_ai": true
-  },
-  "cracker_max_length_label": {
-    "value": "Maximale Länge:",
     "_ai": true
   },
   "cracker_retry_failed_label": {
@@ -18850,10 +18518,6 @@
   },
   "chat_words_live_help": {
     "value": "Ein Wort gilt als neu, wenn keine deiner hochgeladenen oder gelernten Wortlisten es enthält. Wörter bestehen aus Kleinbuchstaben a-z, 0-9 und -, 2 bis 30 Zeichen; Buchstaben mit Akzent werden umgewandelt (zürich wird zurich). Die mitgelieferten englischen und niederländischen Listen liegen im Browser, daher prüft das Live-Lernen sie nicht; nutze beim Prüfen \"Wörter ausblenden, die die Suche schon kennt\".",
-    "_ai": true
-  },
-  "chat_words_save": {
-    "value": "Speichern",
     "_ai": true
   },
   "chat_words_saved": {
@@ -19703,10 +19367,6 @@
     "value": "Privat (vom Export ausschließen)",
     "_ai": true
   },
-  "channel_registry_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "channel_registry_geo_detected": {
     "value": "Erkannt",
     "_ai": true
@@ -19813,14 +19473,6 @@
   },
   "channel_registry_add_to_channels_button_selected": {
     "value": "Hinzufügen ({count})",
-    "_ai": true
-  },
-  "channel_registry_add_to_channels_title_all": {
-    "value": "Alle Kanäle zur App hinzufügen, damit ihr Verkehr sichtbar ist",
-    "_ai": true
-  },
-  "channel_registry_add_to_channels_title_filtered": {
-    "value": "{count} gefilterte Kanäle zur App hinzufügen, damit ihr Verkehr sichtbar ist",
     "_ai": true
   },
   "channel_registry_add_to_channels_title_selected": {
@@ -20728,7 +20380,8 @@
   },
   "path_modal_route_map_all_description": {
     "value": "Alle Routen, über die diese Nachricht ankam, zusammen auf einer Karte. Jede Route hat eine eigene Farbe.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "path_map_route_legend": {
     "value": "Route {n} ({hops} Hops)",
@@ -21444,10 +21097,6 @@
     "value": "Analyzer-Website {name} bearbeiten",
     "_ai": true
   },
-  "settings_db_analyzer_save_button": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "settings_db_analyzer_save_aria": {
     "value": "Analyzer-Website {name} speichern",
     "_ai": true
@@ -21606,7 +21255,8 @@
   },
   "settings_db_restore_cancelled": {
     "value": "Bereitgestellte Wiederherstellung abgebrochen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_db_restore_result_ok": {
     "value": "{name} um {time} wiederhergestellt. Die vorherige Datenbank wurde unter {path} gesichert.",
@@ -22156,7 +21806,8 @@
   },
   "settings_host_repeater_intro": {
     "value": "RTFM-EV kann selbst der Repeater für dieses Funkgerät sein, wie OpenHop: Jedes empfangene Paket wird mit den Regeln unten beurteilt. Der Schattenmodus zählt nur, was er weiterleiten würde, und leitet nie weiter (nur die optionale Nachbarabfrage sendet); der scharfe Modus (unten) leitet wirklich weiter und braucht den Server-Schalter, den Admin-Schalter und deine Bestätigung.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_openhop_disabled": {
     "value": "Nicht verfügbar: Dies ist ein OpenHop-Radio, und OpenHop wiederholt Pakete bereits selbst. Nutze die OpenHop-Einstellungen für Modus und Richtlinie.",
@@ -22212,7 +21863,8 @@
   },
   "settings_host_repeater_shadow_desc": {
     "value": "Jedes empfangene Paket bewerten und Statistiken führen. Leitet nie weiter; nur die optionale Nachbarabfrage unten sendet. Läuft, solange der Repeater nicht scharf ist.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_admin_label": {
     "value": "Admin-Schalter",
@@ -22269,7 +21921,8 @@
   },
   "settings_host_repeater_rx_delay_base_hint": {
     "value": "0 = aus. Ein schwacher Empfang wartet (Basis ^ (0,85 - Score) - 1) x Sendezeit, bevor er bewertet wird, damit Nachbarn mit besserem Empfang zuerst weiterleiten; die Repeater-Firmware verwendet 10, wenn dies aktiv ist.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_use_score_for_tx": {
     "value": "Kürzere Sendeverzögerung bei starkem Empfang",
@@ -22709,11 +22362,13 @@
   },
   "settings_host_repeater_stats_echo_gap": {
     "value": "Zeit bis ein Nachbar weiterleitete:",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_stats_echo_order": {
     "value": "Nachbar leitete weiter, bevor unsere Weiterleitung gesendet worden wäre: {before}, danach: {after}",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_stats_airtime": {
     "value": "Weiterleitungs-Sendezeit: {minute} in der letzten Minute (Budget {budget}), {hour} in der letzten Stunde ({percent}%)",
@@ -22801,7 +22456,8 @@
   },
   "settings_host_repeater_stats_rx_delay_summary": {
     "value": "{held} schwache Floods zurückgehalten; {yielded} wurden zuerst von einem Nachbarn weitergeleitet; {pending} warten noch",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_stats_advert_limiter": {
     "value": "Advert-Limit: {allowed} erlaubt, {dropped} verworfen, {tracked} Knoten verfolgt",
@@ -23127,10 +22783,6 @@
     "value": "Wird scharfgeschaltet...",
     "_ai": true
   },
-  "settings_host_repeater_arm_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "settings_host_repeater_armed_toast": {
     "value": "Host-Repeater scharf: Live-Wiederholen ist an",
     "_ai": true
@@ -23236,14 +22888,6 @@
   },
   "channel_sets_filter_placeholder": {
     "value": "Kanäle filtern",
-    "_ai": true
-  },
-  "channel_sets_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
-  "channel_sets_cancel": {
-    "value": "Abbrechen",
     "_ai": true
   },
   "channel_sets_edit": {
@@ -23464,10 +23108,6 @@
     "value": "Nichts wird verschoben oder gelöscht. Du kannst das später unter Einstellungen > Radio > Funkgeräte ändern oder rückgängig machen.",
     "_ai": true
   },
-  "radio_identity_confirm": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "radio_identity_loading": {
     "value": "Funkgeräte werden geladen...",
     "_ai": true
@@ -23635,6 +23275,10 @@
     "value": "Schleife",
     "_ai": true
   },
+  "loop_finder_kind_filter_label": {
+    "value": "Nach Art filtern",
+    "_ai": true
+  },
   "loop_finder_kind_probable": {
     "value": "Wahrscheinlich",
     "_ai": true
@@ -23649,7 +23293,8 @@
   },
   "loop_finder_kind_probable_hint": {
     "value": "Mehrere bekannte Knoten haben die ID; einer bleibt übrig, nachdem die zu weit von ihren Nachbarn im Pfad entfernten wegfallen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "loop_finder_kind_possible_hint": {
     "value": "Eine 1-Byte-ID, eine ID ohne bekannten Knoten oder mehr als ein verbleibender Kandidat. Es können zwei verschiedene Knoten sein.",
@@ -23835,7 +23480,8 @@
   },
   "scope_audit_status_ok_hint": {
     "value": "Jede von ihm gehörte Region ist angegeben, und jede angegebene Region, die wir erkennen können, wurde gehört.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "scope_audit_status_no_traffic_hint": {
     "value": "Er hat eine Liste, aber keine Transport-Flood-Kopie in diesem Zeitraum kam von ihm.",
@@ -23870,7 +23516,8 @@
   },
   "scope_audit_declared_not_checkable": {
     "value": "Nicht in den bekannten Regionen, daher kann ihr Verkehr nicht erkannt werden",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "scope_audit_declared_not_seen": {
     "value": "Angegeben, aber in diesem Zeitraum nie von diesem Repeater gehört",
@@ -23992,7 +23639,8 @@
   },
   "fuota_tile_senders": {
     "value": "Sendende Nachbarn",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "fuota_tile_airtime": {
     "value": "Geschätzte Sendezeit",
@@ -24045,7 +23693,8 @@
   },
   "fuota_visibility_note": {
     "value": "FUOTA-Pakete werden nie weitergeleitet, daher erscheinen hier nur direkte Nachbarn. Ein Standard-Companion gibt dieser App Pakete von höchstens {bytes} Bytes weiter, volle Datenfragmente (186 Bytes) erscheinen daher nicht.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "fuota_unique_note": {
     "value": "Die Zahlen sind eindeutige Pakete: identische Wiederholungen werden einmal gespeichert, Zahlen und geschätzte Sendezeit sind daher Untergrenzen.",
@@ -24149,6 +23798,10 @@
   },
   "mesh_filter_trend_counts": {
     "value": "Anzahl",
+    "_ai": true
+  },
+  "mesh_filter_trend_mode_label": {
+    "value": "Anzahl oder Anteil anzeigen",
     "_ai": true
   },
   "mesh_filter_trend_share": {
@@ -24586,7 +24239,8 @@
   },
   "mesh_health_po_note": {
     "value": "Unbekannt (keine Einstellung und kein Hinweis im Namen) zählt wie Netz als ausfallend, und Solar wird mit Akku angenommen. Links stammen aus Advert-Pfaden, die im gewählten Zeitraum zwischen Knoten mit Standort gehört wurden, daher erscheint ein Überlebender ohne Nachbarn mit Standort als isoliert.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "mesh_health_po_status_label": {
     "value": "Status",
@@ -24754,19 +24408,23 @@
   },
   "settings_host_repeater_neighbors_heading": {
     "value": "Nachbarabfrage",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_neighbors_desc": {
     "value": "Der Host-Repeater führt eine Tabelle der Repeater, die er direkt hört (Zero-Hop-Adverts), wie ein DMC-Observer-Repeater. Die Abfrage aktualisiert sie und fragt jeden Nachbarn nach seinen Flood-Regionen; das MQTT-Fanout kann die Tabelle als neighbors-Topic veröffentlichen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_neighbors_poll": {
     "value": "Nachbarn regelmäßig abfragen (sendet)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_neighbors_poll_desc": {
     "value": "Sendet ein Zero-Hop-Repeater-Discover, dann eine direkte Regionsanfrage pro Nachbar. Läuft, solange der Host-Repeater im Shadow- oder Armed-Modus ist, auch im Shadow-Modus. Standardmäßig aus.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_neighbors_interval": {
     "value": "Abfrageintervall (Stunden)",
@@ -24834,11 +24492,13 @@
   },
   "settings_host_repeater_neighbors_stats": {
     "value": "Nachbarn: {count}",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_neighbors_polling": {
     "value": "Nachbarn werden gerade abgefragt...",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_host_repeater_neighbors_poll_summary": {
     "value": "Letzte Abfrage {last}, nächste {next}: {discovered} antworteten auf Discover, {responded}/{queried} sendeten Regionen",
@@ -24900,11 +24560,13 @@
   },
   "settings_fanout_publish_own_neighbors": {
     "value": "Eigene Nachbarn veröffentlichen (neighbors-Topic)",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_publish_own_neighbors_desc": {
     "value": "Die Nachbartabelle dieses Nodes vom Host-Repeater, einmal nach jeder abgeschlossenen Nachbarabfrage veröffentlicht (Einstellungen > Host-Repeater > Nachbarabfrage). Nur solange der Host-Repeater im Shadow- oder Armed-Modus ist. Standardmäßig aus.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_fanout_publish_snmp_telemetry": {
     "value": "Per SNMP gelesene Telemetrie einschließen",
@@ -24920,7 +24582,8 @@
   },
   "settings_host_repeater_no_forward_poll": {
     "value": "Es wird nichts weitergeleitet. Die Nachbarabfrage sendet alle {hours} h.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "nav_knowledge_base": {
     "value": "Wissensdatenbank",
@@ -25085,10 +24748,6 @@
     "value": "Mesh-Zustand zeigt, wie es dem Mesh geht.",
     "_ai": true
   },
-  "buddy_tip_mesh_trends": {
-    "value": "Mesh-Trends zeigt, wie sich das Mesh im Lauf der Zeit verändert.",
-    "_ai": true
-  },
   "buddy_tip_watches": {
     "value": "Beobachtung behält die gewählten Knoten im Auge und listet ihre Meldungen.",
     "_ai": true
@@ -25101,14 +24760,6 @@
     "value": "SNMP zeigt alle Nodes, die du über dein Netzwerk abfragst, nebeneinander.",
     "_ai": true
   },
-  "buddy_tip_analyze": {
-    "value": "Füge hier ein Rohpaket ein, um es zu dekodieren.",
-    "_ai": true
-  },
-  "buddy_tip_packet_history": {
-    "value": "Im Paketverlauf kannst du gespeicherte Pakete durchsehen.",
-    "_ai": true
-  },
   "buddy_tip_manual": {
     "value": "Sieht aus, als würdest du das Handbuch lesen. Sehr gut!",
     "_ai": true
@@ -25119,7 +24770,7 @@
     "_stale": true
   },
   "buddy_tip_settings": {
-    "value": "Sieht aus, als würdest du Einstellungen ändern. Einstellungen unter Lokale Konfiguration gelten nur für diesen Browser.",
+    "value": "Sieht aus, als würdest du Einstellungen ändern. Die Etiketten zeigen, wo Einstellungen gespeichert werden: Dieser Browser, Server oder Funkgerät.",
     "_ai": true
   },
   "buddy_menu_label": {
@@ -25270,6 +24921,10 @@
     "value": "Hier fügst du einen Kanal oder Kontakt hinzu. Das Suchfeld direkt darunter filtert die Liste. Auf dem Handy liegt die Liste hinter der Menüschaltfläche oder dem Tab Chats.",
     "_ai": true
   },
+  "buddy_tour_sidebar_rail_text": {
+    "value": "Die Seitenleiste ist eingeklappt. Klappe sie mit dieser Schaltfläche aus, um einen Kanal oder Kontakt hinzuzufügen und die Liste zu durchsuchen.",
+    "_ai": true
+  },
   "buddy_tour_conversations_title": {
     "value": "Deine Unterhaltungen",
     "_ai": true
@@ -25278,6 +24933,10 @@
     "value": "Favoriten, Kanäle und Kontakte stehen hier in Abschnitten, die du einklappen kannst. Ungelesene Nachrichten erscheinen als Zähler. Mit der Schaltfläche neben Hinzufügen ordnest du Abschnitte neu oder blendest sie aus.",
     "_ai": true,
     "_stale": true
+  },
+  "buddy_tour_conversations_rail_text": {
+    "value": "Klappe die Seitenleiste mit dieser Schaltfläche aus, um deine Favoriten, Kanäle und Kontakte zu sehen, in Abschnitten, die du einklappen kannst, mit einem Zähler für ungelesene Nachrichten.",
+    "_ai": true
   },
   "buddy_tour_chat_title": {
     "value": "Ein Chat",
@@ -25308,7 +24967,7 @@
     "_ai": true
   },
   "buddy_tour_tools_text": {
-    "value": "Unter Werkzeuge findest du die anderen Seiten, etwa Mein Knoten, Mesh-Zustand, Mesh-Trends, Paket-Feed, Trace und Nachrichtensuche. Auf dem Handy liegen sie hinter der Menüschaltfläche oder dem Tab Mehr.",
+    "value": "Unter Werkzeuge findest du die anderen Seiten, etwa Mein Knoten, Mesh-Zustand, Pakete, Trace und Nachrichtensuche. Auf dem Handy liegen sie hinter der Menüschaltfläche oder dem Tab Mehr.",
     "_ai": true
   },
   "buddy_tour_my_node_title": {
@@ -25324,7 +24983,7 @@
     "_ai": true
   },
   "buddy_tour_settings_text": {
-    "value": "Die Einstellungen sind in Abschnitte gegliedert. Die unter Lokale Konfiguration gelten nur für diesen Browser.",
+    "value": "Die Einstellungen sind nach Aufgaben gruppiert. Ein Etikett zeigt, wo eine Einstellung gespeichert wird: Dieser Browser, Server oder Funkgerät.",
     "_ai": true
   },
   "buddy_tour_appearance_title": {
@@ -25414,7 +25073,8 @@
   },
   "buddy_tour_mc118_done_text": {
     "value": "Repeater mit 1.18 zeigen im Feld Node-Info auch ihre Stromquelle. Du kannst diese Tour über das Benutzerhandbuch oder mein Menü erneut starten.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "buddy_tour_mcm_welcome_title": {
     "value": "meshcomod",
@@ -25982,10 +25642,6 @@
     "value": "Hinzufügen",
     "_ai": true
   },
-  "bot_lists_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "bot_lists_added_toast": {
     "value": "{name} wurde zur Botliste hinzugefügt",
     "_ai": true
@@ -26368,10 +26024,6 @@
     "value": "{name} entfernen",
     "_ai": true
   },
-  "bot_list_dialog_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "bot_list_dialog_close": {
     "value": "Schließen",
     "_ai": true
@@ -26418,7 +26070,8 @@
   },
   "settings_spam_guard_enabled_desc": {
     "value": "Erkennt Spamverhalten in Kanälen: derselbe Text unter erfundenen Namen, Fluten von Kopien und Repeater, die Spam einschleusen. Fügt der Seitenleiste eine Spam-Guard-Seite hinzu. Startet im Modus Beobachten, in dem nichts blockiert wird.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "settings_spam_guard_hide_label": {
     "value": "Spam im Chat ausblenden",
@@ -26430,7 +26083,8 @@
   },
   "spam_page_desc": {
     "value": "Stoppt Kanalspam an deinem Repeater. Bewertet wird Verhalten, nie Personen oder Meinungen, und jede automatische Sperre läuft von selbst ab.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "spam_tab_overview": {
     "value": "Übersicht",
@@ -27393,10 +27047,6 @@
     "value": "Namen speichern",
     "_ai": true
   },
-  "spam_profiles_rename_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "spam_profiles_delete": {
     "value": "Löschen",
     "_ai": true
@@ -27443,10 +27093,6 @@
   },
   "spam_profile_apply_confirm": {
     "value": "Anwenden",
-    "_ai": true
-  },
-  "spam_profile_apply_cancel": {
-    "value": "Abbrechen",
     "_ai": true
   },
   "spam_profile_change_values": {
@@ -28175,7 +27821,7 @@
     "_ai": true
   },
   "spam_set_malformed_signal_risk": {
-    "value": "Ein echter Knoten, dessen Uhr noch nicht gestellt ist oder mehr als die Grenze in Einstellungen → Radio-App-Verwaltung vorgeht, wird ebenfalls markiert und zählt gegen seinen Repeater, bis die Uhr stimmt.",
+    "value": "Ein echter Knoten, dessen Uhr noch nicht gestellt ist oder mehr als die Grenze in Einstellungen → Schutz vorgeht, wird ebenfalls markiert und zählt gegen seinen Repeater, bis die Uhr stimmt.",
     "_ai": true
   },
   "spam_set_detect_unreadable_label": {
@@ -28597,10 +28243,6 @@
     "value": "Funkgerät hinzufügen",
     "_ai": true
   },
-  "gateway_save_radio": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "gateway_field_connection": {
     "value": "Verbindung",
     "_ai": true
@@ -28861,7 +28503,8 @@
   },
   "sensor_push_movement_note": {
     "value": "Bewegung: Push, wenn sich der Sensor um mehr als so viele Meter bewegt. Benötigt Sensor-Firmware 1.19 oder neuer und eine Admin-Anmeldung.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "repeater_power_label": {
     "value": "Stromversorgung",
@@ -29329,10 +28972,6 @@
     "value": "Diese Ansicht verwenden",
     "_ai": true
   },
-  "share_frame_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "share_frame_fit": {
     "value": "An die Daten anpassen",
     "_ai": true
@@ -29347,7 +28986,8 @@
   },
   "share_message_title": {
     "value": "Teilen, wie diese Nachricht gereist ist",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "share_msg_kicker_channel": {
     "value": "{channel}, {time}",
@@ -29811,14 +29451,6 @@
   },
   "perf_state_ok": {
     "value": "In Ordnung",
-    "_ai": true
-  },
-  "perf_state_degraded": {
-    "value": "Beeinträchtigt",
-    "_ai": true
-  },
-  "perf_state_critical": {
-    "value": "Kritisch",
     "_ai": true
   },
   "perf_more_reasons": {
@@ -30777,11 +30409,13 @@
   },
   "wardrive_card_alt_drive": {
     "value": "Karte der Fahrt mit Spur und Empfängen nach Signal gefärbt",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "wardrive_card_alt_coverage": {
     "value": "Karte der befahrenen Zellen nach ihrem besten Signal gefärbt",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "wardrive_card_alt_weak": {
     "value": "Karte der befahrenen Zellen mit markierten Lücken und schwachen Zellen",
@@ -31035,15 +30669,6 @@
     "value": "Karte konnte nicht geladen werden: {error}",
     "_ai": true
   },
-  "wardrive_cov_popup_signal": null,
-  "wardrive_cov_popup_driver": {
-    "value": "Fahrer",
-    "_ai": true
-  },
-  "wardrive_cov_popup_radio": {
-    "value": "Funkgerät",
-    "_ai": true
-  },
   "wardrive_cov_popup_id": {
     "value": "ID",
     "_ai": true
@@ -31052,20 +30677,10 @@
     "value": "Rolle",
     "_ai": true
   },
-  "wardrive_cov_popup_packet": {
-    "value": "Paket",
-    "_ai": true
-  },
   "wardrive_cov_popup_channel": {
     "value": "Kanal",
     "_ai": true
   },
-  "wardrive_cov_popup_hops": null,
-  "wardrive_cov_popup_heard": {
-    "value": "Gehört",
-    "_ai": true
-  },
-  "wardrive_cov_popup_position": null,
   "wardrive_cov_popup_guess": {
     "value": "Name zu einer kurzen ID, geraten",
     "_ai": true
@@ -31210,7 +30825,8 @@
   },
   "wardrive_cov_locate_note": {
     "value": "Blau: die gewichtete Schätzung. Gelb: wo er am lautesten gehört wurde. Innerhalb des gefahrenen Gebiets, grob einige hundert Meter, ohne Kalibrierung des Senders.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "wardrive_cov_locate_help": {
     "value": "Diese Zahlen erklären",
@@ -31553,7 +31169,8 @@
   },
   "temp_radio_description": {
     "value": "Stelle deinen Companion eine Weile auf andere Funkeinstellungen, zum Beispiel um ein benachbartes Mesh zu erreichen. RTFM stellt sie zurück, wenn die Zeit abgelaufen ist.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "temp_radio_tab_switch": {
     "value": "Wechseln",
@@ -31659,10 +31276,6 @@
   },
   "temp_radio_restore_now": {
     "value": "Jetzt zurücksetzen",
-    "_ai": true
-  },
-  "temp_radio_cancel": {
-    "value": "Abbrechen",
     "_ai": true
   },
   "temp_radio_error_freq": {
@@ -31955,7 +31568,8 @@
   },
   "temp_radio_optin_polls": {
     "value": "Sensor-Abos und Nachbarabfragen",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "contact_radio_switch_now": {
     "value": "Jetzt zu diesen Einstellungen wechseln",
@@ -32076,17 +31690,14 @@
     "value": "Test starten",
     "_ai": true
   },
-  "antenna_test_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "antenna_test_running": {
     "value": "Trace an {name} ({done} von {total})",
     "_ai": true
   },
   "antenna_test_cancelled": {
     "value": "Lauf nach {done} Traces abgebrochen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "antenna_test_failed": {
     "value": "Lauf gestoppt: {error}",
@@ -33028,16 +32639,8 @@
     "value": "Pro Tag: {days}",
     "_ai": true
   },
-  "route_watch_save": {
-    "value": "Speichern",
-    "_ai": true
-  },
   "route_watch_preview": {
     "value": "Vorschau auf gespeicherten Daten",
-    "_ai": true
-  },
-  "route_watch_cancel": {
-    "value": "Abbrechen",
     "_ai": true
   },
   "path_modal_watch_route_button": {
@@ -33183,11 +32786,13 @@
   },
   "dashboards_card_mynode_neighbors_active_desc": {
     "value": "Am häufigsten gehörte direkte Nachbarn.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "dashboards_card_mynode_neighbors_strongest_desc": {
     "value": "Direkte Nachbarn mit dem stärksten Signal.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "dashboards_card_mynode_details_desc": {
     "value": "Funkeinstellungen, Modell, Firmware und Verbindung.",
@@ -33360,7 +32965,8 @@
   },
   "dashboards_app_map_target_label": {
     "value": "Zentrieren auf",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "dashboards_app_map_zoom_label": null,
   "dashboards_app_watch_none": {
@@ -33386,7 +32992,8 @@
   },
   "dashboards_card_map_desc": {
     "value": "Eine kleine Karte um dein eigenes Funkgerät oder einen gewählten Knoten.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "dashboards_card_channel_feed_title": {
     "value": "Kanal-Feed",
@@ -33436,10 +33043,6 @@
     "value": "Fertig",
     "_ai": true
   },
-  "dashboards_cancel": {
-    "value": "Abbrechen",
-    "_ai": true
-  },
   "dashboards_apply": {
     "value": "Übernehmen",
     "_ai": true
@@ -33486,10 +33089,6 @@
   },
   "dashboards_name_create": {
     "value": "Erstellen",
-    "_ai": true
-  },
-  "dashboards_name_save": {
-    "value": "Speichern",
     "_ai": true
   },
   "dashboards_rename_title": {
@@ -33742,7 +33341,8 @@
   },
   "dashboards_card_entity_gauge_desc": {
     "value": "Der neueste Messwert auf einer Skala, farbig außerhalb deiner Schwellen.",
-    "_ai": true
+    "_ai": true,
+    "_stale": true
   },
   "dashboards_card_entity_graph_title": {
     "value": "Diagramm",
@@ -34663,6 +34263,26 @@
   },
   "wardrive_cov_more_filters": {
     "value": "Ansicht, Gruppe und Funkgerät",
+    "_ai": true
+  },
+  "nav_tool_off_spam_guard": {
+    "value": "Spam Guard ist aus. Unter Einstellungen > {section} einschalten.",
+    "_ai": true
+  },
+  "nav_tool_off_wardrive": {
+    "value": "Wardrive ist aus. Auf dem Server MESHCORE_WARDRIVE=true setzen und neu starten.",
+    "_ai": true
+  },
+  "chat_dm_empty_hint": {
+    "value": "Schreibe unten eine Nachricht, um dieses Gespräch zu beginnen.",
+    "_ai": true
+  },
+  "common_action_failed": {
+    "value": "Das hat nicht geklappt",
+    "_ai": true
+  },
+  "common_save": {
+    "value": "Speichern",
     "_ai": true
   }
 }
