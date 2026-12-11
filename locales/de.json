@@ -2552,6 +2552,34 @@
     "value": "Es ist kein Gerät verbunden.",
     "_ai": true
   },
+  "serial_command_refused": {
+    "value": "Dieser Befehl wird nicht über das Kabel gesendet: {command}",
+    "_ai": true
+  },
+  "serial_port_unusable": {
+    "value": "Der Port kann nicht verwendet werden.",
+    "_ai": true
+  },
+  "serial_port_not_open": {
+    "value": "Der Port ist nicht geöffnet.",
+    "_ai": true
+  },
+  "fleet_usb_read_unfinished": {
+    "value": "Das Auslesen des Geräts wurde nicht abgeschlossen.",
+    "_ai": true
+  },
+  "wardrive_position_unavailable": {
+    "value": "Der Standort ist in diesem Browser nicht verfügbar.",
+    "_ai": true
+  },
+  "wardrive_gps_serial_unavailable": {
+    "value": "Web Serial ist in diesem Browser nicht verfügbar, daher kann kein USB-GPS verwendet werden.",
+    "_ai": true
+  },
+  "wardrive_position_error": {
+    "value": "Der Standort konnte nicht gelesen werden.",
+    "_ai": true
+  },
   "fleet_usb_failed": {
     "value": "Der USB-Schritt ist fehlgeschlagen",
     "_ai": true
@@ -5965,6 +5993,10 @@
     "value": "Auf der Karte anzeigen",
     "_ai": true
   },
+  "contact_reach_forecast_title": {
+    "value": "Node Map mit der Reichweitenprognose auf der Position dieses Knotens öffnen",
+    "_ai": true
+  },
   "contact_favorite_ack_hint": {
     "value": "Favorisierte Kontakte bleiben auf dem Funkgerät geladen, um ACK zu unterstützen",
     "_ai": true
@@ -8394,6 +8426,10 @@
   },
   "settings_radio_unavailable": {
     "value": "Funkgerät ist nicht verfügbar.",
+    "_ai": true
+  },
+  "settings_needs_radio_note": {
+    "value": "Benötigt ein verbundenes Funkgerät. Diese Einstellungen lassen sich ändern, sobald eines verbunden ist.",
     "_ai": true
   },
   "settings_loading_app_settings": {

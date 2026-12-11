@@ -2545,6 +2545,34 @@
     "value": "Er is geen apparaat verbonden.",
     "_ai": true
   },
+  "serial_command_refused": {
+    "value": "Dit commando wordt niet over de kabel verstuurd: {command}",
+    "_ai": true
+  },
+  "serial_port_unusable": {
+    "value": "De poort kan niet worden gebruikt.",
+    "_ai": true
+  },
+  "serial_port_not_open": {
+    "value": "De poort is niet open.",
+    "_ai": true
+  },
+  "fleet_usb_read_unfinished": {
+    "value": "Het uitlezen van het apparaat is niet afgerond.",
+    "_ai": true
+  },
+  "wardrive_position_unavailable": {
+    "value": "Locatie is niet beschikbaar in deze browser.",
+    "_ai": true
+  },
+  "wardrive_gps_serial_unavailable": {
+    "value": "Web Serial is niet beschikbaar in deze browser, dus een USB-GPS kan niet worden gebruikt.",
+    "_ai": true
+  },
+  "wardrive_position_error": {
+    "value": "De locatie kon niet worden gelezen.",
+    "_ai": true
+  },
   "fleet_usb_failed": {
     "value": "De USB-stap is mislukt",
     "_ai": true
@@ -5959,6 +5987,10 @@
     "value": "Bekijk op kaart",
     "_ai": true
   },
+  "contact_reach_forecast_title": {
+    "value": "Open de Node Map met de bereikverwachting op de positie van deze node",
+    "_ai": true
+  },
   "contact_favorite_ack_hint": {
     "value": "Favoriete contacten blijven geladen op de radio voor ACK-ondersteuning",
     "_ai": true
@@ -8381,6 +8413,10 @@
   },
   "settings_radio_unavailable": {
     "value": "Radio is niet beschikbaar.",
+    "_ai": true
+  },
+  "settings_needs_radio_note": {
+    "value": "Heeft een verbonden radio nodig. Deze instellingen zijn te wijzigen zodra er een radio is verbonden.",
     "_ai": true
   },
   "settings_loading_app_settings": {
