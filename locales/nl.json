@@ -34459,7 +34459,7 @@
     "_ai": true
   },
   "reach_ahn_note": {
-    "value": "Zichtlijn staat op AHN; deze verwachting gebruikt de wereldwijde terreintegels (AHN voor een gebied wordt nog niet ondersteund).",
+    "value": "Zichtlijn staat op AHN; deze verwachting gebruikt de terreintegels. Kies 'Nederland: gebouwen en bomen' onder Terrein om hier AHN te gebruiken.",
     "_ai": true
   },
   "reach_site": {
@@ -34468,10 +34468,6 @@
   },
   "reach_site_none": {
     "value": "Nog geen locatie.",
-    "_ai": true
-  },
-  "reach_site_ground": {
-    "value": "Grond op de locatie: {metres} m (terreintegels)",
     "_ai": true
   },
   "reach_coords_label": {
@@ -34604,6 +34600,137 @@
     "value": "Marge op de positie van elke node voor de ontvangerhoogte hierboven; de nodes die op de kaart staan tellen mee.",
     "_ai": true
   },
+  "reach_cal_title": {
+    "value": "Hoe goed klopt deze verwachting hier",
+    "_ai": true
+  },
+  "reach_cal_note": {
+    "value": "De verwachting vergeleken met wat deze app gemeten heeft. Alleen getoond, nooit op de kaart toegepast.",
+    "_ai": true
+  },
+  "reach_cal_noise_label": {
+    "value": "Gebruik de gemeten ruisvloer van mijn radio waar die boven de thermische ruisvloer ligt",
+    "_ai": true
+  },
+  "reach_cal_noise_none": {
+    "value": "Geen ruisvloer gemeten in de afgelopen 24 uur.",
+    "_ai": true
+  },
+  "reach_cal_noise_values": {
+    "value": "Gemeten: {measured} dBm (mediaan van 24 uur). Thermische ruisvloer: {thermal} dBm.",
+    "_ai": true
+  },
+  "reach_cal_noise_applied": {
+    "value": "Toegepast: gevoeligheid {dbm} dBm.",
+    "_ai": true
+  },
+  "reach_cal_noise_below": {
+    "value": "De gemeten ruisvloer ligt onder de thermische, dus er verandert niets.",
+    "_ai": true
+  },
+  "reach_cal_noise_note": {
+    "value": "Dit is de ruis bij je eigen radio: juist voor wat die op zijn eigen plek hoort, elders een schatting.",
+    "_ai": true
+  },
+  "reach_cal_loading": {
+    "value": "Metingen lezen",
+    "_ai": true
+  },
+  "reach_cal_no_node": {
+    "value": "De locatie staat niet op een bekende node, dus vanaf hier is niets gemeten. Kies een node of Mijn radio als locatie.",
+    "_ai": true
+  },
+  "reach_cal_node": {
+    "value": "Metingen van {name} uit de afgelopen {days} dagen",
+    "_ai": true
+  },
+  "reach_cal_links": {
+    "value": "Directe verbindingen",
+    "_ai": true
+  },
+  "reach_cal_links_unavailable": {
+    "value": "De gemeten verbindingen konden niet gelezen worden.",
+    "_ai": true
+  },
+  "reach_cal_links_none": {
+    "value": "Geen gemeten directe verbinding met RSSI naar een node met locatie binnen de straal.",
+    "_ai": true
+  },
+  "reach_cal_links_count": {
+    "plural": {
+      "one": "{count} verbinding ({packets} pakketten)",
+      "other": "{count} verbindingen ({packets} pakketten)"
+    },
+    "_ai": true
+  },
+  "reach_cal_wardrive": null,
+  "reach_cal_wardrive_unavailable": {
+    "value": "Geen Wardrive-gegevens: de Wardrive-plugin staat uit of kon niet gelezen worden.",
+    "_ai": true
+  },
+  "reach_cal_wardrive_none": {
+    "value": "Geen Wardrive-ontvangst rechtstreeks van deze node binnen de straal.",
+    "_ai": true
+  },
+  "reach_cal_wardrive_count": {
+    "plural": {
+      "one": "{count} plek ({packets} ontvangsten)",
+      "other": "{count} plekken ({packets} ontvangsten)"
+    },
+    "_ai": true
+  },
+  "reach_cal_wardrive_cut": {
+    "value": "Alleen de nieuwste ontvangsten zijn gelezen.",
+    "_ai": true
+  },
+  "reach_cal_error": {
+    "value": "Verwacht min gemeten: gemiddeld {mean} dB, spreiding {spread} dB",
+    "_ai": true
+  },
+  "reach_cal_optimistic": {
+    "value": "De verwachting is hier te optimistisch.",
+    "_ai": true
+  },
+  "reach_cal_cautious": {
+    "value": "De verwachting is hier te voorzichtig.",
+    "_ai": true
+  },
+  "reach_cal_close": {
+    "value": "Gemiddeld klopt de verwachting hier ongeveer.",
+    "_ai": true
+  },
+  "reach_cal_too_few": {
+    "plural": {
+      "one": "Maar {count} meting: te weinig om deze verwachting te beoordelen (minstens {min} nodig).",
+      "other": "Maar {count} metingen: te weinig om deze verwachting te beoordelen (minstens {min} nodig)."
+    },
+    "_ai": true
+  },
+  "reach_cal_out_of_reach": {
+    "value": "Gehoord, maar buiten bereik in de verwachting: {out} van {count}",
+    "_ai": true
+  },
+  "reach_cal_method": {
+    "value": "Elke verbinding of plek telt één keer (het gemiddelde van zijn pakketten). Het zendvermogen, de versterking en de hoogtes hierboven gelden in beide richtingen; de echte antenne aan de andere kant is onbekend. Alleen gehoorde verbindingen staan in de gegevens: verbindingen die nooit werkten niet.",
+    "_ai": true
+  },
+  "reach_cal_row": {
+    "plural": {
+      "one": "Gemeten {values} ({count} pakket)",
+      "other": "Gemeten {values} ({count} pakketten)"
+    },
+    "_ai": true
+  },
+  "reach_cal_row_rssi": null,
+  "reach_cal_row_snr": null,
+  "reach_cal_row_neighbour_snr": {
+    "value": "SNR {db} dB (burenlijst)",
+    "_ai": true
+  },
+  "reach_cal_row_forecast": {
+    "value": "verwacht {dbm} dBm",
+    "_ai": true
+  },
   "reach_studies": {
     "value": "Opgeslagen studies",
     "_ai": true
@@ -34653,6 +34780,245 @@
     "_ai": true
   },
   "reach_node_row": null,
+  "reach_disclaimer_ahn": {
+    "value": "Theoretische verwachting op basis van terrein, gebouwen en bomen (AHN, alleen Nederland), niet gemeten. Eén hop vanaf de locatie; muren en verlies binnenshuis zitten er niet in.",
+    "_ai": true
+  },
+  "reach_card_note_ahn": {
+    "value": "Verwachting op basis van terrein, gebouwen en bomen (AHN), niet gemeten",
+    "_ai": true
+  },
+  "reach_status_ahn": {
+    "value": "AHN-hoogtes laden: {done} van {total} blokken",
+    "_ai": true
+  },
+  "reach_status_done_ahn": {
+    "value": "Klaar in {seconds} s ({requests} AHN-blokken, AHN-gegevens voor {coverage} van het gebied).",
+    "_ai": true
+  },
+  "reach_error_ahn_load": {
+    "value": "De AHN-hoogtes konden niet bij PDOK worden geladen, dus er is geen verwachting met gebouwen. Controleer de verbinding en probeer het opnieuw, of kies Terreintegels.",
+    "_ai": true
+  },
+  "reach_error_ahn_coverage": {
+    "value": "AHN heeft (bijna) geen gegevens rond deze locatie: het dekt alleen Nederland. Kies Terreintegels voor deze locatie.",
+    "_ai": true
+  },
+  "reach_site_ground_from": {
+    "value": "Grond op de locatie: {metres} m ({source}). De antennehoogte telt vanaf hier.",
+    "_ai": true
+  },
+  "reach_ground_ahn": {
+    "value": "AHN-maaiveld, meter boven NAP",
+    "_ai": true
+  },
+  "reach_ground_tiles": {
+    "value": "terreintegels",
+    "_ai": true
+  },
+  "reach_terrain": {
+    "value": "Terrein",
+    "_ai": true
+  },
+  "reach_terrain_tiles": {
+    "value": "Terreintegels",
+    "_ai": true
+  },
+  "reach_terrain_ahn": {
+    "value": "Nederland: gebouwen en bomen",
+    "_ai": true
+  },
+  "reach_terrain_tiles_note": {
+    "value": "Wereldwijd terrein, ongeveer 24 m per cel. Gebouwen en bomen zitten er niet in.",
+    "_ai": true
+  },
+  "reach_terrain_ahn_note": {
+    "value": "Alleen Nederland: AHN-oppervlaktehoogtes met gebouwen en bomen, 2 tot 5 m per cel, straal tot 5 km. Ontvangers staan op het maaiveld; zet de antenne van de locatie boven de grond (kies hieronder het dak). In dichte binnensteden, en naast hoge gebouwen, overschat het het verlies: alle gebouwen op een pad worden één vervangende rand en reflecties zitten er niet in.",
+    "_ai": true
+  },
+  "reach_terrain_ahn_outside": {
+    "value": "Deze locatie ligt buiten Nederland: gebouwen en bomen zijn alleen daar beschikbaar. Kies Terreintegels.",
+    "_ai": true
+  },
+  "reach_terrain_ahn_short": {
+    "value": "gebouwen (AHN)",
+    "_ai": true
+  },
+  "reach_terrain_tiles_short": {
+    "value": "alleen terrein",
+    "_ai": true
+  },
+  "reach_roof": {
+    "value": "Dak (Nederland)",
+    "_ai": true
+  },
+  "reach_roof_pick": {
+    "value": "Dak kiezen",
+    "_ai": true
+  },
+  "reach_roof_busy": {
+    "value": "Opzoeken...",
+    "_ai": true
+  },
+  "reach_roof_none": {
+    "value": "Geen gebouw of boom op dit punt (maaiveld {ground} m boven NAP): de antenne telt vanaf de grond.",
+    "_ai": true
+  },
+  "reach_roof_bag3d": {
+    "value": "Hoogste dakpunt {roof} m boven de grond (3D BAG); maaiveld {ground} m boven NAP (AHN).",
+    "_ai": true
+  },
+  "reach_roof_dsm": {
+    "value": "Hier geen 3D BAG-gebouw; het oppervlak (boom of bouwwerk) ligt {roof} m boven de grond (AHN); maaiveld {ground} m boven NAP.",
+    "_ai": true
+  },
+  "reach_roof_mast": {
+    "value": "Mast boven het dak (m)",
+    "_ai": true
+  },
+  "reach_roof_total": {
+    "value": "Antenne: {metres} m boven de grond",
+    "_ai": true
+  },
+  "reach_roof_overridden": {
+    "value": "De antennehoogte is met de hand aangepast.",
+    "_ai": true
+  },
+  "reach_roof_outside": {
+    "value": "Geen AHN-maaiveld op dit punt: daken kunnen alleen in Nederland worden gekozen.",
+    "_ai": true
+  },
+  "reach_roof_failed": {
+    "value": "Het dak kon niet worden opgezocht. Controleer de verbinding en probeer het opnieuw.",
+    "_ai": true
+  },
+  "reach_roof_note": {
+    "value": "Zet de antenne van de locatie op dak plus mast. Vraagt alleen dit punt op bij 3D BAG en PDOK.",
+    "_ai": true
+  },
+  "reach_compare": {
+    "value": "Vergelijken",
+    "_ai": true
+  },
+  "reach_compare_add": {
+    "value": "Bewaren om te vergelijken",
+    "_ai": true
+  },
+  "reach_compare_full": {
+    "value": "Hoogstens {count} verwachtingen: verwijder er eerst een.",
+    "_ai": true
+  },
+  "reach_compare_none": {
+    "value": "Bewaar twee of drie klare verwachtingen (andere locatie, hoogte of terrein) om ertussen te wisselen, het verschil of het beste ervan te zien.",
+    "_ai": true
+  },
+  "reach_compare_remove": {
+    "value": "{letter} verwijderen",
+    "_ai": true
+  },
+  "reach_compare_view": {
+    "value": "Tonen op de kaart",
+    "_ai": true
+  },
+  "reach_compare_current": {
+    "value": "Huidige",
+    "_ai": true
+  },
+  "reach_compare_difference": {
+    "value": "Verschil",
+    "_ai": true
+  },
+  "reach_compare_best": {
+    "value": "Beste van",
+    "_ai": true
+  },
+  "reach_compare_from": {
+    "value": "Van",
+    "_ai": true
+  },
+  "reach_compare_to": {
+    "value": "Naar",
+    "_ai": true
+  },
+  "reach_compare_area": null,
+  "reach_compare_difference_note": {
+    "value": "Een marge van 0 dB of meer telt als bereikt. Alleen {second}: wat {second} toevoegt ten opzichte van {first}.",
+    "_ai": true
+  },
+  "reach_compare_note": {
+    "value": "Bewaarde verwachtingen houden de radio-instellingen van het moment van bewaren, en verdwijnen als het hulpmiddel sluit.",
+    "_ai": true
+  },
+  "reach_compare_antenna": {
+    "value": "antenne {metres} m",
+    "_ai": true
+  },
+  "reach_diff_only": {
+    "value": "Alleen {letter} bereikt",
+    "_ai": true
+  },
+  "reach_diff_both": {
+    "value": "Beide bereiken",
+    "_ai": true
+  },
+  "reach_export": {
+    "value": "Exporteren en delen",
+    "_ai": true
+  },
+  "reach_export_geojson": null,
+  "reach_export_kml": null,
+  "reach_copy_link": {
+    "value": "Link kopiëren",
+    "_ai": true
+  },
+  "reach_copy_params": {
+    "value": "Parameters kopiëren",
+    "_ai": true
+  },
+  "reach_paste_params": {
+    "value": "Parameters plakken",
+    "_ai": true
+  },
+  "reach_export_position_note": {
+    "value": "GeoJSON en KML bevatten de banden die de kaart toont. De link en de parameters bevatten de positie van de locatie (niet de naam): deel ze alleen als dat goed is. Een link opent alleen op deze RTFM-EV; een andere RTFM-EV kan de parameters plakken.",
+    "_ai": true
+  },
+  "reach_paste_placeholder": {
+    "value": "Plak parameters of een Bereikverwachting-link",
+    "_ai": true
+  },
+  "reach_paste_apply": {
+    "value": "Toepassen",
+    "_ai": true
+  },
+  "reach_paste_invalid": {
+    "value": "Dit zijn geen Bereikverwachting-parameters en geen Bereikverwachting-link.",
+    "_ai": true
+  },
+  "reach_paste_applied": {
+    "value": "Parameters toegepast",
+    "_ai": true
+  },
+  "reach_link_copied": {
+    "value": "Link gekopieerd (bevat de positie van de locatie)",
+    "_ai": true
+  },
+  "reach_params_copied": {
+    "value": "Parameters gekopieerd (bevatten de positie van de locatie)",
+    "_ai": true
+  },
+  "reach_copy_failed": {
+    "value": "Kopiëren naar het klembord lukte niet",
+    "_ai": true
+  },
+  "reach_export_compare_note": {
+    "value": "Theoretische verwachting, vergelijkweergave, niet gemeten",
+    "_ai": true
+  },
+  "reach_popup_from_here": {
+    "value": "Bereikverwachting vanaf hier",
+    "_ai": true
+  },
   "chat_list_title": null,
   "chat_list_collapse": {
     "value": "Chatlijst inklappen",
