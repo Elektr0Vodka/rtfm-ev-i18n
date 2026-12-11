@@ -2513,6 +2513,10 @@
     "value": "Er is geen apparaat verbonden.",
     "_ai": true
   },
+  "fleet_usb_failed": {
+    "value": "De USB-stap is mislukt",
+    "_ai": true
+  },
   "fleet_usb_reading": {
     "plural": {
       "one": "Apparaat lezen: {count} opdracht verstuurd",
@@ -21249,6 +21253,10 @@
     "value": "Importeren uit RemoteTerm (Home Assistant)",
     "_ai": true
   },
+  "settings_ha_import_failed": {
+    "value": "Importeren uit Home Assistant is mislukt",
+    "_ai": true
+  },
   "settings_ha_import_desc": {
     "value": "Neem je gegevens uit de RemoteTerm add-on mee: kies een Home Assistant back-up met de RemoteTerm add-on, of laat RTFM-EV er een maken. De import vervangt deze database bij de herstart van de add-on. De huidige database wordt eerst bewaard.",
     "_ai": true
@@ -34105,6 +34113,113 @@
   },
   "common_save": {
     "value": "Opslaan",
+    "_ai": true
+  },
+  "chat_list_title": null,
+  "chat_list_collapse": {
+    "value": "Chatlijst inklappen",
+    "_ai": true
+  },
+  "chat_list_expand": {
+    "value": "Chatlijst uitklappen",
+    "_ai": true
+  },
+  "chat_list_sort_heading": {
+    "value": "Sorteren op",
+    "_ai": true
+  },
+  "chat_list_sort_label": {
+    "value": "Sortering: {sort}",
+    "_ai": true
+  },
+  "chat_list_sort_recent": {
+    "value": "Recente activiteit",
+    "_ai": true
+  },
+  "chat_list_sort_name": {
+    "value": "Naam",
+    "_ai": true
+  },
+  "chat_list_filter_label": {
+    "value": "Chats filteren",
+    "_ai": true
+  },
+  "chat_list_filter_all": {
+    "value": "Alle",
+    "_ai": true
+  },
+  "chat_list_filter_channels": {
+    "value": "Kanalen",
+    "_ai": true
+  },
+  "chat_list_filter_contacts": {
+    "value": "Contacten",
+    "_ai": true
+  },
+  "chat_list_filter_favorites": {
+    "value": "Favorieten",
+    "_ai": true
+  },
+  "chat_list_favorite": {
+    "value": "Favoriet",
+    "_ai": true
+  },
+  "chat_list_no_messages": {
+    "value": "Nog geen berichten",
+    "_ai": true
+  },
+  "chat_list_preview_you": {
+    "value": "Jij:",
+    "_ai": true
+  },
+  "chat_list_preview_reaction": {
+    "value": "Reageerde {emoji}",
+    "_ai": true
+  },
+  "chat_list_preview_gif": null,
+  "chat_list_preview_location": {
+    "value": "Deelde een locatie",
+    "_ai": true
+  },
+  "chat_list_preview_location_named": {
+    "value": "Locatie: {label}",
+    "_ai": true
+  },
+  "chat_list_time_now": {
+    "value": "nu",
+    "_ai": true
+  },
+  "chat_list_time_minutes": null,
+  "chat_list_time_hours": {
+    "value": "{count}u",
+    "_ai": true
+  },
+  "settings_chat_list_label": {
+    "value": "Chatlijst",
+    "_ai": true
+  },
+  "settings_chat_list_column": {
+    "value": "Aparte kolom",
+    "_ai": true
+  },
+  "settings_chat_list_sidebar": {
+    "value": "In de zijbalk",
+    "_ai": true
+  },
+  "settings_chat_list_description": {
+    "value": "Aparte kolom: op schermen van 1100 px en breder krijgen je chats een eigen kolom met het laatste bericht van elke chat, en houdt de zijbalk alleen de navigatie. Smallere schermen en telefoons tonen de chats altijd in de zijbalk. Opgeslagen in deze browser.",
+    "_ai": true
+  },
+  "nav_customize_chats_in_column": {
+    "value": "Je chats staan in de chatlijstkolom (Instellingen > Weergave en toegankelijkheid > Chatlijst), dus de sectievolgorde en de volgorde van favorieten gelden hier niet. Contactgroepen staan als filters in die kolom.",
+    "_ai": true
+  },
+  "buddy_tour_conversations_column_text": {
+    "value": "Al je chats staan hier, nieuwste eerst, met het laatste bericht van elke chat. De knoppen filteren op kanalen, contacten, favorieten en je contactgroepen. Met de knop bovenaan klap je de lijst in tot een strook.",
+    "_ai": true
+  },
+  "nav_search_tools": {
+    "value": "Hulpmiddelen zoeken...",
     "_ai": true
   }
 }

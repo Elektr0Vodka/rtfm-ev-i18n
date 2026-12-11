@@ -2520,6 +2520,10 @@
     "value": "Es ist kein Gerät verbunden.",
     "_ai": true
   },
+  "fleet_usb_failed": {
+    "value": "Der USB-Schritt ist fehlgeschlagen",
+    "_ai": true
+  },
   "fleet_usb_reading": {
     "plural": {
       "one": "Gerät wird gelesen: {count} Befehl gesendet",
@@ -21320,6 +21324,10 @@
     "value": "Aus RemoteTerm importieren (Home Assistant)",
     "_ai": true
   },
+  "settings_ha_import_failed": {
+    "value": "Der Import aus Home Assistant ist fehlgeschlagen",
+    "_ai": true
+  },
   "settings_ha_import_desc": {
     "value": "Daten aus dem RemoteTerm Add-on übernehmen: wähle ein Home Assistant Backup mit dem RemoteTerm Add-on oder lass RTFM-EV eines erstellen. Der Import ersetzt diese Datenbank beim Neustart des Add-ons. Die aktuelle Datenbank wird vorher gesichert.",
     "_ai": true
@@ -34283,6 +34291,113 @@
   },
   "common_save": {
     "value": "Speichern",
+    "_ai": true
+  },
+  "chat_list_title": null,
+  "chat_list_collapse": {
+    "value": "Chatliste einklappen",
+    "_ai": true
+  },
+  "chat_list_expand": {
+    "value": "Chatliste ausklappen",
+    "_ai": true
+  },
+  "chat_list_sort_heading": {
+    "value": "Sortieren nach",
+    "_ai": true
+  },
+  "chat_list_sort_label": {
+    "value": "Sortierung: {sort}",
+    "_ai": true
+  },
+  "chat_list_sort_recent": {
+    "value": "Letzte Aktivität",
+    "_ai": true
+  },
+  "chat_list_sort_name": null,
+  "chat_list_filter_label": {
+    "value": "Chats filtern",
+    "_ai": true
+  },
+  "chat_list_filter_all": {
+    "value": "Alle",
+    "_ai": true
+  },
+  "chat_list_filter_channels": {
+    "value": "Kanäle",
+    "_ai": true
+  },
+  "chat_list_filter_contacts": {
+    "value": "Kontakte",
+    "_ai": true
+  },
+  "chat_list_filter_favorites": {
+    "value": "Favoriten",
+    "_ai": true
+  },
+  "chat_list_favorite": {
+    "value": "Favorit",
+    "_ai": true
+  },
+  "chat_list_no_messages": {
+    "value": "Noch keine Nachrichten",
+    "_ai": true
+  },
+  "chat_list_preview_you": {
+    "value": "Du:",
+    "_ai": true
+  },
+  "chat_list_preview_reaction": {
+    "value": "Reagierte mit {emoji}",
+    "_ai": true
+  },
+  "chat_list_preview_gif": null,
+  "chat_list_preview_location": {
+    "value": "Hat einen Standort geteilt",
+    "_ai": true
+  },
+  "chat_list_preview_location_named": {
+    "value": "Standort: {label}",
+    "_ai": true
+  },
+  "chat_list_time_now": {
+    "value": "jetzt",
+    "_ai": true
+  },
+  "chat_list_time_minutes": {
+    "value": "{count} Min.",
+    "_ai": true
+  },
+  "chat_list_time_hours": {
+    "value": "{count} Std.",
+    "_ai": true
+  },
+  "settings_chat_list_label": {
+    "value": "Chatliste",
+    "_ai": true
+  },
+  "settings_chat_list_column": {
+    "value": "Eigene Spalte",
+    "_ai": true
+  },
+  "settings_chat_list_sidebar": {
+    "value": "In der Seitenleiste",
+    "_ai": true
+  },
+  "settings_chat_list_description": {
+    "value": "Eigene Spalte: Auf Bildschirmen ab 1100 px bekommen deine Chats eine eigene Spalte mit der letzten Nachricht jedes Chats, und die Seitenleiste enthält nur noch die Navigation. Schmalere Bildschirme und Handys zeigen die Chats immer in der Seitenleiste. Wird in diesem Browser gespeichert.",
+    "_ai": true
+  },
+  "nav_customize_chats_in_column": {
+    "value": "Deine Chats stehen in der Spalte Chatliste (Einstellungen > Darstellung und Barrierefreiheit > Chatliste), daher gelten Abschnittsreihenfolge und Favoriten-Reihenfolge hier nicht. Kontaktgruppen erscheinen dort als Filter.",
+    "_ai": true
+  },
+  "buddy_tour_conversations_column_text": {
+    "value": "Hier stehen alle deine Chats, die neuesten zuerst, mit der letzten Nachricht jedes Chats. Die Schaltflächen filtern nach Kanälen, Kontakten, Favoriten und deinen Kontaktgruppen. Mit der Schaltfläche oben klappst du die Liste zu einem Streifen ein.",
+    "_ai": true
+  },
+  "nav_search_tools": {
+    "value": "Werkzeuge durchsuchen...",
     "_ai": true
   }
 }

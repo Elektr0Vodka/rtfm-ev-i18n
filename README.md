@@ -10,34 +10,34 @@ MeshCore).
 
 | Language | Code | Completion | Human | AI drafted | Outdated | Missing | In app | Managed by |
 |----------|------|-----------:|------:|-----------:|---------:|--------:|:------:|------------|
-| English | `en` | 100% | 8332 | 0 | 0 | 0 | yes | rtfm-ev-team |
-| Nederlands | `nl` | 97% | 0 | 7819 | 317 | 196 | yes | community |
-| Deutsch | `de` | 98% | 0 | 7786 | 403 | 143 | yes | community |
-| Български | `bg` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Čeština | `cs` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Dansk | `da` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Ελληνικά | `el` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Español | `es` | 6% | 0 | 562 | 6 | 7764 | no | community |
-| Eesti | `et` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Suomi | `fi` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Français | `fr` | 6% | 0 | 562 | 6 | 7764 | no | community |
-| Gaeilge | `ga` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Hrvatski | `hr` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Magyar | `hu` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Italiano | `it` | 6% | 0 | 562 | 6 | 7764 | no | community |
-| Lietuvių | `lt` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Latviešu | `lv` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Malti | `mt` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Norsk bokmål | `nb` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Polski | `pl` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Português (Brasil) | `pt-BR` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Português (Portugal) | `pt-PT` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Română | `ro` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Русский | `ru` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Slovenčina | `sk` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Slovenščina | `sl` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Svenska | `sv` | 0% | 0 | 0 | 0 | 8332 | no | community |
-| Українська | `uk` | 0% | 0 | 0 | 0 | 8332 | no | community |
+| English | `en` | 100% | 8363 | 0 | 0 | 0 | yes | rtfm-ev-team |
+| Nederlands | `nl` | 97% | 0 | 7847 | 317 | 199 | yes | community |
+| Deutsch | `de` | 98% | 0 | 7814 | 403 | 146 | yes | community |
+| Български | `bg` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Čeština | `cs` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Dansk | `da` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Ελληνικά | `el` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Español | `es` | 6% | 0 | 562 | 6 | 7795 | no | community |
+| Eesti | `et` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Suomi | `fi` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Français | `fr` | 6% | 0 | 562 | 6 | 7795 | no | community |
+| Gaeilge | `ga` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Hrvatski | `hr` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Magyar | `hu` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Italiano | `it` | 6% | 0 | 562 | 6 | 7795 | no | community |
+| Lietuvių | `lt` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Latviešu | `lv` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Malti | `mt` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Norsk bokmål | `nb` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Polski | `pl` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Português (Brasil) | `pt-BR` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Português (Portugal) | `pt-PT` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Română | `ro` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Русский | `ru` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Slovenčina | `sk` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Slovenščina | `sl` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Svenska | `sv` | 0% | 0 | 0 | 0 | 8363 | no | community |
+| Українська | `uk` | 0% | 0 | 0 | 0 | 8363 | no | community |
 
 <!-- status:end -->
 
