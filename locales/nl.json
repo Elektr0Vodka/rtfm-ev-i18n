@@ -5020,10 +5020,6 @@
     "value": "Bakens",
     "_ai": true
   },
-  "map_beacons_enable": {
-    "value": "MeshCore TEAM-bakens en waypoints tonen",
-    "_ai": true
-  },
   "map_beacons_trails": {
     "value": "Sporen (het spoor van elke afzender in het tijdvenster)",
     "_ai": true
@@ -5056,10 +5052,6 @@
     "value": "Trackers",
     "_ai": true,
     "_seeded": "2026-10-20"
-  },
-  "map_trackers_enable": {
-    "value": "ATAK-gebruikers, MeshCore SAR- en MeshCoreNG-trackers tonen",
-    "_ai": true
   },
   "map_trackers_trails": {
     "value": "Sporen (het spoor van elke tracker in het tijdvenster)",
@@ -5551,6 +5543,26 @@
   },
   "common_close": {
     "value": "Sluiten",
+    "_ai": true
+  },
+  "filter_chip_remove": {
+    "value": "{label} verwijderen",
+    "_ai": true
+  },
+  "setting_row_info": {
+    "value": "Over {label}",
+    "_ai": true
+  },
+  "setting_row_settings": {
+    "value": "Instellingen voor {label}",
+    "_ai": true
+  },
+  "bottom_sheet_larger": {
+    "value": "Groter maken",
+    "_ai": true
+  },
+  "bottom_sheet_smaller": {
+    "value": "Kleiner maken",
     "_ai": true
   },
   "common_last_24h": {
@@ -15365,10 +15377,6 @@
     "value": "Gedeelde locaties",
     "_ai": true
   },
-  "map_shared_locations_enable": {
-    "value": "Locatiedelingen uit chat tonen",
-    "_ai": true
-  },
   "map_shared_locations_all": {
     "value": "Elke deling (niet alleen de nieuwste per afzender)",
     "_ai": true
@@ -15457,10 +15465,6 @@
     "value": "Geraden locaties",
     "_ai": true
   },
-  "map_guessed_locations_enable": {
-    "value": "Geraden posities tonen voor niet-gelokaliseerde nodes",
-    "_ai": true
-  },
   "map_guessed_locations_help": {
     "value": "Geschatte posities voor nodes zonder verzonden of handmatige locatie, gebaseerd op de dichtstbijzijnde gelokaliseerde repeater(s) in hun bekende advertentiepaden, of de locatie van je eigen radio voor nodes die hij direct hoorde. Zichtbaar op elk zoomniveau, voor nodes gehoord in de laatste 24 uur, met labels zoals andere nodes (kaartinstelling Labels). Nooit opgeslagen, geëxporteerd of ergens naartoe verzonden.",
     "_ai": true,
@@ -15472,10 +15476,6 @@
   },
   "map_antennas_label": {
     "value": "Antennemasten (NL)",
-    "_ai": true
-  },
-  "map_antennas_enable": {
-    "value": "Toon geregistreerde zenders rond de meshband",
     "_ai": true
   },
   "map_antennas_help": {
@@ -15578,10 +15578,6 @@
   },
   "map_relay_signal_label": {
     "value": "Relay-signaal",
-    "_ai": true
-  },
-  "map_relay_signal_enable": {
-    "value": "Toon relay-signaalringen",
     "_ai": true
   },
   "map_relay_signal_help": {
@@ -15689,14 +15685,6 @@
     "value": "3D-weergave",
     "_ai": true
   },
-  "map_buildings_zoom_hint": {
-    "value": "3D-gebouwen (zoom in om ze te zien)",
-    "_ai": true
-  },
-  "map_buildings_label": {
-    "value": "3D-gebouwen",
-    "_ai": true
-  },
   "map_screensaver_label": {
     "value": "Schermbeveiliging",
     "_ai": true
@@ -15767,10 +15755,6 @@
     "value": "Telemetrie (accu/temp)",
     "_ai": true
   },
-  "map_telemetry_enable": {
-    "value": "Telemetrie-overlay tonen",
-    "_ai": true
-  },
   "map_node_colors_label": {
     "value": "Puntkleuren per rol",
     "_ai": true
@@ -15787,26 +15771,86 @@
     "value": "Kaartbediening",
     "_ai": true
   },
-  "map_group_display": {
-    "value": "Weergave",
-    "_ai": true
-  },
   "map_group_filters": {
     "value": "Filters",
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "map_group_active": {
-    "value": "{label}, {count} actief: {list}",
+  "map_group_layers": {
+    "value": "Lagen",
     "_ai": true
   },
-  "map_group_overlays": {
-    "value": "Overlays",
-    "_ai": true,
-    "_seeded": "2026-10-20"
+  "map_group_settings": {
+    "value": "Kaartinstellingen",
+    "_ai": true
   },
-  "map_group_style": {
-    "value": "Grootte & kleuren",
+  "map_group_tools": {
+    "value": "Hulpmiddelen",
+    "_ai": true
+  },
+  "map_nav_group": {
+    "value": "Kaartnavigatie",
+    "_ai": true
+  },
+  "map_zoom_in": {
+    "value": "Inzoomen",
+    "_ai": true
+  },
+  "map_zoom_out": {
+    "value": "Uitzoomen",
+    "_ai": true
+  },
+  "map_reset_north": {
+    "value": "Noorden en kanteling herstellen",
+    "_ai": true
+  },
+  "map_home": {
+    "value": "Startweergave",
+    "_ai": true
+  },
+  "map_3d_view_zoom_hint": {
+    "value": "3D-weergave (zoom in om gebouwen te zien)",
+    "_ai": true
+  },
+  "map_search_placeholder": {
+    "value": "Nodes zoeken",
+    "_ai": true
+  },
+  "map_filters_reset_all": {
+    "value": "Alles herstellen",
+    "_ai": true
+  },
+  "map_active_filters": {
+    "value": "Actieve filters",
+    "_ai": true
+  },
+  "map_settings_nodes": null,
+  "map_settings_packets": {
+    "value": "Pakketten",
+    "_ai": true
+  },
+  "map_settings_links": {
+    "value": "Verbindingen",
+    "_ai": true
+  },
+  "map_buildings_in_3d": {
+    "value": "3D-gebouwen in 3D-weergave",
+    "_ai": true
+  },
+  "map_buildings_in_3d_help": {
+    "value": "Tekent gebouwen zolang de 3D-weergave aan staat, vanaf zoom 12.",
+    "_ai": true
+  },
+  "map_discover_needs_packets": {
+    "value": "Werkt alleen zolang Pakketten visualiseren aan staat (Lagen).",
+    "_ai": true
+  },
+  "map_external_nodes_hint": {
+    "value": "Nodes uit een externe lijst. Zet de bron aan en synchroniseer hem in Instellingen > Kaart en locatie.",
+    "_ai": true
+  },
+  "map_group_active": {
+    "value": "{label}, {count} actief: {list}",
     "_ai": true
   },
   "map_arc_fade_label": {
@@ -15849,10 +15893,6 @@
   },
   "map_links_label": {
     "value": "Verbindingen",
-    "_ai": true
-  },
-  "map_links_enable": {
-    "value": "Verbindingen tonen",
     "_ai": true
   },
   "map_links_mode_label": {
@@ -16280,20 +16320,84 @@
     "value": "Recentheid",
     "_ai": true
   },
+  "map_legend_layers": {
+    "value": "Lagen op de kaart",
+    "_ai": true
+  },
+  "map_legend_link_line": {
+    "value": "Verbinding tussen nodes",
+    "_ai": true
+  },
+  "map_legend_battery_good": {
+    "value": "Accu goed",
+    "_ai": true
+  },
+  "map_legend_battery_half": {
+    "value": "Accu half",
+    "_ai": true
+  },
+  "map_legend_battery_low": {
+    "value": "Accu laag",
+    "_ai": true
+  },
+  "map_legend_relay_ring": {
+    "value": "Relay-ring (kleur: gemiddelde SNR)",
+    "_ai": true
+  },
+  "map_legend_guessed_high": {
+    "value": "Geraden locatie (meerdere ankers)",
+    "_ai": true
+  },
+  "map_legend_guessed_low": {
+    "value": "Geraden locatie (één anker)",
+    "_ai": true
+  },
+  "map_legend_shared_location": {
+    "value": "Gedeelde locatie",
+    "_ai": true
+  },
+  "map_legend_shared_place": {
+    "value": "Gedeelde plek",
+    "_ai": true
+  },
+  "map_legend_team_beacon": {
+    "value": "TEAM-baken",
+    "_ai": true
+  },
+  "map_legend_team_waypoint": {
+    "value": "TEAM-waypoint",
+    "_ai": true
+  },
+  "map_legend_tracker_atak": {
+    "value": "ATAK-gebruiker",
+    "_ai": true
+  },
+  "map_legend_tracker_sar": {
+    "value": "SAR-baken",
+    "_ai": true
+  },
+  "map_legend_tracker_ng": {
+    "value": "MeshCoreNG-tracker",
+    "_ai": true
+  },
+  "map_legend_tracker_object": {
+    "value": "Gedeeld kaartobject",
+    "_ai": true
+  },
+  "map_legend_antenna_868": {
+    "value": "Antennemast (868 MHz)",
+    "_ai": true
+  },
+  "map_legend_antenna_433": {
+    "value": "Antennemast (433 MHz)",
+    "_ai": true
+  },
+  "map_legend_antenna_amateur": {
+    "value": "Radioamateurmast",
+    "_ai": true
+  },
   "map_node_type_legend_aria": {
     "value": "Legenda knooptypen",
-    "_ai": true
-  },
-  "map_legend_pin": {
-    "value": "Legenda op scherm houden",
-    "_ai": true
-  },
-  "map_legend_unpin": {
-    "value": "Vastgezette legenda sluiten",
-    "_ai": true
-  },
-  "map_legend_drag_hint": {
-    "value": "Sleep om te verplaatsen",
     "_ai": true
   },
   "map_webgl_unavailable": {
@@ -34624,8 +34728,28 @@
     "value": "In de zijbalk",
     "_ai": true
   },
+  "settings_chat_list_column_chats": {
+    "value": "Aparte kolom, alleen bij chats",
+    "_ai": true
+  },
+  "settings_chat_list_column_hint": {
+    "value": "Je chats in een eigen kolom, op elke pagina behalve Instellingen.",
+    "_ai": true
+  },
+  "settings_chat_list_column_chats_hint": {
+    "value": "De kolom is zichtbaar zolang er een chat open is. Andere pagina’s krijgen de volle breedte.",
+    "_ai": true
+  },
+  "settings_chat_list_sidebar_hint": {
+    "value": "Je chats in secties in de zijbalk, zonder kolom.",
+    "_ai": true
+  },
+  "buddy_tour_conversations_chats_text": {
+    "value": "Je chats zitten achter deze knop: Chats opent de chat die je het laatst open had, met de lijst van al je chats ernaast. Het getal telt je ongelezen berichten.",
+    "_ai": true
+  },
   "settings_chat_list_description": {
-    "value": "Aparte kolom: op schermen van 1100 px en breder krijgen je chats een eigen kolom met het laatste bericht van elke chat, en houdt de zijbalk alleen de navigatie. Smallere schermen en telefoons tonen de chats altijd in de zijbalk. Opgeslagen in deze browser.",
+    "value": "De kolom heeft een scherm van 1100 px of breder nodig; smallere schermen en telefoons tonen de chats altijd in de zijbalk. Opgeslagen in deze browser.",
     "_ai": true
   },
   "nav_customize_chats_in_column": {

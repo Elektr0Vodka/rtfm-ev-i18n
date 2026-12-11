@@ -5022,10 +5022,6 @@
     "value": "Baken",
     "_ai": true
   },
-  "map_beacons_enable": {
-    "value": "MeshCore-TEAM-Baken und Wegpunkte anzeigen",
-    "_ai": true
-  },
   "map_beacons_trails": {
     "value": "Spuren (die Spur jedes Absenders im Zeitfenster)",
     "_ai": true
@@ -5056,10 +5052,6 @@
   },
   "map_trackers_label": {
     "value": "Tracker",
-    "_ai": true
-  },
-  "map_trackers_enable": {
-    "value": "ATAK-Nutzer, MeshCore-SAR- und MeshCoreNG-Tracker anzeigen",
     "_ai": true
   },
   "map_trackers_trails": {
@@ -5551,6 +5543,26 @@
   },
   "common_close": {
     "value": "Schließen",
+    "_ai": true
+  },
+  "filter_chip_remove": {
+    "value": "{label} entfernen",
+    "_ai": true
+  },
+  "setting_row_info": {
+    "value": "Über {label}",
+    "_ai": true
+  },
+  "setting_row_settings": {
+    "value": "Einstellungen für {label}",
+    "_ai": true
+  },
+  "bottom_sheet_larger": {
+    "value": "Vergrößern",
+    "_ai": true
+  },
+  "bottom_sheet_smaller": {
+    "value": "Verkleinern",
     "_ai": true
   },
   "common_last_24h": {
@@ -15455,10 +15467,6 @@
     "value": "Geteilte Standorte",
     "_ai": true
   },
-  "map_shared_locations_enable": {
-    "value": "Standortfreigaben aus dem Chat anzeigen",
-    "_ai": true
-  },
   "map_shared_locations_all": {
     "value": "Jede Freigabe (nicht nur die neueste pro Absender)",
     "_ai": true
@@ -15548,10 +15556,6 @@
     "value": "Geschätzte Standorte",
     "_ai": true
   },
-  "map_guessed_locations_enable": {
-    "value": "Geschätzte Positionen für nicht lokalisierte Knoten anzeigen",
-    "_ai": true
-  },
   "map_guessed_locations_help": {
     "value": "Geschätzte Positionen für Knoten ohne gesendeten oder manuellen Standort, basierend auf dem/den nächstgelegenen lokalisierten Repeater(n) in ihren bekannten Advert-Pfaden, oder dem Standort deines eigenen Funkgeräts für direkt gehörte Knoten. Auf jeder Zoomstufe sichtbar, für Knoten, die in den letzten 24 Stunden empfangen wurden, beschriftet wie andere Knoten (Karteneinstellung Beschriftungen). Wird nie gespeichert, exportiert oder irgendwohin gesendet.",
     "_ai": true,
@@ -15563,10 +15567,6 @@
   },
   "map_antennas_label": {
     "value": "Antennenmasten (NL)",
-    "_ai": true
-  },
-  "map_antennas_enable": {
-    "value": "Registrierte Sender nahe dem Meshband anzeigen",
     "_ai": true
   },
   "map_antennas_help": {
@@ -15669,10 +15669,6 @@
   },
   "map_relay_signal_label": {
     "value": "Relay-Signal",
-    "_ai": true
-  },
-  "map_relay_signal_enable": {
-    "value": "Relay-Signalringe anzeigen",
     "_ai": true
   },
   "map_relay_signal_help": {
@@ -15780,14 +15776,6 @@
     "value": "3D-Ansicht",
     "_ai": true
   },
-  "map_buildings_zoom_hint": {
-    "value": "3D-Gebäude (zum Anzeigen hineinzoomen)",
-    "_ai": true
-  },
-  "map_buildings_label": {
-    "value": "3D-Gebäude",
-    "_ai": true
-  },
   "map_screensaver_label": {
     "value": "Bildschirmschoner",
     "_ai": true
@@ -15858,10 +15846,6 @@
     "value": "Telemetrie (Akku/Temp)",
     "_ai": true
   },
-  "map_telemetry_enable": {
-    "value": "Telemetrie-Overlay anzeigen",
-    "_ai": true
-  },
   "map_node_colors_label": {
     "value": "Punktfarben nach Rolle",
     "_ai": true
@@ -15878,25 +15862,88 @@
     "value": "Kartensteuerung",
     "_ai": true
   },
-  "map_group_display": {
-    "value": "Anzeige",
-    "_ai": true
-  },
   "map_group_filters": {
     "value": "Filter",
     "_ai": true
   },
-  "map_group_active": {
-    "value": "{label}, {count} aktiv: {list}",
+  "map_group_layers": {
+    "value": "Ebenen",
     "_ai": true
   },
-  "map_group_overlays": {
-    "value": "Overlays",
-    "_ai": true,
-    "_seeded": "2026-10-20"
+  "map_group_settings": {
+    "value": "Karteneinstellungen",
+    "_ai": true
   },
-  "map_group_style": {
-    "value": "Größe & Farben",
+  "map_group_tools": {
+    "value": "Werkzeuge",
+    "_ai": true
+  },
+  "map_nav_group": {
+    "value": "Kartennavigation",
+    "_ai": true
+  },
+  "map_zoom_in": {
+    "value": "Hineinzoomen",
+    "_ai": true
+  },
+  "map_zoom_out": {
+    "value": "Herauszoomen",
+    "_ai": true
+  },
+  "map_reset_north": {
+    "value": "Norden und Neigung zurücksetzen",
+    "_ai": true
+  },
+  "map_home": {
+    "value": "Startansicht",
+    "_ai": true
+  },
+  "map_3d_view_zoom_hint": {
+    "value": "3D-Ansicht (zum Anzeigen der Gebäude hineinzoomen)",
+    "_ai": true
+  },
+  "map_search_placeholder": {
+    "value": "Knoten suchen",
+    "_ai": true
+  },
+  "map_filters_reset_all": {
+    "value": "Alle zurücksetzen",
+    "_ai": true
+  },
+  "map_active_filters": {
+    "value": "Aktive Filter",
+    "_ai": true
+  },
+  "map_settings_nodes": {
+    "value": "Knoten",
+    "_ai": true
+  },
+  "map_settings_packets": {
+    "value": "Pakete",
+    "_ai": true
+  },
+  "map_settings_links": {
+    "value": "Verbindungen",
+    "_ai": true
+  },
+  "map_buildings_in_3d": {
+    "value": "3D-Gebäude in der 3D-Ansicht",
+    "_ai": true
+  },
+  "map_buildings_in_3d_help": {
+    "value": "Zeichnet Gebäude, solange die 3D-Ansicht an ist, ab Zoom 12.",
+    "_ai": true
+  },
+  "map_discover_needs_packets": {
+    "value": "Wirkt nur, solange Pakete visualisieren an ist (Ebenen).",
+    "_ai": true
+  },
+  "map_external_nodes_hint": {
+    "value": "Knoten aus einem externen Verzeichnis. Schalte die Quelle unter Einstellungen > Karte und Standort ein und synchronisiere sie.",
+    "_ai": true
+  },
+  "map_group_active": {
+    "value": "{label}, {count} aktiv: {list}",
     "_ai": true
   },
   "map_arc_fade_label": {
@@ -15938,10 +15985,6 @@
   },
   "map_links_label": {
     "value": "Verbindungen",
-    "_ai": true
-  },
-  "map_links_enable": {
-    "value": "Verbindungen anzeigen",
     "_ai": true
   },
   "map_links_mode_label": {
@@ -16367,20 +16410,84 @@
     "value": "Aktualität",
     "_ai": true
   },
+  "map_legend_layers": {
+    "value": "Ebenen auf der Karte",
+    "_ai": true
+  },
+  "map_legend_link_line": {
+    "value": "Verbindung zwischen Knoten",
+    "_ai": true
+  },
+  "map_legend_battery_good": {
+    "value": "Akku gut",
+    "_ai": true
+  },
+  "map_legend_battery_half": {
+    "value": "Akku halb",
+    "_ai": true
+  },
+  "map_legend_battery_low": {
+    "value": "Akku schwach",
+    "_ai": true
+  },
+  "map_legend_relay_ring": {
+    "value": "Relay-Ring (Farbe: mittlerer SNR)",
+    "_ai": true
+  },
+  "map_legend_guessed_high": {
+    "value": "Geschätzter Standort (mehrere Anker)",
+    "_ai": true
+  },
+  "map_legend_guessed_low": {
+    "value": "Geschätzter Standort (ein Anker)",
+    "_ai": true
+  },
+  "map_legend_shared_location": {
+    "value": "Geteilter Standort",
+    "_ai": true
+  },
+  "map_legend_shared_place": {
+    "value": "Geteilter Ort",
+    "_ai": true
+  },
+  "map_legend_team_beacon": {
+    "value": "TEAM-Bake",
+    "_ai": true
+  },
+  "map_legend_team_waypoint": {
+    "value": "TEAM-Wegpunkt",
+    "_ai": true
+  },
+  "map_legend_tracker_atak": {
+    "value": "ATAK-Nutzer",
+    "_ai": true
+  },
+  "map_legend_tracker_sar": {
+    "value": "SAR-Bake",
+    "_ai": true
+  },
+  "map_legend_tracker_ng": {
+    "value": "MeshCoreNG-Tracker",
+    "_ai": true
+  },
+  "map_legend_tracker_object": {
+    "value": "Geteiltes Kartenobjekt",
+    "_ai": true
+  },
+  "map_legend_antenna_868": {
+    "value": "Antennenmast (868 MHz)",
+    "_ai": true
+  },
+  "map_legend_antenna_433": {
+    "value": "Antennenmast (433 MHz)",
+    "_ai": true
+  },
+  "map_legend_antenna_amateur": {
+    "value": "Funkamateur-Mast",
+    "_ai": true
+  },
   "map_node_type_legend_aria": {
     "value": "Legende Knotentypen",
-    "_ai": true
-  },
-  "map_legend_pin": {
-    "value": "Legende auf dem Bildschirm halten",
-    "_ai": true
-  },
-  "map_legend_unpin": {
-    "value": "Angeheftete Legende schließen",
-    "_ai": true
-  },
-  "map_legend_drag_hint": {
-    "value": "Zum Verschieben ziehen",
     "_ai": true
   },
   "map_webgl_unavailable": {
@@ -34817,8 +34924,28 @@
     "value": "In der Seitenleiste",
     "_ai": true
   },
+  "settings_chat_list_column_chats": {
+    "value": "Eigene Spalte, nur bei Chats",
+    "_ai": true
+  },
+  "settings_chat_list_column_hint": {
+    "value": "Deine Chats in einer eigenen Spalte, auf jeder Seite außer den Einstellungen.",
+    "_ai": true
+  },
+  "settings_chat_list_column_chats_hint": {
+    "value": "Die Spalte ist sichtbar, solange ein Chat offen ist. Andere Seiten bekommen die volle Breite.",
+    "_ai": true
+  },
+  "settings_chat_list_sidebar_hint": {
+    "value": "Deine Chats in Abschnitten in der Seitenleiste, ohne Spalte.",
+    "_ai": true
+  },
+  "buddy_tour_conversations_chats_text": {
+    "value": "Deine Chats liegen hinter dieser Schaltfläche: Chats öffnet den zuletzt geöffneten Chat, daneben die Liste aller Chats. Die Zahl zählt deine ungelesenen Nachrichten.",
+    "_ai": true
+  },
   "settings_chat_list_description": {
-    "value": "Eigene Spalte: Auf Bildschirmen ab 1100 px bekommen deine Chats eine eigene Spalte mit der letzten Nachricht jedes Chats, und die Seitenleiste enthält nur noch die Navigation. Schmalere Bildschirme und Handys zeigen die Chats immer in der Seitenleiste. Wird in diesem Browser gespeichert.",
+    "value": "Die Spalte braucht einen Bildschirm ab 1100 px; schmalere Bildschirme und Handys zeigen die Chats immer in der Seitenleiste. Wird in diesem Browser gespeichert.",
     "_ai": true
   },
   "nav_customize_chats_in_column": {
