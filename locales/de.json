@@ -29017,6 +29017,42 @@
     "value": "Scan fehlgeschlagen: {error}",
     "_ai": true
   },
+  "lan_scan_err_busy": {
+    "value": "Es läuft bereits ein Scan.",
+    "_ai": true
+  },
+  "lan_scan_err_no_check": {
+    "value": "Wähle mindestens eine Prüfung.",
+    "_ai": true
+  },
+  "lan_scan_err_targets_empty": {
+    "value": "Gib eine Adresse oder ein Netzwerk ein, etwa 192.168.1.0/24.",
+    "_ai": true
+  },
+  "lan_scan_err_target_invalid": {
+    "value": "{entry}: keine IPv4-Adresse und kein Netzwerk.",
+    "_ai": true
+  },
+  "lan_scan_err_target_not_ipv4": {
+    "value": "{entry}: nur IPv4 kann gescannt werden.",
+    "_ai": true
+  },
+  "lan_scan_err_network_too_large": {
+    "value": "{entry}: Netzwerk zu groß (höchstens {max} Adressen).",
+    "_ai": true
+  },
+  "lan_scan_err_too_many_addresses": {
+    "value": "Zu viele Adressen (höchstens {max} pro Scan).",
+    "_ai": true
+  },
+  "lan_scan_err_not_unicast": {
+    "value": "{entry}: keine Unicast-Adresse.",
+    "_ai": true
+  },
+  "lan_scan_err_not_local": {
+    "value": "{entry}: nur Adressen des lokalen Netzwerks können gescannt werden.",
+    "_ai": true
+  },
   "lan_scan_skipped": {
     "value": "Beim App-Port ausgelassen (das Funkgerät dieser RTFM-EV): {addresses}",
     "_ai": true
@@ -35073,7 +35109,15 @@
     "_ai": true
   },
   "reach_site_indoors": {
-    "value": "Die Antenne liegt an diesem Punkt unter dem Dach (oder Baum) und gilt daher als drinnen: das eigene Gebäude ist kein Hindernis, dafür kommen {entry} dB Gebäudeeintrittsverlust (ITU-R P.2109) hinzu. Für eine Antenne auf dem Dach unten das Dach wählen.",
+    "value": "Die Antenne gilt als drinnen (Gebäude): sie liegt unter dem Dach des 3D-BAG-Gebäudes an diesem Punkt. Das eigene Gebäude ist kein Hindernis, dafür kommen {entry} dB Gebäudeeintrittsverlust (ITU-R P.2109) hinzu. Für eine Antenne auf dem Dach unten das Dach wählen.",
+    "_ai": true
+  },
+  "reach_site_trees": {
+    "value": "Die Antenne steht unter Bäumen (kein 3D-BAG-Gebäude ragt hier über sie hinaus): kein Gebäudeverlust angewendet. Die Bäume um den Standort sind kein Hindernis; jede Richtung bekommt einen Vegetationsverlust für die Meter darunter (ITU-R P.833).",
+    "_ai": true
+  },
+  "reach_site_unchecked": {
+    "value": "Die Gebäudeprüfung (3D BAG) war nicht verfügbar, daher ist nicht bekannt, ob hier ein Dach oder ein Baum ist. Die Antenne gilt als drinnen: was sie bedeckt, ist kein Hindernis, dafür kommen {entry} dB Gebäudeeintrittsverlust (ITU-R P.2109) hinzu.",
     "_ai": true
   },
   "reach_ground_ahn": {
@@ -35101,7 +35145,7 @@
     "_ai": true
   },
   "reach_terrain_ahn_note": {
-    "value": "Nur Niederlande: AHN-Oberflächenhöhen mit Gebäuden und Bäumen, 2 bis 5 m pro Zelle, Radius bis 5 km. Empfänger stehen auf dem Boden; die Standortantenne über dem Boden angeben (unten das Dach wählen). Eine Antenne unter dem Dach an ihrem eigenen Punkt gilt als drinnen. Modelliert ist nur die Beugung über Dächer, kein Signal entlang von Straßen und keine Reflexionen; mit der Antenne unter den Dächern ringsum fällt die Prognose daher eher zu niedrig aus.",
+    "value": "Nur Niederlande: AHN-Oberflächenhöhen mit Gebäuden und Bäumen, 2 bis 5 m pro Zelle, Radius bis 5 km. Empfänger stehen auf dem Boden; die Standortantenne über dem Boden angeben (unten das Dach wählen). Eine Antenne unter dem Dach an ihrem eigenen Punkt gilt als drinnen, eine unter Bäumen nicht; nur dann wird 3D BAG nach dem Gebäude am Standort gefragt. Modelliert ist nur die Beugung über Dächer, kein Signal entlang von Straßen und keine Reflexionen; mit der Antenne unter den Dächern ringsum fällt die Prognose daher eher zu niedrig aus.",
     "_ai": true
   },
   "reach_terrain_ahn_outside": {
@@ -35248,7 +35292,7 @@
     "_ai": true
   },
   "reach_export_position_note": {
-    "value": "GeoJSON und KML enthalten die Bänder, die die Karte zeigt. Link und Parameter enthalten die Position des Standorts (nicht den Namen): nur teilen, wenn das in Ordnung ist. Ein Link öffnet nur auf diesem RTFM-EV; ein anderes RTFM-EV kann die Parameter einfügen.",
+    "value": "GeoJSON und KML enthalten die Bänder, die die Karte zeigt. Link und Parameter enthalten die Position des Standorts (nicht den Namen): nur teilen, wenn das in Ordnung ist. Ein Link öffnet nur auf diesem RTFM-EV; ein anderes RTFM-EV kann die Parameter einfügen. Beim Öffnen werden die Höhen neu geladen, die Datenhosts (Geländekacheln; in den Niederlanden auch PDOK und 3D BAG) sehen dann dieses Gebiet.",
     "_ai": true
   },
   "reach_paste_placeholder": {
