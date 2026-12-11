@@ -4908,6 +4908,8 @@
   "map_popup_reading_age": null,
   "map_popup_no_readings": null,
   "map_popup_links": null,
+  "map_popup_more": null,
+  "map_popup_more_label": null,
   "map_popup_links_value": null,
   "map_popup_adverts": {
     "value": "Adverts entendus",

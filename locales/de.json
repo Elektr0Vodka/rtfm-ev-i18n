@@ -15383,6 +15383,14 @@
     "value": "Verbindungen auf Karte",
     "_ai": true
   },
+  "map_popup_more": {
+    "value": "Mehr",
+    "_ai": true
+  },
+  "map_popup_more_label": {
+    "value": "Weitere Aktionen für diesen Knoten",
+    "_ai": true
+  },
   "map_popup_links_value": {
     "plural": {
       "one": "{count} Knoten",
