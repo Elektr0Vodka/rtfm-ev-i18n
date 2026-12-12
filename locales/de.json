@@ -22502,7 +22502,7 @@
     "_ai": true
   },
   "settings_host_repeater_gate_desc": {
-    "value": "Wenn zu viel vom Sendezeitbudget belegt ist, werden Flood-Regionen von außen nach innen geschlossen: zuerst * (Floods ohne Region), dann die breitesten Regionen. Die tiefste Ebene und die Heimatregion bleiben offen. Regionen öffnen sich einzeln wieder, sobald sich das Budget erholt. Eigene Sendungen zählen zum selben Budget.",
+    "value": "Wenn das Funkgerät zu viel der Zeit sendet, werden Flood-Regionen von außen nach innen geschlossen: zuerst * (Floods ohne Region), dann die breitesten Regionen. Die tiefste Ebene und die Heimatregion bleiben offen. Geprüft wird alle 10 Sekunden anhand der letzten 60 Sekunden; Regionen öffnen sich einzeln wieder, sobald es ruhiger wird. Eigene Sendungen zählen mit, das Funkgerät meldet sie aber nur einmal pro Minute.",
     "_ai": true
   },
   "settings_host_repeater_gate_enabled": {
@@ -22510,19 +22510,23 @@
     "_ai": true
   },
   "settings_host_repeater_gate_threshold": {
-    "value": "Schwelle (% des Budgets belegt)",
+    "value": "Schwelle (% Sendezeit in der letzten Minute)",
     "_ai": true
   },
   "settings_host_repeater_gate_hysteresis": {
-    "value": "Hysterese (%)",
+    "value": "Hysterese (Prozentpunkte)",
     "_ai": true
   },
-  "settings_host_repeater_gate_budget": {
-    "value": "Budget: 1 Stunde bei {limit} Duty Cycle = {seconds} s Sendezeit. Schwelle {threshold}% beginnt mit dem Gating, sobald {used} s verbraucht und noch nicht aufgefüllt sind.",
+  "settings_host_repeater_gate_now": {
+    "value": "Schließt Regionen über {threshold}%, etwa {seconds} s Senden in der letzten Minute. Öffnet sie unter {reopen}% wieder.",
     "_ai": true
   },
-  "settings_host_repeater_gate_unknown_band": {
-    "value": "Unbekanntes Subband: Es gibt kein Sendezeitbudget zum Messen, daher bleibt das Gate offen.",
+  "settings_host_repeater_gate_never_reopens": {
+    "value": "Die Hysterese ist so hoch wie die Schwelle oder höher: Eine geschlossene Region öffnet sich nie wieder. Wähle eine niedrigere Hysterese.",
+    "_ai": true
+  },
+  "settings_host_repeater_gate_advice": {
+    "value": "Empfehlung der DMC-Firmware: 5 (bis 10 für einen stark genutzten Hub) auf einem 10%-Subband, 1-2 mit Hysterese 0-1 auf einem 1%-Subband, 35-50 ohne Duty-Cycle-Limit.",
     "_ai": true
   },
   "settings_host_repeater_filter_heading": {
@@ -22770,7 +22774,7 @@
     "_ai": true
   },
   "settings_host_repeater_stats_gate": {
-    "value": "Regions-Gate: Stufe {level} von {max}, {percent} des Sendezeitbudgets belegt.",
+    "value": "Regions-Gate: Stufe {level} von {max}, {percent} der letzten Minute gesendet.",
     "_ai": true
   },
   "settings_host_repeater_stats_gate_off": {
@@ -22779,10 +22783,6 @@
   },
   "settings_host_repeater_stats_gate_closed": {
     "value": "Jetzt geschlossen: {list}",
-    "_ai": true
-  },
-  "settings_host_repeater_stats_gate_unknown": {
-    "value": "unbekannt",
     "_ai": true
   },
   "settings_host_repeater_stats_reasons": {
@@ -22931,7 +22931,7 @@
     "_ai": true
   },
   "settings_host_repeater_reason_region_gated": {
-    "value": "Region gesperrt (Sendezeitbudget)",
+    "value": "Region gesperrt (Sendeanteil)",
     "_ai": true
   },
   "settings_host_repeater_reason_flood_max": {
@@ -24706,7 +24706,7 @@
     "_ai": true
   },
   "settings_host_repeater_filter_paths_desc": {
-    "value": "Floods verwerfen, die ein Repeater weitergeleitet hat, dessen ID mit einem dieser Präfixe beginnt (2-8 Hex-Zeichen, max. 8). Ein Präfix passt nur auf ganze Pfadeinträge: A1B2 passt nie auf die 1-Byte-Hops A1 und dann B2. Kurze Präfixe treffen auch andere Repeater mit gleichem Anfang.",
+    "value": "Floods verwerfen, die ein Repeater weitergeleitet hat, dessen ID mit einem dieser Präfixe beginnt (2-8 Hex-Zeichen, max. 8). Ein Präfix, das länger ist als die Hops im Paket, passt auf einen 2- oder 3-Byte-Hop anhand der vorhandenen Bytes, A1B2C3 passt also auch auf Hop A1B2. Auf einen 1-Byte-Hop passt es nie: dafür A1 verwenden, was auch andere Repeater mit gleichem Anfang trifft.",
     "_ai": true
   },
   "settings_host_repeater_filter_path_placeholder": {
@@ -24770,11 +24770,83 @@
     "_ai": true
   },
   "settings_host_repeater_filter_watch_desc": {
-    "value": "Hashtag-Kanäle (#name), die die Absender-/Textregeln und das Alterslimit neben Public lesen dürfen, max. 4. Der Schlüssel wird aus dem Namen abgeleitet. Beobachten liest einen Kanal; es blockiert ihn nicht.",
+    "value": "Kanäle, die die Absender-/Textregeln und das Alterslimit neben Public lesen dürfen, max. 4. Der Schlüssel eines Hashtag-Kanals (#name) wird aus dem Namen abgeleitet. Ein privater Kanal braucht seinen Schlüssel (32 oder 64 Hex-Zeichen); er wird auf dem Server gespeichert und nicht mehr angezeigt. Beobachten liest einen Kanal; es blockiert ihn nicht.",
     "_ai": true
   },
   "settings_host_repeater_filter_watch_placeholder": {
     "value": "#kanal",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_snr": {
+    "value": "Mindest-SNR (dB)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_snr_desc": {
+    "value": "Floods, die schwächer als dieses SNR empfangen werden, nicht weiterleiten (-30 bis 20, Schritte von 0,25, leer = aus). So schwache Pakete bleiben näheren Repeatern überlassen. Direkte Pakete und die Ausnahme oben sind nicht betroffen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_pattern_hint": {
+    "value": "Muster für Absender, Text und Ausnahmen: a|b passt auf eines von beiden, [0-9] ein Zeichen aus einer Menge, x{2} oder x{1,3} wiederholt das Zeichen davor, .{0,8} beliebige Zeichen, \\s ein Leerzeichen. Im Text ist ^ der Anfang und $ das Ende. In einem Absendernamen passt * am Ende auf alles danach. Mit \\ vor einem Sonderzeichen gilt es wörtlich.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_watch_key_placeholder": {
+    "value": "Schlüssel (privater Kanal)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_watch_key_set": {
+    "value": "privat, Schlüssel gesetzt",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_heading": {
+    "value": "Ausnahmen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_desc": {
+    "value": "Absender, die die Absender- und Textregeln durchlassen, auf einem Kanal oder auf jedem Kanal, den die Regeln lesen. Max. 8, 15 Zeichen. Ratenlimits, das Alterslimit und blockierte Kanäle gelten weiter.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_placeholder": {
+    "value": "Erlaubter Absender",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_channel": {
+    "value": "Kanal der Ausnahme",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_any": {
+    "value": "jeder Kanal",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_hits": {
+    "value": "{count} durchgelassen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_allow": {
+    "value": "An den Absender- und Textregeln vorbeigelassen: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_snr": {
+    "value": "Filter: unter Mindest-SNR",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_pattern_syntax": {
+    "value": "Muster \"{value}\" hat einen Syntaxfehler. Achte auf ein nicht geschlossenes [ oder {, eine leere Seite von | oder eine Anzahl außerhalb von 1 bis 64.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_watch_key": {
+    "value": "Der Schlüssel des beobachteten Kanals \"{value}\" muss 32 oder 64 Hex-Zeichen haben.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_watch_name": {
+    "value": "Der beobachtete Kanal \"{value}\" braucht einen Schlüssel oder einen Namen, der mit # beginnt.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_watch_key_missing": {
+    "value": "Für den beobachteten Kanal \"{value}\" ist kein Schlüssel gespeichert. Entferne ihn und füge ihn mit Schlüssel neu hinzu.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_allow_channel": {
+    "value": "Die Ausnahme für Kanal \"{value}\" braucht einen Kanal, der Public, ein #name oder beobachtet ist. Entferne die Ausnahme oder beobachte den Kanal wieder.",
     "_ai": true
   },
   "settings_host_repeater_neighbors_heading": {

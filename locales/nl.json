@@ -22416,7 +22416,7 @@
     "_ai": true
   },
   "settings_host_repeater_gate_desc": {
-    "value": "Als te veel van het zendtijdbudget in gebruik is, worden flood-regio's van buiten naar binnen gesloten: eerst * (floods zonder regio), dan de breedste regio's. De diepste laag en de thuisregio blijven open. Regio's gaan één voor één weer open als het budget herstelt. Je eigen verzonden berichten tellen mee in hetzelfde budget.",
+    "value": "Als de radio te veel van de tijd zendt, worden flood-regio's van buiten naar binnen gesloten: eerst * (floods zonder regio), dan de breedste regio's. De diepste laag en de thuisregio blijven open. Dit wordt elke 10 seconden getoetst aan de laatste 60 seconden; regio's gaan één voor één weer open als het rustiger wordt. Je eigen verzonden berichten tellen ook mee, maar de radio meldt die maar één keer per minuut.",
     "_ai": true
   },
   "settings_host_repeater_gate_enabled": {
@@ -22424,19 +22424,23 @@
     "_ai": true
   },
   "settings_host_repeater_gate_threshold": {
-    "value": "Drempel (% van budget in gebruik)",
+    "value": "Drempel (% zendtijd in de laatste minuut)",
     "_ai": true
   },
   "settings_host_repeater_gate_hysteresis": {
-    "value": "Hysterese (%)",
+    "value": "Hysterese (procentpunten)",
     "_ai": true
   },
-  "settings_host_repeater_gate_budget": {
-    "value": "Budget: 1 uur bij {limit} duty cycle = {seconds} s zendtijd. Drempel {threshold}% begint met gating zodra {used} s is verbruikt en nog niet aangevuld.",
+  "settings_host_repeater_gate_now": {
+    "value": "Sluit regio's boven {threshold}%, ongeveer {seconds} s zenden in de laatste minuut. Opent ze weer onder {reopen}%.",
     "_ai": true
   },
-  "settings_host_repeater_gate_unknown_band": {
-    "value": "Onbekende subband: er is geen zendtijdbudget om te meten, dus de gate blijft open.",
+  "settings_host_repeater_gate_never_reopens": {
+    "value": "De hysterese is even hoog als de drempel of hoger: een gesloten regio gaat nooit meer open. Kies een lagere hysterese.",
+    "_ai": true
+  },
+  "settings_host_repeater_gate_advice": {
+    "value": "Advies van de DMC-firmware: 5 (tot 10 voor een drukke hub) op een subband van 10%, 1-2 met hysterese 0-1 op een subband van 1%, 35-50 waar geen duty-cycle-limiet geldt.",
     "_ai": true
   },
   "settings_host_repeater_filter_heading": {
@@ -22686,7 +22690,7 @@
     "_ai": true
   },
   "settings_host_repeater_stats_gate": {
-    "value": "Regio-gate: niveau {level} van {max}, {percent} van het zendtijdbudget in gebruik.",
+    "value": "Regio-gate: niveau {level} van {max}, {percent} van de laatste minuut gezonden.",
     "_ai": true
   },
   "settings_host_repeater_stats_gate_off": {
@@ -22695,10 +22699,6 @@
   },
   "settings_host_repeater_stats_gate_closed": {
     "value": "Nu gesloten: {list}",
-    "_ai": true
-  },
-  "settings_host_repeater_stats_gate_unknown": {
-    "value": "onbekend",
     "_ai": true
   },
   "settings_host_repeater_stats_reasons": {
@@ -22847,7 +22847,7 @@
     "_ai": true
   },
   "settings_host_repeater_reason_region_gated": {
-    "value": "Regio gesloten (zendtijdbudget)",
+    "value": "Regio gesloten (zendduur)",
     "_ai": true
   },
   "settings_host_repeater_reason_flood_max": {
@@ -24613,7 +24613,7 @@
     "_ai": true
   },
   "settings_host_repeater_filter_paths_desc": {
-    "value": "Drop floods die zijn doorgegeven door een repeater waarvan de ID met een van deze begint (2-8 hex-tekens, max 8). Een prefix matcht alleen hele padvermeldingen: A1B2 matcht nooit de 1-byte hops A1 en dan B2. Korte prefixen vangen ook andere repeaters met hetzelfde begin.",
+    "value": "Drop floods die zijn doorgegeven door een repeater waarvan de ID met een van deze begint (2-8 hex-tekens, max 8). Een prefix die langer is dan de hops in het pakket matcht een 2- of 3-byte hop op de bytes die erin staan, dus A1B2C3 matcht ook hop A1B2. Hij matcht nooit een 1-byte hop: gebruik daarvoor A1, dat ook andere repeaters met hetzelfde begin vangt.",
     "_ai": true
   },
   "settings_host_repeater_filter_path_placeholder": {
@@ -24677,11 +24677,83 @@
     "_ai": true
   },
   "settings_host_repeater_filter_watch_desc": {
-    "value": "Hashtag-kanalen (#naam) die de afzender-/tekstregels en de leeftijdslimiet naast Public mogen lezen, max 4. De sleutel wordt uit de naam afgeleid. Een kanaal volgen leest het; het blokkeert het niet.",
+    "value": "Kanalen die de afzender-/tekstregels en de leeftijdslimiet naast Public mogen lezen, max 4. De sleutel van een hashtag-kanaal (#naam) wordt uit de naam afgeleid. Een privékanaal heeft zijn sleutel nodig (32 of 64 hex-tekens); die wordt op de server bewaard en niet meer getoond. Een kanaal volgen leest het; het blokkeert het niet.",
     "_ai": true
   },
   "settings_host_repeater_filter_watch_placeholder": {
     "value": "#kanaal",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_snr": {
+    "value": "Minimale SNR (dB)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_snr_desc": {
+    "value": "Stuur floods die zwakker dan deze SNR binnenkomen niet door (-30 tot 20, stappen van 0,25, leeg = uit). Zulke zwakke pakketten laat je over aan repeaters dichterbij. Directe pakketten en de uitzondering hierboven vallen hier niet onder.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_pattern_hint": {
+    "value": "Patronen voor afzenders, tekst en uitzonderingen: a|b matcht een van beide, [0-9] één teken uit een reeks, x{2} of x{1,3} herhaalt het teken ervoor, .{0,8} willekeurige tekens, \\s een spatie. In tekst is ^ het begin en $ het einde. In een afzendernaam matcht * aan het eind alles wat volgt. Zet \\ voor een speciaal teken om het letterlijk te matchen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_watch_key_placeholder": {
+    "value": "Sleutel (privékanaal)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_watch_key_set": {
+    "value": "privé, sleutel ingesteld",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_heading": {
+    "value": "Uitzonderingen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_desc": {
+    "value": "Afzenders die de afzender- en tekstregels doorlaten, op één kanaal of op elk kanaal dat de regels lezen. Max 8, 15 tekens. Snelheidslimieten, de leeftijdslimiet en geblokkeerde kanalen blijven gelden.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_placeholder": {
+    "value": "Afzender om door te laten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_channel": {
+    "value": "Kanaal van de uitzondering",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_any": {
+    "value": "elk kanaal",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_allow_hits": {
+    "value": "{count} doorgelaten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_allow": {
+    "value": "Voorbij de afzender- en tekstregels gelaten: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_snr": {
+    "value": "Filter: onder minimale SNR",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_pattern_syntax": {
+    "value": "Patroon \"{value}\" heeft een syntaxisfout. Let op een niet gesloten [ of {, een lege kant van |, of een aantal buiten 1 tot 64.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_watch_key": {
+    "value": "De sleutel van gevolgd kanaal \"{value}\" moet 32 of 64 hex-tekens zijn.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_watch_name": {
+    "value": "Gevolgd kanaal \"{value}\" heeft een sleutel nodig, of een naam die met # begint.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_watch_key_missing": {
+    "value": "Voor gevolgd kanaal \"{value}\" is geen sleutel opgeslagen. Verwijder het en voeg het opnieuw toe met de sleutel.",
+    "_ai": true
+  },
+  "settings_host_repeater_error_filter_allow_channel": {
+    "value": "De uitzondering voor kanaal \"{value}\" heeft een kanaal nodig dat Public, een #naam of gevolgd is. Verwijder de uitzondering of volg het kanaal weer.",
     "_ai": true
   },
   "settings_host_repeater_neighbors_heading": {
