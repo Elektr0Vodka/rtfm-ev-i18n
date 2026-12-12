@@ -4383,6 +4383,10 @@
     "_ai": true,
     "_stale": true
   },
+  "database_update_banner": {
+    "value": "Der Server wurde aktualisiert und aktualisiert jetzt die Datenbank (Schritt {step} von {total}). Bei einer großen Datenbank kann das Minuten dauern. Starte ihn nicht neu. Die App macht von selbst weiter, sobald es fertig ist.",
+    "_ai": true
+  },
   "status_radio_initializing": {
     "value": "Funkgerät initialisiert",
     "_ai": true,
@@ -12559,6 +12563,22 @@
   },
   "settings_fanout_ha_telemetry_tracked_repeaters_desc": {
     "value": "Jeder ausgewählte Repeater wird zu einem HA-Gerät mit Sensoren für Batteriespannung, RSSI, SNR, Rauschpegel, Paketanzahl und Betriebszeit. Die Daten werden aktualisiert, sobald Telemetrie gesammelt wird (automatische Erfassung erfolgt alle ~8 Stunden oder beim manuellen Abruf über das Dashboard). Nur Repeater, die bereits in der Liste für die automatische Telemetrie-Verfolgung stehen, erscheinen hier (fügen Sie neue Repeater hinzu, indem Sie sich beim Repeater anmelden und unten auf der Seite teilnehmen).",
+    "_ai": true
+  },
+  "settings_fanout_ha_load_failed": {
+    "value": "{what} konnte nicht geladen werden: {error}. Die Listen unten sind möglicherweise unvollständig; zum erneuten Versuch neu laden.",
+    "_ai": true
+  },
+  "settings_fanout_ha_load_what_contacts": {
+    "value": "Die Kontakte",
+    "_ai": true
+  },
+  "settings_fanout_ha_load_what_radio": {
+    "value": "Die Funkgerät-Identität",
+    "_ai": true
+  },
+  "settings_fanout_ha_load_what_settings": {
+    "value": "Die verfolgten Repeater",
     "_ai": true
   },
   "settings_fanout_ha_no_repeaters_tracked": {
@@ -29015,6 +29035,10 @@
   },
   "lan_scan_failed": {
     "value": "Scan fehlgeschlagen: {error}",
+    "_ai": true
+  },
+  "lan_scan_err_failed": {
+    "value": "Der Scan ist unerwartet fehlgeschlagen. Details stehen im Serverlog.",
     "_ai": true
   },
   "lan_scan_err_busy": {
