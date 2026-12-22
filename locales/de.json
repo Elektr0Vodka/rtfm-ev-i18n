@@ -3449,6 +3449,22 @@
     "value": "Die Tour meshcomod läuft",
     "_ai": true
   },
+  "manual_tour_whatsnew_start": {
+    "value": "Was ist neu",
+    "_ai": true
+  },
+  "manual_tour_whatsnew_resume": {
+    "value": "Was ist neu fortsetzen",
+    "_ai": true
+  },
+  "manual_tour_whatsnew_title": {
+    "value": "Ein Assistent zeigt, was sich mit den letzten Updates geändert hat",
+    "_ai": true
+  },
+  "manual_tour_whatsnew_running": {
+    "value": "Die Tour zu den Neuerungen läuft",
+    "_ai": true
+  },
   "nav_analyze_packet": {
     "value": "Paket analysieren",
     "_ai": true
@@ -4429,6 +4445,22 @@
     "value": "Wiederverbindung fehlgeschlagen",
     "_ai": true
   },
+  "radio_err_ble_pin_refused": {
+    "value": "Das Funkgerät hat die Bluetooth-PIN abgelehnt. Vergleiche MESHCORE_BLE_PIN mit der am Funkgerät eingestellten PIN.",
+    "_ai": true
+  },
+  "radio_err_ble_pairing_failed": {
+    "value": "Die Bluetooth-Kopplung mit dem Funkgerät ist fehlgeschlagen. Prüfe, ob es eingeschaltet, in Reichweite und nicht mit einem Telefon verbunden ist.",
+    "_ai": true
+  },
+  "radio_err_ble_connect_after_pairing": {
+    "value": "Die Kopplung hat geklappt, aber die Bluetooth-Verbindung nicht. Die App versucht es erneut. Passiert das immer wieder, entferne die alte Kopplung auf dem Server und verbinde neu.",
+    "_ai": true
+  },
+  "radio_err_ble_connect_failed": {
+    "value": "Keine Bluetooth-Verbindung zum Funkgerät möglich. Prüfe, ob es eingeschaltet, in Reichweite und nicht mit einem Telefon verbunden ist. Wurde es zurückgesetzt oder die PIN geändert, entferne die alte Kopplung auf dem Server und verbinde neu.",
+    "_ai": true
+  },
   "toast_new_node_title": {
     "value": "Neuer Knoten: {name}",
     "_ai": true
@@ -5345,7 +5377,7 @@
     "_ai": true
   },
   "chat_translate_error_unconfigured": {
-    "value": "Übersetzen ist nicht eingerichtet: Schalte Ollama ein und gib in den Einstellungen ein Modell an.",
+    "value": "Übersetzen ist nicht eingerichtet: Schalte Zusammenfassungen ein und gib in den Einstellungen ein Modell an.",
     "_ai": true
   },
   "chat_translate_error_no_text": {
@@ -7079,6 +7111,22 @@
     "value": "Liest Node-Links der Seiten unter Einstellungen → Datenbank → Externe Analyzer, Add-Contact-Links und reine öffentliche Schlüssel. Es füllt nur das Formular unten aus: Hinzugefügt wird erst, wenn du auf Erstellen klickst.",
     "_ai": true
   },
+  "chat_contact_location_label": {
+    "value": "Standort (optional)",
+    "_ai": true
+  },
+  "chat_contact_location_help": {
+    "value": "\"lat, lon\" in eines der Felder einfügen, um beide zu füllen. Wird nur angezeigt, solange der Node keine eigene Position sendet.",
+    "_ai": true
+  },
+  "chat_contact_location_invalid": {
+    "value": "Breitengrad (-90 bis 90) und Längengrad (-180 bis 180) mit Dezimalpunkt angeben oder beide leer lassen.",
+    "_ai": true
+  },
+  "chat_contact_location_use": {
+    "value": "Diesen Standort verwenden",
+    "_ai": true
+  },
   "chat_contact_paste_filled_site": {
     "value": "Öffentlicher Schlüssel von {site} übernommen.",
     "_ai": true
@@ -8251,7 +8299,39 @@
     "_ai": true
   },
   "chat_smaz_indicator_title": {
-    "value": "SMAZ-komprimiert empfangen",
+    "value": "SMAZ-komprimiert übertragen",
+    "_ai": true
+  },
+  "chat_smaz_compressed": {
+    "value": "SMAZ, ohne {bytes} Bytes",
+    "_ai": true
+  },
+  "chat_smaz_plain_not_smaller": {
+    "value": "Geht ohne SMAZ hinaus: es würde nicht kleiner",
+    "_ai": true
+  },
+  "chat_smaz_plain_own_format": {
+    "value": "Geht ohne SMAZ hinaus: das hat ein eigenes Format",
+    "_ai": true
+  },
+  "chat_smaz_plain_radio_name": {
+    "value": "Geht ohne SMAZ hinaus: dein Funkgerätename enthält : [ oder ]",
+    "_ai": true
+  },
+  "chat_smaz_send_toggle": {
+    "value": "Komprimiert senden (SMAZ)",
+    "_ai": true
+  },
+  "chat_smaz_send_on": {
+    "value": "SMAZ-Komprimierung für diesen Chat an",
+    "_ai": true
+  },
+  "chat_smaz_send_off": {
+    "value": "SMAZ-Komprimierung für diesen Chat aus",
+    "_ai": true
+  },
+  "chat_smaz_send_warning": {
+    "value": "Nur Apps, die SMAZ lesen, etwa MeshCore Open und RTFM-EV, zeigen diese Nachrichten an. Alle anderen sehen unlesbaren Text, der mit s: beginnt",
     "_ai": true
   },
   "chat_signature_valid_title": {
@@ -8271,7 +8351,7 @@
     "_ai": true
   },
   "settings_smaz_indicator_desc": {
-    "value": "Zeigt ein kleines Symbol bei empfangenen Nachrichten, die SMAZ-komprimiert ankamen (von MeshCore Open komprimiert gesendet). Nachrichten, die vor dieser Version gespeichert wurden, werden nicht markiert. Standardmäßig deaktiviert.",
+    "value": "Zeigt ein kleines Symbol bei Nachrichten, die SMAZ-komprimiert über Funk gingen: empfangene (zum Beispiel von MeshCore Open komprimiert gesendet) und eigene. Nachrichten, die vor dieser Version gespeichert wurden, werden nicht markiert. Standardmäßig deaktiviert.",
     "_ai": true
   },
   "settings_split_grouping_label": {
@@ -12134,7 +12214,7 @@
     "_ai": true
   },
   "settings_fanout_listen_broker_errors_desc": {
-    "value": "Abonniert das Fehler-Topic dieses Knotens (meshcore/IATA/KEY/error) und zeigt eine Ablehnung als Fehler der Integration. Nur für Broker, die eines veröffentlichen; ein anderer Broker kann das Abonnement ablehnen.",
+    "value": "Abonniert das Fehler-Topic dieses Knotens (meshcore/IATA/KEY/error) und zeigt eine Ablehnung als Fehler der Integration. Nur für Broker, die eines veröffentlichen; ein anderer Broker kann das Abonnement ablehnen. Antwortet der Broker nicht darauf, verbindet sich die App ohne dieses Abonnement neu und fragt erst wieder danach, wenn die Integration neu startet.",
     "_ai": true
   },
   "settings_statistics_mqtt_queue": {
@@ -12956,6 +13036,14 @@
   },
   "settings_fanout_apprise_markdown_formatting_desc": {
     "value": "Wenn Benachrichtigungen bei Diensten wie Telegram aufgrund von Sonderzeichen in Absendernamen fehlschlagen, deaktivieren Sie diese Option.",
+    "_ai": true
+  },
+  "settings_fanout_apprise_mentions_only_label": {
+    "value": "Nur Kanalnachrichten, die mich erwähnen",
+    "_ai": true
+  },
+  "settings_fanout_apprise_mentions_only_desc": {
+    "value": "Kanalnachrichten werden nur gesendet, wenn sie @[Name deines Funkgeräts] enthalten. Direktnachrichten sind davon nicht betroffen.",
     "_ai": true
   },
   "settings_fanout_apprise_available_variables": {
@@ -13792,6 +13880,10 @@
     "value": "Breite / Länge",
     "_ai": true,
     "_seeded": "2026-10-20"
+  },
+  "repeater_log_in_again": {
+    "value": "Erneut anmelden",
+    "_ai": true
   },
   "repeater_load_all": {
     "value": "Alles laden",
@@ -20999,6 +21091,127 @@
     "value": "Ein Modell, das du bereits geladen hast, benannt wie in \"ollama list\". Ein kleines Modell wie phi3:mini reicht für ein paar Sätze. Zusammenfassungen bleiben aus, bis dies gesetzt ist. Übersetzen nutzt dasselbe Modell.",
     "_ai": true
   },
+  "llm_error_bad_key": {
+    "value": "Der Modellanbieter lehnt den API-Schlüssel ab, oder der Schlüssel hat keinen Zugriff. Prüfe ihn in den Einstellungen.",
+    "_ai": true
+  },
+  "llm_error_not_found": {
+    "value": "Der Modellanbieter kennt dieses Modell oder diese Adresse nicht. Prüfe beides in den Einstellungen.",
+    "_ai": true
+  },
+  "llm_error_quota": {
+    "value": "Das Konto beim Modellanbieter hat kein Guthaben mehr oder das Ausgabenlimit erreicht.",
+    "_ai": true
+  },
+  "llm_error_rate_limit": {
+    "value": "Der Modellanbieter begrenzt die Anfragen. Versuche es später erneut.",
+    "_ai": true
+  },
+  "llm_error_timeout": {
+    "value": "Das Modell hat nicht rechtzeitig geantwortet.",
+    "_ai": true
+  },
+  "llm_error_refused": {
+    "value": "Das Modell hat eine Antwort abgelehnt.",
+    "_ai": true
+  },
+  "llm_error_empty": {
+    "value": "Das Modell hat eine leere Antwort gegeben.",
+    "_ai": true
+  },
+  "llm_error_too_long": {
+    "value": "Die Antwort des Modells war zu lang und wurde abgeschnitten, daher wird sie nicht angezeigt.",
+    "_ai": true
+  },
+  "llm_error_unreachable": {
+    "value": "Der Modellanbieter ist nicht erreichbar. Prüfe die Adresse in den Einstellungen.",
+    "_ai": true
+  },
+  "llm_error_server_error": {
+    "value": "Der Modellanbieter hat eine Störung. Versuche es später erneut.",
+    "_ai": true
+  },
+  "llm_error_rejected": {
+    "value": "Der Modellanbieter hat die Anfrage nicht angenommen. Prüfe Adresse und Modell in den Einstellungen.",
+    "_ai": true
+  },
+  "settings_llm_description": {
+    "value": "Beim Öffnen eines Kanals mit ungelesenen Nachrichten kann eine kurze Zusammenfassung angezeigt werden, geschrieben von einem Sprachmodell. Die Aktion Übersetzen an einer Nachricht nutzt denselben Anbieter und dasselbe Modell. Die Anfragen stellt der RTFM-EV-Server, nicht dieser Browser. Es wird nichts gesendet, bis Adresse und Modell eingetragen sind und der Schalter unten an ist.",
+    "_ai": true
+  },
+  "settings_llm_provider_label": {
+    "value": "Modellanbieter",
+    "_ai": true
+  },
+  "settings_llm_provider_ollama": {
+    "value": "Ollama (dein eigener Server)",
+    "_ai": true
+  },
+  "settings_llm_provider_openai": {
+    "value": "OpenAI-kompatible API",
+    "_ai": true
+  },
+  "settings_llm_provider_anthropic": null,
+  "settings_llm_provider_help": {
+    "value": "Ein anderer Anbieter schaltet Zusammenfassungen und Übersetzen aus und entfernt den gespeicherten API-Schlüssel.",
+    "_ai": true
+  },
+  "settings_llm_privacy_openai": {
+    "value": "Bei einem gehosteten Anbieter wie OpenAI oder OpenRouter verlassen die ungelesenen Nachrichten jedes Kanals, den du öffnest, und die Nachrichten, die du übersetzt, diesen Computer und gehen an diesen Anbieter, einschließlich Absender- und Kanalnamen. Der Anbieter kann pro Anfrage Kosten berechnen. Bei einem Server, den du selbst betreibst, etwa LM Studio, vLLM oder llama.cpp, gehen sie an diesen Server.",
+    "_ai": true
+  },
+  "settings_llm_privacy_anthropic": {
+    "value": "Die ungelesenen Nachrichten jedes Kanals, den du öffnest, und die Nachrichten, die du übersetzt, verlassen diesen Computer und gehen an Anthropic, einschließlich Absender- und Kanalnamen. Anthropic kann pro Anfrage Kosten berechnen.",
+    "_ai": true
+  },
+  "settings_llm_url_label": {
+    "value": "API-Adresse",
+    "_ai": true
+  },
+  "settings_llm_url_help_openai": {
+    "value": "Der Teil vor /chat/completions, zum Beispiel https://api.openai.com/v1, https://openrouter.ai/api/v1 oder http://localhost:1234/v1. Nutze https außerhalb deines eigenen Netzes. Eine Adresse auf einem anderen Server entfernt den gespeicherten API-Schlüssel.",
+    "_ai": true
+  },
+  "settings_llm_url_help_anthropic": {
+    "value": "Lass dies unverändert, außer du nutzt ein Gateway. Eine Adresse auf einem anderen Server entfernt den gespeicherten API-Schlüssel.",
+    "_ai": true
+  },
+  "settings_llm_key_label": {
+    "value": "API-Schlüssel",
+    "_ai": true
+  },
+  "settings_llm_key_saved_placeholder": {
+    "value": "Ein neuer Schlüssel ersetzt den gespeicherten",
+    "_ai": true
+  },
+  "settings_llm_key_save": {
+    "value": "Schlüssel speichern",
+    "_ai": true
+  },
+  "settings_llm_key_remove": {
+    "value": "Schlüssel entfernen",
+    "_ai": true
+  },
+  "settings_llm_key_set": {
+    "value": "Ein Schlüssel ist gespeichert.",
+    "_ai": true
+  },
+  "settings_llm_key_unset": {
+    "value": "Kein Schlüssel gespeichert.",
+    "_ai": true
+  },
+  "settings_llm_key_help": {
+    "value": "Der Schlüssel liegt auf dem RTFM-EV-Server und wird nie wieder angezeigt. Ein Datenbank-Backup enthält ihn. Lass das Feld leer, wenn der Server keinen Schlüssel braucht.",
+    "_ai": true
+  },
+  "settings_llm_model_label": {
+    "value": "Modell",
+    "_ai": true
+  },
+  "settings_llm_model_help": {
+    "value": "Der Modellname genau so, wie der Anbieter ihn schreibt. Ein kleines, günstiges Modell reicht für ein paar Sätze. Zusammenfassungen und Übersetzen bleiben aus, bis dies gesetzt ist.",
+    "_ai": true
+  },
   "region_override_current_setting_label": {
     "value": "Aktuelle Einstellung:",
     "_ai": true
@@ -25288,6 +25501,14 @@
     "value": "Tour meshcomod fortsetzen",
     "_ai": true
   },
+  "buddy_menu_tour_whatsnew": {
+    "value": "Was ist neu",
+    "_ai": true
+  },
+  "buddy_menu_tour_whatsnew_resume": {
+    "value": "Was ist neu fortsetzen",
+    "_ai": true
+  },
   "buddy_tour_label": {
     "value": "Geführte Tour",
     "_ai": true
@@ -25459,6 +25680,30 @@
   },
   "buddy_tour_offer_meshcomod_text": {
     "value": "Ein Assistent kann dir in ein paar Schritten zeigen, was die meshcomod-Firmware dieser App hinzufügt. Du kannst die Tour auch später über das Benutzerhandbuch starten.",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_title": {
+    "value": "RTFM-EV wurde aktualisiert",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_text": {
+    "value": "Es gibt {count} Änderungen zu sehen. Ein Assistent kann dir zeigen, wo sie sind. Du kannst das auch später über das Benutzerhandbuch starten.",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_text_one": {
+    "value": "Es gibt 1 Änderung zu sehen. Ein Assistent kann dir zeigen, wo sie ist. Du kannst das auch später über das Benutzerhandbuch starten.",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_never": {
+    "value": "Dieses Update überspringen",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_start": {
+    "value": "Zeig es mir",
+    "_ai": true
+  },
+  "buddy_tour_whatsnew_more": {
+    "value": "Und {count} weitere von früher: siehe Changelog-EV unter Einstellungen > Info und Links.",
     "_ai": true
   },
   "buddy_tour_mc118_welcome_title": {
@@ -25743,6 +25988,14 @@
   },
   "settings_buddy_quiet_hours_description": {
     "value": "Jeden Tag zwischen diesen Zeiten bleibt der Assistent still, in der Ortszeit dieses Browsers. Es braucht beide Zeiten; leer lassen für keine.",
+    "_ai": true
+  },
+  "settings_buddy_whatsnew_label": {
+    "value": "Nach einem Update eine Tour anbieten",
+    "_ai": true
+  },
+  "settings_buddy_whatsnew_description": {
+    "value": "Nach einem Update mit sichtbaren Änderungen bietet eine Leiste unten an, sie zu zeigen. Sie kommt auch ohne Assistenten. Nur in diesem Browser.",
     "_ai": true
   },
   "popout_open_chat_window": {
@@ -35584,6 +35837,521 @@
   },
   "buddy_tour_guide_group_text": {
     "value": "Das Benutzerhandbuch erklärt alles ausführlicher. Bei eingeklappter Seitenleiste steht es im Menü dieses Symbols. Von dort kannst du diese Tour erneut starten. Das war die Tour. Viel Spaß!",
+    "_ai": true
+  },
+  "winter_heading": null,
+  "winter_switch": {
+    "value": "Winterspaß",
+    "_ai": true
+  },
+  "winter_switch_hint": {
+    "value": "Schnee, ein Schneemann und ein kleines Spiel über der App. Von selbst an vom 1. Dezember bis zum 6. Januar, sonst aus, auch wenn dein System weniger Bewegung wünscht. In diesem Browser gespeichert. Es wird nie etwas über Funk gesendet.",
+    "_ai": true
+  },
+  "winter_fall": {
+    "value": "Schneefall",
+    "_ai": true
+  },
+  "winter_pile": {
+    "value": "Liegender Schnee",
+    "_ai": true
+  },
+  "winter_pile_hint": {
+    "value": "Schnee bleibt unten im Fenster liegen, auf dem Handy oben auf dem Nachrichtenfeld. Klicke auf die Schaufel im Schnee, um sie zu nehmen, und schieb den Schnee über den Rand.",
+    "_ai": true
+  },
+  "winter_snowman": {
+    "value": "Schneemann",
+    "_ai": true
+  },
+  "winter_snowman_hint": {
+    "value": "Wirf ihn um und bau deinen eigenen: Zieh die Teile dran. Er kommt erst herein, wenn die App eine Weile offen ist.",
+    "_ai": true
+  },
+  "winter_step_intensity": {
+    "value": "Menge",
+    "_ai": true
+  },
+  "winter_step_buildup": {
+    "value": "Anwachsen",
+    "_ai": true
+  },
+  "winter_step_frost": null,
+  "winter_step_pace": {
+    "value": "Wie oft",
+    "_ai": true
+  },
+  "winter_level_light": {
+    "value": "Leicht",
+    "_ai": true
+  },
+  "winter_level_normal": null,
+  "winter_level_heavy": {
+    "value": "Stark",
+    "_ai": true
+  },
+  "winter_level_off": {
+    "value": "Aus",
+    "_ai": true
+  },
+  "winter_level_slow": {
+    "value": "Langsam",
+    "_ai": true
+  },
+  "winter_level_fast": {
+    "value": "Schnell",
+    "_ai": true
+  },
+  "winter_level_calm": {
+    "value": "Ruhig",
+    "_ai": true
+  },
+  "winter_level_busy": {
+    "value": "Lebhaft",
+    "_ai": true
+  },
+  "winter_step_intensity_light": {
+    "value": "Wenige Flocken",
+    "_ai": true
+  },
+  "winter_step_intensity_normal": {
+    "value": "Ein ruhiger Schneefall",
+    "_ai": true
+  },
+  "winter_step_intensity_heavy": {
+    "value": "Viele Flocken",
+    "_ai": true
+  },
+  "winter_step_buildup_off": {
+    "value": "Es bleibt kein neuer Schnee liegen",
+    "_ai": true
+  },
+  "winter_step_buildup_slow": {
+    "value": "Nach mehreren Minuten ist eine Schicht zu sehen",
+    "_ai": true
+  },
+  "winter_step_buildup_normal": {
+    "value": "Nach ein bis zwei Minuten ist eine Schicht zu sehen",
+    "_ai": true
+  },
+  "winter_step_buildup_fast": {
+    "value": "Innerhalb einer Minute ist eine Schicht zu sehen",
+    "_ai": true
+  },
+  "winter_step_frost_off": {
+    "value": "Das Fenster friert nicht zu",
+    "_ai": true
+  },
+  "winter_step_frost_slow": {
+    "value": "Bei viel Schnee ist das Fenster nach 20 Minuten zugefroren. Das Eis bleibt durchsichtig.",
+    "_ai": true
+  },
+  "winter_step_frost_normal": {
+    "value": "Bei viel Schnee ist das Fenster nach 10 Minuten zugefroren. Das Eis bleibt durchsichtig.",
+    "_ai": true
+  },
+  "winter_step_frost_fast": {
+    "value": "Bei viel Schnee ist das Fenster nach 3 Minuten zugefroren. Das Eis bleibt durchsichtig.",
+    "_ai": true
+  },
+  "winter_step_pace_calm": {
+    "value": "Alle paar Minuten etwas",
+    "_ai": true
+  },
+  "winter_step_pace_normal": {
+    "value": "Etwa einmal pro Minute etwas",
+    "_ai": true
+  },
+  "winter_step_pace_busy": {
+    "value": "Es ist viel los",
+    "_ai": true
+  },
+  "winter_unarmed": {
+    "value": "Unbewaffnet",
+    "_ai": true
+  },
+  "winter_unarmed_hint": {
+    "value": "Berühren ändert weder Schnee noch Schneemann.",
+    "_ai": true
+  },
+  "winter_talk": {
+    "value": "Schneemann spricht",
+    "_ai": true
+  },
+  "winter_passers": {
+    "value": "Passanten",
+    "_ai": true
+  },
+  "winter_passers_hint": {
+    "value": "Ab und zu kommt jemand vorbei: ein Clown, ein Radfahrer, ein laufender Node und mehr. Der Weihnachtsmann fliegt mit Geschenken vorüber.",
+    "_ai": true
+  },
+  "winter_swearing": {
+    "value": "Fluchen",
+    "_ai": true
+  },
+  "winter_swearing_hint": {
+    "value": "Der Schneemann darf derbe Wörter benutzen.",
+    "_ai": true
+  },
+  "winter_sound": {
+    "value": "Werkzeug-Geräusche",
+    "_ai": true
+  },
+  "winter_shovel": {
+    "value": "Schaufel",
+    "_ai": true
+  },
+  "winter_ball": {
+    "value": "Schneeball",
+    "_ai": true
+  },
+  "winter_ball_hint": {
+    "value": "Klicke oder tippe auf eine leere Stelle, um einen zu werfen. Schaltflächen, Links und Chats funktionieren wie immer.",
+    "_ai": true
+  },
+  "winter_blower": {
+    "value": "Schneefräse",
+    "_ai": true
+  },
+  "winter_blower_hint": {
+    "value": "Klicke oder tippe auf eine leere Stelle, um den Schnee wegzublasen.",
+    "_ai": true
+  },
+  "winter_ball_won": {
+    "value": "Schneeball freigeschaltet. Klicke oder tippe auf eine leere Stelle, um einen zu werfen.",
+    "_ai": true
+  },
+  "winter_blower_won": {
+    "value": "Schneefräse freigeschaltet. Klicke oder tippe auf eine leere Stelle, um den Schnee wegzublasen.",
+    "_ai": true
+  },
+  "winter_tool": {
+    "value": "Winterwerkzeug",
+    "_ai": true
+  },
+  "winter_tool_now": {
+    "value": "In der Hand: {tool}",
+    "_ai": true
+  },
+  "winter_toolbar_fold": {
+    "value": "Einklappen",
+    "_ai": true
+  },
+  "winter_intro": {
+    "value": "He, willst du nicht mal aufräumen?",
+    "_ai": true
+  },
+  "winter_cheat": {
+    "value": "Lass es schneien: Alles ist freigeschaltet.",
+    "_ai": true
+  },
+  "winter_present": {
+    "value": "Der Weihnachtsmann hat ein Geschenk fallen lassen. Klicke oder tippe darauf, um es zu öffnen.",
+    "_ai": true
+  },
+  "winter_gift": {
+    "value": "Der Weihnachtsmann brachte dir: {part}. Zieh es drauf oder wähle es unter Schneemann bauen.",
+    "_ai": true
+  },
+  "winter_gift_wig": {
+    "value": "Der Weihnachtsmann brachte dir: {part}. Damit zählt die Node-Jagd doppelt.",
+    "_ai": true
+  },
+  "winter_rare_gold": {
+    "value": "Du hast den goldenen Node! Neu für deinen Schneemann: {part}.",
+    "_ai": true
+  },
+  "winter_rare_gold_again": {
+    "value": "Wieder der goldene Node! Guter Wurf.",
+    "_ai": true
+  },
+  "winter_rare_ufo": {
+    "value": "Eine fliegende Untertasse getroffen! Neu für deinen Schneemann: {part}.",
+    "_ai": true
+  },
+  "winter_rare_ufo_again": {
+    "value": "Wieder die Untertasse! Guter Wurf.",
+    "_ai": true
+  },
+  "winter_hunt": {
+    "value": "Node-Jagd",
+    "_ai": true
+  },
+  "winter_hunt_stop": {
+    "value": "Jagd beenden",
+    "_ai": true
+  },
+  "winter_hunt_end": {
+    "value": "Jagd vorbei: {points} Punkte. Rekord: {best}.",
+    "_ai": true
+  },
+  "winter_needs_ball": {
+    "value": "Für die Jagd brauchst du den Schneeball. Bring den Schneemann einmal zu Fall, um ihn zu gewinnen.",
+    "_ai": true
+  },
+  "winter_game": {
+    "value": "Winterspiel",
+    "_ai": true
+  },
+  "winter_scores": {
+    "value": "Punkte",
+    "_ai": true
+  },
+  "winter_bests": {
+    "value": "Beste Serie: {combo}. Beste Jagd: {hunt}.",
+    "_ai": true
+  },
+  "winter_thrown": {
+    "value": "Geworfen: {now} (gesamt {all}). Passanten getroffen: {hitsNow} (gesamt {hits}).",
+    "_ai": true
+  },
+  "winter_daily": {
+    "value": "Heute",
+    "_ai": true
+  },
+  "winter_daily_done": {
+    "value": "Für heute geschafft.",
+    "_ai": true
+  },
+  "winter_daily_progress": {
+    "value": "({got} von {need})",
+    "_ai": true
+  },
+  "winter_daily_won": {
+    "value": "Aufgabe geschafft. Tage in Folge: {n}.",
+    "_ai": true
+  },
+  "winter_streak": {
+    "value": "Tage in Folge: {n}",
+    "_ai": true
+  },
+  "winter_challenge_passers": {
+    "value": "Triff {n} Passanten mit einem Schneeball.",
+    "_ai": true
+  },
+  "winter_challenge_combo": {
+    "value": "Triff {n}-mal hintereinander.",
+    "_ai": true
+  },
+  "winter_challenge_hunt": {
+    "value": "Hole {n} Punkte in der Node-Jagd.",
+    "_ai": true
+  },
+  "winter_challenge_feed": {
+    "value": "Wirf {n} Schneebälle auf den Schneemann.",
+    "_ai": true
+  },
+  "winter_challenge_down": {
+    "value": "Bring den Schneemann zu Fall.",
+    "_ai": true
+  },
+  "winter_album_who": {
+    "value": "Getroffene Figuren: {got} von {all}",
+    "_ai": true
+  },
+  "winter_album_lines": {
+    "value": "Gehörte Sätze: {got} von {all}",
+    "_ai": true
+  },
+  "winter_album_parts": {
+    "value": "Teile für den Schneemann: {got} von {all}",
+    "_ai": true
+  },
+  "winter_who_unknown": {
+    "value": "Noch nicht getroffen",
+    "_ai": true
+  },
+  "winter_who_snowman": {
+    "value": "Schneemann",
+    "_ai": true
+  },
+  "winter_who_crook": {
+    "value": "Gauner",
+    "_ai": true
+  },
+  "winter_who_clown": null,
+  "winter_who_acrobat": {
+    "value": "Akrobat",
+    "_ai": true
+  },
+  "winter_who_baron": null,
+  "winter_who_cyclist": {
+    "value": "Radfahrer",
+    "_ai": true
+  },
+  "winter_who_tinkerer": {
+    "value": "Antennenbastler",
+    "_ai": true
+  },
+  "winter_who_node": {
+    "value": "Laufender Node",
+    "_ai": true
+  },
+  "winter_who_santa": {
+    "value": "Weihnachtsmann",
+    "_ai": true
+  },
+  "winter_who_ghost": {
+    "value": "Geisternode",
+    "_ai": true
+  },
+  "winter_who_parrot": {
+    "value": "Wiederholender Papagei",
+    "_ai": true
+  },
+  "winter_who_gold": {
+    "value": "Goldener Node",
+    "_ai": true
+  },
+  "winter_who_ufo": {
+    "value": "Fliegende Untertasse",
+    "_ai": true
+  },
+  "winter_kind_hat": {
+    "value": "Hut",
+    "_ai": true
+  },
+  "winter_kind_nose": {
+    "value": "Nase",
+    "_ai": true
+  },
+  "winter_kind_scarf": {
+    "value": "Schal",
+    "_ai": true
+  },
+  "winter_kind_arm": null,
+  "winter_kind_glasses": {
+    "value": "Brille",
+    "_ai": true
+  },
+  "winter_kind_antenna": {
+    "value": "Antenne",
+    "_ai": true
+  },
+  "winter_part_hat_0": {
+    "value": "Zylinder",
+    "_ai": true
+  },
+  "winter_part_hat_1": {
+    "value": "Bommelmütze",
+    "_ai": true
+  },
+  "winter_part_hat_2": {
+    "value": "Kochtopf",
+    "_ai": true
+  },
+  "winter_part_hat_3": {
+    "value": "Weihnachtsmütze",
+    "_ai": true
+  },
+  "winter_part_hat_4": {
+    "value": "Krone",
+    "_ai": true
+  },
+  "winter_part_hat_5": {
+    "value": "Leitkegel",
+    "_ai": true
+  },
+  "winter_part_hat_6": {
+    "value": "Fliegende Untertasse",
+    "_ai": true
+  },
+  "winter_part_hat_7": {
+    "value": "Lockenperücke",
+    "_ai": true
+  },
+  "winter_part_hat_8": {
+    "value": "Maiskolben",
+    "_ai": true
+  },
+  "winter_part_nose_0": {
+    "value": "Karotte",
+    "_ai": true
+  },
+  "winter_part_nose_1": {
+    "value": "Rote Nase",
+    "_ai": true
+  },
+  "winter_part_nose_2": {
+    "value": "Banane",
+    "_ai": true
+  },
+  "winter_part_scarf_0": {
+    "value": "Roter Schal",
+    "_ai": true
+  },
+  "winter_part_scarf_1": {
+    "value": "Blauer Schal",
+    "_ai": true
+  },
+  "winter_part_scarf_2": {
+    "value": "Grüner Schal",
+    "_ai": true
+  },
+  "winter_part_scarf_3": {
+    "value": "Oranger Schal",
+    "_ai": true
+  },
+  "winter_part_scarf_4": {
+    "value": "Gestreifter Schal",
+    "_ai": true
+  },
+  "winter_part_arm_0": {
+    "value": "Ast",
+    "_ai": true
+  },
+  "winter_part_arm_1": {
+    "value": "Fäustling",
+    "_ai": true
+  },
+  "winter_part_arm_2": {
+    "value": "Besen",
+    "_ai": true
+  },
+  "winter_part_glasses_0": {
+    "value": "Sonnenbrille",
+    "_ai": true
+  },
+  "winter_part_glasses_1": {
+    "value": "Runde Brille",
+    "_ai": true
+  },
+  "winter_part_antenna_0": null,
+  "winter_part_antenna_1": {
+    "value": "Goldene Antenne",
+    "_ai": true
+  },
+  "winter_editor": {
+    "value": "Schneemann bauen",
+    "_ai": true
+  },
+  "winter_editor_title": {
+    "value": "Dein Schneemann",
+    "_ai": true
+  },
+  "winter_editor_hint": {
+    "value": "Wähle unten ein Teil, um es hinzuzufügen. Zieh es, wohin du willst, oder aus dem Bild, um es zu entfernen. Tastatur: Enter wählt, Pfeile verschieben, R dreht, Entf entfernt.",
+    "_ai": true
+  },
+  "winter_editor_picked": {
+    "value": "Dein Schneemann. In der Hand: {part}, um {turn} Grad gedreht.",
+    "_ai": true
+  },
+  "winter_editor_left": {
+    "value": "Links drehen",
+    "_ai": true
+  },
+  "winter_editor_right": {
+    "value": "Rechts drehen",
+    "_ai": true
+  },
+  "winter_editor_remove": {
+    "value": "Entfernen",
+    "_ai": true
+  },
+  "winter_editor_reset": {
+    "value": "Neu anfangen",
     "_ai": true
   }
 }

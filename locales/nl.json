@@ -3440,6 +3440,22 @@
     "value": "De rondleiding meshcomod loopt",
     "_ai": true
   },
+  "manual_tour_whatsnew_start": {
+    "value": "Wat is er nieuw",
+    "_ai": true
+  },
+  "manual_tour_whatsnew_resume": {
+    "value": "Wat is er nieuw hervatten",
+    "_ai": true
+  },
+  "manual_tour_whatsnew_title": {
+    "value": "Een maatje laat zien wat er in de laatste updates is veranderd",
+    "_ai": true
+  },
+  "manual_tour_whatsnew_running": {
+    "value": "De rondleiding langs wat nieuw is, loopt",
+    "_ai": true
+  },
   "nav_analyze_packet": {
     "value": "Pakket analyseren",
     "_ai": true
@@ -4421,6 +4437,22 @@
     "value": "Opnieuw verbinden mislukt",
     "_ai": true
   },
+  "radio_err_ble_pin_refused": {
+    "value": "De radio weigerde de Bluetooth-pincode. Vergelijk MESHCORE_BLE_PIN met de pincode die op de radio is ingesteld.",
+    "_ai": true
+  },
+  "radio_err_ble_pairing_failed": {
+    "value": "Koppelen met de radio via Bluetooth is mislukt. Controleer of de radio aanstaat, binnen bereik is en niet met een telefoon verbonden is.",
+    "_ai": true
+  },
+  "radio_err_ble_connect_after_pairing": {
+    "value": "Koppelen is gelukt, maar de Bluetooth-verbinding niet. De app probeert het opnieuw. Blijft dit gebeuren, verwijder dan de oude koppeling op de server en verbind opnieuw.",
+    "_ai": true
+  },
+  "radio_err_ble_connect_failed": {
+    "value": "Kan via Bluetooth geen verbinding maken met de radio. Controleer of de radio aanstaat, binnen bereik is en niet met een telefoon verbonden is. Is de radio gereset of de pincode gewijzigd, verwijder dan de oude koppeling op de server en verbind opnieuw.",
+    "_ai": true
+  },
   "toast_new_node_title": {
     "value": "Nieuwe node: {name}",
     "_ai": true
@@ -5344,7 +5376,7 @@
     "_ai": true
   },
   "chat_translate_error_unconfigured": {
-    "value": "Vertalen is niet ingesteld: zet Ollama aan en vul een model in bij Instellingen.",
+    "value": "Vertalen is niet ingesteld: zet samenvattingen aan en vul een model in bij Instellingen.",
     "_ai": true
   },
   "chat_translate_error_no_text": {
@@ -7075,6 +7107,22 @@
     "value": "Leest node-links van de sites in Instellingen → Database → Externe analyzers, add-contact-links en losse publieke sleutels. Het vult alleen het formulier hieronder in: er wordt niets toegevoegd tot je op Aanmaken klikt.",
     "_ai": true
   },
+  "chat_contact_location_label": {
+    "value": "Locatie (optioneel)",
+    "_ai": true
+  },
+  "chat_contact_location_help": {
+    "value": "Plak \"lat, lon\" in een van de velden om beide in te vullen. Wordt alleen getoond zolang de node zelf geen positie adverteert.",
+    "_ai": true
+  },
+  "chat_contact_location_invalid": {
+    "value": "Vul zowel breedtegraad (-90 tot 90) als lengtegraad (-180 tot 180) in, met een decimale punt, of laat beide leeg.",
+    "_ai": true
+  },
+  "chat_contact_location_use": {
+    "value": "Deze locatie gebruiken",
+    "_ai": true
+  },
   "chat_contact_paste_filled_site": {
     "value": "Publieke sleutel ingevuld vanuit {site}.",
     "_ai": true
@@ -8238,7 +8286,39 @@
     "_ai": true
   },
   "chat_smaz_indicator_title": {
-    "value": "SMAZ-gecomprimeerd ontvangen",
+    "value": "SMAZ-gecomprimeerd verzonden",
+    "_ai": true
+  },
+  "chat_smaz_compressed": {
+    "value": "SMAZ, zonder {bytes} bytes",
+    "_ai": true
+  },
+  "chat_smaz_plain_not_smaller": {
+    "value": "Gaat zonder SMAZ weg: het zou niet kleiner worden",
+    "_ai": true
+  },
+  "chat_smaz_plain_own_format": {
+    "value": "Gaat zonder SMAZ weg: dit heeft een eigen formaat",
+    "_ai": true
+  },
+  "chat_smaz_plain_radio_name": {
+    "value": "Gaat zonder SMAZ weg: je radionaam bevat een : [ of ]",
+    "_ai": true
+  },
+  "chat_smaz_send_toggle": {
+    "value": "Gecomprimeerd versturen (SMAZ)",
+    "_ai": true
+  },
+  "chat_smaz_send_on": {
+    "value": "SMAZ-compressie aan voor deze chat",
+    "_ai": true
+  },
+  "chat_smaz_send_off": {
+    "value": "SMAZ-compressie uit voor deze chat",
+    "_ai": true
+  },
+  "chat_smaz_send_warning": {
+    "value": "Alleen apps die SMAZ lezen, zoals MeshCore Open en RTFM-EV, tonen deze berichten. Alle anderen zien onleesbare tekst die begint met s:",
     "_ai": true
   },
   "chat_signature_valid_title": {
@@ -8258,7 +8338,7 @@
     "_ai": true
   },
   "settings_smaz_indicator_desc": {
-    "value": "Toon een klein icoon bij ontvangen berichten die SMAZ-gecomprimeerd binnenkwamen (gecomprimeerd verstuurd door MeshCore Open). Berichten die voor deze versie zijn opgeslagen krijgen geen markering. Standaard uit.",
+    "value": "Toon een klein icoon bij berichten die SMAZ-gecomprimeerd over de radio gingen: ontvangen berichten (bijvoorbeeld gecomprimeerd verstuurd door MeshCore Open) en je eigen berichten. Berichten die voor deze versie zijn opgeslagen krijgen geen markering. Standaard uit.",
     "_ai": true
   },
   "settings_split_grouping_label": {
@@ -12036,7 +12116,7 @@
     "_ai": true
   },
   "settings_fanout_listen_broker_errors_desc": {
-    "value": "Abonneert op het foutentopic van deze node (meshcore/IATA/KEY/error) en toont een weigering als fout van de koppeling. Alleen voor brokers die er een publiceren; een andere broker kan het abonnement weigeren.",
+    "value": "Abonneert op het foutentopic van deze node (meshcore/IATA/KEY/error) en toont een weigering als fout van de koppeling. Alleen voor brokers die er een publiceren; een andere broker kan het abonnement weigeren. Als de broker er niet op antwoordt, verbindt de app opnieuw zonder dit abonnement en vraagt er pas weer om als de koppeling opnieuw start.",
     "_ai": true
   },
   "settings_statistics_mqtt_queue": {
@@ -12860,6 +12940,14 @@
   },
   "settings_fanout_apprise_markdown_formatting_desc": {
     "value": "Als meldingen mislukken op diensten zoals Telegram door speciale tekens in afzendernamen, schakel deze optie dan uit.",
+    "_ai": true
+  },
+  "settings_fanout_apprise_mentions_only_label": {
+    "value": "Alleen kanaalberichten die mij vermelden",
+    "_ai": true
+  },
+  "settings_fanout_apprise_mentions_only_desc": {
+    "value": "Kanaalberichten worden alleen verstuurd als ze @[naam van je radio] bevatten. Directe berichten veranderen niet.",
     "_ai": true
   },
   "settings_fanout_apprise_available_variables": {
@@ -13697,6 +13785,10 @@
     "value": "Lat / Lon",
     "_ai": true,
     "_seeded": "2026-10-20"
+  },
+  "repeater_log_in_again": {
+    "value": "Opnieuw inloggen",
+    "_ai": true
   },
   "repeater_load_all": {
     "value": "Alles laden",
@@ -20915,6 +21007,124 @@
     "value": "Een model dat je al hebt opgehaald, met de naam zoals \"ollama list\" die toont. Een klein model zoals phi3:mini is genoeg voor een paar zinnen. Samenvattingen blijven uit tot dit is ingevuld. Vertalen gebruikt hetzelfde model.",
     "_ai": true
   },
+  "llm_error_bad_key": {
+    "value": "De modelaanbieder weigert de API-sleutel, of de sleutel heeft geen toegang. Controleer hem bij Instellingen.",
+    "_ai": true
+  },
+  "llm_error_not_found": {
+    "value": "De modelaanbieder kent dit model of adres niet. Controleer beide bij Instellingen.",
+    "_ai": true
+  },
+  "llm_error_quota": {
+    "value": "Het account bij de modelaanbieder heeft geen tegoed meer of heeft de uitgavenlimiet bereikt.",
+    "_ai": true
+  },
+  "llm_error_rate_limit": {
+    "value": "De modelaanbieder beperkt het aantal verzoeken. Probeer het later opnieuw.",
+    "_ai": true
+  },
+  "llm_error_timeout": {
+    "value": "Het model antwoordde niet op tijd.",
+    "_ai": true
+  },
+  "llm_error_refused": {
+    "value": "Het model weigerde te antwoorden.",
+    "_ai": true
+  },
+  "llm_error_empty": {
+    "value": "Het model gaf een leeg antwoord.",
+    "_ai": true
+  },
+  "llm_error_too_long": {
+    "value": "Het antwoord van het model was te lang en is afgekapt, dus het wordt niet getoond.",
+    "_ai": true
+  },
+  "llm_error_unreachable": {
+    "value": "Kan de modelaanbieder niet bereiken. Controleer het adres bij Instellingen.",
+    "_ai": true
+  },
+  "llm_error_server_error": {
+    "value": "De modelaanbieder heeft een storing. Probeer het later opnieuw.",
+    "_ai": true
+  },
+  "llm_error_rejected": {
+    "value": "De modelaanbieder accepteerde het verzoek niet. Controleer het adres en het model bij Instellingen.",
+    "_ai": true
+  },
+  "settings_llm_description": {
+    "value": "Bij het openen van een kanaal met ongelezen berichten kan een korte samenvatting worden getoond, geschreven door een taalmodel. De actie Vertalen op een bericht gebruikt dezelfde aanbieder en hetzelfde model. De RTFM-EV-server doet de verzoeken, niet deze browser. Er wordt niets verstuurd tot het adres en het model zijn ingevuld en de schakelaar hieronder aan staat.",
+    "_ai": true
+  },
+  "settings_llm_provider_label": {
+    "value": "Modelaanbieder",
+    "_ai": true
+  },
+  "settings_llm_provider_ollama": {
+    "value": "Ollama (je eigen server)",
+    "_ai": true
+  },
+  "settings_llm_provider_openai": {
+    "value": "OpenAI-compatibele API",
+    "_ai": true
+  },
+  "settings_llm_provider_anthropic": null,
+  "settings_llm_provider_help": {
+    "value": "Een andere aanbieder kiezen zet samenvattingen en Vertalen uit en verwijdert de opgeslagen API-sleutel.",
+    "_ai": true
+  },
+  "settings_llm_privacy_openai": {
+    "value": "Bij een gehoste aanbieder zoals OpenAI of OpenRouter verlaten de ongelezen berichten van elk kanaal dat je opent en de berichten die je vertaalt deze computer en gaan ze naar die aanbieder, inclusief namen van afzenders en kanalen. De aanbieder kan per verzoek kosten rekenen. Bij een server die je zelf draait, zoals LM Studio, vLLM of llama.cpp, gaan ze naar die server.",
+    "_ai": true
+  },
+  "settings_llm_privacy_anthropic": {
+    "value": "De ongelezen berichten van elk kanaal dat je opent en de berichten die je vertaalt verlaten deze computer en gaan naar Anthropic, inclusief namen van afzenders en kanalen. Anthropic kan per verzoek kosten rekenen.",
+    "_ai": true
+  },
+  "settings_llm_url_label": {
+    "value": "API-adres",
+    "_ai": true
+  },
+  "settings_llm_url_help_openai": {
+    "value": "Het deel vóór /chat/completions, bijvoorbeeld https://api.openai.com/v1, https://openrouter.ai/api/v1 of http://localhost:1234/v1. Gebruik https buiten je eigen netwerk. Een adres op een andere server verwijdert de opgeslagen API-sleutel.",
+    "_ai": true
+  },
+  "settings_llm_url_help_anthropic": {
+    "value": "Laat dit staan, tenzij je een gateway gebruikt. Een adres op een andere server verwijdert de opgeslagen API-sleutel.",
+    "_ai": true
+  },
+  "settings_llm_key_label": {
+    "value": "API-sleutel",
+    "_ai": true
+  },
+  "settings_llm_key_saved_placeholder": {
+    "value": "Een nieuwe sleutel vervangt de opgeslagen sleutel",
+    "_ai": true
+  },
+  "settings_llm_key_save": {
+    "value": "Sleutel opslaan",
+    "_ai": true
+  },
+  "settings_llm_key_remove": {
+    "value": "Sleutel verwijderen",
+    "_ai": true
+  },
+  "settings_llm_key_set": {
+    "value": "Er is een sleutel opgeslagen.",
+    "_ai": true
+  },
+  "settings_llm_key_unset": {
+    "value": "Er is geen sleutel opgeslagen.",
+    "_ai": true
+  },
+  "settings_llm_key_help": {
+    "value": "De sleutel staat op de RTFM-EV-server en wordt nooit meer getoond. Een databaseback-up bevat hem wel. Laat dit leeg voor een server die geen sleutel nodig heeft.",
+    "_ai": true
+  },
+  "settings_llm_model_label": null,
+  "settings_llm_model_help": {
+    "value": "De modelnaam precies zoals de aanbieder die schrijft. Een klein, goedkoop model is genoeg voor een paar zinnen. Samenvattingen en Vertalen blijven uit tot dit is ingevuld.",
+    "_ai": true
+  },
   "region_override_current_setting_label": {
     "value": "Huidige instelling:",
     "_ai": true
@@ -25196,6 +25406,14 @@
     "value": "Rondleiding meshcomod hervatten",
     "_ai": true
   },
+  "buddy_menu_tour_whatsnew": {
+    "value": "Wat is er nieuw",
+    "_ai": true
+  },
+  "buddy_menu_tour_whatsnew_resume": {
+    "value": "Wat is er nieuw hervatten",
+    "_ai": true
+  },
   "buddy_tour_label": {
     "value": "Rondleiding",
     "_ai": true
@@ -25367,6 +25585,30 @@
   },
   "buddy_tour_offer_meshcomod_text": {
     "value": "Een maatje kan in een paar stappen laten zien wat de meshcomod-firmware aan deze app toevoegt. Je kunt hem ook later starten via de gebruikershandleiding.",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_title": {
+    "value": "RTFM-EV is bijgewerkt",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_text": {
+    "value": "Er zijn {count} wijzigingen te zien. Een maatje kan laten zien waar ze zitten. Je kunt dit ook later starten vanuit de Gebruikershandleiding.",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_text_one": {
+    "value": "Er is 1 wijziging te zien. Een maatje kan laten zien waar die zit. Je kunt dit ook later starten vanuit de Gebruikershandleiding.",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_never": {
+    "value": "Deze update overslaan",
+    "_ai": true
+  },
+  "buddy_tour_offer_whatsnew_start": {
+    "value": "Laat zien",
+    "_ai": true
+  },
+  "buddy_tour_whatsnew_more": {
+    "value": "En nog {count} van eerder: zie Changelog-EV onder Instellingen > Over en links.",
     "_ai": true
   },
   "buddy_tour_mc118_welcome_title": {
@@ -25652,6 +25894,14 @@
   },
   "settings_buddy_quiet_hours_description": {
     "value": "Elke dag tussen deze tijden blijft het maatje stil, in de lokale tijd van deze browser. Beide tijden zijn nodig; laat ze leeg voor geen.",
+    "_ai": true
+  },
+  "settings_buddy_whatsnew_label": {
+    "value": "Rondleiding aanbieden na een update",
+    "_ai": true
+  },
+  "settings_buddy_whatsnew_description": {
+    "value": "Na een update met zichtbare wijzigingen biedt een balk onderaan aan om ze te laten zien. Die komt ook zonder maatje. Alleen in deze browser.",
     "_ai": true
   },
   "popout_open_chat_window": {
@@ -35388,6 +35638,527 @@
   },
   "buddy_tour_guide_group_text": {
     "value": "De gebruikershandleiding legt alles uitgebreider uit. Als de zijbalk is ingeklapt, staat hij in het menu van dit pictogram. Van daaruit kun je deze rondleiding opnieuw starten. Dat was de rondleiding. Veel plezier!",
+    "_ai": true
+  },
+  "winter_heading": null,
+  "winter_switch": {
+    "value": "Winterpret",
+    "_ai": true
+  },
+  "winter_switch_hint": {
+    "value": "Sneeuw, een sneeuwpop en een klein spel over de app. Staat vanzelf aan van 1 december tot en met 6 januari, en uit in de rest van het jaar en als je systeem om minder beweging vraagt. Bewaard in deze browser. Er wordt nooit iets over de radio verstuurd.",
+    "_ai": true
+  },
+  "winter_fall": {
+    "value": "Sneeuwval",
+    "_ai": true
+  },
+  "winter_pile": {
+    "value": "Liggende sneeuw",
+    "_ai": true
+  },
+  "winter_pile_hint": {
+    "value": "Sneeuw blijft onder in het venster liggen, op een telefoon boven op het berichtvak. Klik op de schep in de sneeuw om hem te pakken en schuif de sneeuw over de rand.",
+    "_ai": true
+  },
+  "winter_snowman": {
+    "value": "Sneeuwpop",
+    "_ai": true
+  },
+  "winter_snowman_hint": {
+    "value": "Gooi hem om en bouw je eigen: sleep de onderdelen erop. Hij komt pas binnenlopen als de app even open is.",
+    "_ai": true
+  },
+  "winter_step_intensity": {
+    "value": "Hoeveelheid",
+    "_ai": true
+  },
+  "winter_step_buildup": {
+    "value": "Opbouw",
+    "_ai": true
+  },
+  "winter_step_frost": {
+    "value": "Vorst",
+    "_ai": true
+  },
+  "winter_step_pace": {
+    "value": "Hoe vaak",
+    "_ai": true
+  },
+  "winter_level_light": {
+    "value": "Licht",
+    "_ai": true
+  },
+  "winter_level_normal": {
+    "value": "Normaal",
+    "_ai": true
+  },
+  "winter_level_heavy": {
+    "value": "Hevig",
+    "_ai": true
+  },
+  "winter_level_off": {
+    "value": "Uit",
+    "_ai": true
+  },
+  "winter_level_slow": {
+    "value": "Langzaam",
+    "_ai": true
+  },
+  "winter_level_fast": {
+    "value": "Snel",
+    "_ai": true
+  },
+  "winter_level_calm": {
+    "value": "Rustig",
+    "_ai": true
+  },
+  "winter_level_busy": {
+    "value": "Druk",
+    "_ai": true
+  },
+  "winter_step_intensity_light": {
+    "value": "Weinig vlokken",
+    "_ai": true
+  },
+  "winter_step_intensity_normal": {
+    "value": "Een rustige sneeuwval",
+    "_ai": true
+  },
+  "winter_step_intensity_heavy": {
+    "value": "Veel vlokken",
+    "_ai": true
+  },
+  "winter_step_buildup_off": {
+    "value": "Er blijft geen nieuwe sneeuw liggen",
+    "_ai": true
+  },
+  "winter_step_buildup_slow": {
+    "value": "Na enkele minuten zie je een laag",
+    "_ai": true
+  },
+  "winter_step_buildup_normal": {
+    "value": "Na een minuut of twee zie je een laag",
+    "_ai": true
+  },
+  "winter_step_buildup_fast": {
+    "value": "Binnen een minuut zie je een laag",
+    "_ai": true
+  },
+  "winter_step_frost_off": {
+    "value": "Het venster bevriest niet",
+    "_ai": true
+  },
+  "winter_step_frost_slow": {
+    "value": "Bij veel sneeuw is het venster na 20 minuten bevroren. Je kijkt door het ijs heen.",
+    "_ai": true
+  },
+  "winter_step_frost_normal": {
+    "value": "Bij veel sneeuw is het venster na 10 minuten bevroren. Je kijkt door het ijs heen.",
+    "_ai": true
+  },
+  "winter_step_frost_fast": {
+    "value": "Bij veel sneeuw is het venster na 3 minuten bevroren. Je kijkt door het ijs heen.",
+    "_ai": true
+  },
+  "winter_step_pace_calm": {
+    "value": "Om de paar minuten iets",
+    "_ai": true
+  },
+  "winter_step_pace_normal": {
+    "value": "Ongeveer elke minuut iets",
+    "_ai": true
+  },
+  "winter_step_pace_busy": {
+    "value": "Er gebeurt van alles",
+    "_ai": true
+  },
+  "winter_unarmed": {
+    "value": "Ongewapend",
+    "_ai": true
+  },
+  "winter_unarmed_hint": {
+    "value": "Aanraken doet niets met de sneeuw of de sneeuwpop.",
+    "_ai": true
+  },
+  "winter_talk": {
+    "value": "Sneeuwpop praat",
+    "_ai": true
+  },
+  "winter_passers": {
+    "value": "Voorbijgangers",
+    "_ai": true
+  },
+  "winter_passers_hint": {
+    "value": "Af en toe komt er iemand langs: een clown, een fietser, een lopende node en meer. De Kerstman vliegt over met cadeaus.",
+    "_ai": true
+  },
+  "winter_swearing": {
+    "value": "Schelden",
+    "_ai": true
+  },
+  "winter_swearing_hint": {
+    "value": "De sneeuwpop mag grove woorden gebruiken.",
+    "_ai": true
+  },
+  "winter_sound": {
+    "value": "Geluid van gereedschap",
+    "_ai": true
+  },
+  "winter_shovel": {
+    "value": "Schep",
+    "_ai": true
+  },
+  "winter_ball": {
+    "value": "Sneeuwbal",
+    "_ai": true
+  },
+  "winter_ball_hint": {
+    "value": "Klik of tik op een lege plek om er een te gooien. Knoppen, links en chats blijven gewoon werken.",
+    "_ai": true
+  },
+  "winter_blower": {
+    "value": "Sneeuwblazer",
+    "_ai": true
+  },
+  "winter_blower_hint": {
+    "value": "Klik of tik op een lege plek om de sneeuw weg te blazen.",
+    "_ai": true
+  },
+  "winter_ball_won": {
+    "value": "Sneeuwbal vrijgespeeld. Klik of tik op een lege plek om er een te gooien.",
+    "_ai": true
+  },
+  "winter_blower_won": {
+    "value": "Sneeuwblazer vrijgespeeld. Klik of tik op een lege plek om de sneeuw weg te blazen.",
+    "_ai": true
+  },
+  "winter_tool": {
+    "value": "Wintergereedschap",
+    "_ai": true
+  },
+  "winter_tool_now": {
+    "value": "In de hand: {tool}",
+    "_ai": true
+  },
+  "winter_toolbar_fold": {
+    "value": "Inklappen",
+    "_ai": true
+  },
+  "winter_intro": {
+    "value": "Hé, zou je niet eens opruimen?",
+    "_ai": true
+  },
+  "winter_cheat": {
+    "value": "Laat het maar sneeuwen: alles is vrijgespeeld.",
+    "_ai": true
+  },
+  "winter_present": {
+    "value": "De Kerstman heeft een cadeau laten vallen. Klik of tik erop om het te openen.",
+    "_ai": true
+  },
+  "winter_gift": {
+    "value": "De Kerstman bracht je: {part}. Sleep het erop, of kies het bij Sneeuwpop bouwen.",
+    "_ai": true
+  },
+  "winter_gift_wig": {
+    "value": "De Kerstman bracht je: {part}. Met die op telt de nodejacht dubbel.",
+    "_ai": true
+  },
+  "winter_rare_gold": {
+    "value": "Je hebt de gouden node! Nieuw voor je sneeuwpop: {part}.",
+    "_ai": true
+  },
+  "winter_rare_gold_again": {
+    "value": "Weer de gouden node! Mooi schot.",
+    "_ai": true
+  },
+  "winter_rare_ufo": {
+    "value": "Een vliegende schotel geraakt! Nieuw voor je sneeuwpop: {part}.",
+    "_ai": true
+  },
+  "winter_rare_ufo_again": {
+    "value": "Weer de schotel! Mooi schot.",
+    "_ai": true
+  },
+  "winter_hunt": {
+    "value": "Nodejacht",
+    "_ai": true
+  },
+  "winter_hunt_stop": {
+    "value": "Stop de jacht",
+    "_ai": true
+  },
+  "winter_hunt_end": {
+    "value": "Jacht voorbij: {points} punten. Record: {best}.",
+    "_ai": true
+  },
+  "winter_needs_ball": {
+    "value": "Voor de jacht heb je de sneeuwbal nodig. Krijg de sneeuwpop een keer omver om die te winnen.",
+    "_ai": true
+  },
+  "winter_game": {
+    "value": "Winterspel",
+    "_ai": true
+  },
+  "winter_scores": null,
+  "winter_bests": {
+    "value": "Beste reeks: {combo}. Beste jacht: {hunt}.",
+    "_ai": true
+  },
+  "winter_thrown": {
+    "value": "Gegooid: {now} (totaal {all}). Voorbijgangers geraakt: {hitsNow} (totaal {hits}).",
+    "_ai": true
+  },
+  "winter_daily": {
+    "value": "Vandaag",
+    "_ai": true
+  },
+  "winter_daily_done": {
+    "value": "Klaar voor vandaag.",
+    "_ai": true
+  },
+  "winter_daily_progress": {
+    "value": "({got} van {need})",
+    "_ai": true
+  },
+  "winter_daily_won": {
+    "value": "Opdracht gehaald. Dagen op rij: {n}.",
+    "_ai": true
+  },
+  "winter_streak": {
+    "value": "Dagen op rij: {n}",
+    "_ai": true
+  },
+  "winter_challenge_passers": {
+    "value": "Raak {n} voorbijgangers met een sneeuwbal.",
+    "_ai": true
+  },
+  "winter_challenge_combo": {
+    "value": "Raak {n} keer op rij.",
+    "_ai": true
+  },
+  "winter_challenge_hunt": {
+    "value": "Haal {n} punten in de nodejacht.",
+    "_ai": true
+  },
+  "winter_challenge_feed": {
+    "value": "Gooi {n} sneeuwballen op de sneeuwpop.",
+    "_ai": true
+  },
+  "winter_challenge_down": {
+    "value": "Krijg de sneeuwpop omver.",
+    "_ai": true
+  },
+  "winter_album_who": {
+    "value": "Ontmoete figuren: {got} van {all}",
+    "_ai": true
+  },
+  "winter_album_lines": {
+    "value": "Gehoorde zinnen: {got} van {all}",
+    "_ai": true
+  },
+  "winter_album_parts": {
+    "value": "Onderdelen voor de sneeuwpop: {got} van {all}",
+    "_ai": true
+  },
+  "winter_who_unknown": {
+    "value": "Nog niet ontmoet",
+    "_ai": true
+  },
+  "winter_who_snowman": {
+    "value": "Sneeuwpop",
+    "_ai": true
+  },
+  "winter_who_crook": {
+    "value": "Boef",
+    "_ai": true
+  },
+  "winter_who_clown": null,
+  "winter_who_acrobat": {
+    "value": "Acrobaat",
+    "_ai": true
+  },
+  "winter_who_baron": null,
+  "winter_who_cyclist": {
+    "value": "Fietser",
+    "_ai": true
+  },
+  "winter_who_tinkerer": {
+    "value": "Antenneknutselaar",
+    "_ai": true
+  },
+  "winter_who_node": {
+    "value": "Lopende node",
+    "_ai": true
+  },
+  "winter_who_santa": {
+    "value": "Kerstman",
+    "_ai": true
+  },
+  "winter_who_ghost": {
+    "value": "Spooknode",
+    "_ai": true
+  },
+  "winter_who_parrot": {
+    "value": "Herhalende papegaai",
+    "_ai": true
+  },
+  "winter_who_gold": {
+    "value": "Gouden node",
+    "_ai": true
+  },
+  "winter_who_ufo": {
+    "value": "Vliegende schotel",
+    "_ai": true
+  },
+  "winter_kind_hat": {
+    "value": "Hoed",
+    "_ai": true
+  },
+  "winter_kind_nose": {
+    "value": "Neus",
+    "_ai": true
+  },
+  "winter_kind_scarf": {
+    "value": "Sjaal",
+    "_ai": true
+  },
+  "winter_kind_arm": null,
+  "winter_kind_glasses": {
+    "value": "Bril",
+    "_ai": true
+  },
+  "winter_kind_antenna": {
+    "value": "Antenne",
+    "_ai": true
+  },
+  "winter_part_hat_0": {
+    "value": "Hoge hoed",
+    "_ai": true
+  },
+  "winter_part_hat_1": {
+    "value": "Muts met pompon",
+    "_ai": true
+  },
+  "winter_part_hat_2": {
+    "value": "Kookpan",
+    "_ai": true
+  },
+  "winter_part_hat_3": {
+    "value": "Kerstmuts",
+    "_ai": true
+  },
+  "winter_part_hat_4": {
+    "value": "Kroon",
+    "_ai": true
+  },
+  "winter_part_hat_5": {
+    "value": "Pylon",
+    "_ai": true
+  },
+  "winter_part_hat_6": {
+    "value": "Vliegende schotel",
+    "_ai": true
+  },
+  "winter_part_hat_7": {
+    "value": "Krullenpruik",
+    "_ai": true
+  },
+  "winter_part_hat_8": {
+    "value": "Maiskolf",
+    "_ai": true
+  },
+  "winter_part_nose_0": {
+    "value": "Wortel",
+    "_ai": true
+  },
+  "winter_part_nose_1": {
+    "value": "Rode neus",
+    "_ai": true
+  },
+  "winter_part_nose_2": {
+    "value": "Banaan",
+    "_ai": true
+  },
+  "winter_part_scarf_0": {
+    "value": "Rode sjaal",
+    "_ai": true
+  },
+  "winter_part_scarf_1": {
+    "value": "Blauwe sjaal",
+    "_ai": true
+  },
+  "winter_part_scarf_2": {
+    "value": "Groene sjaal",
+    "_ai": true
+  },
+  "winter_part_scarf_3": {
+    "value": "Oranje sjaal",
+    "_ai": true
+  },
+  "winter_part_scarf_4": {
+    "value": "Gestreepte sjaal",
+    "_ai": true
+  },
+  "winter_part_arm_0": {
+    "value": "Tak",
+    "_ai": true
+  },
+  "winter_part_arm_1": {
+    "value": "Want",
+    "_ai": true
+  },
+  "winter_part_arm_2": {
+    "value": "Bezem",
+    "_ai": true
+  },
+  "winter_part_glasses_0": {
+    "value": "Zonnebril",
+    "_ai": true
+  },
+  "winter_part_glasses_1": {
+    "value": "Ronde bril",
+    "_ai": true
+  },
+  "winter_part_antenna_0": {
+    "value": "Cantenne",
+    "_ai": true
+  },
+  "winter_part_antenna_1": {
+    "value": "Gouden antenne",
+    "_ai": true
+  },
+  "winter_editor": {
+    "value": "Sneeuwpop bouwen",
+    "_ai": true
+  },
+  "winter_editor_title": {
+    "value": "Jouw sneeuwpop",
+    "_ai": true
+  },
+  "winter_editor_hint": {
+    "value": "Kies hieronder een onderdeel om het toe te voegen. Sleep het waar je wilt, of uit beeld om het weg te halen. Toetsenbord: Enter kiest, de pijlen verplaatsen, R draait, Delete haalt weg.",
+    "_ai": true
+  },
+  "winter_editor_picked": {
+    "value": "Jouw sneeuwpop. In de hand: {part}, {turn} graden gedraaid.",
+    "_ai": true
+  },
+  "winter_editor_left": {
+    "value": "Draai links",
+    "_ai": true
+  },
+  "winter_editor_right": {
+    "value": "Draai rechts",
+    "_ai": true
+  },
+  "winter_editor_remove": {
+    "value": "Weghalen",
+    "_ai": true
+  },
+  "winter_editor_reset": {
+    "value": "Opnieuw beginnen",
     "_ai": true
   }
 }
