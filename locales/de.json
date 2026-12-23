@@ -5961,7 +5961,11 @@
     "_ai": true
   },
   "contact_manual_location_label": {
-    "value": "Manueller Standort (Fallback)",
+    "value": "Manueller Standort",
+    "_ai": true
+  },
+  "contact_manual_location_hint": {
+    "value": "Wird verwendet, solange der Node keinen Standort sendet. Unter Einstellungen > Karte und Standort kann er immer Vorrang bekommen.",
     "_ai": true
   },
   "contact_manual_lat": {
@@ -7116,7 +7120,7 @@
     "_ai": true
   },
   "chat_contact_location_help": {
-    "value": "\"lat, lon\" in eines der Felder einfügen, um beide zu füllen. Wird nur angezeigt, solange der Node keine eigene Position sendet.",
+    "value": "\"lat, lon\" in eines der Felder einfügen, um beide zu füllen. Wird angezeigt, solange der Node keine eigene Position sendet, oder immer, wenn das unter Einstellungen > Karte und Standort so eingestellt ist.",
     "_ai": true
   },
   "chat_contact_location_invalid": {
@@ -12051,6 +12055,18 @@
     "value": "Namensfilter konnte nicht gespeichert werden",
     "_ai": true
   },
+  "settings_name_filter_personas_desc": {
+    "value": "Die Persona-Namen aus dem Spam im niederländischen Mesh 2026: DeBaron, VluggeJapie, ClownBassie und Robin, Adriaan oder B2- mit einer Ziffer dahinter. Auch wer selbst so einen Namen nutzt, wird ausgeblendet. Das blendet Nachrichten für dich aus; weitergeleitet werden sie trotzdem.",
+    "_ai": true
+  },
+  "settings_name_filter_personas_add": {
+    "value": "Persona-Namen hinzufügen",
+    "_ai": true
+  },
+  "settings_name_filter_personas_remove": {
+    "value": "Persona-Namen entfernen",
+    "_ai": true
+  },
   "settings_malformed_clock_heading": {
     "value": "Fehlerhaft: Uhr des Absenders geht vor",
     "_ai": true
@@ -13987,6 +14003,10 @@
   },
   "repeater_neighbors_title_partial": {
     "value": "Nachbarn ({shown} von {total})",
+    "_ai": true
+  },
+  "repeater_neighbors_using_manual_position": {
+    "value": "Manuelle Position wird verwendet",
     "_ai": true
   },
   "repeater_neighbors_using_advert_position": {
@@ -17801,6 +17821,18 @@
   },
   "settings_map_home_heading": {
     "value": "Karten-Startansicht",
+    "_ai": true
+  },
+  "settings_manual_loc_heading": {
+    "value": "Manuelle Standorte",
+    "_ai": true
+  },
+  "settings_manual_loc_label": {
+    "value": "Den manuellen Standort eines Kontakts statt des gesendeten verwenden",
+    "_ai": true
+  },
+  "settings_manual_loc_desc": {
+    "value": "Ein: Ein Kontakt mit einem selbst gesetzten Standort liegt überall dort: Karte, Entfernungen, Verbindungen, Reichweite und TAK Stream. Aus: Der manuelle Standort wird nur verwendet, solange der Node keinen sendet. Der gesendete Standort bleibt immer gespeichert, und dein Funkgerät, Companion-Apps, Wardrive und KI-Clients (MCP) verwenden ihn weiterhin.",
     "_ai": true
   },
   "settings_los_heading": {
@@ -25234,6 +25266,106 @@
   },
   "settings_host_repeater_filter_add": {
     "value": "Hinzufügen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_heading": {
+    "value": "Filtervorlagen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_desc": {
+    "value": "Fertige Filtereinstellungen gegen den Spam, der 2026 im niederländischen Mesh zu sehen war. Bei der Auswahl siehst du, was sich ändert; nichts gilt, bevor du speicherst. Eine Vorlagendatei aus der Dutch-MeshCore-Toolbox funktioniert hier auch.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_choose": {
+    "value": "Vorlage wählen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_load": {
+    "value": "Eine Vorlagendatei laden",
+    "_ai": true
+  },
+  "settings_host_repeater_template_bad_file": {
+    "value": "Das ist keine gültige Filtervorlage. Prüfe: {fields}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_ordinary": {
+    "value": "Auch gewöhnlicher Verkehr ist betroffen: In einem Test mit gespeicherten Paketen von vier Orten in den Niederlanden (12. bis 19. Dezember 2026) stoppte dies auch {share}% der gewöhnlichen Floods. Ein anderer Ort hört anderen Verkehr.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_unsupported": {
+    "value": "Übersprungen, weil der Host-Repeater dies nicht hat: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_loop": {
+    "value": "die Schleifenprüfung (Floods in einer Schleife werden hier nicht verworfen)",
+    "_ai": true
+  },
+  "settings_host_repeater_template_dryrun": {
+    "value": "Im Probelauf beginnen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_dryrun_desc": {
+    "value": "Der Filter zählt nur, was er verwerfen würde, und leitet alles weiter. Prüfe nach einem Tag die Filterstatistik und schalte dann unten Probelauf aus.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_changes": {
+    "value": "Was sich ändert",
+    "_ai": true
+  },
+  "settings_host_repeater_template_no_changes": {
+    "value": "Nichts: Dein Filter ist schon so eingestellt.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_change": {
+    "value": "war {from}, wird {to}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_kept": {
+    "value": "Eine Vorlage setzt den ganzen Filter, deine eigenen Regeln und Limits in dieser Liste werden also ersetzt. Deine beobachteten Kanäle samt Schlüsseln, Ausnahmen und die Umgehung für Kontakte bleiben.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_apply": {
+    "value": "Diese Vorlage verwenden",
+    "_ai": true
+  },
+  "settings_host_repeater_template_applied": {
+    "value": "{name}: unten eingetragen, noch nicht aktiv. Speichere die Einstellungen, um sie zu verwenden.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_undo": {
+    "value": "Vorlage rückgängig machen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_undo_desc": {
+    "value": "Dieser Browser hat den Filter von vor {name} noch. Rückgängig machen trägt ihn wieder ein, ohne deine Filteränderungen seitdem. Speichere, um ihn zu verwenden.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_none": {
+    "value": "keine",
+    "_ai": true
+  },
+  "settings_host_repeater_template_on": {
+    "value": "an",
+    "_ai": true
+  },
+  "settings_host_repeater_template_off": {
+    "value": "aus",
+    "_ai": true
+  },
+  "settings_host_repeater_template_hops": {
+    "value": "bis {hops} Hops",
+    "_ai": true
+  },
+  "settings_host_repeater_template_rate": {
+    "value": "{limit} pro {secs} s",
+    "_ai": true
+  },
+  "settings_host_repeater_template_soft": {
+    "value": "abfallend ab {soft}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_no_rate": {
+    "value": "kein Ratenlimit",
     "_ai": true
   },
   "settings_host_repeater_no_forward_poll": {

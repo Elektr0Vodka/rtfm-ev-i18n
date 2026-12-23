@@ -5955,7 +5955,11 @@
     "_ai": true
   },
   "contact_manual_location_label": {
-    "value": "Handmatige locatie (fallback)",
+    "value": "Handmatige locatie",
+    "_ai": true
+  },
+  "contact_manual_location_hint": {
+    "value": "Wordt gebruikt zolang de node geen locatie adverteert. Via Instellingen > Kaart en locatie kan deze altijd voorgaan.",
     "_ai": true
   },
   "contact_manual_lat": {
@@ -7112,7 +7116,7 @@
     "_ai": true
   },
   "chat_contact_location_help": {
-    "value": "Plak \"lat, lon\" in een van de velden om beide in te vullen. Wordt alleen getoond zolang de node zelf geen positie adverteert.",
+    "value": "Plak \"lat, lon\" in een van de velden om beide in te vullen. Wordt getoond zolang de node zelf geen positie adverteert, of altijd als dat zo is ingesteld bij Instellingen > Kaart en locatie.",
     "_ai": true
   },
   "chat_contact_location_invalid": {
@@ -11958,6 +11962,18 @@
     "value": "Kon het naamfilter niet opslaan",
     "_ai": true
   },
+  "settings_name_filter_personas_desc": {
+    "value": "De persona-namen uit de spam op de Nederlandse mesh in 2026: DeBaron, VluggeJapie, ClownBassie, en Robin, Adriaan of B2- met een cijfer erachter. Ook wie zelf zo'n naam gebruikt, wordt verborgen. Dit verbergt berichten voor jou; het doorsturen stopt er niet door.",
+    "_ai": true
+  },
+  "settings_name_filter_personas_add": {
+    "value": "De persona-namen toevoegen",
+    "_ai": true
+  },
+  "settings_name_filter_personas_remove": {
+    "value": "De persona-namen verwijderen",
+    "_ai": true
+  },
   "settings_malformed_clock_heading": {
     "value": "Misvormd: klok van afzender loopt voor",
     "_ai": true
@@ -13893,6 +13909,10 @@
   },
   "repeater_neighbors_title_partial": {
     "value": "Buren ({shown} van {total})",
+    "_ai": true
+  },
+  "repeater_neighbors_using_manual_position": {
+    "value": "Handmatige positie in gebruik",
     "_ai": true
   },
   "repeater_neighbors_using_advert_position": {
@@ -17719,6 +17739,18 @@
   },
   "settings_map_home_heading": {
     "value": "Startweergave kaart",
+    "_ai": true
+  },
+  "settings_manual_loc_heading": {
+    "value": "Handmatige locaties",
+    "_ai": true
+  },
+  "settings_manual_loc_label": {
+    "value": "Gebruik de handmatige locatie van een contact in plaats van de geadverteerde",
+    "_ai": true
+  },
+  "settings_manual_loc_desc": {
+    "value": "Aan: een contact met een locatie die je zelf hebt ingesteld staat overal op die plek: kaart, afstanden, verbindingen, bereik en TAK Stream. Uit: de handmatige locatie wordt alleen gebruikt zolang de node er geen adverteert. De geadverteerde locatie blijft altijd bewaard, en je radio, companion-apps, wardrive en AI-clients (MCP) blijven die gebruiken.",
     "_ai": true
   },
   "settings_los_heading": {
@@ -25139,6 +25171,103 @@
   },
   "settings_host_repeater_filter_add": {
     "value": "Toevoegen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_heading": {
+    "value": "Filtersjablonen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_desc": {
+    "value": "Kant-en-klare filterinstellingen tegen de spam die in 2026 op de Nederlandse mesh te zien was. Als je er een kiest, zie je wat hij verandert; er gaat niets in tot je opslaat. Een sjabloonbestand uit de Dutch MeshCore-toolbox werkt hier ook.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_choose": {
+    "value": "Kies een sjabloon",
+    "_ai": true
+  },
+  "settings_host_repeater_template_load": {
+    "value": "Een sjabloonbestand laden",
+    "_ai": true
+  },
+  "settings_host_repeater_template_bad_file": {
+    "value": "Dit is geen geldig filtersjabloon. Controleer: {fields}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_ordinary": {
+    "value": "Gewoon verkeer wordt ook geraakt: in een test op opgeslagen pakketten van vier plekken in Nederland (12 tot 19 december 2026) hield dit ook {share}% van de gewone floods tegen. Op een andere plek is ander verkeer te horen.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_unsupported": {
+    "value": "Overgeslagen, want de hostrepeater heeft dit niet: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_loop": {
+    "value": "de loopcontrole (floods in een loop worden hier niet weggegooid)",
+    "_ai": true
+  },
+  "settings_host_repeater_template_dryrun": {
+    "value": "Beginnen met proefdraaien",
+    "_ai": true
+  },
+  "settings_host_repeater_template_dryrun_desc": {
+    "value": "Het filter telt alleen wat het zou weggooien en stuurt alles nog door. Bekijk na een dag de filterstatistieken en zet daarna hieronder Proefdraaien uit.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_changes": {
+    "value": "Wat dit verandert",
+    "_ai": true
+  },
+  "settings_host_repeater_template_no_changes": {
+    "value": "Niets: je filter staat al zo.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_change": {
+    "value": "was {from}, wordt {to}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_kept": {
+    "value": "Een sjabloon stelt het hele filter in, dus je eigen regels en limieten in deze lijst worden vervangen. Je gevolgde kanalen en hun sleutels, uitzonderingen en de vrijstelling voor contacten blijven.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_apply": {
+    "value": "Dit sjabloon gebruiken",
+    "_ai": true
+  },
+  "settings_host_repeater_template_applied": {
+    "value": "{name}: hieronder ingevuld, nog niet in gebruik. Sla de instellingen op om het te gebruiken.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_undo": {
+    "value": "Sjabloon ongedaan maken",
+    "_ai": true
+  },
+  "settings_host_repeater_template_undo_desc": {
+    "value": "Deze browser heeft het filter van vóór {name} nog. Ongedaan maken vult het weer in, zonder de filterwijzigingen die je daarna deed. Sla op om het te gebruiken.",
+    "_ai": true
+  },
+  "settings_host_repeater_template_none": {
+    "value": "geen",
+    "_ai": true
+  },
+  "settings_host_repeater_template_on": {
+    "value": "aan",
+    "_ai": true
+  },
+  "settings_host_repeater_template_off": {
+    "value": "uit",
+    "_ai": true
+  },
+  "settings_host_repeater_template_hops": {
+    "value": "tot {hops} hops",
+    "_ai": true
+  },
+  "settings_host_repeater_template_rate": null,
+  "settings_host_repeater_template_soft": {
+    "value": "aflopend vanaf {soft}",
+    "_ai": true
+  },
+  "settings_host_repeater_template_no_rate": {
+    "value": "geen snelheidslimiet",
     "_ai": true
   },
   "settings_host_repeater_no_forward_poll": {
