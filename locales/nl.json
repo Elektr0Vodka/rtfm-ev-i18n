@@ -3640,6 +3640,21 @@
     "_ai": true,
     "_stale": true
   },
+  "mesh_health_your_radio": {
+    "value": "jouw radio",
+    "_ai": true
+  },
+  "mesh_health_narrow_hash_heading": {
+    "plural": {
+      "one": "{count} node routeert met minder bytes dan jouw radio",
+      "other": "{count} nodes routeren met minder bytes dan jouw radio"
+    },
+    "_ai": true
+  },
+  "mesh_health_narrow_hash_note": {
+    "value": "Hops op hun pakketten kunnen worden aangezien voor een andere node die met dezelfde bytes begint.",
+    "_ai": true
+  },
   "mesh_health_hash_mode_heading": {
     "value": "Hashmodus (bytes/hop)",
     "_ai": true,
@@ -4854,19 +4869,87 @@
     "_ai": true
   },
   "settings_mention_sound_group_title": {
-    "value": "Geluid bij vermeldingen & DM's",
+    "value": "Geluid per gebeurtenis",
     "_ai": true
   },
-  "settings_mention_sound_enable_label": {
-    "value": "Speel een geluid af bij vermeldingen en DM's",
+  "event_sound_dm_label": {
+    "value": "Direct bericht",
     "_ai": true
   },
-  "settings_mention_sound_enable_desc": {
-    "value": "Speelt af wanneer je met @ wordt genoemd in een kanaal of een direct bericht ontvangt, tenzij je dat gesprek al bekijkt.",
+  "event_sound_dm_desc": {
+    "value": "Er komt een DM binnen.",
     "_ai": true
   },
-  "settings_mention_sound_preset_label": {
-    "value": "Geluid",
+  "event_sound_mention_label": {
+    "value": "Vermelding",
+    "_ai": true
+  },
+  "event_sound_mention_desc": {
+    "value": "Een kanaal- of roombericht noemt je.",
+    "_ai": true
+  },
+  "event_sound_mention_mode_label": {
+    "value": "Wanneer een vermelding klinkt",
+    "_ai": true
+  },
+  "event_sound_mention_mode_always": {
+    "value": "Altijd, ook op gedempte kanalen",
+    "_ai": true
+  },
+  "event_sound_mention_mode_on": {
+    "value": "Aan",
+    "_ai": true
+  },
+  "event_sound_mention_mode_as_channel": {
+    "value": "Zoals een kanaalbericht",
+    "_ai": true
+  },
+  "event_sound_channel_label": {
+    "value": "Kanaalbericht",
+    "_ai": true
+  },
+  "event_sound_channel_desc": {
+    "value": "Er komt een bericht binnen op een kanaal dat niet gedempt is.",
+    "_ai": true
+  },
+  "event_sound_room_label": {
+    "value": "Roombericht",
+    "_ai": true
+  },
+  "event_sound_room_desc": {
+    "value": "Een roomserver stuurt een nieuw bericht.",
+    "_ai": true
+  },
+  "event_sound_battery_label": {
+    "value": "Batterij bijna leeg",
+    "_ai": true
+  },
+  "event_sound_battery_desc": {
+    "value": "Een gevolgde node of je eigen radio zakt onder zijn lage niveau. Klinkt één keer.",
+    "_ai": true
+  },
+  "event_sound_tick_label": {
+    "value": "Pakkettik",
+    "_ai": true
+  },
+  "event_sound_tick_desc": {
+    "value": "Een heel korte tik per gehoord pakket, hoogstens vier per seconde.",
+    "_ai": true
+  },
+  "event_sound_tick_choice": {
+    "value": "tik",
+    "_ai": true
+  },
+  "event_sound_choice_label": {
+    "value": "Geluid voor {event}",
+    "_ai": true
+  },
+  "event_sound_test_label": {
+    "value": "Testen: {event}",
+    "_ai": true
+  },
+  "event_sound_note": {
+    "value": "Berichtgeluiden blijven stil voor het gesprek dat je bekijkt, voor geblokkeerde afzenders en voor een gesprek waarvan je het geluid hebt gedempt.",
     "_ai": true
   },
   "settings_mention_sound_volume_label": {
@@ -4931,11 +5014,11 @@
     "_ai": true
   },
   "conversation_sound_mute": {
-    "value": "Vermeldingsgeluid voor dit gesprek dempen",
+    "value": "Geluiden dempen voor dit gesprek",
     "_ai": true
   },
   "conversation_sound_unmute": {
-    "value": "Vermeldingsgeluid voor dit gesprek inschakelen",
+    "value": "Geluiden weer aanzetten voor dit gesprek",
     "_ai": true
   },
   "settings_chat_group_title": {
@@ -5861,6 +5944,74 @@
     "value": "Geleerde route",
     "_ai": true
   },
+  "contact_keep_route_label": {
+    "value": "Deze route behouden",
+    "_ai": true
+  },
+  "contact_keep_route_hint": {
+    "value": "Als de radio deze route vervangt, schrijft de app hem terug.",
+    "_ai": true
+  },
+  "contact_keep_route_needs_override": {
+    "value": "Stel eerst een routing-override in, dan kun je hem behouden.",
+    "_ai": true
+  },
+  "contact_route_replaced_at": {
+    "value": "De radio verving hem door een nieuwe route om {time}.",
+    "_ai": true
+  },
+  "contact_route_written_back_at": {
+    "value": "Teruggeschreven om {time}.",
+    "_ai": true
+  },
+  "contact_route_came_from": {
+    "value": "Route kwam van: {source}.",
+    "_ai": true
+  },
+  "contact_learned_route_came_from": {
+    "value": "Geleerde route kwam van: {source}.",
+    "_ai": true
+  },
+  "contact_route_source_user": {
+    "value": "door jou ingesteld",
+    "_ai": true
+  },
+  "contact_route_source_user_at": {
+    "value": "door jou ingesteld, {time}",
+    "_ai": true
+  },
+  "contact_route_source_reply": {
+    "value": "een antwoord van dit contact, {time}",
+    "_ai": true
+  },
+  "contact_route_source_discovery": {
+    "value": "padontdekking, {time}",
+    "_ai": true
+  },
+  "contact_route_source_unknown": {
+    "value": "onbekend",
+    "_ai": true
+  },
+  "contact_forget_route": {
+    "value": "Route vergeten",
+    "_ai": true
+  },
+  "contact_forget_route_hint": {
+    "value": "het volgende bericht gaat dan via flood",
+    "_ai": true
+  },
+  "contact_forget_route_done": {
+    "value": "Route vergeten. Het volgende bericht gaat via flood.",
+    "_ai": true
+  },
+  "contact_route_action_error": {
+    "value": "Kon de route niet wijzigen",
+    "_ai": true
+  },
+  "hash_width_narrow_marker_title": {
+    "value": "De adverts van deze node gebruiken {node}-byte padhashes, jouw radio {own}-byte. Hops op pakketten die hij verstuurt kunnen worden aangezien voor een andere node die met dezelfde bytes begint.",
+    "_ai": true
+  },
   "contact_hop_width": {
     "value": "Hopbreedte",
     "_ai": true,
@@ -5890,6 +6041,7 @@
     "value": "{n}-byte ID's",
     "_ai": true
   },
+  "contact_hop_width_route_adverts": null,
   "contact_location": {
     "value": "Locatie",
     "_ai": true
@@ -7196,6 +7348,129 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
+  "contact_radio_reason_outbox": {
+    "value": "postvak uit",
+    "_ai": true
+  },
+  "dm_outbox_title": {
+    "value": "Postvak uit",
+    "_ai": true
+  },
+  "dm_outbox_send_later": {
+    "value": "Later verzenden",
+    "_ai": true
+  },
+  "dm_outbox_when_heard_choice": {
+    "value": "Zodra {name} weer gehoord wordt",
+    "_ai": true
+  },
+  "dm_outbox_at_time_choice": {
+    "value": "Op een vast tijdstip...",
+    "_ai": true
+  },
+  "dm_outbox_time_label": {
+    "value": "Verzenden om",
+    "_ai": true
+  },
+  "dm_outbox_time_past": {
+    "value": "Kies een tijdstip in de toekomst.",
+    "_ai": true
+  },
+  "dm_outbox_queue": {
+    "value": "In postvak uit",
+    "_ai": true
+  },
+  "dm_outbox_type_first": {
+    "value": "Typ eerst een bericht.",
+    "_ai": true
+  },
+  "dm_outbox_show_all": {
+    "value": "Hele postvak uit ({n})",
+    "_ai": true
+  },
+  "dm_outbox_waiting_for": {
+    "plural": {
+      "one": "{n} wacht op {name}",
+      "other": "{n} wachten op {name}"
+    },
+    "_ai": true
+  },
+  "dm_outbox_state_when_heard": {
+    "value": "zodra weer gehoord",
+    "_ai": true
+  },
+  "dm_outbox_state_at": {
+    "value": "om {time}",
+    "_ai": true
+  },
+  "dm_outbox_state_retry": {
+    "value": "poging {n} van {max}",
+    "_ai": true
+  },
+  "dm_outbox_state_retry_in": {
+    "value": "poging {n} van {max}, volgende over {wait}",
+    "_ai": true
+  },
+  "dm_outbox_state_retry_earliest": {
+    "value": "poging {n} van {max}, op zijn vroegst over {wait}",
+    "_ai": true
+  },
+  "dm_outbox_state_sending": {
+    "value": "bezig met verzenden, poging {n} van {max}",
+    "_ai": true
+  },
+  "dm_outbox_state_failed": {
+    "plural": {
+      "one": "mislukt na {n} poging",
+      "other": "mislukt na {n} pogingen"
+    },
+    "_ai": true
+  },
+  "dm_outbox_state_now": {
+    "value": "wordt nu verzonden",
+    "_ai": true
+  },
+  "dm_outbox_wait_minutes": null,
+  "dm_outbox_wait_under_minute": {
+    "value": "minder dan een minuut",
+    "_ai": true
+  },
+  "dm_outbox_send_now": {
+    "value": "Nu verzenden",
+    "_ai": true
+  },
+  "dm_outbox_try_again": {
+    "value": "Opnieuw proberen",
+    "_ai": true
+  },
+  "dm_outbox_remove": {
+    "value": "Verwijderen",
+    "_ai": true
+  },
+  "dm_outbox_all_title": {
+    "value": "Postvak uit: alle wachtende berichten",
+    "_ai": true
+  },
+  "dm_outbox_all_desc": {
+    "value": "Directe berichten wachten hier tot hun contact weer gehoord wordt of tot hun tijdstip aanbreekt. Een bericht zonder ACK wordt later opnieuw geprobeerd, met telkens een langere wachttijd, en is na de laatste poging mislukt.",
+    "_ai": true
+  },
+  "dm_outbox_all_empty": {
+    "value": "Er wacht niets.",
+    "_ai": true
+  },
+  "dm_outbox_queued_toast": {
+    "value": "Bericht in postvak uit gezet",
+    "_ai": true
+  },
+  "dm_outbox_queue_failed": {
+    "value": "Kon het bericht niet in postvak uit zetten",
+    "_ai": true
+  },
+  "dm_outbox_action_failed": {
+    "value": "Kon postvak uit niet wijzigen",
+    "_ai": true
+  },
   "contact_unblock_key": {
     "value": "Deze sleutel deblokkeren",
     "_ai": true
@@ -7615,6 +7890,106 @@
     "value": "Berichten per week",
     "_ai": true
   },
+  "channel_share_title": {
+    "value": "Kanaal delen",
+    "_ai": true
+  },
+  "channel_share_scan": {
+    "value": "Scan met een MeshCore-app om {name} toe te voegen.",
+    "_ai": true
+  },
+  "channel_share_qr_alt": {
+    "value": "QR-code om {name} toe te voegen",
+    "_ai": true
+  },
+  "channel_share_show_qr": {
+    "value": "QR-code tonen",
+    "_ai": true
+  },
+  "channel_share_copy": {
+    "value": "Link kopiëren",
+    "_ai": true
+  },
+  "channel_share_save_qr": {
+    "value": "QR-afbeelding opslaan",
+    "_ai": true
+  },
+  "channel_share_link_copied": {
+    "value": "Kanaallink gekopieerd",
+    "_ai": true
+  },
+  "channel_share_copy_failed": {
+    "value": "Kopiëren van de link is mislukt",
+    "_ai": true
+  },
+  "channel_share_save_failed": {
+    "value": "Opslaan van de QR-afbeelding is mislukt",
+    "_ai": true
+  },
+  "channel_share_warning": {
+    "value": "De link bevat de kanaalsleutel. Wie de link heeft, kan dit kanaal lezen. Er wordt niets verzonden.",
+    "_ai": true
+  },
+  "channel_link_label": {
+    "value": "Kanaallink",
+    "_ai": true
+  },
+  "channel_link_help": {
+    "value": "Plak een gedeelde kanaallink om de naam en sleutel in te vullen.",
+    "_ai": true
+  },
+  "channel_link_filled": {
+    "value": "Ingevuld uit de link. Er wordt niets toegevoegd totdat je op Aanmaken klikt.",
+    "_ai": true
+  },
+  "channel_link_filled_region": {
+    "value": "Ingevuld uit de link, met regio {region}. Er wordt niets toegevoegd totdat je op Aanmaken klikt.",
+    "_ai": true
+  },
+  "channel_link_edited": {
+    "value": "Je hebt de velden aangepast. Aanmaken gebruikt wat er nu staat.",
+    "_ai": true
+  },
+  "channel_link_invalid": {
+    "value": "Dit is geen kanaallink.",
+    "_ai": true
+  },
+  "channel_link_key_mismatch": {
+    "value": "De naam begint met #, maar de sleutel hoort niet bij die naam. Het kanaal is niet toegevoegd.",
+    "_ai": true
+  },
+  "channel_link_chip": {
+    "value": "kanaal",
+    "_ai": true
+  },
+  "channel_link_add": {
+    "value": "Kanaal toevoegen",
+    "_ai": true
+  },
+  "channel_link_confirm_title": {
+    "value": "Dit kanaal toevoegen?",
+    "_ai": true
+  },
+  "channel_link_confirm": {
+    "value": "Kanaal {name} toevoegen met de sleutel uit deze link. Er wordt niets verzonden.",
+    "_ai": true
+  },
+  "channel_link_confirm_region": {
+    "value": "Kanaal {name} toevoegen met de sleutel uit deze link, en er in regio {region} op verzenden. Er wordt nu niets verzonden.",
+    "_ai": true
+  },
+  "channel_link_added": {
+    "value": "{name} toegevoegd",
+    "_ai": true
+  },
+  "channel_link_exists": {
+    "value": "Je hebt dit kanaal al als {name}. Er is niets gewijzigd.",
+    "_ai": true
+  },
+  "channel_link_failed": {
+    "value": "Kanaal toevoegen is mislukt",
+    "_ai": true
+  },
   "channel_info_title": {
     "value": "Kanaalinfo",
     "_ai": true,
@@ -7851,6 +8226,147 @@
   },
   "settings_about_debug_snapshot": {
     "value": "Debug-ondersteuningssnapshot openen",
+    "_ai": true
+  },
+  "settings_diag_title": {
+    "value": "Diagnose voor een bugmelding",
+    "_ai": true
+  },
+  "settings_diag_intro": {
+    "value": "Eén blok om in een issue te plakken. Geen geheime sleutels, wachtwoorden, posities, berichten of contactnamen.",
+    "_ai": true
+  },
+  "settings_diag_anonymize": {
+    "value": "Anonimiseren",
+    "_ai": true
+  },
+  "settings_diag_anonymize_hint": {
+    "value": "maskeert adressen, hostnamen, je accountnaam en de naam en publieke sleutel van je radio",
+    "_ai": true
+  },
+  "settings_diag_copy": {
+    "value": "Kopiëren",
+    "_ai": true
+  },
+  "settings_diag_download": {
+    "value": "Downloaden",
+    "_ai": true
+  },
+  "settings_diag_snapshot_note": {
+    "value": "De volledige snapshot met logregels blijft hieronder beschikbaar. Met Anonimiseren aan worden de logregels op dezelfde manier gemaskeerd.",
+    "_ai": true
+  },
+  "settings_diag_loading": {
+    "value": "Laden...",
+    "_ai": true
+  },
+  "settings_diag_error": {
+    "value": "Kon de diagnose niet laden.",
+    "_ai": true
+  },
+  "settings_diag_copied": {
+    "value": "Diagnose gekopieerd",
+    "_ai": true
+  },
+  "settings_diag_copy_failed": {
+    "value": "Kopiëren mislukt. Selecteer de tekst en kopieer die zelf.",
+    "_ai": true
+  },
+  "report_button_toggle": {
+    "value": "Toon een meldknop in de bovenbalk",
+    "_ai": true
+  },
+  "report_dialog_title": {
+    "value": "Een bug melden",
+    "_ai": true
+  },
+  "report_dialog_intro": {
+    "value": "Kopieer je melding, open de issuepagina en plak haar daar. Vanuit hier wordt niets verstuurd.",
+    "_ai": true
+  },
+  "report_category": {
+    "value": "Categorie",
+    "_ai": true
+  },
+  "report_category_bug": null,
+  "report_category_feature": {
+    "value": "Functieverzoek",
+    "_ai": true
+  },
+  "report_category_question": {
+    "value": "Vraag / anders",
+    "_ai": true
+  },
+  "report_title_label": {
+    "value": "Titel",
+    "_ai": true
+  },
+  "report_description_label": {
+    "value": "Omschrijving",
+    "_ai": true
+  },
+  "report_include_diagnostics": {
+    "value": "Diagnose meesturen",
+    "_ai": true
+  },
+  "report_preview_hint": {
+    "value": "Dit is de volledige tekst die wordt gekopieerd. Je titel en omschrijving worden niet geanonimiseerd.",
+    "_ai": true
+  },
+  "report_preview_label": {
+    "value": "Tekst die wordt gekopieerd",
+    "_ai": true
+  },
+  "report_copy": {
+    "value": "Melding kopiëren",
+    "_ai": true
+  },
+  "report_copied": {
+    "value": "Melding gekopieerd",
+    "_ai": true
+  },
+  "report_open_issue": {
+    "value": "Issuepagina openen",
+    "_ai": true
+  },
+  "report_shot_title": {
+    "value": "Schermafbeeldingen",
+    "_ai": true
+  },
+  "report_shot_add": {
+    "value": "Afbeelding toevoegen",
+    "_ai": true
+  },
+  "report_shot_capture": {
+    "value": "Scherm vastleggen",
+    "_ai": true
+  },
+  "report_shot_help": {
+    "value": "Kies of plak afbeeldingen. Er wordt niets geüpload: kopieer of download ze en voeg ze zelf aan de issue toe.",
+    "_ai": true
+  },
+  "report_shot_warning": {
+    "value": "Een schermafbeelding kan namen, berichten, sleutels en posities tonen. Anonimiseren geldt hier niet voor.",
+    "_ai": true
+  },
+  "report_shot_alt": {
+    "value": "Schermafbeelding {number}",
+    "_ai": true
+  },
+  "report_shot_copy": {
+    "value": "Afbeelding kopiëren",
+    "_ai": true
+  },
+  "report_shot_copied": {
+    "value": "Afbeelding gekopieerd",
+    "_ai": true
+  },
+  "report_shot_copy_failed": {
+    "value": "Kon de afbeelding niet kopiëren. Download haar in plaats daarvan.",
+    "_ai": true
+  },
+  "report_shot_remove": {
+    "value": "Verwijderen",
     "_ai": true
   },
   "settings_about_update_available": {
@@ -13373,6 +13889,76 @@
     "value": "Activiteit",
     "_ai": true
   },
+  "new_nodes_heading": {
+    "value": "Nieuwe nodes per dag",
+    "_ai": true
+  },
+  "new_nodes_window_30d": null,
+  "new_nodes_window_all": {
+    "value": "Alles",
+    "_ai": true
+  },
+  "new_nodes_type_label": {
+    "value": "Type node",
+    "_ai": true
+  },
+  "new_nodes_type_all": {
+    "value": "Alle types",
+    "_ai": true
+  },
+  "new_nodes_total": {
+    "plural": {
+      "one": "{count} node voor het eerst gehoord",
+      "other": "{count} nodes voor het eerst gehoord"
+    },
+    "_ai": true
+  },
+  "new_nodes_period_24h": {
+    "value": "in de laatste 24 uur.",
+    "_ai": true
+  },
+  "new_nodes_period_7d": {
+    "value": "in de laatste 7 dagen.",
+    "_ai": true
+  },
+  "new_nodes_period_30d": {
+    "value": "in de laatste 30 dagen.",
+    "_ai": true
+  },
+  "new_nodes_period_all": {
+    "value": "in totaal.",
+    "_ai": true
+  },
+  "new_nodes_peak_hour": {
+    "value": "Meeste om {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_day": {
+    "value": "Meeste op {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_week": {
+    "value": "Meeste in de week van {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_month": {
+    "value": "Meeste in {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_more": {
+    "value": "{names} en nog {count}",
+    "_ai": true
+  },
+  "new_nodes_bar_label": null,
+  "new_nodes_list_heading": null,
+  "new_nodes_empty": {
+    "value": "Geen nieuwe nodes in deze periode.",
+    "_ai": true
+  },
+  "new_nodes_failed": {
+    "value": "Nieuwe nodes laden is mislukt.",
+    "_ai": true
+  },
   "settings_statistics_col_1h": {
     "value": "1u",
     "_ai": true
@@ -14182,6 +14768,22 @@
   },
   "repeater_config_history_note": {
     "value": "Opgeslagen momentopnamen van de panelen, bewaard wanneer een opgehaald paneel afwijkt van de vorige. Gelezen van deze server; er wordt niets naar de repeater verzonden.",
+    "_ai": true
+  },
+  "room_clock_notice_body": {
+    "value": "De laatste advert meldt {advert}, je nieuwste bericht uit deze room is van {post}. De room ziet elk nieuw bericht nu als ouder dan wat je al hebt, dus er komt niets nieuws binnen. Dit gebeurt meestal na een herstart zonder kloksynchronisatie.",
+    "_ai": true
+  },
+  "room_clock_notice_cost": {
+    "value": "Geschiedenis opnieuw ophalen stuurt één login over de mesh. Daarna stuurt de room zijn bewaarde berichten opnieuw.",
+    "_ai": true
+  },
+  "room_clock_notice_dismiss": {
+    "value": "Negeren",
+    "_ai": true
+  },
+  "room_clock_notice_title": {
+    "value": "De klok van deze room is teruggesprongen",
     "_ai": true
   },
   "room_config_history_note": {
@@ -16470,6 +17072,135 @@
   },
   "los_popup_from_here": {
     "value": "Zichtlijn vanaf hier",
+    "_ai": true
+  },
+  "mesh_health_tab_link_walk": null,
+  "link_walk_from_here": {
+    "value": "Link walk vanaf hier",
+    "_ai": true
+  },
+  "link_walk_dialog_desc": {
+    "value": "De waargenomen links van één node. Klik op een buur om erheen te lopen.",
+    "_ai": true
+  },
+  "link_walk_trail_label": {
+    "value": "Gelopen nodes",
+    "_ai": true
+  },
+  "link_walk_find": {
+    "value": "Zoek een node...",
+    "_ai": true
+  },
+  "link_walk_find_none": {
+    "value": "Geen node gevonden",
+    "_ai": true
+  },
+  "link_walk_back": {
+    "value": "Terug",
+    "_ai": true
+  },
+  "link_walk_pick_start": {
+    "value": "Er is geen radio verbonden. Zoek een node om te beginnen.",
+    "_ai": true
+  },
+  "link_walk_loading": {
+    "value": "Links laden...",
+    "_ai": true
+  },
+  "link_walk_load_failed": {
+    "value": "De links konden niet worden geladen.",
+    "_ai": true
+  },
+  "link_walk_empty": {
+    "value": "Geen links waargenomen in de laatste {days} dagen.",
+    "_ai": true
+  },
+  "link_walk_graph_title": {
+    "value": "Waargenomen links van {name} ({count}). Klik op een node om erheen te lopen.",
+    "_ai": true
+  },
+  "link_walk_graph_label": {
+    "value": "Waargenomen links van {name}",
+    "_ai": true
+  },
+  "link_walk_drawn": {
+    "value": "De {drawn} sterkste van {count} links zijn getekend. In de lijst staan ze allemaal.",
+    "_ai": true
+  },
+  "link_walk_list_title": {
+    "value": "Links, sterkste eerst",
+    "_ai": true
+  },
+  "link_walk_passive": {
+    "value": "Passief: opgebouwd uit wat al is opgeslagen (signaal dat je radio mat, teruggekomen traces, al opgehaalde burentabellen, gehoorde relaypaden, routes van contacten) over de laatste {days} dagen. Er wordt niets verstuurd.",
+    "_ai": true
+  },
+  "link_walk_walk_to": {
+    "value": "Loop naar {name}",
+    "_ai": true
+  },
+  "link_walk_prefix_hint": {
+    "value": "Alleen het begin van de sleutel is bekend en dat past niet bij één contact.",
+    "_ai": true
+  },
+  "link_walk_db": null,
+  "link_walk_no_snr": {
+    "value": "geen SNR",
+    "_ai": true
+  },
+  "link_walk_packets": {
+    "plural": {
+      "one": "{count} pakket",
+      "other": "{count} pakketten"
+    },
+    "_ai": true
+  },
+  "link_walk_kind_signal": {
+    "value": "hier gemeten",
+    "_ai": true
+  },
+  "link_walk_kind_trace": {
+    "value": "getraceerd",
+    "_ai": true
+  },
+  "link_walk_kind_neighbours": {
+    "value": "burentabel",
+    "_ai": true
+  },
+  "link_walk_kind_relay": {
+    "value": "gehoorde relay",
+    "_ai": true
+  },
+  "link_walk_kind_route": {
+    "value": "opgeslagen route",
+    "_ai": true
+  },
+  "link_walk_line_measured": {
+    "value": "gemeten of burentabel",
+    "_ai": true
+  },
+  "link_walk_line_trace": {
+    "value": "getraceerd",
+    "_ai": true
+  },
+  "link_walk_line_relay": {
+    "value": "gehoorde relay",
+    "_ai": true
+  },
+  "link_walk_line_route": {
+    "value": "alleen opgeslagen route",
+    "_ai": true
+  },
+  "link_walk_tier_from": {
+    "value": "{from} dB en hoger",
+    "_ai": true
+  },
+  "link_walk_tier_between": {
+    "value": "{from} tot {to} dB",
+    "_ai": true
+  },
+  "link_walk_tier_below": {
+    "value": "onder {to} dB",
     "_ai": true
   },
   "los_to_me": {
@@ -27387,7 +28118,7 @@
     "_seeded": "2026-10-20"
   },
   "spam_lockdown_desc": {
-    "value": "Voor een zware aanval: een tijdlang komen alleen namen die Spam Guard al kent door op de beschermde kanalen. Nieuwe mensen worden ook tegengehouden. Het eindigt vanzelf.",
+    "value": "Voor een zware aanval: een tijdlang komen alleen namen die Spam Guard al kent door op de beschermde kanalen, elk via de repeaters waar ze meestal van worden gehoord. Nieuwe mensen worden ook tegengehouden. Het eindigt vanzelf.",
     "_ai": true
   },
   "spam_lockdown_duration": {
@@ -27577,6 +28308,14 @@
   },
   "spam_activity_lockdown_ended": {
     "value": "Lockdown door jou beëindigd",
+    "_ai": true
+  },
+  "spam_activity_lockdown_limit": {
+    "value": "De automatische lockdown heeft zijn {hours} uur voor vandaag gebruikt. De andere blokkades, en een lockdown die je zelf start, werken gewoon",
+    "_ai": true
+  },
+  "spam_activity_contact_trust_changed": {
+    "value": "Vertrouwde contacten zijn nu je favorieten, vastgezette contacten en mensen met wie je directe berichten hebt uitgewisseld. Andere mensen komen erdoor zodra Spam Guard ze kent",
     "_ai": true
   },
   "spam_activity_cleared_auto": {
@@ -27924,11 +28663,11 @@
     "_ai": true
   },
   "spam_contacts_help": {
-    "value": "Elk client-contact dat via een advert is gehoord telt als vertrouwde naam, nu {count}. De lijst volgt je contacten vanzelf en overleeft elke reset.",
+    "value": "De namen van je favorieten, contacten die op de radio zijn vastgezet en mensen met wie je directe berichten hebt uitgewisseld tellen als vertrouwd, nu {count}. Een contact dat je alleen hebt gehoord telt niet mee. De lijst volgt je contacten vanzelf en overleeft elke reset.",
     "_ai": true
   },
   "spam_contacts_risk": {
-    "value": "Let op: Iedereen kan een advert sturen onder elke naam. Zet een naam die je niet wilt op Nooit-vertrouwde namen.",
+    "value": "Let op: Namen kunnen worden nagemaakt. Zet een naam die je niet wilt op Nooit-vertrouwde namen.",
     "_ai": true
   },
   "spam_contacts_show": {
@@ -28272,11 +29011,11 @@
     "_ai": true
   },
   "spam_set_auto_lockdown_help": {
-    "value": "Als er via veel verschillende repeaters tegelijk veel verzonnen namen binnenstromen, sneller dan blokkades op losse repeaters kunnen volgen, komen 15 minuten lang alleen mensen door die Spam Guard kent. Daarna stopt het vanzelf.",
+    "value": "Als er veel verzonnen namen tegelijk binnenstromen via veel repeaters die normaal gewone chat doorgeven, sneller dan blokkades op losse repeaters kunnen volgen, komen 15 minuten lang alleen mensen door die Spam Guard kent, elk via de repeaters waar ze meestal van worden gehoord. Het gaat alleen door zolang de golf doorgaat, en hooguit 2 uur per dag.",
     "_ai": true
   },
   "spam_set_auto_lockdown_risk": {
-    "value": "Nieuwkomers worden die 15 minuten ook tegengehouden.",
+    "value": "Nieuwkomers worden in die tijd ook tegengehouden, net als een bekende die via een andere repeater dan gewoonlijk wordt gehoord.",
     "_ai": true
   },
   "spam_set_rotate_first_hops_label": {
@@ -32290,6 +33029,143 @@
     "value": "OpenHop beheert zijn eigen radio-instellingen, dus wisselen staat uit. Opgeslagen instellingen blijven bewaard voor als er een companion verbonden is.",
     "_ai": true
   },
+  "trace_records_tab": null,
+  "trace_records_heading": {
+    "value": "Trace-records",
+    "_ai": true
+  },
+  "trace_records_description": {
+    "value": "Je beste traces die terugkwamen. Berekend uit traces die je al draaide: vanaf dit tabblad wordt niets verstuurd.",
+    "_ai": true
+  },
+  "trace_records_scored": {
+    "plural": {
+      "one": "{count} trace meegeteld",
+      "other": "{count} traces meegeteld"
+    },
+    "_ai": true
+  },
+  "trace_records_board_longest_distance": {
+    "value": "Langste afstand",
+    "_ai": true
+  },
+  "trace_records_board_farthest_node": {
+    "value": "Verste node",
+    "_ai": true
+  },
+  "trace_records_board_longest_leg": {
+    "value": "Langste losse etappe",
+    "_ai": true
+  },
+  "trace_records_board_most_hops": {
+    "value": "Meeste hops",
+    "_ai": true
+  },
+  "trace_records_board_weakest_link": {
+    "value": "Zwakste verbinding die nog werkte",
+    "_ai": true
+  },
+  "trace_records_board_largest_loop": {
+    "value": "Grootste lus",
+    "_ai": true
+  },
+  "trace_records_board_empty": {
+    "value": "Nog geen trace die meetelt.",
+    "_ai": true
+  },
+  "trace_records_unit_round_trip": {
+    "value": "{unit} heen en terug",
+    "_ai": true
+  },
+  "trace_records_unit_from_you": {
+    "value": "{unit} van jou",
+    "_ai": true
+  },
+  "trace_records_unit_hops": null,
+  "trace_records_unit_enclosed": {
+    "value": "{unit} omsloten",
+    "_ai": true
+  },
+  "trace_records_note_hops": {
+    "plural": {
+      "one": "{count} hop heen en terug",
+      "other": "{count} hops heen en terug"
+    },
+    "_ai": true
+  },
+  "trace_records_note_leg_snr": {
+    "value": "SNR {snr} op die etappe",
+    "_ai": true
+  },
+  "trace_records_note_no_repeat": {
+    "value": "Geen verbinding twee keer in dezelfde richting",
+    "_ai": true
+  },
+  "trace_records_note_leg": {
+    "value": "Etappe {leg} van {total}",
+    "_ai": true
+  },
+  "trace_records_show_hidden_hops": {
+    "plural": {
+      "one": "Nog {count} hop tonen",
+      "other": "Nog {count} hops tonen"
+    },
+    "_ai": true
+  },
+  "trace_records_show_map": {
+    "value": "Toon op kaart",
+    "_ai": true
+  },
+  "trace_records_show_map_aria": {
+    "value": "Toon op kaart: {board}",
+    "_ai": true
+  },
+  "trace_records_delete": {
+    "value": "Deze trace verwijderen",
+    "_ai": true
+  },
+  "trace_records_delete_aria": {
+    "value": "Verwijder de trace achter: {board}",
+    "_ai": true
+  },
+  "trace_records_delete_confirm": {
+    "value": "Deze trace verwijderen? Hij verdwijnt uit elk record dat hij heeft en de op een na beste trace neemt het over.",
+    "_ai": true
+  },
+  "trace_records_delete_failed": {
+    "value": "Kon de trace niet verwijderen: {error}",
+    "_ai": true
+  },
+  "trace_records_load_failed": {
+    "value": "Kon de trace-records niet laden: {error}",
+    "_ai": true
+  },
+  "trace_records_empty": {
+    "value": "Nog geen voltooide traces opgeslagen.",
+    "_ai": true
+  },
+  "trace_records_empty_hint": {
+    "value": "Vanaf nu wordt elke trace die terugkomt bewaard. Oudere traces zijn niet opgeslagen.",
+    "_ai": true
+  },
+  "trace_records_rule_positions": {
+    "plural": {
+      "one": "Langste afstand, verste node, langste etappe en grootste lus hebben een bekende positie nodig van je radio en elke hop. {count} trace telt daar niet mee.",
+      "other": "Langste afstand, verste node, langste etappe en grootste lus hebben een bekende positie nodig van je radio en elke hop. {count} traces tellen daar niet mee."
+    },
+    "_ai": true
+  },
+  "trace_records_rule_repeat": {
+    "plural": {
+      "one": "Een trace die een verbinding twee keer in dezelfde richting gebruikt, telt niet mee voor langste afstand, meeste hops en grootste lus. {count} trace telt daar niet mee.",
+      "other": "Een trace die een verbinding twee keer in dezelfde richting gebruikt, telt niet mee voor langste afstand, meeste hops en grootste lus. {count} traces tellen daar niet mee."
+    },
+    "_ai": true
+  },
+  "trace_records_rule_sources": {
+    "value": "Traces van de antennetest en directe traces vanuit een chat tellen ook mee. Bij gelijke stand houdt de oudste trace het record.",
+    "_ai": true
+  },
   "antenna_test_tab_path": {
     "value": "Pad-trace",
     "_ai": true
@@ -33018,6 +33894,184 @@
     "_ai": true
   },
   "mesh_health_tab_route_watch": null,
+  "mesh_health_tab_clocks": {
+    "value": "Klokken",
+    "_ai": true
+  },
+  "clocks_intro": {
+    "value": "Hoe ver de klok van elke node afwijkt van deze server, uit de nieuwste advert van elke node. Passief: er wordt niets verzonden tot je op synchroniseren drukt.",
+    "_ai": true
+  },
+  "clocks_tile_total": {
+    "value": "Nodes met een meting",
+    "_ai": true
+  },
+  "clocks_tile_total_sub": {
+    "value": "laatste {count} dagen",
+    "_ai": true
+  },
+  "clocks_tile_in_sync_sub": {
+    "value": "binnen {count} min",
+    "_ai": true
+  },
+  "clocks_tile_behind": {
+    "value": "Achter",
+    "_ai": true
+  },
+  "clocks_tile_ahead": {
+    "value": "Voor",
+    "_ai": true
+  },
+  "clocks_tile_largest": {
+    "value": "grootste: {offset}",
+    "_ai": true
+  },
+  "clocks_histogram_title": {
+    "value": "Klokafwijking van alle nodes",
+    "_ai": true
+  },
+  "clocks_bin_in_sync": {
+    "value": "gelijk",
+    "_ai": true
+  },
+  "clocks_legend_behind": {
+    "value": "achter",
+    "_ai": true
+  },
+  "clocks_legend_in_sync": {
+    "value": "gelijk",
+    "_ai": true
+  },
+  "clocks_legend_ahead": {
+    "value": "voor",
+    "_ai": true
+  },
+  "clocks_tracked_title": {
+    "value": "Mijn gevolgde repeaters ({count})",
+    "_ai": true
+  },
+  "clocks_tracked_empty": {
+    "value": "Geen gevolgde repeaters. Zet telemetrie volgen aan voor een repeater om die hier te zien.",
+    "_ai": true
+  },
+  "clocks_others_title": {
+    "value": "Andere nodes die niet gelijk lopen ({count})",
+    "_ai": true
+  },
+  "clocks_others_empty": {
+    "value": "Geen andere node wijkt af.",
+    "_ai": true
+  },
+  "clocks_repeaters_only": {
+    "value": "Alleen repeaters",
+    "_ai": true
+  },
+  "clocks_col_node": null,
+  "clocks_col_type": null,
+  "clocks_col_offset": {
+    "value": "Afwijking",
+    "_ai": true
+  },
+  "clocks_col_last_advert": {
+    "value": "Laatste advert",
+    "_ai": true
+  },
+  "clocks_col_auto_set": {
+    "value": "Automatisch zetten",
+    "_ai": true
+  },
+  "clocks_on": {
+    "value": "aan",
+    "_ai": true
+  },
+  "clocks_off": {
+    "value": "uit",
+    "_ai": true
+  },
+  "clocks_no_reading": {
+    "value": "Geen meting",
+    "_ai": true
+  },
+  "clocks_never_set": {
+    "value": "{offset} (klok nooit ingesteld)",
+    "_ai": true
+  },
+  "clocks_sync_button": {
+    "value": "Klokken synchroniseren...",
+    "_ai": true
+  },
+  "clocks_sync_none": {
+    "value": "Geen gevolgde repeater loopt achter.",
+    "_ai": true
+  },
+  "clocks_sync_hint": {
+    "value": "Synchroniseren logt om de beurt in op elke repeater, met een pauze ertussen, en toont het resultaat per node.",
+    "_ai": true
+  },
+  "clocks_sync_title": {
+    "value": "Repeaterklokken synchroniseren",
+    "_ai": true
+  },
+  "clocks_sync_explain": {
+    "value": "RTFM-EV logt via de mesh om de beurt in op elke repeater, met {seconds} seconden pauze ertussen, en stuurt de huidige tijd. Het gebruikt het wachtwoord dat deze browser voor een repeater heeft onthouden, anders een leeg wachtwoord. Een klok zetten vraagt beheerdersrechten. Repeaters die gelijk of voor lopen blijven ongemoeid.",
+    "_ai": true
+  },
+  "clocks_sync_forward_only": {
+    "value": "De klok van een repeater kan alleen vooruit worden gezet. Controleer of de tijd op dit apparaat klopt.",
+    "_ai": true
+  },
+  "clocks_sync_host_disagrees": {
+    "value": "De meeste nodes van de afgelopen dag zijn het niet eens met de klok van deze server. Controleer de servertijd voordat je doorgaat.",
+    "_ai": true
+  },
+  "clocks_sync_host_unverified": {
+    "value": "Te weinig nodes gehoord in de afgelopen dag om de klok van deze server met de mesh te vergelijken.",
+    "_ai": true
+  },
+  "clocks_sync_confirm": {
+    "value": "Repeaters synchroniseren ({count})",
+    "_ai": true
+  },
+  "clocks_sync_stop": {
+    "value": "Stoppen",
+    "_ai": true
+  },
+  "clocks_sync_after": {
+    "value": "De afwijking verandert pas als een repeater weer een advert stuurt.",
+    "_ai": true
+  },
+  "clocks_sync_status_waiting": {
+    "value": "Wacht",
+    "_ai": true
+  },
+  "clocks_sync_status_login": {
+    "value": "Inloggen...",
+    "_ai": true
+  },
+  "clocks_sync_status_sending": {
+    "value": "Klok zetten...",
+    "_ai": true
+  },
+  "clocks_sync_status_no_login": {
+    "value": "Niet verzonden: inloggen niet bevestigd",
+    "_ai": true
+  },
+  "clocks_sync_status_stopped": {
+    "value": "Niet verzonden: gestopt",
+    "_ai": true
+  },
+  "clocks_sync_status_set": {
+    "value": "Klok gezet: {reply}",
+    "_ai": true
+  },
+  "clocks_sync_status_not_set": {
+    "value": "Niet gezet: {reply}",
+    "_ai": true
+  },
+  "clocks_sync_status_failed": {
+    "value": "Mislukt: {error}",
+    "_ai": true
+  },
   "mesh_health_tab_trends": null,
   "route_watch_intro": {
     "value": "Bewaak een route van twee of meer relays (repeaters of room servers) in volgorde. Elke 5 minuten bekijkt de server de pakketpaden die onze radio al heeft opgeslagen: een route is gezond als er genoeg pakketten langs kwamen in het venster. Passief: er wordt niets verzonden. Onze radio is de enige waarnemer, dus een route buiten ons bereik toont Geen dekking.",

@@ -3653,6 +3653,21 @@
     "_ai": true,
     "_stale": true
   },
+  "mesh_health_your_radio": {
+    "value": "dein Funkgerät",
+    "_ai": true
+  },
+  "mesh_health_narrow_hash_heading": {
+    "plural": {
+      "one": "{count} Knoten routet mit weniger Bytes als dein Funkgerät",
+      "other": "{count} Knoten routen mit weniger Bytes als dein Funkgerät"
+    },
+    "_ai": true
+  },
+  "mesh_health_narrow_hash_note": {
+    "value": "Hops auf ihren Paketen können mit einem anderen Knoten verwechselt werden, der mit denselben Bytes beginnt.",
+    "_ai": true
+  },
   "mesh_health_hash_mode_heading": {
     "value": "Hash-Modus (Bytes/Hop)",
     "_ai": true,
@@ -4860,19 +4875,87 @@
     "_ai": true
   },
   "settings_mention_sound_group_title": {
-    "value": "Ton bei Erwähnungen & DMs",
+    "value": "Ton pro Ereignis",
     "_ai": true
   },
-  "settings_mention_sound_enable_label": {
-    "value": "Ton bei Erwähnungen und DMs abspielen",
+  "event_sound_dm_label": {
+    "value": "Direktnachricht",
     "_ai": true
   },
-  "settings_mention_sound_enable_desc": {
-    "value": "Wird abgespielt, wenn du in einem Kanal per @ erwähnt wirst oder eine Direktnachricht erhältst, außer du siehst diese Unterhaltung bereits an.",
+  "event_sound_dm_desc": {
+    "value": "Eine DM kommt an.",
     "_ai": true
   },
-  "settings_mention_sound_preset_label": {
-    "value": "Ton",
+  "event_sound_mention_label": {
+    "value": "Erwähnung",
+    "_ai": true
+  },
+  "event_sound_mention_desc": {
+    "value": "Eine Kanal- oder Raumnachricht erwähnt dich.",
+    "_ai": true
+  },
+  "event_sound_mention_mode_label": {
+    "value": "Wann eine Erwähnung klingt",
+    "_ai": true
+  },
+  "event_sound_mention_mode_always": {
+    "value": "Immer, auch in stummen Kanälen",
+    "_ai": true
+  },
+  "event_sound_mention_mode_on": {
+    "value": "Ein",
+    "_ai": true
+  },
+  "event_sound_mention_mode_as_channel": {
+    "value": "Wie eine Kanalnachricht",
+    "_ai": true
+  },
+  "event_sound_channel_label": {
+    "value": "Kanalnachricht",
+    "_ai": true
+  },
+  "event_sound_channel_desc": {
+    "value": "Eine Nachricht kommt in einem Kanal an, der nicht stumm ist.",
+    "_ai": true
+  },
+  "event_sound_room_label": {
+    "value": "Raumbeitrag",
+    "_ai": true
+  },
+  "event_sound_room_desc": {
+    "value": "Ein Room-Server sendet einen neuen Beitrag.",
+    "_ai": true
+  },
+  "event_sound_battery_label": {
+    "value": "Batterie schwach",
+    "_ai": true
+  },
+  "event_sound_battery_desc": {
+    "value": "Ein beobachteter Knoten oder dein eigenes Funkgerät fällt unter seine niedrige Stufe. Ertönt einmal.",
+    "_ai": true
+  },
+  "event_sound_tick_label": {
+    "value": "Paket-Tick",
+    "_ai": true
+  },
+  "event_sound_tick_desc": {
+    "value": "Ein sehr kurzer Tick pro empfangenem Paket, höchstens vier pro Sekunde.",
+    "_ai": true
+  },
+  "event_sound_tick_choice": {
+    "value": "Tick",
+    "_ai": true
+  },
+  "event_sound_choice_label": {
+    "value": "Ton für {event}",
+    "_ai": true
+  },
+  "event_sound_test_label": {
+    "value": "Testen: {event}",
+    "_ai": true
+  },
+  "event_sound_note": {
+    "value": "Nachrichtentöne bleiben aus für die Unterhaltung, die du gerade ansiehst, für blockierte Absender und für eine Unterhaltung mit stummgeschaltetem Ton.",
     "_ai": true
   },
   "settings_mention_sound_volume_label": {
@@ -4936,11 +5019,11 @@
     "_ai": true
   },
   "conversation_sound_mute": {
-    "value": "Erwähnungston für diese Unterhaltung stummschalten",
+    "value": "Töne für diese Unterhaltung stummschalten",
     "_ai": true
   },
   "conversation_sound_unmute": {
-    "value": "Erwähnungston für diese Unterhaltung aktivieren",
+    "value": "Töne für diese Unterhaltung wieder einschalten",
     "_ai": true
   },
   "settings_chat_group_title": {
@@ -5867,6 +5950,74 @@
     "_ai": true,
     "_stale": true
   },
+  "contact_keep_route_label": {
+    "value": "Diese Route behalten",
+    "_ai": true
+  },
+  "contact_keep_route_hint": {
+    "value": "Wenn das Funkgerät diese Route ersetzt, schreibt die App sie zurück.",
+    "_ai": true
+  },
+  "contact_keep_route_needs_override": {
+    "value": "Setze zuerst einen Routing-Override, dann kannst du ihn behalten.",
+    "_ai": true
+  },
+  "contact_route_replaced_at": {
+    "value": "Das Funkgerät hat sie durch eine neue Route ersetzt: {time}.",
+    "_ai": true
+  },
+  "contact_route_written_back_at": {
+    "value": "Zurückgeschrieben: {time}.",
+    "_ai": true
+  },
+  "contact_route_came_from": {
+    "value": "Herkunft der Route: {source}.",
+    "_ai": true
+  },
+  "contact_learned_route_came_from": {
+    "value": "Herkunft der gelernten Route: {source}.",
+    "_ai": true
+  },
+  "contact_route_source_user": {
+    "value": "von dir gesetzt",
+    "_ai": true
+  },
+  "contact_route_source_user_at": {
+    "value": "von dir gesetzt, {time}",
+    "_ai": true
+  },
+  "contact_route_source_reply": {
+    "value": "eine Antwort dieses Kontakts, {time}",
+    "_ai": true
+  },
+  "contact_route_source_discovery": {
+    "value": "Pfaderkennung, {time}",
+    "_ai": true
+  },
+  "contact_route_source_unknown": {
+    "value": "unbekannt",
+    "_ai": true
+  },
+  "contact_forget_route": {
+    "value": "Route vergessen",
+    "_ai": true
+  },
+  "contact_forget_route_hint": {
+    "value": "die nächste Nachricht geht dann per Flood",
+    "_ai": true
+  },
+  "contact_forget_route_done": {
+    "value": "Route vergessen. Die nächste Nachricht geht per Flood.",
+    "_ai": true
+  },
+  "contact_route_action_error": {
+    "value": "Route konnte nicht geändert werden",
+    "_ai": true
+  },
+  "hash_width_narrow_marker_title": {
+    "value": "Die Adverts dieses Knotens nutzen {node}-Byte-Pfad-Hashes, dein Funkgerät {own}-Byte. Hops auf Paketen, die er sendet, können mit einem anderen Knoten verwechselt werden, der mit denselben Bytes beginnt.",
+    "_ai": true
+  },
   "contact_hop_width": {
     "value": "Hop-Breite",
     "_ai": true,
@@ -5894,6 +6045,10 @@
   },
   "contact_hop_width_byte_ids": {
     "value": "{n}-Byte-IDs",
+    "_ai": true
+  },
+  "contact_hop_width_route_adverts": {
+    "value": "Route: {route}-Byte, Adverts: {adverts}-Byte",
     "_ai": true
   },
   "contact_location": {
@@ -7199,6 +7354,132 @@
     "value": "Loadout",
     "_ai": true
   },
+  "contact_radio_reason_outbox": {
+    "value": "Postausgang",
+    "_ai": true
+  },
+  "dm_outbox_title": {
+    "value": "Postausgang",
+    "_ai": true
+  },
+  "dm_outbox_send_later": {
+    "value": "Später senden",
+    "_ai": true
+  },
+  "dm_outbox_when_heard_choice": {
+    "value": "Sobald {name} wieder gehört wird",
+    "_ai": true
+  },
+  "dm_outbox_at_time_choice": {
+    "value": "Zu einer festen Zeit...",
+    "_ai": true
+  },
+  "dm_outbox_time_label": {
+    "value": "Senden um",
+    "_ai": true
+  },
+  "dm_outbox_time_past": {
+    "value": "Bitte eine Zeit in der Zukunft wählen.",
+    "_ai": true
+  },
+  "dm_outbox_queue": {
+    "value": "In den Postausgang",
+    "_ai": true
+  },
+  "dm_outbox_type_first": {
+    "value": "Bitte zuerst eine Nachricht eingeben.",
+    "_ai": true
+  },
+  "dm_outbox_show_all": {
+    "value": "Ganzer Postausgang ({n})",
+    "_ai": true
+  },
+  "dm_outbox_waiting_for": {
+    "plural": {
+      "one": "{n} wartet auf {name}",
+      "other": "{n} warten auf {name}"
+    },
+    "_ai": true
+  },
+  "dm_outbox_state_when_heard": {
+    "value": "sobald wieder gehört",
+    "_ai": true
+  },
+  "dm_outbox_state_at": {
+    "value": "um {time}",
+    "_ai": true
+  },
+  "dm_outbox_state_retry": {
+    "value": "Versuch {n} von {max}",
+    "_ai": true
+  },
+  "dm_outbox_state_retry_in": {
+    "value": "Versuch {n} von {max}, nächster in {wait}",
+    "_ai": true
+  },
+  "dm_outbox_state_retry_earliest": {
+    "value": "Versuch {n} von {max}, frühestens in {wait}",
+    "_ai": true
+  },
+  "dm_outbox_state_sending": {
+    "value": "wird gesendet, Versuch {n} von {max}",
+    "_ai": true
+  },
+  "dm_outbox_state_failed": {
+    "plural": {
+      "one": "fehlgeschlagen nach {n} Versuch",
+      "other": "fehlgeschlagen nach {n} Versuchen"
+    },
+    "_ai": true
+  },
+  "dm_outbox_state_now": {
+    "value": "wird jetzt gesendet",
+    "_ai": true
+  },
+  "dm_outbox_wait_minutes": {
+    "value": "{n} Min.",
+    "_ai": true
+  },
+  "dm_outbox_wait_under_minute": {
+    "value": "weniger als einer Minute",
+    "_ai": true
+  },
+  "dm_outbox_send_now": {
+    "value": "Jetzt senden",
+    "_ai": true
+  },
+  "dm_outbox_try_again": {
+    "value": "Erneut versuchen",
+    "_ai": true
+  },
+  "dm_outbox_remove": {
+    "value": "Entfernen",
+    "_ai": true
+  },
+  "dm_outbox_all_title": {
+    "value": "Postausgang: alle wartenden Nachrichten",
+    "_ai": true
+  },
+  "dm_outbox_all_desc": {
+    "value": "Direktnachrichten warten hier, bis ihr Kontakt wieder gehört wird oder ihre Zeit gekommen ist. Eine Nachricht ohne ACK wird später erneut versucht, mit jeweils längerer Wartezeit, und gilt nach dem letzten Versuch als fehlgeschlagen.",
+    "_ai": true
+  },
+  "dm_outbox_all_empty": {
+    "value": "Es wartet nichts.",
+    "_ai": true
+  },
+  "dm_outbox_queued_toast": {
+    "value": "Nachricht in den Postausgang gelegt",
+    "_ai": true
+  },
+  "dm_outbox_queue_failed": {
+    "value": "Nachricht konnte nicht in den Postausgang gelegt werden",
+    "_ai": true
+  },
+  "dm_outbox_action_failed": {
+    "value": "Postausgang konnte nicht geändert werden",
+    "_ai": true
+  },
   "contact_unblock_key": {
     "value": "Diesen Schlüssel entsperren",
     "_ai": true
@@ -7624,6 +7905,106 @@
     "value": "Nachrichten pro Woche",
     "_ai": true
   },
+  "channel_share_title": {
+    "value": "Kanal teilen",
+    "_ai": true
+  },
+  "channel_share_scan": {
+    "value": "Mit einer MeshCore-App scannen, um {name} hinzuzufügen.",
+    "_ai": true
+  },
+  "channel_share_qr_alt": {
+    "value": "QR-Code zum Hinzufügen von {name}",
+    "_ai": true
+  },
+  "channel_share_show_qr": {
+    "value": "QR-Code anzeigen",
+    "_ai": true
+  },
+  "channel_share_copy": {
+    "value": "Link kopieren",
+    "_ai": true
+  },
+  "channel_share_save_qr": {
+    "value": "QR-Bild speichern",
+    "_ai": true
+  },
+  "channel_share_link_copied": {
+    "value": "Kanallink kopiert",
+    "_ai": true
+  },
+  "channel_share_copy_failed": {
+    "value": "Link konnte nicht kopiert werden",
+    "_ai": true
+  },
+  "channel_share_save_failed": {
+    "value": "QR-Bild konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "channel_share_warning": {
+    "value": "Der Link enthält den Kanalschlüssel. Wer ihn hat, kann diesen Kanal lesen. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "channel_link_label": {
+    "value": "Kanallink",
+    "_ai": true
+  },
+  "channel_link_help": {
+    "value": "Einen geteilten Kanallink einfügen, um Name und Schlüssel auszufüllen.",
+    "_ai": true
+  },
+  "channel_link_filled": {
+    "value": "Aus dem Link ausgefüllt. Erst mit Erstellen wird etwas hinzugefügt.",
+    "_ai": true
+  },
+  "channel_link_filled_region": {
+    "value": "Aus dem Link ausgefüllt, mit Region {region}. Erst mit Erstellen wird etwas hinzugefügt.",
+    "_ai": true
+  },
+  "channel_link_edited": {
+    "value": "Die Felder wurden geändert. Erstellen verwendet, was jetzt darin steht.",
+    "_ai": true
+  },
+  "channel_link_invalid": {
+    "value": "Das ist kein Kanallink.",
+    "_ai": true
+  },
+  "channel_link_key_mismatch": {
+    "value": "Der Name beginnt mit #, aber der Schlüssel passt nicht zu diesem Namen. Der Kanal wurde nicht hinzugefügt.",
+    "_ai": true
+  },
+  "channel_link_chip": {
+    "value": "Kanal",
+    "_ai": true
+  },
+  "channel_link_add": {
+    "value": "Kanal hinzufügen",
+    "_ai": true
+  },
+  "channel_link_confirm_title": {
+    "value": "Diesen Kanal hinzufügen?",
+    "_ai": true
+  },
+  "channel_link_confirm": {
+    "value": "Den Kanal {name} mit dem Schlüssel aus diesem Link hinzufügen. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "channel_link_confirm_region": {
+    "value": "Den Kanal {name} mit dem Schlüssel aus diesem Link hinzufügen und darauf in der Region {region} senden. Jetzt wird nichts gesendet.",
+    "_ai": true
+  },
+  "channel_link_added": {
+    "value": "{name} hinzugefügt",
+    "_ai": true
+  },
+  "channel_link_exists": {
+    "value": "Diesen Kanal gibt es schon als {name}. Nichts wurde geändert.",
+    "_ai": true
+  },
+  "channel_link_failed": {
+    "value": "Kanal konnte nicht hinzugefügt werden",
+    "_ai": true
+  },
   "channel_info_title": {
     "value": "Kanalinfo",
     "_ai": true,
@@ -7864,6 +8245,144 @@
   },
   "settings_about_debug_snapshot": {
     "value": "Debug-Support-Snapshot öffnen",
+    "_ai": true
+  },
+  "settings_diag_title": {
+    "value": "Diagnose für einen Fehlerbericht",
+    "_ai": true
+  },
+  "settings_diag_intro": {
+    "value": "Ein Block zum Einfügen in ein Issue. Keine geheimen Schlüssel, Passwörter, Positionen, Nachrichten oder Kontaktnamen.",
+    "_ai": true
+  },
+  "settings_diag_anonymize": {
+    "value": "Anonymisieren",
+    "_ai": true
+  },
+  "settings_diag_anonymize_hint": {
+    "value": "maskiert Adressen, Hostnamen, deinen Kontonamen sowie Name und öffentlichen Schlüssel deines Funkgeräts",
+    "_ai": true
+  },
+  "settings_diag_copy": {
+    "value": "Kopieren",
+    "_ai": true
+  },
+  "settings_diag_download": {
+    "value": "Herunterladen",
+    "_ai": true
+  },
+  "settings_diag_snapshot_note": {
+    "value": "Der vollständige Snapshot mit Logzeilen ist weiter unten verfügbar. Bei aktiviertem Anonymisieren werden die Logzeilen genauso maskiert.",
+    "_ai": true
+  },
+  "settings_diag_loading": {
+    "value": "Wird geladen...",
+    "_ai": true
+  },
+  "settings_diag_error": {
+    "value": "Die Diagnose konnte nicht geladen werden.",
+    "_ai": true
+  },
+  "settings_diag_copied": {
+    "value": "Diagnose kopiert",
+    "_ai": true
+  },
+  "settings_diag_copy_failed": {
+    "value": "Kopieren fehlgeschlagen. Markiere den Text und kopiere ihn selbst.",
+    "_ai": true
+  },
+  "report_button_toggle": {
+    "value": "Melde-Schaltfläche in der oberen Leiste anzeigen",
+    "_ai": true
+  },
+  "report_dialog_title": {
+    "value": "Fehler melden",
+    "_ai": true
+  },
+  "report_dialog_intro": {
+    "value": "Kopiere deine Meldung, öffne die Issue-Seite und füge sie dort ein. Von hier wird nichts gesendet.",
+    "_ai": true
+  },
+  "report_category": {
+    "value": "Kategorie",
+    "_ai": true
+  },
+  "report_category_bug": {
+    "value": "Fehler",
+    "_ai": true
+  },
+  "report_category_feature": {
+    "value": "Funktionswunsch",
+    "_ai": true
+  },
+  "report_category_question": {
+    "value": "Frage / Sonstiges",
+    "_ai": true
+  },
+  "report_title_label": {
+    "value": "Titel",
+    "_ai": true
+  },
+  "report_description_label": {
+    "value": "Beschreibung",
+    "_ai": true
+  },
+  "report_include_diagnostics": {
+    "value": "Diagnose beifügen",
+    "_ai": true
+  },
+  "report_preview_hint": {
+    "value": "Das ist der vollständige Text, der kopiert wird. Titel und Beschreibung werden nicht anonymisiert.",
+    "_ai": true
+  },
+  "report_preview_label": {
+    "value": "Text, der kopiert wird",
+    "_ai": true
+  },
+  "report_copy": {
+    "value": "Meldung kopieren",
+    "_ai": true
+  },
+  "report_copied": {
+    "value": "Meldung kopiert",
+    "_ai": true
+  },
+  "report_open_issue": {
+    "value": "Issue-Seite öffnen",
+    "_ai": true
+  },
+  "report_shot_title": null,
+  "report_shot_add": {
+    "value": "Bild hinzufügen",
+    "_ai": true
+  },
+  "report_shot_capture": {
+    "value": "Bildschirm aufnehmen",
+    "_ai": true
+  },
+  "report_shot_help": {
+    "value": "Bilder auswählen oder einfügen. Nichts wird hochgeladen: kopiere oder lade sie herunter und füge sie selbst ins Issue ein.",
+    "_ai": true
+  },
+  "report_shot_warning": {
+    "value": "Ein Screenshot kann Namen, Nachrichten, Schlüssel und Positionen zeigen. Anonymisieren gilt dafür nicht.",
+    "_ai": true
+  },
+  "report_shot_alt": null,
+  "report_shot_copy": {
+    "value": "Bild kopieren",
+    "_ai": true
+  },
+  "report_shot_copied": {
+    "value": "Bild kopiert",
+    "_ai": true
+  },
+  "report_shot_copy_failed": {
+    "value": "Das Bild konnte nicht kopiert werden. Lade es stattdessen herunter.",
+    "_ai": true
+  },
+  "report_shot_remove": {
+    "value": "Entfernen",
     "_ai": true
   },
   "settings_about_update_available": {
@@ -13470,6 +13989,85 @@
     "value": "Aktivität",
     "_ai": true
   },
+  "new_nodes_heading": {
+    "value": "Neue Nodes pro Tag",
+    "_ai": true
+  },
+  "new_nodes_window_30d": {
+    "value": "30T",
+    "_ai": true
+  },
+  "new_nodes_window_all": {
+    "value": "Alle",
+    "_ai": true
+  },
+  "new_nodes_type_label": {
+    "value": "Node-Typ",
+    "_ai": true
+  },
+  "new_nodes_type_all": {
+    "value": "Alle Typen",
+    "_ai": true
+  },
+  "new_nodes_total": {
+    "plural": {
+      "one": "{count} Node zum ersten Mal gehört",
+      "other": "{count} Nodes zum ersten Mal gehört"
+    },
+    "_ai": true
+  },
+  "new_nodes_period_24h": {
+    "value": "in den letzten 24 Stunden.",
+    "_ai": true
+  },
+  "new_nodes_period_7d": {
+    "value": "in den letzten 7 Tagen.",
+    "_ai": true
+  },
+  "new_nodes_period_30d": {
+    "value": "in den letzten 30 Tagen.",
+    "_ai": true
+  },
+  "new_nodes_period_all": {
+    "value": "insgesamt.",
+    "_ai": true
+  },
+  "new_nodes_peak_hour": {
+    "value": "Am meisten um {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_day": {
+    "value": "Am meisten am {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_week": {
+    "value": "Am meisten in der Woche ab {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_month": {
+    "value": "Am meisten im {when} ({count}): {names}",
+    "_ai": true
+  },
+  "new_nodes_peak_more": {
+    "value": "{names} und {count} weitere",
+    "_ai": true
+  },
+  "new_nodes_bar_label": null,
+  "new_nodes_list_heading": {
+    "plural": {
+      "one": "{when}: {count} Node",
+      "other": "{when}: {count} Nodes"
+    },
+    "_ai": true
+  },
+  "new_nodes_empty": {
+    "value": "Keine neuen Nodes in diesem Zeitraum.",
+    "_ai": true
+  },
+  "new_nodes_failed": {
+    "value": "Neue Nodes konnten nicht geladen werden.",
+    "_ai": true
+  },
   "settings_statistics_col_1h": {
     "value": "1h",
     "_ai": true,
@@ -14275,6 +14873,22 @@
   },
   "repeater_config_history_note": {
     "value": "Gespeicherte Momentaufnahmen der Bereiche, behalten wenn ein abgerufener Bereich von der letzten abweicht. Von diesem Server gelesen; an den Repeater wird nichts gesendet.",
+    "_ai": true
+  },
+  "room_clock_notice_body": {
+    "value": "Sein letztes Advert meldet {advert}, dein neuester Beitrag daraus ist von {post}. Der Raum hält jetzt jeden neuen Beitrag für älter als das, was du schon hast, deshalb kommt nichts Neues an. Das passiert meist nach einem Neustart ohne Zeitabgleich.",
+    "_ai": true
+  },
+  "room_clock_notice_cost": {
+    "value": "Verlauf neu abrufen sendet einen Login über das Mesh. Danach sendet der Raum seine gespeicherten Beiträge erneut.",
+    "_ai": true
+  },
+  "room_clock_notice_dismiss": {
+    "value": "Verwerfen",
+    "_ai": true
+  },
+  "room_clock_notice_title": {
+    "value": "Die Uhr dieses Raums ist zurückgesprungen",
     "_ai": true
   },
   "room_config_history_note": {
@@ -16561,6 +17175,135 @@
   },
   "los_popup_from_here": {
     "value": "Sichtlinie von hier",
+    "_ai": true
+  },
+  "mesh_health_tab_link_walk": null,
+  "link_walk_from_here": {
+    "value": "Link walk von hier",
+    "_ai": true
+  },
+  "link_walk_dialog_desc": {
+    "value": "Die beobachteten Links eines Knotens. Klicke auf einen Nachbarn, um zu ihm zu gehen.",
+    "_ai": true
+  },
+  "link_walk_trail_label": {
+    "value": "Besuchte Knoten",
+    "_ai": true
+  },
+  "link_walk_find": {
+    "value": "Knoten suchen...",
+    "_ai": true
+  },
+  "link_walk_find_none": {
+    "value": "Kein Knoten gefunden",
+    "_ai": true
+  },
+  "link_walk_back": {
+    "value": "Zurück",
+    "_ai": true
+  },
+  "link_walk_pick_start": {
+    "value": "Kein Funkgerät verbunden. Suche einen Knoten als Startpunkt.",
+    "_ai": true
+  },
+  "link_walk_loading": {
+    "value": "Links werden geladen...",
+    "_ai": true
+  },
+  "link_walk_load_failed": {
+    "value": "Die Links konnten nicht geladen werden.",
+    "_ai": true
+  },
+  "link_walk_empty": {
+    "value": "Keine Links in den letzten {days} Tagen beobachtet.",
+    "_ai": true
+  },
+  "link_walk_graph_title": {
+    "value": "Beobachtete Links von {name} ({count}). Klicke auf einen Knoten, um zu ihm zu gehen.",
+    "_ai": true
+  },
+  "link_walk_graph_label": {
+    "value": "Beobachtete Links von {name}",
+    "_ai": true
+  },
+  "link_walk_drawn": {
+    "value": "Gezeichnet sind die {drawn} stärksten von {count} Links. Die Liste enthält alle.",
+    "_ai": true
+  },
+  "link_walk_list_title": {
+    "value": "Links, stärkste zuerst",
+    "_ai": true
+  },
+  "link_walk_passive": {
+    "value": "Passiv: aus bereits Gespeichertem aufgebaut (von deinem Funkgerät gemessenes Signal, zurückgekommene Traces, bereits abgerufene Nachbartabellen, gehörte Relay-Pfade, Routen der Kontakte) aus den letzten {days} Tagen. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "link_walk_walk_to": {
+    "value": "Zu {name} gehen",
+    "_ai": true
+  },
+  "link_walk_prefix_hint": {
+    "value": "Nur der Anfang des Schlüssels ist bekannt, und er passt zu keinem einzelnen Kontakt.",
+    "_ai": true
+  },
+  "link_walk_db": null,
+  "link_walk_no_snr": {
+    "value": "kein SNR",
+    "_ai": true
+  },
+  "link_walk_packets": {
+    "plural": {
+      "one": "{count} Paket",
+      "other": "{count} Pakete"
+    },
+    "_ai": true
+  },
+  "link_walk_kind_signal": {
+    "value": "hier gemessen",
+    "_ai": true
+  },
+  "link_walk_kind_trace": {
+    "value": "per Trace",
+    "_ai": true
+  },
+  "link_walk_kind_neighbours": {
+    "value": "Nachbartabelle",
+    "_ai": true
+  },
+  "link_walk_kind_relay": {
+    "value": "gehörtes Relay",
+    "_ai": true
+  },
+  "link_walk_kind_route": {
+    "value": "gespeicherte Route",
+    "_ai": true
+  },
+  "link_walk_line_measured": {
+    "value": "gemessen oder Nachbartabelle",
+    "_ai": true
+  },
+  "link_walk_line_trace": {
+    "value": "per Trace",
+    "_ai": true
+  },
+  "link_walk_line_relay": {
+    "value": "gehörtes Relay",
+    "_ai": true
+  },
+  "link_walk_line_route": {
+    "value": "nur gespeicherte Route",
+    "_ai": true
+  },
+  "link_walk_tier_from": {
+    "value": "{from} dB und mehr",
+    "_ai": true
+  },
+  "link_walk_tier_between": {
+    "value": "{from} bis {to} dB",
+    "_ai": true
+  },
+  "link_walk_tier_below": {
+    "value": "unter {to} dB",
     "_ai": true
   },
   "los_to_me": {
@@ -27484,7 +28227,7 @@
     "_seeded": "2026-10-20"
   },
   "spam_lockdown_desc": {
-    "value": "Für einen starken Angriff: Eine Zeit lang kommen in den geschützten Kanälen nur Namen durch, die Spam Guard schon kennt. Auch neue Personen werden zurückgehalten. Es endet von selbst.",
+    "value": "Für einen starken Angriff: Eine Zeit lang kommen in den geschützten Kanälen nur Namen durch, die Spam Guard schon kennt, jeweils über die Repeater, über die sie meist gehört werden. Auch neue Personen werden zurückgehalten. Es endet von selbst.",
     "_ai": true
   },
   "spam_lockdown_duration": {
@@ -27673,6 +28416,14 @@
   },
   "spam_activity_lockdown_ended": {
     "value": "Lockdown von dir beendet",
+    "_ai": true
+  },
+  "spam_activity_lockdown_limit": {
+    "value": "Der automatische Lockdown hat seine {hours} Stunden für heute verbraucht. Die anderen Sperren und ein Lockdown, den du selbst startest, funktionieren weiter",
+    "_ai": true
+  },
+  "spam_activity_contact_trust_changed": {
+    "value": "Vertraute Kontakte sind jetzt deine Favoriten, angeheftete Kontakte und Personen, mit denen du Direktnachrichten ausgetauscht hast. Andere kommen durch, sobald Spam Guard sie kennt",
     "_ai": true
   },
   "spam_activity_cleared_auto": {
@@ -28021,11 +28772,11 @@
     "_ai": true
   },
   "spam_contacts_help": {
-    "value": "Jeder Client-Kontakt, der per Advert gehört wurde, gilt als vertrauter Name, derzeit {count}. Die Liste folgt deinen Kontakten von selbst und übersteht jeden Reset.",
+    "value": "Die Namen deiner Favoriten, am Funkgerät angehefteter Kontakte und von Personen, mit denen du Direktnachrichten ausgetauscht hast, gelten als vertraut, derzeit {count}. Ein Kontakt, den du nur gehört hast, zählt nicht. Die Liste folgt deinen Kontakten von selbst und übersteht jeden Reset.",
     "_ai": true
   },
   "spam_contacts_risk": {
-    "value": "Achtung: Jeder kann ein Advert unter jedem Namen senden. Setze einen unerwünschten Namen auf Nie vertraute Namen.",
+    "value": "Achtung: Namen lassen sich nachahmen. Setze einen unerwünschten Namen auf Nie vertraute Namen.",
     "_ai": true
   },
   "spam_contacts_show": {
@@ -28369,11 +29120,11 @@
     "_ai": true
   },
   "spam_set_auto_lockdown_help": {
-    "value": "Wenn über viele verschiedene Repeater gleichzeitig viele erfundene Namen hereinströmen, schneller als Sperren einzelner Repeater folgen können, kommen 15 Minuten lang nur Personen durch, die Spam Guard kennt. Danach endet er von selbst.",
+    "value": "Wenn viele erfundene Namen gleichzeitig über viele Repeater hereinströmen, die sonst normalen Chat weitergeben, schneller als Sperren einzelner Repeater folgen können, kommen 15 Minuten lang nur Personen durch, die Spam Guard kennt, jeweils über die Repeater, über die sie meist gehört werden. Es geht nur weiter, solange die Welle anhält, und höchstens 2 Stunden am Tag.",
     "_ai": true
   },
   "spam_set_auto_lockdown_risk": {
-    "value": "Neulinge werden in diesen 15 Minuten ebenfalls zurückgehalten.",
+    "value": "Neulinge werden in dieser Zeit ebenfalls zurückgehalten, ebenso eine bekannte Person, die über einen anderen Repeater als sonst gehört wird.",
     "_ai": true
   },
   "spam_set_rotate_first_hops_label": {
@@ -32435,6 +33186,152 @@
     "value": "OpenHop verwaltet seine eigenen Funkeinstellungen, daher ist das Wechseln aus. Gespeicherte Einstellungen bleiben für einen verbundenen Companion erhalten.",
     "_ai": true
   },
+  "trace_records_tab": {
+    "value": "Rekorde",
+    "_ai": true
+  },
+  "trace_records_heading": {
+    "value": "Trace-Rekorde",
+    "_ai": true
+  },
+  "trace_records_description": {
+    "value": "Deine besten Traces, die zurückkamen. Berechnet aus Traces, die du schon ausgeführt hast: Von diesem Reiter wird nichts gesendet.",
+    "_ai": true
+  },
+  "trace_records_scored": {
+    "plural": {
+      "one": "{count} Trace gewertet",
+      "other": "{count} Traces gewertet"
+    },
+    "_ai": true
+  },
+  "trace_records_board_longest_distance": {
+    "value": "Längste Strecke",
+    "_ai": true
+  },
+  "trace_records_board_farthest_node": {
+    "value": "Entferntester Node",
+    "_ai": true
+  },
+  "trace_records_board_longest_leg": {
+    "value": "Längster einzelner Abschnitt",
+    "_ai": true
+  },
+  "trace_records_board_most_hops": {
+    "value": "Meiste Hops",
+    "_ai": true
+  },
+  "trace_records_board_weakest_link": {
+    "value": "Schwächste Verbindung, die noch ging",
+    "_ai": true
+  },
+  "trace_records_board_largest_loop": {
+    "value": "Größte Schleife",
+    "_ai": true
+  },
+  "trace_records_board_empty": {
+    "value": "Noch kein Trace, der zählt.",
+    "_ai": true
+  },
+  "trace_records_unit_round_trip": {
+    "value": "{unit} hin und zurück",
+    "_ai": true
+  },
+  "trace_records_unit_from_you": {
+    "value": "{unit} von dir",
+    "_ai": true
+  },
+  "trace_records_unit_hops": {
+    "plural": {
+      "one": "Hop",
+      "other": "Hops"
+    },
+    "_ai": true
+  },
+  "trace_records_unit_enclosed": {
+    "value": "{unit} umschlossen",
+    "_ai": true
+  },
+  "trace_records_note_hops": {
+    "plural": {
+      "one": "{count} Hop hin und zurück",
+      "other": "{count} Hops hin und zurück"
+    },
+    "_ai": true
+  },
+  "trace_records_note_leg_snr": {
+    "value": "SNR {snr} auf diesem Abschnitt",
+    "_ai": true
+  },
+  "trace_records_note_no_repeat": {
+    "value": "Keine Verbindung zweimal in derselben Richtung",
+    "_ai": true
+  },
+  "trace_records_note_leg": {
+    "value": "Abschnitt {leg} von {total}",
+    "_ai": true
+  },
+  "trace_records_show_hidden_hops": {
+    "plural": {
+      "one": "{count} weiteren Hop anzeigen",
+      "other": "{count} weitere Hops anzeigen"
+    },
+    "_ai": true
+  },
+  "trace_records_show_map": {
+    "value": "Auf Karte zeigen",
+    "_ai": true
+  },
+  "trace_records_show_map_aria": {
+    "value": "Auf Karte zeigen: {board}",
+    "_ai": true
+  },
+  "trace_records_delete": {
+    "value": "Diesen Trace löschen",
+    "_ai": true
+  },
+  "trace_records_delete_aria": {
+    "value": "Trace löschen hinter: {board}",
+    "_ai": true
+  },
+  "trace_records_delete_confirm": {
+    "value": "Diesen Trace löschen? Er verliert jeden Rekord, den er hält, und der nächstbeste Trace rückt nach.",
+    "_ai": true
+  },
+  "trace_records_delete_failed": {
+    "value": "Trace konnte nicht gelöscht werden: {error}",
+    "_ai": true
+  },
+  "trace_records_load_failed": {
+    "value": "Trace-Rekorde konnten nicht geladen werden: {error}",
+    "_ai": true
+  },
+  "trace_records_empty": {
+    "value": "Noch keine abgeschlossenen Traces gespeichert.",
+    "_ai": true
+  },
+  "trace_records_empty_hint": {
+    "value": "Ab jetzt wird jeder Trace gespeichert, der zurückkommt. Ältere Traces wurden nicht gespeichert.",
+    "_ai": true
+  },
+  "trace_records_rule_positions": {
+    "plural": {
+      "one": "Längste Strecke, entferntester Node, längster Abschnitt und größte Schleife brauchen eine bekannte Position deines Funkgeräts und jedes Hops. {count} Trace zählt dort nicht mit.",
+      "other": "Längste Strecke, entferntester Node, längster Abschnitt und größte Schleife brauchen eine bekannte Position deines Funkgeräts und jedes Hops. {count} Traces zählen dort nicht mit."
+    },
+    "_ai": true
+  },
+  "trace_records_rule_repeat": {
+    "plural": {
+      "one": "Ein Trace, der eine Verbindung zweimal in derselben Richtung nutzt, zählt nicht für längste Strecke, meiste Hops und größte Schleife. {count} Trace zählt dort nicht mit.",
+      "other": "Ein Trace, der eine Verbindung zweimal in derselben Richtung nutzt, zählt nicht für längste Strecke, meiste Hops und größte Schleife. {count} Traces zählen dort nicht mit."
+    },
+    "_ai": true
+  },
+  "trace_records_rule_sources": {
+    "value": "Traces des Antennentests und direkte Traces aus einem Chat zählen auch. Bei Gleichstand behält der älteste Trace den Rekord.",
+    "_ai": true
+  },
   "antenna_test_tab_path": {
     "value": "Pfad-Trace",
     "_ai": true
@@ -33205,6 +34102,190 @@
     "_ai": true
   },
   "mesh_health_tab_route_watch": null,
+  "mesh_health_tab_clocks": {
+    "value": "Uhren",
+    "_ai": true
+  },
+  "clocks_intro": {
+    "value": "Wie weit die Uhr jedes Knotens von diesem Server abweicht, aus dem neuesten Advert jedes Knotens. Passiv: Es wird nichts gesendet, bis du auf Synchronisieren drückst.",
+    "_ai": true
+  },
+  "clocks_tile_total": {
+    "value": "Knoten mit Messwert",
+    "_ai": true
+  },
+  "clocks_tile_total_sub": {
+    "value": "letzte {count} Tage",
+    "_ai": true
+  },
+  "clocks_tile_in_sync_sub": {
+    "value": "innerhalb von {count} min",
+    "_ai": true
+  },
+  "clocks_tile_behind": {
+    "value": "Nachgehend",
+    "_ai": true
+  },
+  "clocks_tile_ahead": {
+    "value": "Vorgehend",
+    "_ai": true
+  },
+  "clocks_tile_largest": {
+    "value": "größte: {offset}",
+    "_ai": true
+  },
+  "clocks_histogram_title": {
+    "value": "Uhrabweichung aller Knoten",
+    "_ai": true
+  },
+  "clocks_bin_in_sync": {
+    "value": "synchron",
+    "_ai": true
+  },
+  "clocks_legend_behind": {
+    "value": "nach",
+    "_ai": true
+  },
+  "clocks_legend_in_sync": {
+    "value": "synchron",
+    "_ai": true
+  },
+  "clocks_legend_ahead": {
+    "value": "vor",
+    "_ai": true
+  },
+  "clocks_tracked_title": {
+    "value": "Meine verfolgten Repeater ({count})",
+    "_ai": true
+  },
+  "clocks_tracked_empty": {
+    "value": "Keine verfolgten Repeater. Schalte die Telemetrie-Verfolgung für einen Repeater ein, damit er hier erscheint.",
+    "_ai": true
+  },
+  "clocks_others_title": {
+    "value": "Andere Knoten mit Abweichung ({count})",
+    "_ai": true
+  },
+  "clocks_others_empty": {
+    "value": "Kein anderer Knoten weicht ab.",
+    "_ai": true
+  },
+  "clocks_repeaters_only": {
+    "value": "Nur Repeater",
+    "_ai": true
+  },
+  "clocks_col_node": {
+    "value": "Knoten",
+    "_ai": true
+  },
+  "clocks_col_type": {
+    "value": "Typ",
+    "_ai": true
+  },
+  "clocks_col_offset": {
+    "value": "Abweichung",
+    "_ai": true
+  },
+  "clocks_col_last_advert": {
+    "value": "Letztes Advert",
+    "_ai": true
+  },
+  "clocks_col_auto_set": {
+    "value": "Automatisch stellen",
+    "_ai": true
+  },
+  "clocks_on": {
+    "value": "an",
+    "_ai": true
+  },
+  "clocks_off": {
+    "value": "aus",
+    "_ai": true
+  },
+  "clocks_no_reading": {
+    "value": "Kein Messwert",
+    "_ai": true
+  },
+  "clocks_never_set": {
+    "value": "{offset} (Uhr nie gestellt)",
+    "_ai": true
+  },
+  "clocks_sync_button": {
+    "value": "Uhren synchronisieren...",
+    "_ai": true
+  },
+  "clocks_sync_none": {
+    "value": "Kein verfolgter Repeater geht nach.",
+    "_ai": true
+  },
+  "clocks_sync_hint": {
+    "value": "Beim Synchronisieren wird nacheinander an jedem Repeater angemeldet, mit einer Pause dazwischen, und das Ergebnis je Knoten angezeigt.",
+    "_ai": true
+  },
+  "clocks_sync_title": {
+    "value": "Repeater-Uhren synchronisieren",
+    "_ai": true
+  },
+  "clocks_sync_explain": {
+    "value": "RTFM-EV meldet sich nacheinander über das Mesh an jedem Repeater an, mit {seconds} Sekunden Pause dazwischen, und sendet die aktuelle Zeit. Verwendet wird das Passwort, das dieser Browser für einen Repeater gespeichert hat, sonst ein leeres Passwort. Zum Stellen der Uhr sind Admin-Rechte nötig. Repeater, die synchron sind oder vorgehen, bleiben unberührt.",
+    "_ai": true
+  },
+  "clocks_sync_forward_only": {
+    "value": "Die Uhr eines Repeaters lässt sich nur vorstellen. Prüfe, ob die Zeit auf diesem Gerät stimmt.",
+    "_ai": true
+  },
+  "clocks_sync_host_disagrees": {
+    "value": "Die meisten Knoten des letzten Tages weichen von der Uhr dieses Servers ab. Prüfe die Serverzeit, bevor du fortfährst.",
+    "_ai": true
+  },
+  "clocks_sync_host_unverified": {
+    "value": "Am letzten Tag wurden zu wenige Knoten gehört, um die Uhr dieses Servers mit dem Mesh zu vergleichen.",
+    "_ai": true
+  },
+  "clocks_sync_confirm": {
+    "value": "Repeater synchronisieren ({count})",
+    "_ai": true
+  },
+  "clocks_sync_stop": {
+    "value": "Anhalten",
+    "_ai": true
+  },
+  "clocks_sync_after": {
+    "value": "Die Abweichung ändert sich erst, wenn ein Repeater erneut ein Advert sendet.",
+    "_ai": true
+  },
+  "clocks_sync_status_waiting": {
+    "value": "Wartet",
+    "_ai": true
+  },
+  "clocks_sync_status_login": {
+    "value": "Anmeldung...",
+    "_ai": true
+  },
+  "clocks_sync_status_sending": {
+    "value": "Uhr wird gestellt...",
+    "_ai": true
+  },
+  "clocks_sync_status_no_login": {
+    "value": "Nicht gesendet: Anmeldung nicht bestätigt",
+    "_ai": true
+  },
+  "clocks_sync_status_stopped": {
+    "value": "Nicht gesendet: angehalten",
+    "_ai": true
+  },
+  "clocks_sync_status_set": {
+    "value": "Uhr gestellt: {reply}",
+    "_ai": true
+  },
+  "clocks_sync_status_not_set": {
+    "value": "Nicht gestellt: {reply}",
+    "_ai": true
+  },
+  "clocks_sync_status_failed": {
+    "value": "Fehlgeschlagen: {error}",
+    "_ai": true
+  },
   "mesh_health_tab_trends": null,
   "route_watch_intro": {
     "value": "Beobachte eine Route aus zwei oder mehr Relays (Repeater oder Room Server) in Reihenfolge. Alle 5 Minuten prüft der Server die Paketpfade, die unser Funkgerät bereits gespeichert hat: Eine Route ist gesund, wenn im Fenster genug Pakete ihr gefolgt sind. Passiv: Es wird nichts gesendet. Unser Funkgerät ist der einzige Beobachter, daher zeigt eine Route außerhalb seiner Reichweite Keine Abdeckung.",
