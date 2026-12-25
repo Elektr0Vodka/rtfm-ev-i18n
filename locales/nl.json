@@ -8557,7 +8557,7 @@
     "_ai": true
   },
   "shared_settings_intro": {
-    "value": "Thema, CRT-effecten, kaartkleur, winter, geluiden en het maatje worden gedeeld door elke browser die deze app opent. Vink bij een ervan \"Alleen dit apparaat\" aan om hier iets anders te houden.",
+    "value": "Thema, CRT-effecten, kaartkleur, winter, geluiden, het maatje en de markeringen op grafieken worden gedeeld door elke browser die deze app opent. Vink bij een ervan \"Alleen dit apparaat\" aan om hier iets anders te houden.",
     "_ai": true
   },
   "shared_settings_this_device": {
@@ -30839,7 +30839,7 @@
     "_ai": true
   },
   "lan_obs_hint_status_off": {
-    "value": "Hij stuurt geen status, dus deze kaart blijft leeg. Aanzetten:",
+    "value": "Hij stuurt geen status, dus zijn toestand en geschiedenis blijven leeg. Aanzetten:",
     "_ai": true
   },
   "lan_obs_hint_packets_off": {
@@ -30994,6 +30994,110 @@
     "value": "Beide",
     "_ai": true
   },
+  "viewpoint_own": {
+    "value": "Mijn radio",
+    "_ai": true
+  },
+  "viewpoint_merged": {
+    "value": "Samengevoegd",
+    "_ai": true
+  },
+  "viewpoint_switch": {
+    "value": "Kijkpunt: {name}",
+    "_ai": true
+  },
+  "viewpoint_banner": {
+    "value": "Je ziet wat {name} hoort, niet je eigen radio.",
+    "_ai": true
+  },
+  "viewpoint_banner_merged": {
+    "value": "Deze bronnen samen, elk pakket één keer:",
+    "_ai": true
+  },
+  "viewpoint_sources": {
+    "value": "Bronnen in Samengevoegd",
+    "_ai": true
+  },
+  "viewpoint_back": {
+    "value": "Terug naar Mijn radio",
+    "_ai": true
+  },
+  "viewpoint_own_only": {
+    "value": "Dit deel toont alleen je eigen radio",
+    "_ai": true
+  },
+  "viewpoint_own_only_help": {
+    "value": "Dit kun je nog niet door een observer bekijken. Ga terug naar Mijn radio om het te zien.",
+    "_ai": true
+  },
+  "viewpoint_window": {
+    "value": "Tijdvenster",
+    "_ai": true
+  },
+  "viewpoint_traffic_caption": {
+    "value": "Gehoorde pakketten per uur, elk pakket één keer. Wat een observer zelf heeft verzonden telt niet mee. Niets hiervan kun je delen of exporteren.",
+    "_ai": true
+  },
+  "viewpoint_traffic_empty": {
+    "value": "Geen pakketten gehoord in dit venster.",
+    "_ai": true
+  },
+  "viewpoint_filling": {
+    "value": "Eerder opgeslagen pakketten worden nog geteld, dus deze aantallen veranderen nog.",
+    "_ai": true
+  },
+  "viewpoint_counted_from": {
+    "value": "Van deze observers zijn er tellingen vanaf {time}.",
+    "_ai": true
+  },
+  "viewpoint_unknown": {
+    "value": "{count} pakketten van vóór {time} zijn weggelaten. Een deel van je eigen pakketten uit die uren is verwijderd, dus RTFM-EV weet niet of jouw radio deze ook heeft gehoord.",
+    "_ai": true
+  },
+  "viewpoint_not_own": {
+    "value": "Niet gehoord door mijn radio",
+    "_ai": true
+  },
+  "viewpoint_not_own_sub": {
+    "value": "alleen door een observer",
+    "_ai": true
+  },
+  "viewpoint_reports": {
+    "value": "Meldingen",
+    "_ai": true
+  },
+  "viewpoint_reports_sub": {
+    "value": "een pakket kan vaker gemeld zijn",
+    "_ai": true
+  },
+  "viewpoint_trends_caption": {
+    "value": "Per uur geteld uit wat de gekozen bronnen hoorden, elk pakket één keer.",
+    "_ai": true
+  },
+  "viewpoint_trends_packets": {
+    "value": "Gehoorde pakketten",
+    "_ai": true
+  },
+  "viewpoint_trends_last_day": {
+    "value": "Laatste 24 uur",
+    "_ai": true
+  },
+  "viewpoint_trends_last_three": {
+    "value": "Laatste 72 uur",
+    "_ai": true
+  },
+  "viewpoint_trends_chart": {
+    "value": "Laatste 72 uur, per {size}",
+    "_ai": true
+  },
+  "viewpoint_status_of": {
+    "value": "Status van {name}",
+    "_ai": true
+  },
+  "viewpoint_trends_rest": {
+    "value": "Live en de andere delen van Trends tonen alleen je eigen radio.",
+    "_ai": true
+  },
   "lan_pkt_sent": {
     "value": "verzonden",
     "_ai": true
@@ -31083,6 +31187,14 @@
     "value": "Bewaar ook de pakketten die je observers horen en verzenden. Je ziet ze op de pagina Pakketten als je daar LAN-observers kiest, en bij je eigen pakketten als \"Ook gemeld door\".",
     "_ai": true
   },
+  "lan_obs_viewpoints": {
+    "value": "Kijkpunten",
+    "_ai": true
+  },
+  "lan_obs_viewpoints_help": {
+    "value": "Zet een schakelaar in de bovenbalk om door één observer te kijken, of door meerdere samen met je eigen radio, op de pagina's die dat kunnen. RTFM-EV telt daarvoor pakketten per uur. Wat je zo ziet blijft in RTFM-EV: je kunt het niet delen of exporteren.",
+    "_ai": true
+  },
   "lan_obs_packet_days": {
     "value": "Pakketten bewaren (dagen)",
     "_ai": true
@@ -31108,6 +31220,122 @@
   },
   "lan_obs_reason_buffer_full": {
     "value": "weggelaten, de database kon het niet bijhouden",
+    "_ai": true
+  },
+  "lan_obs_back": {
+    "value": "Terug naar de observers",
+    "_ai": true
+  },
+  "lan_obs_not_listed": {
+    "value": "Deze observer staat niet op de lijst",
+    "_ai": true
+  },
+  "lan_obs_bars": {
+    "value": "{count} pakketten gehoord in de laatste 24 uur",
+    "_ai": true
+  },
+  "lan_obs_bars_short": {
+    "value": "{count} in 24 u",
+    "_ai": true
+  },
+  "lan_obs_to_check": {
+    "value": "Instellingen om na te kijken: {count}",
+    "_ai": true
+  },
+  "lan_obs_period": {
+    "value": "Periode",
+    "_ai": true
+  },
+  "lan_obs_heard": {
+    "value": "Gehoorde pakketten",
+    "_ai": true
+  },
+  "lan_obs_heard_caption": {
+    "value": "Elk pakket één keer, per type. Wat de observer zelf verzond telt niet mee.",
+    "_ai": true
+  },
+  "lan_obs_heard_limit": {
+    "value": "Pakkettellingen tonen hooguit 31 dagen.",
+    "_ai": true
+  },
+  "lan_obs_need_enabled": {
+    "value": "Zet Observers lezen aan onder Broker op de pagina LAN-observers: er wordt nu niets gelezen.",
+    "_ai": true
+  },
+  "lan_obs_need_read": {
+    "value": "Zet Pakketten lezen aan onder Broker op de pagina LAN-observers om te zien wat hij hoort.",
+    "_ai": true
+  },
+  "lan_obs_need_counts": {
+    "value": "Zet Kijkpunten aan onder Broker op de pagina LAN-observers: zolang dat aan staat worden pakketten per uur geteld.",
+    "_ai": true
+  },
+  "lan_obs_signal": {
+    "value": "Signaal",
+    "_ai": true
+  },
+  "lan_obs_signal_caption": {
+    "value": "De nieuwste {count} meldingen met een signaal; één stip is één melding, welke periode je ook kiest. Meer naar rechts is luider, hoger is duidelijker.",
+    "_ai": true
+  },
+  "lan_obs_signal_empty": {
+    "value": "Geen pakketten met een signaal opgeslagen.",
+    "_ai": true
+  },
+  "lan_obs_packets_failed": {
+    "value": "Kon niet laden wat hij hoorde: {error}",
+    "_ai": true
+  },
+  "lan_obs_snr_median": {
+    "value": "Mediaan SNR",
+    "_ai": true
+  },
+  "lan_obs_rssi_median": {
+    "value": "Mediaan RSSI",
+    "_ai": true
+  },
+  "lan_obs_noise_hours": {
+    "value": "Ruisvloer per uur van de dag",
+    "_ai": true
+  },
+  "lan_obs_noise_scale": {
+    "value": "Een sterkere kleur is meer ruis, van {low} tot {high} dBm. Een leeg uur heeft geen melding.",
+    "_ai": true
+  },
+  "lan_obs_recv_errors": {
+    "value": "Ontvangstfouten",
+    "_ai": true
+  },
+  "lan_obs_faults": {
+    "value": "Radiostoringen",
+    "_ai": true
+  },
+  "lan_obs_faults_none": {
+    "value": "geen sinds de start",
+    "_ai": true
+  },
+  "lan_obs_fault_queue_full": {
+    "value": "zendwachtrij vol",
+    "_ai": true
+  },
+  "lan_obs_fault_cad": {
+    "value": "kanaal bleef bezet",
+    "_ai": true
+  },
+  "lan_obs_fault_start_rx": {
+    "value": "ontvangen startte niet",
+    "_ai": true
+  },
+  "lan_obs_fault_watchdog": {
+    "value": "radio-watchdog",
+    "_ai": true
+  },
+  "lan_obs_fault_unknown": {
+    "value": "onbekend ({bits})",
+    "_ai": true
+  },
+  "lan_obs_mqtt_queue": {
+    "value": "Wacht op de broker",
     "_ai": true
   },
   "lan_obs_setup_title": {
@@ -31850,6 +32078,10 @@
   },
   "share_trace_title_hidden": {
     "value": "Traceroute",
+    "_ai": true
+  },
+  "share_trace_headline_hidden": {
+    "value": "Vanaf mijn radio en terug",
     "_ai": true
   },
   "share_trace_alt_hidden": {
@@ -39208,6 +39440,439 @@
   },
   "contact_blocked_lifted": {
     "value": "Niet meer geblokkeerd.",
+    "_ai": true
+  },
+  "nav_event_log": {
+    "value": "Gebeurtenissen",
+    "_ai": true
+  },
+  "common_loading_event_log": {
+    "value": "Gebeurtenissen laden...",
+    "_ai": true
+  },
+  "buddy_tip_event_log": {
+    "value": "Schrijf op wat je hebt veranderd en zie het terug als markering op de grafieken.",
+    "_ai": true
+  },
+  "event_log_subtitle": {
+    "value": "Wat je hebt veranderd of gemerkt, als markeringen op de grafieken. Er wordt niets vanzelf vastgelegd.",
+    "_ai": true
+  },
+  "event_log_tab_events": {
+    "value": "Gebeurtenissen",
+    "_ai": true
+  },
+  "event_log_tab_categories": {
+    "value": "Categorieën en markeringen",
+    "_ai": true
+  },
+  "event_log_empty": {
+    "value": "Nog geen gebeurtenissen",
+    "_ai": true
+  },
+  "event_log_empty_hint": {
+    "value": "Schrijf een firmware-update, een nieuwe antenne of een storing op en zie op de grafieken wat er rondom veranderde. Er wordt niets vastgelegd tot je zelf iets toevoegt.",
+    "_ai": true
+  },
+  "event_log_no_match": {
+    "value": "Geen gebeurtenissen passen bij dit filter.",
+    "_ai": true
+  },
+  "event_log_more": {
+    "value": "Meer tonen",
+    "_ai": true
+  },
+  "event_count": {
+    "plural": {
+      "one": "{count} gebeurtenis",
+      "other": "{count} gebeurtenissen"
+    },
+    "_ai": true
+  },
+  "event_add": {
+    "value": "Gebeurtenis toevoegen",
+    "_ai": true
+  },
+  "event_edit": {
+    "value": "Gebeurtenis",
+    "_ai": true
+  },
+  "event_dialog_hint": {
+    "value": "Alleen in deze app bewaard. Er wordt niets via de radio verstuurd.",
+    "_ai": true
+  },
+  "event_title": {
+    "value": "Titel",
+    "_ai": true
+  },
+  "event_category": {
+    "value": "Categorie",
+    "_ai": true
+  },
+  "event_time": {
+    "value": "Tijd",
+    "_ai": true
+  },
+  "event_start": {
+    "value": "Begin",
+    "_ai": true
+  },
+  "event_end": {
+    "value": "Einde",
+    "_ai": true
+  },
+  "event_is_period": {
+    "value": "Het duurde een tijd (heeft een einde)",
+    "_ai": true
+  },
+  "event_period": {
+    "value": "{start} tot {end}",
+    "_ai": true
+  },
+  "event_subject": {
+    "value": "Gaat over",
+    "_ai": true
+  },
+  "event_subject_install": {
+    "value": "Hele installatie",
+    "_ai": true
+  },
+  "event_subject_contact": {
+    "value": "Eén node",
+    "_ai": true
+  },
+  "event_subject_channel": {
+    "value": "Eén kanaal",
+    "_ai": true
+  },
+  "event_subject_radio": {
+    "value": "Eén eigen radio",
+    "_ai": true
+  },
+  "event_subject_hint": {
+    "value": "Een gebeurtenis over één node staat op de grafieken van die node en op grafieken van de hele installatie, niet op die van andere nodes.",
+    "_ai": true
+  },
+  "event_subject_pick": {
+    "value": "Kies er een",
+    "_ai": true
+  },
+  "event_note": {
+    "value": "Notitie",
+    "_ai": true
+  },
+  "event_hide": {
+    "value": "Verbergen op grafieken",
+    "_ai": true
+  },
+  "event_hidden_badge": {
+    "value": "Verborgen op grafieken",
+    "_ai": true
+  },
+  "event_error_title": {
+    "value": "Geef de gebeurtenis een titel.",
+    "_ai": true
+  },
+  "event_error_start": {
+    "value": "Vul een geldige tijd in.",
+    "_ai": true
+  },
+  "event_error_end": {
+    "value": "Het einde moet na het begin liggen.",
+    "_ai": true
+  },
+  "event_error_subject": {
+    "value": "Kies waar de gebeurtenis over gaat.",
+    "_ai": true
+  },
+  "event_delete_title": {
+    "value": "Gebeurtenis verwijderen?",
+    "_ai": true
+  },
+  "event_delete_confirm": {
+    "value": "“{title}” verdwijnt uit de lijst en van alle grafieken. Dit kan niet ongedaan worden gemaakt.",
+    "_ai": true
+  },
+  "event_change_failed": {
+    "value": "Kon de wijziging niet opslaan",
+    "_ai": true
+  },
+  "event_deleted": {
+    "value": "Gebeurtenis verwijderd.",
+    "_ai": true
+  },
+  "event_action_edit": {
+    "value": "{title} bewerken",
+    "_ai": true
+  },
+  "event_action_hide": {
+    "value": "{title} verbergen op grafieken",
+    "_ai": true
+  },
+  "event_action_show": {
+    "value": "{title} tonen op grafieken",
+    "_ai": true
+  },
+  "event_action_delete": {
+    "value": "{title} verwijderen",
+    "_ai": true
+  },
+  "event_filter_all": {
+    "value": "Alle",
+    "_ai": true
+  },
+  "event_filter_from": {
+    "value": "Van",
+    "_ai": true
+  },
+  "event_filter_to": {
+    "value": "Tot en met",
+    "_ai": true
+  },
+  "event_filter_clear": {
+    "value": "Filter wissen",
+    "_ai": true
+  },
+  "event_filter_subject": {
+    "value": "Alleen gebeurtenissen over {name}",
+    "_ai": true
+  },
+  "event_marks_heading": {
+    "value": "Markeringen op grafieken",
+    "_ai": true
+  },
+  "event_marks_intro": {
+    "value": "De gebeurtenissen uit het overzicht, getekend op grafieken die hun tijd beslaan. Elke grafiek heeft een vlagknop om ze aan te zetten, zodra er een gebeurtenis is.",
+    "_ai": true
+  },
+  "event_marks_enabled": {
+    "value": "Markeringen aanbieden",
+    "_ai": true
+  },
+  "event_marks_enabled_hint": {
+    "value": "Uit: geen markeringen en geen vlagknop op welke grafiek dan ook. Het overzicht blijft werken.",
+    "_ai": true
+  },
+  "event_marks_all_graphs": {
+    "value": "Markeringen op elke grafiek tonen",
+    "_ai": true
+  },
+  "event_marks_all_graphs_hint": {
+    "value": "Voor grafieken waar je zelf niets hebt gekozen. De vlagknop van een grafiek schakelt die grafiek nog steeds.",
+    "_ai": true
+  },
+  "event_marks_clear_choices": {
+    "value": "Keuzes per grafiek vergeten",
+    "_ai": true
+  },
+  "event_marks_show": {
+    "value": "Markeringen op deze grafiek",
+    "_ai": true
+  },
+  "event_marks_button_on": {
+    "value": "Markeringen (aan)",
+    "_ai": true
+  },
+  "event_marks_button_off": {
+    "value": "Markeringen (uit)",
+    "_ai": true
+  },
+  "event_marks_open_log": {
+    "value": "Gebeurtenissen openen",
+    "_ai": true
+  },
+  "event_marks_list": {
+    "value": "Gebeurtenissen op deze grafiek",
+    "_ai": true
+  },
+  "event_marks_group": {
+    "value": "{count} gebeurtenissen, {start} tot {end}",
+    "_ai": true
+  },
+  "event_categories": {
+    "value": "Categorieën",
+    "_ai": true
+  },
+  "event_categories_intro": {
+    "value": "De kleur en vorm van de vlaggen. Een ingebouwde categorie kan een andere kleur krijgen en worden verborgen, niet hernoemd of verwijderd.",
+    "_ai": true
+  },
+  "event_category_firmware": null,
+  "event_category_radio": {
+    "value": "Radio-instellingen",
+    "_ai": true
+  },
+  "event_category_hardware": null,
+  "event_category_spam": null,
+  "event_category_outage": {
+    "value": "Storing",
+    "_ai": true
+  },
+  "event_category_app": {
+    "value": "App-update",
+    "_ai": true
+  },
+  "event_category_note": {
+    "value": "Notitie",
+    "_ai": true
+  },
+  "event_category_add": {
+    "value": "Categorie toevoegen",
+    "_ai": true
+  },
+  "event_category_edit": {
+    "value": "Categorie {name} bewerken",
+    "_ai": true
+  },
+  "event_category_delete": {
+    "value": "Categorie {name} verwijderen",
+    "_ai": true
+  },
+  "event_category_delete_title": {
+    "value": "Categorie verwijderen?",
+    "_ai": true
+  },
+  "event_category_delete_confirm": {
+    "plural": {
+      "one": "“{name}” wordt verwijderd. De {count} gebeurtenis gaat naar Notitie.",
+      "other": "“{name}” wordt verwijderd. De {count} gebeurtenissen gaan naar Notitie."
+    },
+    "_ai": true
+  },
+  "event_category_builtin_hint": {
+    "value": "Een ingebouwde categorie. De naam volgt de taal van de app.",
+    "_ai": true
+  },
+  "event_category_error_name": {
+    "value": "Geef de categorie een naam.",
+    "_ai": true
+  },
+  "event_category_shape": {
+    "value": "Vorm",
+    "_ai": true
+  },
+  "event_category_colour": {
+    "value": "Kleur",
+    "_ai": true
+  },
+  "event_category_shown": {
+    "value": "Standaard zichtbaar als markeringen aan staan",
+    "_ai": true
+  },
+  "event_category_hidden": {
+    "value": "Deze categorie verbergen op grafieken en in keuzelijsten",
+    "_ai": true
+  },
+  "event_category_not_shown": {
+    "value": "standaard niet zichtbaar",
+    "_ai": true
+  },
+  "event_category_is_hidden": {
+    "value": "verborgen",
+    "_ai": true
+  },
+  "event_colour_custom": {
+    "value": "Eigen kleur",
+    "_ai": true
+  },
+  "event_shape_flag": {
+    "value": "Vlag",
+    "_ai": true
+  },
+  "event_shape_circle": {
+    "value": "Cirkel",
+    "_ai": true
+  },
+  "event_shape_square": {
+    "value": "Vierkant",
+    "_ai": true
+  },
+  "event_shape_diamond": {
+    "value": "Ruit",
+    "_ai": true
+  },
+  "event_shape_triangle": {
+    "value": "Driehoek",
+    "_ai": true
+  },
+  "event_shape_arrow": {
+    "value": "Pijl",
+    "_ai": true
+  },
+  "event_shape_star": {
+    "value": "Ster",
+    "_ai": true
+  },
+  "event_shape_cross": {
+    "value": "Kruis",
+    "_ai": true
+  },
+  "event_shape_hexagon": {
+    "value": "Zeshoek",
+    "_ai": true
+  },
+  "event_colour_red": {
+    "value": "Rood",
+    "_ai": true
+  },
+  "event_colour_orange": {
+    "value": "Oranje",
+    "_ai": true
+  },
+  "event_colour_amber": null,
+  "event_colour_yellow": {
+    "value": "Geel",
+    "_ai": true
+  },
+  "event_colour_lime": {
+    "value": "Limoen",
+    "_ai": true
+  },
+  "event_colour_green": {
+    "value": "Groen",
+    "_ai": true
+  },
+  "event_colour_emerald": {
+    "value": "Smaragd",
+    "_ai": true
+  },
+  "event_colour_teal": {
+    "value": "Blauwgroen",
+    "_ai": true
+  },
+  "event_colour_cyan": {
+    "value": "Cyaan",
+    "_ai": true
+  },
+  "event_colour_sky": {
+    "value": "Hemelsblauw",
+    "_ai": true
+  },
+  "event_colour_blue": {
+    "value": "Blauw",
+    "_ai": true
+  },
+  "event_colour_indigo": null,
+  "event_colour_violet": null,
+  "event_colour_purple": {
+    "value": "Paars",
+    "_ai": true
+  },
+  "event_colour_fuchsia": null,
+  "event_colour_pink": {
+    "value": "Roze",
+    "_ai": true
+  },
+  "event_colour_rose": {
+    "value": "Rozerood",
+    "_ai": true
+  },
+  "event_colour_slate": {
+    "value": "Leigrijs",
+    "_ai": true
+  },
+  "shared_settings_name_event_marks": {
+    "value": "Markeringen",
     "_ai": true
   }
 }
