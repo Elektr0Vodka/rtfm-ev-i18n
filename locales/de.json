@@ -493,10 +493,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "nav_tab_more": {
-    "value": "Mehr",
-    "_ai": true
-  },
   "nav_expand_sidebar": {
     "value": "Seitenleiste ausklappen",
     "_ai": true
@@ -525,6 +521,22 @@
     "value": "Favorisierte Sensoren",
     "_ai": true,
     "_stale": true
+  },
+  "nav_favorite_tools": {
+    "value": "Favorisierte Werkzeuge",
+    "_ai": true
+  },
+  "nav_favorite_tools_empty": {
+    "value": "Noch keine favorisierten Werkzeuge. Nutze den Stern neben einem Werkzeug.",
+    "_ai": true
+  },
+  "nav_tool_favorite_add": {
+    "value": "{name} zu Favoriten hinzufügen",
+    "_ai": true
+  },
+  "nav_tool_favorite_remove": {
+    "value": "{name} aus Favoriten entfernen",
+    "_ai": true
   },
   "nav_favorites_order": {
     "value": "Favoriten-Reihenfolge",
@@ -3638,6 +3650,66 @@
     "value": "> {threshold} Flood-Adverts",
     "_ai": true
   },
+  "mesh_health_ingest_heading": {
+    "value": "Empfangslimits",
+    "_ai": true
+  },
+  "mesh_health_ingest_since": {
+    "value": "gezählt seit {time}",
+    "_ai": true
+  },
+  "mesh_health_ingest_new_contacts": {
+    "value": "Neue Kontakte, letzte Stunde",
+    "_ai": true
+  },
+  "mesh_health_ingest_limit_sub": {
+    "value": "Limit {limit} pro Stunde",
+    "_ai": true
+  },
+  "mesh_health_ingest_no_limit_sub": {
+    "value": "kein Limit gesetzt",
+    "_ai": true
+  },
+  "mesh_health_ingest_skipped": {
+    "value": "Neue Knoten nicht angelegt",
+    "_ai": true
+  },
+  "mesh_health_ingest_skipped_sub": {
+    "value": "{count} in der letzten Stunde",
+    "_ai": true
+  },
+  "mesh_health_ingest_adverts": {
+    "value": "Adverts ausgelassen",
+    "_ai": true
+  },
+  "mesh_health_ingest_adverts_sub": {
+    "value": "{older} älter, {repeated} wiederholt",
+    "_ai": true
+  },
+  "mesh_health_ingest_routes": {
+    "value": "Routen-Updates ausgelassen",
+    "_ai": true
+  },
+  "mesh_health_ingest_routes_sub": {
+    "value": "wiederholt, oder über eine funktionierende Route",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan": {
+    "value": "Suche nach alten Nachrichten",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan_value": {
+    "value": "{count} wartend",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan_paused_sub": {
+    "value": "pausiert: viele neue Kontakte",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan_runs_sub": {
+    "value": "{count} Suchläufe",
+    "_ai": true
+  },
   "mesh_health_stat_medium_alerts_label": {
     "value": "MITTLERE Warnungen",
     "_ai": true,
@@ -4423,6 +4495,10 @@
     "_ai": true,
     "_stale": true
   },
+  "status_radio_details": {
+    "value": "Funkstatus",
+    "_ai": true
+  },
   "status_radio_ok": {
     "value": "Funkgerät OK",
     "_ai": true
@@ -5043,7 +5119,27 @@
     "_ai": true
   },
   "settings_chat_url_previews_desc": {
-    "value": "Eine Vorschau für Links anzeigen. Der Server ruft die verlinkte Seite dafür ab.",
+    "value": "Unter Links eine Vorschau anbieten. Es wird nichts abgerufen, bis du Vorschau anzeigen drückst. Dann ruft der Server die verlinkte Seite und ihr Bild ab.",
+    "_ai": true
+  },
+  "settings_chat_url_previews_sites": {
+    "value": "Websites, deren Vorschau von selbst lädt (dieser Browser):",
+    "_ai": true
+  },
+  "settings_chat_url_previews_remove": {
+    "value": "{site} entfernen",
+    "_ai": true
+  },
+  "link_preview_show": {
+    "value": "Vorschau anzeigen",
+    "_ai": true
+  },
+  "link_preview_always": {
+    "value": "Immer für {site}",
+    "_ai": true
+  },
+  "link_preview_unavailable": {
+    "value": "Keine Vorschau für diesen Link",
     "_ai": true
   },
   "settings_chat_parse_pubkeys_label": {
@@ -6000,6 +6096,30 @@
   },
   "contact_forget_route": {
     "value": "Route vergessen",
+    "_ai": true
+  },
+  "contact_advert_clock_title": {
+    "value": "Adverts dieses Knotens werden ausgelassen",
+    "_ai": true
+  },
+  "contact_advert_clock_desc": {
+    "value": "Seine Adverts tragen eine ältere Zeit ({stale}) als eines, das früher empfangen wurde ({newest}), und ändern hier deshalb nichts. Das passiert, wenn die Uhr des Knotens zurückgestellt wurde, zum Beispiel nach einem Neustart. Ausgelassen: {count}, zuletzt um {when}.",
+    "_ai": true
+  },
+  "contact_advert_clock_reset": {
+    "value": "Adverts wieder annehmen",
+    "_ai": true
+  },
+  "contact_advert_clock_reset_hint": {
+    "value": "Vergisst die gespeicherte Zeit. Das nächste Advert wird übernommen, egal welche Zeit es trägt.",
+    "_ai": true
+  },
+  "contact_advert_clock_reset_done": {
+    "value": "Gespeicherte Advert-Zeit gelöscht",
+    "_ai": true
+  },
+  "contact_advert_clock_reset_error": {
+    "value": "Gespeicherte Advert-Zeit konnte nicht gelöscht werden",
     "_ai": true
   },
   "contact_forget_route_hint": {
@@ -8448,6 +8568,87 @@
     "value": "Ein Update ist verfügbar",
     "_ai": true
   },
+  "shared_settings_heading": {
+    "value": "Auf allen Geräten gleich",
+    "_ai": true
+  },
+  "shared_settings_intro": {
+    "value": "Theme, CRT-Effekte, Kartenfarbe, Winter, Töne und der Assistent gelten für jeden Browser, der diese App öffnet. Setze daneben den Haken bei \"Nur dieses Gerät\", um hier etwas anderes zu behalten.",
+    "_ai": true
+  },
+  "shared_settings_this_device": {
+    "value": "Nur dieses Gerät",
+    "_ai": true
+  },
+  "shared_settings_this_device_aria": {
+    "value": "Nur dieses Gerät: {setting}",
+    "_ai": true
+  },
+  "shared_settings_following_hint": {
+    "value": "Folgt der Einstellung, die alle deine Browser teilen. Haken setzen, um in diesem Browser eine eigene Wahl zu behalten.",
+    "_ai": true
+  },
+  "shared_settings_own_hint": {
+    "value": "Dieser Browser behält seine eigene Wahl. Haken entfernen, um der Einstellung zu folgen, die alle deine Browser teilen.",
+    "_ai": true
+  },
+  "shared_settings_status_follows": {
+    "value": "Dieser Browser folgt den gemeinsamen Einstellungen.",
+    "_ai": true
+  },
+  "shared_settings_status_own": {
+    "value": "Dieser Browser hat eine eigene Wahl für: {settings}.",
+    "_ai": true
+  },
+  "shared_settings_use_everywhere": {
+    "value": "Diese Einstellungen auf allen meinen Geräten verwenden",
+    "_ai": true
+  },
+  "shared_settings_follow_here": {
+    "value": "Hier den gemeinsamen Einstellungen folgen",
+    "_ai": true
+  },
+  "shared_settings_actions_hint": {
+    "value": "Ein Browser mit eigener Wahl behält sie, bis du dort den gemeinsamen Einstellungen folgst. Was noch niemand teilt, kommt von diesem Browser.",
+    "_ai": true
+  },
+  "shared_settings_name_theme": null,
+  "shared_settings_name_crt": {
+    "value": "CRT-Effekte",
+    "_ai": true
+  },
+  "shared_settings_name_map_tint": {
+    "value": "Kartenfarbe",
+    "_ai": true
+  },
+  "shared_settings_name_sounds": {
+    "value": "Töne",
+    "_ai": true
+  },
+  "shared_settings_name_buddy": {
+    "value": "Assistent",
+    "_ai": true
+  },
+  "shared_settings_ask_title": {
+    "value": "Auf allen Geräten denselben Einstellungen folgen?",
+    "_ai": true
+  },
+  "shared_settings_ask_text": {
+    "value": "Theme, CRT-Effekte, Kartenfarbe, Winter, Töne und der Assistent können jetzt in jedem Browser gleich sein. Dieser Browser hat noch seine eigenen von vor dem Update.\n\nWenn er folgt, gilt deine letzte Änderung für jeden Browser, der folgt, und dieser Browser übernimmt, was ein anderer schon teilt.\n\nDu kannst das später unter Einstellungen > Darstellung und Barrierefreiheit ändern.",
+    "_ai": true
+  },
+  "shared_settings_ask_follow": {
+    "value": "Ab jetzt folgen",
+    "_ai": true
+  },
+  "shared_settings_ask_keep": {
+    "value": "Diesen Browser so lassen",
+    "_ai": true
+  },
+  "settings_per_screen_note": {
+    "value": "Nur in diesem Browser gespeichert, weil es vom Bildschirm abhängt. Folgt den gemeinsamen Einstellungen nicht.",
+    "_ai": true
+  },
   "settings_theme_legend": {
     "value": "Farbthema",
     "_ai": true
@@ -8971,7 +9172,7 @@
     "_ai": true
   },
   "settings_font_size_description": {
-    "value": "Skaliert die Typografie der App nur für diesen Browser. Der Schieberegler bewegt sich in 5-%-Schritten; das Zahlenfeld akzeptiert jeden Wert von 25 % bis 400 %.",
+    "value": "Skaliert die Typografie der App. Der Schieberegler bewegt sich in 5-%-Schritten; das Zahlenfeld akzeptiert jeden Wert von 25 % bis 400 %.",
     "_ai": true
   },
   "settings_accessibility_heading": {
@@ -9000,9 +9201,8 @@
     "_ai": true
   },
   "settings_cvd_mode_help": {
-    "value": "Ersetzt Status-, Karten- und Diagrammfarben durch Farben, die diese Art des Farbsehens unterscheiden kann. Funktioniert mit jedem Theme, nur für diesen Browser.",
-    "_ai": true,
-    "_stale": true
+    "value": "Ersetzt Status-, Karten- und Diagrammfarben durch Farben, die diese Art des Farbsehens unterscheiden kann. Funktioniert mit jedem Theme.",
+    "_ai": true
   },
   "settings_reading_font_label": {
     "value": "Leseschrift",
@@ -10494,6 +10694,26 @@
     "value": "Wenn aktiviert, versucht der Server automatisch, gespeicherte DM-Pakete zu entschlüsseln, wenn ein neuer Kontakt eine Ankündigung sendet. Dies kann bei großen Paketrückständen zu kurzen Verzögerungen führen.",
     "_ai": true,
     "_stale": true
+  },
+  "settings_db_new_contacts_heading": {
+    "value": "Neue Kontakte",
+    "_ai": true
+  },
+  "settings_db_new_contacts_limit_label": {
+    "value": "Neue Kontakte aus Adverts pro Stunde",
+    "_ai": true
+  },
+  "settings_db_new_contacts_limit_desc": {
+    "value": "Aus empfangenen Adverts werden pro Stunde höchstens so viele neue Kontakte angelegt. Ein ausgelassener Knoten kommt hinzu, sobald ein späteres Advert von ihm eintrifft. Kontakte, die du schon hast, werden immer aktualisiert. 0 bedeutet kein Limit. Mesh Health zeigt den Zähler im Tab Adverts.",
+    "_ai": true
+  },
+  "settings_db_contact_cleanup_label": {
+    "value": "Unbenutzte Kontakte entfernen, die 30 Tage nicht gehört wurden",
+    "_ai": true
+  },
+  "settings_db_contact_cleanup_desc": {
+    "value": "Standardmäßig aus. Läuft mit der Bereinigung der Aufbewahrung. Ein Kontakt wird nur entfernt, wenn er 30 Tage nicht gehört wurde und nichts zeigt, dass du ihn benutzt hast: kein Favorit, keine Nachricht in einer der beiden Richtungen, kein Spitzname, keine Notizen, kein Besitzer, kein von Hand gesetzter Standort, keine Akku-, Strom- oder Schiffsangaben, keine Routenvorgabe oder behaltene Route, nicht auf dem Funkgerät und nicht angeheftet, keine Berechtigungen und in keiner Bot-Liste, Knotenüberwachung, Fleet-, Sensor-, SNMP-, Dashboard- oder anderen Einstellung genannt. Was über den Knoten beobachtet wurde, wird mit entfernt; Nachrichten werden nie entfernt. Ein späteres Advert legt den Knoten wieder als neuen Kontakt an.",
+    "_ai": true
   },
   "settings_db_toast_invalid_retention_title": {
     "value": "Ungültige Aufbewahrungstage",
@@ -16782,6 +17002,49 @@
   },
   "map_external_nodes_hint": {
     "value": "Knoten aus einem externen Verzeichnis. Schalte die Quelle unter Einstellungen > Karte und Standort ein und synchronisiere sie.",
+    "_ai": true
+  },
+  "map_chip_nodes": {
+    "value": "Knoten",
+    "_ai": true
+  },
+  "map_chip_positions": {
+    "value": "Positionen",
+    "_ai": true
+  },
+  "map_chip_positions_hint": {
+    "value": "Positionen, die Personen und Tracker über das Mesh gesendet haben.",
+    "_ai": true
+  },
+  "map_chip_packets": {
+    "value": "Live-Pakete",
+    "_ai": true
+  },
+  "map_chip_options": {
+    "value": "Optionen für {layer}",
+    "_ai": true
+  },
+  "map_sheet_conversation": {
+    "value": "Unterhaltung öffnen",
+    "_ai": true
+  },
+  "map_filters_on": {
+    "plural": {
+      "one": "{count} Filter aktiv",
+      "other": "{count} Filter aktiv"
+    },
+    "_ai": true
+  },
+  "map_filters_clear": {
+    "value": "Zurücksetzen",
+    "_ai": true
+  },
+  "map_share": {
+    "value": "Karte teilen",
+    "_ai": true
+  },
+  "map_discover_needs_live_packets": {
+    "value": "Funktioniert nur, wenn Live-Pakete eingeschaltet ist.",
     "_ai": true
   },
   "map_group_active": {
@@ -25694,7 +25957,7 @@
     "_ai": true
   },
   "settings_host_repeater_filter_paths_desc": {
-    "value": "Floods verwerfen, die ein Repeater weitergeleitet hat, dessen ID mit einem dieser Präfixe beginnt (2-8 Hex-Zeichen, max. 8). Ein Präfix, das länger ist als die Hops im Paket, passt auf einen 2- oder 3-Byte-Hop anhand der vorhandenen Bytes, A1B2C3 passt also auch auf Hop A1B2. Auf einen 1-Byte-Hop passt es nie: dafür A1 verwenden, was auch andere Repeater mit gleichem Anfang trifft.",
+    "value": "Floods verwerfen, die ein Repeater weitergeleitet hat, dessen ID mit einem dieser Präfixe beginnt (2-8 Hex-Zeichen, max. 16). Ein Präfix, das länger ist als die Hops im Paket, passt auf einen 2- oder 3-Byte-Hop anhand der vorhandenen Bytes, A1B2C3 passt also auch auf Hop A1B2. Auf einen 1-Byte-Hop passt es nie: dafür A1 verwenden, was auch andere Repeater mit gleichem Anfang trifft.",
     "_ai": true
   },
   "settings_host_repeater_filter_path_placeholder": {
@@ -25921,6 +26184,182 @@
     "value": "Alterslimit inaktiv: die Uhr ist nicht gestellt",
     "_ai": true
   },
+  "settings_host_repeater_filter_path_first": {
+    "value": "Blockierte Präfixe suchen auf",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_0": {
+    "value": "jedem Hop",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_1": {
+    "value": "nur dem ersten Hop",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_2": {
+    "value": "den ersten 2 Hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_3": {
+    "value": "den ersten 3 Hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_desc": {
+    "value": "Jeder Hop verwirft alles, was ein gelisteter Repeater weitergegeben hat. Die ersten Hops verwerfen nur, was dort ins Mesh kam; Pakete, die er später nur weitergab, gehen weiter durch.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_more_heading": {
+    "value": "Weitere Prüfungen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_more_on": {
+    "value": "{count} an",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_loop_check": {
+    "value": "Schleifenprüfung",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_loop_check_desc": {
+    "value": "Floods verwerfen, deren Pfad denselben Repeater-Hash von 2 oder 3 Bytes zweimal enthält. Das ist getrennt von der Schleifenerkennung oben, die nur nach diesem Repeater selbst sucht.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_time": {
+    "value": "Prüfung der Advert-Zeit",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_time_desc": {
+    "value": "Ein Flood-Advert verwerfen, das nicht neuer ist als das zuletzt weitergeleitete desselben Nodes oder zu weit in der Zukunft datiert ist.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_skew_minutes": {
+    "value": "Wie weit ein Advert vorausdatiert sein darf (Minuten)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_skew_minutes_desc": {
+    "value": "1-10080, Standard 60. Nur verwendet, solange die Uhr dieses Servers gestellt ist.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_heading": {
+    "value": "Hop-Limit ohne Region",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_desc": {
+    "value": "Ein zweites, meist niedrigeres Hop-Limit pro Pakettyp für Floods ohne Region. Floods mit so vielen Hops oder mehr werden verworfen (0 verwirft alle); Floods mit Region behalten das Limit aus der Tabelle oben.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_from": {
+    "value": "verworfen ab {hops} Hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_type": {
+    "value": "Pakettyp für das Limit ohne Region",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_hops": {
+    "value": "Max. Hops ohne Region",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_heading": {
+    "value": "Kanal-Whitelist",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_enabled": {
+    "value": "Nur gelistete Kanäle weiterleiten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_enabled_desc": {
+    "value": "Gruppennachrichten und Gruppendaten auf jedem anderen Kanal werden verworfen, auch Public, wenn es nicht in der Liste steht. Eine leere Liste hat keine Wirkung. Direktnachrichten, Adverts und andere Pakete bleiben unberührt. Blockierte Kanäle werden zuerst geprüft. Max. 16.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_add_name": {
+    "value": "Kanal erlauben",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_add_hash": {
+    "value": "Hash erlauben",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit": {
+    "value": "Tageslimit für andere Kanäle",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit_desc": {
+    "value": "Pakete pro Tag, die ein nicht gelisteter Kanal noch senden darf (0-9999, 0 = keine). Gezählt pro Hash-Byte, das sich Kanäle teilen können. Ein Kanal, der darüber geht, bleibt auch am nächsten Tag blockiert.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit_hour": {
+    "value": "Stunde der täglichen Prüfung (UTC)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit_hour_desc": {
+    "value": "0-23. Zu dieser Stunde beginnen die Zählungen neu.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_loop": {
+    "value": "Schleifen: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_unscoped": {
+    "value": "Zu viele Hops ohne Region: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_path_later": {
+    "value": "Blockiertes Präfix nach den ersten Hops, weitergeleitet: {count}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_advert_time": {
+    "value": "Advert-Zeit: {replay} nicht neuer, {future} zu weit voraus",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_whitelist_empty": {
+    "value": "Die Kanal-Whitelist ist an, aber leer, und hat daher keine Wirkung",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit": {
+    "value": "Andere Kanäle ({limit} pro Tag): {passed} durchgelassen, {over} darüber, {blocked} jetzt blockiert.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_next": {
+    "value": "Nächste Prüfung in etwa {hours} h.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_list": {
+    "value": "Heute pro Hash: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_over": {
+    "value": "über dem Limit",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_held": {
+    "value": "seit gestern blockiert",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_reset": {
+    "value": "Tageszählungen zurücksetzen",
+    "_ai": true
+  },
+  "settings_host_repeater_stats_hour_budget": {
+    "value": "Für dieses Band in der letzten Stunde gezählt: {used} von {budget}",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_loop": {
+    "value": "Filter: Schleife im Pfad",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_unscoped": {
+    "value": "Filter: zu viele Hops ohne Region",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_advert_time": {
+    "value": "Filter: Advert-Zeit",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_whitelist": {
+    "value": "Filter: Kanal nicht auf der Whitelist",
+    "_ai": true
+  },
   "settings_host_repeater_neighbors_stats": {
     "value": "Nachbarn: {count}",
     "_ai": true,
@@ -26040,7 +26479,7 @@
     "_ai": true
   },
   "settings_host_repeater_template_loop": {
-    "value": "die Schleifenprüfung (Floods in einer Schleife werden hier nicht verworfen)",
+    "value": "Gemessen ohne die Schleifenprüfung, die diese Vorlage auch einschaltet.",
     "_ai": true
   },
   "settings_host_repeater_template_dryrun": {
@@ -26167,6 +26606,39 @@
   },
   "settings_buddy_description": {
     "value": "Ein Desktop-Assistent, der dich über neue Knoten, schwache Akkus, Nachrichten und Updates informiert. Zieh ihn an eine beliebige Stelle, Klick öffnet ein Menü, Doppelklick für einen Trick, Rechtsklick schickt ihn bis zum Neuladen weg. Mit dem Windows-95-Design ist Clippy standardmäßig aktiv; andere Designs starten mit Aus.",
+    "_ai": true
+  },
+  "settings_buddy_size_label": {
+    "value": "Größe",
+    "_ai": true
+  },
+  "settings_buddy_size_small": {
+    "value": "Klein",
+    "_ai": true
+  },
+  "settings_buddy_size_normal": null,
+  "settings_buddy_size_large": {
+    "value": "Groß",
+    "_ai": true
+  },
+  "settings_buddy_motion_label": {
+    "value": "Bewegung",
+    "_ai": true
+  },
+  "settings_buddy_motion_system": {
+    "value": "System folgen",
+    "_ai": true
+  },
+  "settings_buddy_motion_full": {
+    "value": "Immer bewegen",
+    "_ai": true
+  },
+  "settings_buddy_motion_calm": {
+    "value": "Ruhig",
+    "_ai": true
+  },
+  "settings_buddy_motion_description": {
+    "value": "System folgen: Der Assistent bleibt ruhig, wenn dein System weniger Bewegung verlangt. Ein ruhiger Assistent steht still, läuft nicht und hält den Mund geschlossen; der Text erscheint trotzdem.",
     "_ai": true
   },
   "settings_buddy_battery_threshold_label": {
@@ -26449,7 +26921,7 @@
     "_ai": true
   },
   "buddy_tour_radio_text": {
-    "value": "Hier siehst du, ob dein Funkgerät verbunden ist. Geht die Verbindung verloren, erscheint daneben eine Schaltfläche zum erneuten Verbinden.",
+    "value": "Hier siehst du, ob dein Funkgerät verbunden ist. Geht die Verbindung verloren, erscheint daneben eine Schaltfläche zum erneuten Verbinden. Auf dem Handy mit einem MCEU-Design tippst du darauf, um den Akku und diese Schaltfläche zu sehen.",
     "_ai": true
   },
   "buddy_tour_sidebar_title": {
@@ -26457,7 +26929,7 @@
     "_ai": true
   },
   "buddy_tour_sidebar_text": {
-    "value": "Hier fügst du einen Kanal oder Kontakt hinzu. Das Suchfeld direkt darunter filtert die Liste. Auf dem Handy liegt die Liste hinter der Menüschaltfläche oder dem Tab Chats.",
+    "value": "Hier fügst du einen Kanal oder Kontakt hinzu. Das Suchfeld direkt darunter filtert die Liste. Auf dem Handy liegt die Liste hinter der Menüschaltfläche.",
     "_ai": true
   },
   "buddy_tour_sidebar_rail_text": {
@@ -26506,7 +26978,7 @@
     "_ai": true
   },
   "buddy_tour_tools_text": {
-    "value": "Unter Werkzeuge findest du die anderen Seiten, etwa Mein Knoten, Mesh-Zustand, Pakete, Trace und Nachrichtensuche. Auf dem Handy liegen sie hinter der Menüschaltfläche oder dem Tab Mehr.",
+    "value": "Unter Werkzeuge findest du die anderen Seiten, etwa Mein Knoten, Mesh-Zustand, Pakete, Trace und Nachrichtensuche. Auf dem Handy liegen sie hinter der Menüschaltfläche. Der Stern am Ende eines Werkzeugs nimmt es in deine Favoriten auf; auf einem Touchscreen hältst du das Werkzeug gedrückt.",
     "_ai": true
   },
   "buddy_tour_my_node_title": {
@@ -26530,7 +27002,7 @@
     "_ai": true
   },
   "buddy_tour_appearance_text": {
-    "value": "Hier öffnest du die Design-Einstellungen. Das Sprachmenü liegt direkt daneben. Auf dem Handy findest du beides unter dem Tab Mehr.",
+    "value": "Hier öffnest du die Design-Einstellungen. Das Sprachmenü liegt direkt daneben. Auf dem Handy mit einem MCEU-Design steht beides unten im Menü.",
     "_ai": true
   },
   "buddy_tour_guide_title": {
@@ -28138,9 +28610,26 @@
     "_ai": true
   },
   "spam_show_more": {
-    "value": "Mehr anzeigen",
+    "value": "Mehr anzeigen ({count})",
     "_ai": true
   },
+  "spam_group_hop": {
+    "value": "Repeater",
+    "_ai": true
+  },
+  "spam_group_suffix": {
+    "value": "Routen",
+    "_ai": true
+  },
+  "spam_group_text": {
+    "value": "Texte",
+    "_ai": true
+  },
+  "spam_group_words": {
+    "value": "Nachrichten mit all diesen Wörtern",
+    "_ai": true
+  },
+  "spam_group_links": null,
   "spam_reason_campaign": {
     "value": "Unter {senders} verschiedenen Namen gesendet",
     "_ai": true
@@ -29055,6 +29544,18 @@
     "value": "Alles, was durchläuft, hält auch bekannte Personen zurück und jeden Repeater mit demselben Kurzcode. Gelernte Routen erfassen nie einen Spammer, dessen Route sich jedes Mal ändert.",
     "_ai": true
   },
+  "spam_set_mark_hop_catches_label": {
+    "value": "Im Chat als Spam markieren, was eine Repeatersperre erfasst",
+    "_ai": true
+  },
+  "spam_set_mark_hop_catches_help": {
+    "value": "Eine Repeatersperre verhindert nur, dass dein Repeater Nachrichten weiterleitet: In deinem eigenen Chat erscheinen sie weiterhin. Ist dies an, erhalten neue Nachrichten, die eine solche Sperre erfasst, auch die Markierung Spam, und Spam ausblenden blendet sie aus. Vertrauenswürdige Namen und erlaubte Texte werden nicht markiert.",
+    "_ai": true
+  },
+  "spam_set_mark_hop_catches_risk": {
+    "value": "Ein Repeater überträgt Nachrichten vieler Personen. Mit Spam ausblenden siehst du echte Nachrichten, die eine Repeatersperre erfasst, nicht mehr. Sie bleiben unter Möglicherweise echt, zurückgehalten aufgeführt.",
+    "_ai": true
+  },
   "spam_set_hop_random_senders_label": {
     "value": "Zufällig aussehende Namen vor dem Sperren",
     "_ai": true
@@ -29691,10 +30192,6 @@
     "value": "Vergessen",
     "_ai": true
   },
-  "spam_known_more": {
-    "value": "Mehr zeigen ({count})",
-    "_ai": true
-  },
   "spam_activity_known_added": {
     "value": "{sender} von Hand zu „Bekannte Personen“ hinzugefügt",
     "_ai": true
@@ -30175,6 +30672,580 @@
     "_ai": true,
     "_stale": true
   },
+  "nav_lan_observers": {
+    "value": "LAN-Observer",
+    "_ai": true
+  },
+  "common_loading_lan_observers": {
+    "value": "LAN-Observer werden geladen...",
+    "_ai": true
+  },
+  "buddy_tip_lan_observers": {
+    "value": "LAN-Observer zeigt, was die Observer in deinem eigenen Netzwerk melden. RTFM-EV liest nur mit: Nichts geht zurück an den Broker oder ins Mesh.",
+    "_ai": true
+  },
+  "lan_obs_intro": {
+    "value": "Observer in deinem eigenen Netzwerk, gelesen von deinem eigenen MQTT-Broker. RTFM-EV liest nur: Nichts wird an den Broker oder ins Mesh gesendet.",
+    "_ai": true
+  },
+  "lan_obs_link_off": {
+    "value": "Aus",
+    "_ai": true
+  },
+  "lan_obs_link_connecting": {
+    "value": "Verbindet",
+    "_ai": true
+  },
+  "lan_obs_link_connected": {
+    "value": "Verbunden",
+    "_ai": true
+  },
+  "lan_obs_link_error": {
+    "value": "Keine Verbindung",
+    "_ai": true
+  },
+  "lan_obs_link_failed": {
+    "value": "Keine Verbindung zum Broker: {error}. RTFM-EV versucht es weiter.",
+    "_ai": true
+  },
+  "lan_obs_link_event_loop": {
+    "value": "Dieser Server läuft auf einer Windows-Ereignisschleife, die kein MQTT nutzen kann. Starte ihn mit \"--loop none\", wie in der Installationsanleitung beschrieben.",
+    "_ai": true
+  },
+  "lan_obs_nothing_yet": {
+    "value": "Verbunden, aber es ist noch nichts angekommen. Der Status kommt alle 5 Minuten. Bleibt es so, prüfe den Regionscode auf dem Observer, das Topic-Präfix und ob diese Anmeldung die Topics lesen darf: Nicht jeder Broker meldet das.",
+    "_ai": true
+  },
+  "lan_obs_load_failed": {
+    "value": "LAN-Observer konnten nicht geladen werden: {error}",
+    "_ai": true
+  },
+  "lan_obs_save_failed": {
+    "value": "Nicht gespeichert: {error}",
+    "_ai": true
+  },
+  "lan_obs_broker_button": null,
+  "lan_obs_broker_title": {
+    "value": "Dein Broker",
+    "_ai": true
+  },
+  "lan_obs_broker_help": {
+    "value": "Der MQTT-Broker in deinem eigenen Netzwerk, an den deine Observer senden. RTFM-EV verbindet sich als Leser.",
+    "_ai": true
+  },
+  "lan_obs_bridge_warning": {
+    "value": "Der Broker gehört dir. Ist er als Bridge eingerichtet, die Nachrichten an einen anderen Broker weitergibt, passiert das außerhalb von RTFM-EV: Es kann das weder sehen noch verhindern.",
+    "_ai": true
+  },
+  "lan_obs_enabled": {
+    "value": "Observer lesen",
+    "_ai": true
+  },
+  "lan_obs_host": {
+    "value": "Adresse",
+    "_ai": true
+  },
+  "lan_obs_host_missing": {
+    "value": "Gib die Adresse deines Brokers ein, um das einzuschalten.",
+    "_ai": true
+  },
+  "lan_obs_port": null,
+  "lan_obs_transport": {
+    "value": "Verbindung",
+    "_ai": true
+  },
+  "lan_obs_username": {
+    "value": "Benutzername",
+    "_ai": true
+  },
+  "lan_obs_password": {
+    "value": "Passwort",
+    "_ai": true
+  },
+  "lan_obs_password_saved": {
+    "value": "Gespeichert, leer lassen zum Behalten",
+    "_ai": true
+  },
+  "lan_obs_password_remove": {
+    "value": "Gespeichertes Passwort entfernen",
+    "_ai": true
+  },
+  "lan_obs_password_removed": {
+    "value": "Das gespeicherte Passwort wird beim Speichern entfernt.",
+    "_ai": true
+  },
+  "lan_obs_password_again": {
+    "value": "Gib das Passwort erneut ein: Das gespeicherte wird nur für den Broker verwendet, für den es eingegeben wurde, mit demselben Schutz.",
+    "_ai": true
+  },
+  "lan_obs_tls": {
+    "value": "Verschlüsselt (TLS)",
+    "_ai": true
+  },
+  "lan_obs_tls_insecure": {
+    "value": "Jedes Zertifikat akzeptieren",
+    "_ai": true
+  },
+  "lan_obs_tls_off_note": {
+    "value": "Ohne TLS gehen Anmeldung und Meldungen unverschlüsselt durch dein Netzwerk.",
+    "_ai": true
+  },
+  "lan_obs_prefix": {
+    "value": "Topic-Präfix",
+    "_ai": true
+  },
+  "lan_obs_prefix_help": {
+    "value": "Gelesen werden {prefix}/<Schlüssel>/status und config, und packets, wenn das an ist, mit oder ohne Regionscode vor dem Schlüssel.",
+    "_ai": true
+  },
+  "lan_obs_ws_path": {
+    "value": "WebSocket-Pfad",
+    "_ai": true
+  },
+  "lan_obs_history_days": {
+    "value": "Verlauf behalten (Tage)",
+    "_ai": true
+  },
+  "lan_obs_add": {
+    "value": "Observer hinzufügen",
+    "_ai": true
+  },
+  "lan_obs_add_title": {
+    "value": "Observer hinzufügen",
+    "_ai": true
+  },
+  "lan_obs_edit_title": {
+    "value": "Observer ändern",
+    "_ai": true
+  },
+  "lan_obs_key": {
+    "value": "Öffentlicher Schlüssel",
+    "_ai": true
+  },
+  "lan_obs_key_help": {
+    "value": "64 Zeichen, 0-9 und a-f. Der Schlüssel des Funkgeräts, das RTFM-EV selbst nutzt, wird abgelehnt.",
+    "_ai": true
+  },
+  "lan_obs_color": {
+    "value": "Farbe",
+    "_ai": true
+  },
+  "lan_obs_err_own_radio": {
+    "value": "das ist das Funkgerät, das RTFM-EV selbst nutzt",
+    "_ai": true
+  },
+  "lan_obs_err_already_listed": {
+    "value": "dieser Observer steht schon auf der Liste",
+    "_ai": true
+  },
+  "lan_obs_err_too_many": {
+    "value": "die Liste ist voll",
+    "_ai": true
+  },
+  "lan_obs_empty": {
+    "value": "Noch keine Observer auf der Liste",
+    "_ai": true
+  },
+  "lan_obs_empty_help": {
+    "value": "Nur die Nodes, die du hier hinzufügst, werden gelesen. Nodes, die schon an deinen Broker senden, erscheinen unten zum Hinzufügen.",
+    "_ai": true
+  },
+  "lan_obs_unlisted_title": {
+    "value": "Auch auf deinem Broker",
+    "_ai": true
+  },
+  "lan_obs_unlisted_help": {
+    "value": "Diese Nodes senden an deinen Broker, stehen aber nicht auf der Liste. Nur ihr Schlüssel ist notiert; ihre Meldungen werden nicht gelesen.",
+    "_ai": true
+  },
+  "lan_obs_add_node": {
+    "value": "Observer {key} hinzufügen",
+    "_ai": true
+  },
+  "lan_obs_state_ok": {
+    "value": "Meldet sich",
+    "_ai": true
+  },
+  "lan_obs_state_waiting": {
+    "value": "Wartet auf eine Nachricht",
+    "_ai": true
+  },
+  "lan_obs_state_off": {
+    "value": "Wird nicht gelesen",
+    "_ai": true
+  },
+  "lan_obs_state_silent": {
+    "value": "Still",
+    "_ai": true
+  },
+  "lan_obs_state_offline": null,
+  "lan_obs_state_own": {
+    "value": "Eigenes Funkgerät",
+    "_ai": true
+  },
+  "lan_obs_own_note": {
+    "value": "Das ist das Funkgerät, das RTFM-EV selbst nutzt. Seine Nachrichten werden abgelehnt, damit nichts doppelt zählt.",
+    "_ai": true
+  },
+  "lan_obs_read_this": {
+    "value": "{name} lesen",
+    "_ai": true
+  },
+  "lan_obs_edit": {
+    "value": "{name} ändern",
+    "_ai": true
+  },
+  "lan_obs_delete": {
+    "value": "{name} entfernen",
+    "_ai": true
+  },
+  "lan_obs_delete_confirm": {
+    "value": "Er wird von der Liste genommen, und gespeicherter Status, Einstellungen, Verlauf und Pakete werden gelöscht.",
+    "_ai": true
+  },
+  "lan_obs_never_seen": {
+    "value": "Noch keine Nachricht empfangen.",
+    "_ai": true
+  },
+  "lan_obs_last_message": {
+    "value": "Letzte Nachricht {ago}",
+    "_ai": true
+  },
+  "lan_obs_reported_at": {
+    "value": "Zeit auf dem Observer im letzten Status: {time}",
+    "_ai": true
+  },
+  "lan_obs_no_clock": {
+    "value": "Der Observer hat keine Uhrzeit; die Zeiten hier sind die dieses Servers.",
+    "_ai": true
+  },
+  "lan_obs_battery": {
+    "value": "Batterie",
+    "_ai": true
+  },
+  "lan_obs_noise_floor": {
+    "value": "Grundrauschen",
+    "_ai": true
+  },
+  "lan_obs_uptime": {
+    "value": "Laufzeit",
+    "_ai": true
+  },
+  "lan_obs_tx_air": {
+    "value": "Sendezeit",
+    "_ai": true
+  },
+  "lan_obs_rx_air": {
+    "value": "Empfangszeit",
+    "_ai": true
+  },
+  "lan_obs_packets": {
+    "value": "Pakete empfangen",
+    "_ai": true
+  },
+  "lan_obs_packets_sent": {
+    "value": "{count} gesendet",
+    "_ai": true
+  },
+  "lan_obs_brokers": {
+    "value": "Eigene Broker aktiv",
+    "_ai": true
+  },
+  "lan_obs_hint_status_off": {
+    "value": "Er sendet keinen Status, daher bleibt diese Karte leer. Einschalten:",
+    "_ai": true
+  },
+  "lan_obs_hint_packets_off": {
+    "value": "Er meldet keine Pakete, daher steht auf der Seite Pakete nichts von ihm. Einschalten:",
+    "_ai": true
+  },
+  "lan_obs_hint_rx_off": {
+    "value": "Er meldet die Pakete nicht, die er empfängt. Einschalten:",
+    "_ai": true
+  },
+  "lan_obs_hint_tx_not_on": {
+    "value": "mqtt.tx ist nicht an, daher meldet er nicht alle Pakete, die er selbst sendet. Einschalten:",
+    "_ai": true
+  },
+  "lan_obs_hint_slot_filter": {
+    "value": "Slot {slot} gibt nur einige Pakettypen weiter. Für alle:",
+    "_ai": true
+  },
+  "lan_obs_settings": {
+    "value": "Einstellungen des Observers",
+    "_ai": true
+  },
+  "lan_obs_settings_note": {
+    "value": "Nur lesen. Namen, Schlüssel und die Position, die der Observer über seinen Besitzer mitsendet, werden nicht gespeichert.",
+    "_ai": true
+  },
+  "lan_obs_no_settings": {
+    "value": "Noch keine Einstellungen empfangen. Der Observer sendet sie, wenn \"set mqtt.config on\" und \"set mqttN.extras all\" gesetzt sind; N ist der Slot deines Brokers.",
+    "_ai": true
+  },
+  "lan_obs_no_settings_role": {
+    "value": "Keine Einstellungen empfangen. Nur Repeater senden sie.",
+    "_ai": true
+  },
+  "lan_obs_set_radio": {
+    "value": "Funk",
+    "_ai": true
+  },
+  "lan_obs_set_power": {
+    "value": "Sendeleistung",
+    "_ai": true
+  },
+  "lan_obs_set_repeat": {
+    "value": "Weiterleiten",
+    "_ai": true
+  },
+  "lan_obs_set_slots": {
+    "value": "Broker-Slots",
+    "_ai": true
+  },
+  "lan_obs_on": {
+    "value": "an",
+    "_ai": true
+  },
+  "lan_obs_off": {
+    "value": "aus",
+    "_ai": true
+  },
+  "lan_obs_tx_advert": {
+    "value": "nur eigene Adverts",
+    "_ai": true
+  },
+  "lan_obs_history": {
+    "value": "Verlauf",
+    "_ai": true
+  },
+  "lan_obs_history_empty": {
+    "value": "Noch nicht genug für ein Diagramm gespeichert.",
+    "_ai": true
+  },
+  "lan_obs_history_failed": {
+    "value": "Verlauf konnte nicht geladen werden.",
+    "_ai": true
+  },
+  "lan_obs_rejected": {
+    "value": "Nicht verwendet seit dem Serverstart: {counts}",
+    "_ai": true
+  },
+  "lan_obs_ignored": {
+    "value": "Andere Nachrichten auf dem Broker, die seit dem Serverstart nicht gelesen wurden: {counts}",
+    "_ai": true
+  },
+  "lan_obs_refusals": {
+    "plural": {
+      "one": "RTFM-EV hat {count} Versuch gestoppt, Observer-Daten nach außen zu senden. Nichts ging hinaus, aber das ist ein Fehler: Bitte melde ihn.",
+      "other": "RTFM-EV hat {count} Versuche gestoppt, Observer-Daten nach außen zu senden. Nichts ging hinaus, aber das ist ein Fehler: Bitte melde ihn."
+    },
+    "_ai": true
+  },
+  "lan_obs_reason_other_topic": {
+    "value": "auf einem anderen Topic",
+    "_ai": true
+  },
+  "lan_obs_reason_not_listed": {
+    "value": "von Nodes, die nicht auf der Liste stehen",
+    "_ai": true
+  },
+  "lan_obs_reason_disabled": {
+    "value": "während ausgeschaltet",
+    "_ai": true
+  },
+  "lan_obs_reason_own_radio": {
+    "value": "von deinem eigenen Funkgerät",
+    "_ai": true
+  },
+  "lan_obs_reason_retained": {
+    "value": "alt, vom Broker aufbewahrt",
+    "_ai": true
+  },
+  "lan_obs_reason_rate_limited": {
+    "value": "zu schnell gesendet",
+    "_ai": true
+  },
+  "lan_obs_reason_too_large": {
+    "value": "zu groß",
+    "_ai": true
+  },
+  "lan_obs_reason_not_json": {
+    "value": "unlesbar",
+    "_ai": true
+  },
+  "lan_obs_reason_wrong_origin": {
+    "value": "mit anderem Absender im Inhalt",
+    "_ai": true
+  },
+  "lan_obs_reason_wrong_field": {
+    "value": "mit einem unmöglichen Wert",
+    "_ai": true
+  },
+  "lan_obs_reason_queue_full": {
+    "value": "verworfen, zu viele auf einmal",
+    "_ai": true
+  },
+  "lan_obs_reason_refused": {
+    "value": "vom Sendeschutz gestoppt",
+    "_ai": true
+  },
+  "lan_obs_reason_error": {
+    "value": "wegen eines Fehlers nicht gespeichert",
+    "_ai": true
+  },
+  "packet_source_label": {
+    "value": "Quelle",
+    "_ai": true
+  },
+  "packet_source_radio": {
+    "value": "Mein Funkgerät",
+    "_ai": true
+  },
+  "packet_source_lan": {
+    "value": "LAN-Observer",
+    "_ai": true
+  },
+  "packet_source_both": {
+    "value": "Beide",
+    "_ai": true
+  },
+  "lan_pkt_sent": {
+    "value": "gesendet",
+    "_ai": true
+  },
+  "lan_pkt_received": {
+    "value": "empfangen",
+    "_ai": true
+  },
+  "lan_pkt_also_own": {
+    "value": "Auch mein Funkgerät",
+    "_ai": true
+  },
+  "lan_pkt_also_own_title": {
+    "value": "Dein eigenes Funkgerät hat dieses Paket auch empfangen.",
+    "_ai": true
+  },
+  "lan_pkt_reported_title": {
+    "value": "Wann die Meldung ankam. Der Observer kann das Paket früher gehört haben.",
+    "_ai": true
+  },
+  "lan_pkt_empty": {
+    "value": "Keine Pakete von LAN-Observern hier. Schalte \"Pakete lesen\" unter Broker auf der Seite LAN-Observer ein, um sie zu lesen. Auch die Filter oben zählen mit.",
+    "_ai": true
+  },
+  "lan_pkt_load_failed": {
+    "value": "Die Pakete der LAN-Observer konnten nicht geladen werden: {error}",
+    "_ai": true
+  },
+  "lan_pkt_no_export": {
+    "value": "Pakete von LAN-Observern lassen sich nicht auswählen und werden nicht exportiert.",
+    "_ai": true
+  },
+  "lan_pkt_loaded_back": {
+    "value": "Geladen bis {own} für mein Funkgerät und {lan} für die LAN-Observer.",
+    "_ai": true
+  },
+  "lan_pkt_details_title": {
+    "value": "Paket eines LAN-Observers",
+    "_ai": true
+  },
+  "lan_pkt_details_note": {
+    "value": "Gemeldet von einem Observer in deinem eigenen Netzwerk. Es bleibt in RTFM-EV: Es lässt sich nicht senden, teilen, exportieren oder anderswo nachschlagen.",
+    "_ai": true
+  },
+  "lan_pkt_own_yes": {
+    "value": "Dein eigenes Funkgerät hat dieses Paket auch empfangen.",
+    "_ai": true
+  },
+  "lan_pkt_own_no": {
+    "value": "Dieses Paket ist nicht unter den gespeicherten Paketen deines eigenen Funkgeräts.",
+    "_ai": true
+  },
+  "lan_pkt_reported_by": {
+    "value": "Gemeldet von",
+    "_ai": true
+  },
+  "lan_pkt_also_reported_by": {
+    "value": "Auch gemeldet von",
+    "_ai": true
+  },
+  "lan_pkt_reports_note": {
+    "value": "Observer in deinem eigenen Netzwerk, egal auf welchem Weg das Paket sie erreicht hat. Die Zeiten sind der Eingang der Meldung.",
+    "_ai": true
+  },
+  "lan_pkt_col_what": {
+    "value": "Was",
+    "_ai": true
+  },
+  "lan_pkt_col_hops": null,
+  "lan_pkt_col_reported": {
+    "value": "Gemeldet",
+    "_ai": true
+  },
+  "lan_pkt_observer_clock": {
+    "value": "Uhr des Observers",
+    "_ai": true
+  },
+  "lan_pkt_no_clock": {
+    "value": "nicht gestellt",
+    "_ai": true
+  },
+  "lan_obs_read_packets": {
+    "value": "Pakete lesen",
+    "_ai": true
+  },
+  "lan_obs_read_packets_help": {
+    "value": "Auch die Pakete speichern, die deine Observer hören und senden. Du siehst sie auf der Seite Pakete, wenn du dort LAN-Observer wählst, und bei deinen eigenen Paketen als \"Auch gemeldet von\".",
+    "_ai": true
+  },
+  "lan_obs_packet_days": {
+    "value": "Pakete behalten (Tage)",
+    "_ai": true
+  },
+  "lan_obs_packet_max_rows": {
+    "value": "Höchstens behalten (Meldungen)",
+    "_ai": true
+  },
+  "lan_obs_packets_read": {
+    "plural": {
+      "one": "{count} Paket gelesen, seit der Server gestartet ist.",
+      "other": "{count} Pakete gelesen, seit der Server gestartet ist."
+    },
+    "_ai": true
+  },
+  "lan_obs_reason_bad_packet": {
+    "value": "ohne lesbares Paket",
+    "_ai": true
+  },
+  "lan_obs_reason_wrong_hash": {
+    "value": "mit einem Hash, der nicht zum Paket passt",
+    "_ai": true
+  },
+  "lan_obs_reason_buffer_full": {
+    "value": "verworfen, die Datenbank kam nicht nach",
+    "_ai": true
+  },
+  "lan_obs_setup_title": {
+    "value": "Einen Observer einrichten",
+    "_ai": true
+  },
+  "lan_obs_setup_slot": {
+    "value": "Gib dem Observer einen freien Broker-Slot vom Typ \"custom\", der auf deinen Broker zeigt. Über USB oder den Admin-Login, mit deiner eigenen Adresse, deinem Benutzer und Passwort:",
+    "_ai": true
+  },
+  "lan_obs_setup_iata": {
+    "value": "Ein Regionscode muss gesetzt sein (get mqtt.iata), sonst sendet der Observer nichts. Der Status kommt alle 5 Minuten.",
+    "_ai": true
+  },
+  "lan_obs_setup_psram": {
+    "value": "Ein Board ohne PSRAM, etwa das Heltec V3, hält höchstens zwei Broker aktiv. Setze zuerst einen der anderen Slots auf \"none\".",
+    "_ai": true
+  },
+  "lan_obs_setup_login": {
+    "value": "Nutze für RTFM-EV eine eigene Broker-Anmeldung, die nur lesen darf. Dann erzwingt es auch der Broker.",
+    "_ai": true
+  },
   "lan_scan_intro": {
     "value": "Finde MeshCore-Geräte in deinem lokalen Netzwerk. Der Server prüft jede Adresse über das Netzwerk; über Funk wird nichts gesendet.",
     "_ai": true
@@ -30615,6 +31686,10 @@
   },
   "share_msg_kicker_dm": {
     "value": "Direktnachricht mit {name}, {time}",
+    "_ai": true
+  },
+  "share_msg_label_dm": {
+    "value": "Direktnachricht mit {name}",
     "_ai": true
   },
   "share_msg_title": {
@@ -37004,6 +38079,10 @@
     "value": "Deine Chats liegen hinter dieser Schaltfläche: Chats öffnet den zuletzt geöffneten Chat, daneben die Liste aller Chats. Die Zahl zählt deine ungelesenen Nachrichten.",
     "_ai": true
   },
+  "buddy_tour_conversations_phone_text": {
+    "value": "Diese Schaltfläche öffnet deine Favoriten und deine letzten Chats. Die Zahl zählt deine ungelesenen Nachrichten. Alle Chats führt zur vollständigen Liste, in Abschnitten, die du einklappen kannst.",
+    "_ai": true
+  },
   "settings_chat_list_description": {
     "value": "Die Spalte braucht einen Bildschirm ab 1100 px; schmalere Bildschirme und Handys zeigen die Chats immer in der Seitenleiste. Wird in diesem Browser gespeichert.",
     "_ai": true
@@ -37058,7 +38137,7 @@
     "_ai": true
   },
   "winter_switch_hint": {
-    "value": "Schnee, ein Schneemann und ein kleines Spiel über der App. Von selbst an vom 1. Dezember bis zum 6. Januar, sonst aus, auch wenn dein System weniger Bewegung wünscht. In diesem Browser gespeichert. Es wird nie etwas über Funk gesendet.",
+    "value": "Schnee, ein Schneemann und ein kleines Spiel über der App. Von selbst an vom 1. Dezember bis zum 6. Januar, sonst aus, auch wenn dein System weniger Bewegung wünscht. Es wird nie etwas über Funk gesendet.",
     "_ai": true
   },
   "winter_fall": {
@@ -37565,6 +38644,799 @@
   },
   "winter_editor_reset": {
     "value": "Neu anfangen",
+    "_ai": true
+  },
+  "buddy_editor_title": {
+    "value": "Charakter-Editor",
+    "_ai": true
+  },
+  "buddy_editor_open": {
+    "value": "Eigenen Buddy bauen",
+    "_ai": true
+  },
+  "buddy_editor_edit": {
+    "value": "Diesen Buddy bearbeiten",
+    "_ai": true
+  },
+  "buddy_editor_close": {
+    "value": "Editor schließen",
+    "_ai": true
+  },
+  "buddy_editor_intro": {
+    "value": "Beginne mit einem von unseren und ändere, was du magst. Ein gespeicherter Buddy liegt auf diesem Server, jeder Browser dieser Installation hat ihn.",
+    "_ai": true
+  },
+  "buddy_editor_preview": {
+    "value": "Vorschau deines Buddys",
+    "_ai": true
+  },
+  "buddy_editor_base": {
+    "value": "Beginne mit",
+    "_ai": true
+  },
+  "buddy_editor_base_hint": {
+    "value": "Bestimmt seine Gewohnheiten und wie er spricht.",
+    "_ai": true
+  },
+  "buddy_editor_name": null,
+  "buddy_editor_prompt": {
+    "value": "Prompt auf seinem Bildschirm",
+    "_ai": true
+  },
+  "buddy_editor_big_word": {
+    "value": "Großes Wort",
+    "_ai": true
+  },
+  "buddy_editor_big_word_hint": {
+    "value": "Steht groß auf seinem Bildschirm, wenn du es nicht gelesen hast.",
+    "_ai": true
+  },
+  "buddy_editor_group_head": {
+    "value": "Kopf",
+    "_ai": true
+  },
+  "buddy_editor_group_face": {
+    "value": "Gesicht",
+    "_ai": true
+  },
+  "buddy_editor_group_hair": {
+    "value": "Haare",
+    "_ai": true
+  },
+  "buddy_editor_group_clothes": {
+    "value": "Kleidung",
+    "_ai": true
+  },
+  "buddy_editor_group_things": {
+    "value": "Sachen",
+    "_ai": true
+  },
+  "buddy_editor_field_caseColour": {
+    "value": "Gehäuse",
+    "_ai": true
+  },
+  "buddy_editor_field_antenna": {
+    "value": "Antenne",
+    "_ai": true
+  },
+  "buddy_editor_field_badge": {
+    "value": "Typenschild",
+    "_ai": true
+  },
+  "buddy_editor_field_headwear": {
+    "value": "Auf dem Kopf",
+    "_ai": true
+  },
+  "buddy_editor_field_headwearColour": {
+    "value": "Dessen Farbe",
+    "_ai": true
+  },
+  "buddy_editor_field_screen": {
+    "value": "Bildschirmfarbe",
+    "_ai": true
+  },
+  "buddy_editor_field_eyes": {
+    "value": "Augen",
+    "_ai": true
+  },
+  "buddy_editor_field_glasses": {
+    "value": "Brille",
+    "_ai": true
+  },
+  "buddy_editor_field_hair": {
+    "value": "Haare",
+    "_ai": true
+  },
+  "buddy_editor_field_hairColour": {
+    "value": "Haarfarbe",
+    "_ai": true
+  },
+  "buddy_editor_field_moustache": {
+    "value": "Schnurrbart",
+    "_ai": true
+  },
+  "buddy_editor_field_moustacheColour": {
+    "value": "Farbe des Schnurrbarts",
+    "_ai": true
+  },
+  "buddy_editor_field_top": {
+    "value": "Oberteil",
+    "_ai": true
+  },
+  "buddy_editor_field_topColour": {
+    "value": "Farbe des Oberteils",
+    "_ai": true
+  },
+  "buddy_editor_field_chestText": {
+    "value": "Schrift auf der Brust",
+    "_ai": true
+  },
+  "buddy_editor_field_neckwear": {
+    "value": "Um den Hals",
+    "_ai": true
+  },
+  "buddy_editor_field_neckwearColour": {
+    "value": "Dessen Farbe",
+    "_ai": true
+  },
+  "buddy_editor_field_trousers": {
+    "value": "Hose",
+    "_ai": true
+  },
+  "buddy_editor_field_shoes": {
+    "value": "Schuhe",
+    "_ai": true
+  },
+  "buddy_editor_field_mug": {
+    "value": "Tasse",
+    "_ai": true
+  },
+  "buddy_editor_field_mugText": {
+    "value": "Schrift auf der Tasse",
+    "_ai": true
+  },
+  "buddy_editor_field_handItem": {
+    "value": "In der anderen Hand",
+    "_ai": true
+  },
+  "buddy_editor_field_balloon": {
+    "value": "Sprechblase",
+    "_ai": true
+  },
+  "buddy_editor_own_colour": {
+    "value": "Eigene Farbe",
+    "_ai": true
+  },
+  "buddy_editor_pick_colour": {
+    "value": "Farbe wählen für: {field}",
+    "_ai": true
+  },
+  "buddy_editor_surprise": {
+    "value": "Überrasch mich",
+    "_ai": true
+  },
+  "buddy_editor_reset": {
+    "value": "Zurück zu seinem eigenen Aussehen",
+    "_ai": true
+  },
+  "buddy_editor_save_new": {
+    "value": "Als neuen Buddy speichern",
+    "_ai": true
+  },
+  "buddy_editor_save": {
+    "value": "Änderungen speichern",
+    "_ai": true
+  },
+  "buddy_editor_delete": {
+    "value": "Diesen Buddy löschen",
+    "_ai": true
+  },
+  "buddy_editor_delete_confirm": {
+    "value": "Den Buddy \"{name}\" löschen? Das lässt sich nicht rückgängig machen.",
+    "_ai": true
+  },
+  "buddy_editor_saved": {
+    "value": "Buddy gespeichert",
+    "_ai": true
+  },
+  "buddy_editor_deleted": {
+    "value": "Buddy gelöscht",
+    "_ai": true
+  },
+  "buddy_editor_save_failed": {
+    "value": "Der Buddy konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "buddy_editor_limit": {
+    "value": "Es ist Platz für 24 selbst gebaute Buddys. Lösche zuerst einen.",
+    "_ai": true
+  },
+  "buddy_editor_code": {
+    "value": "Teilen-Code",
+    "_ai": true
+  },
+  "buddy_editor_code_hint": {
+    "value": "Gib diesen Code weiter oder füge hier einen ein. Ein Code enthält ein Aussehen und einen Namen, sonst nichts.",
+    "_ai": true
+  },
+  "buddy_editor_code_load": {
+    "value": "Diesen Code laden",
+    "_ai": true
+  },
+  "buddy_editor_code_bad": {
+    "value": "Das ist kein Buddy-Code",
+    "_ai": true
+  },
+  "buddy_editor_needs_webgl": {
+    "value": "Die Vorschau braucht WebGL, das dieser Browser hier nicht anbietet.",
+    "_ai": true
+  },
+  "settings_buddy_made_suffix": {
+    "value": "{name} (hier gebaut)",
+    "_ai": true
+  },
+  "buddy_editor_value_none": {
+    "value": "Keine",
+    "_ai": true
+  },
+  "buddy_editor_value_stub": {
+    "value": "Stummel",
+    "_ai": true
+  },
+  "buddy_editor_value_whip": {
+    "value": "Peitsche",
+    "_ai": true
+  },
+  "buddy_editor_value_twin": {
+    "value": "Zwei Stummel",
+    "_ai": true
+  },
+  "buddy_editor_value_walrus": {
+    "value": "Bürste",
+    "_ai": true
+  },
+  "buddy_editor_value_handlebar": {
+    "value": "Zwirbelbart",
+    "_ai": true
+  },
+  "buddy_editor_value_trimmed": {
+    "value": "Gestutzt",
+    "_ai": true
+  },
+  "buddy_editor_value_beard": {
+    "value": "Vollbart",
+    "_ai": true
+  },
+  "buddy_editor_value_tuft": {
+    "value": "Tolle",
+    "_ai": true
+  },
+  "buddy_editor_value_sprig": {
+    "value": "Kleine Tolle",
+    "_ai": true
+  },
+  "buddy_editor_value_brush": {
+    "value": "Bürstenschnitt",
+    "_ai": true
+  },
+  "buddy_editor_value_mohawk": {
+    "value": "Irokese",
+    "_ai": true
+  },
+  "buddy_editor_value_curls": {
+    "value": "Locken",
+    "_ai": true
+  },
+  "buddy_editor_value_cap": {
+    "value": "Kappe, verkehrt herum",
+    "_ai": true
+  },
+  "buddy_editor_value_cap-forward": {
+    "value": "Kappe",
+    "_ai": true
+  },
+  "buddy_editor_value_beanie": {
+    "value": "Mütze",
+    "_ai": true
+  },
+  "buddy_editor_value_top-hat": {
+    "value": "Zylinder",
+    "_ai": true
+  },
+  "buddy_editor_value_party-hat": {
+    "value": "Partyhut",
+    "_ai": true
+  },
+  "buddy_editor_value_headphones": {
+    "value": "Kopfhörer",
+    "_ai": true
+  },
+  "buddy_editor_value_round": {
+    "value": "Rund",
+    "_ai": true
+  },
+  "buddy_editor_value_square": {
+    "value": "Eckig",
+    "_ai": true
+  },
+  "buddy_editor_value_shades": {
+    "value": "Sonnenbrille",
+    "_ai": true
+  },
+  "buddy_editor_value_block": {
+    "value": "Blöcke",
+    "_ai": true
+  },
+  "buddy_editor_value_slant": {
+    "value": "Halb geschlossen",
+    "_ai": true
+  },
+  "buddy_editor_value_vest": {
+    "value": "Strickweste",
+    "_ai": true
+  },
+  "buddy_editor_value_hoodie": null,
+  "buddy_editor_value_tshirt": {
+    "value": "T-Shirt",
+    "_ai": true
+  },
+  "buddy_editor_value_sweater": {
+    "value": "Pullover",
+    "_ai": true
+  },
+  "buddy_editor_value_cardigan": {
+    "value": "Strickjacke",
+    "_ai": true
+  },
+  "buddy_editor_value_bowtie": {
+    "value": "Fliege",
+    "_ai": true
+  },
+  "buddy_editor_value_tie": {
+    "value": "Krawatte",
+    "_ai": true
+  },
+  "buddy_editor_value_scarf": {
+    "value": "Schal",
+    "_ai": true
+  },
+  "buddy_editor_value_plain": {
+    "value": "Schlicht",
+    "_ai": true
+  },
+  "buddy_editor_value_sneakers": {
+    "value": "Sneaker",
+    "_ai": true
+  },
+  "buddy_editor_value_sneakers-dark": {
+    "value": "Dunkle Sneaker",
+    "_ai": true
+  },
+  "buddy_editor_value_lettered": {
+    "value": "Mit Schrift",
+    "_ai": true
+  },
+  "buddy_editor_value_laptop": null,
+  "buddy_editor_value_manual": {
+    "value": "Das Handbuch",
+    "_ai": true
+  },
+  "buddy_editor_value_radio": {
+    "value": "Handfunkgerät",
+    "_ai": true
+  },
+  "buddy_editor_value_bubble": {
+    "value": "Blase",
+    "_ai": true
+  },
+  "buddy_editor_value_terminal": null,
+  "buddy_editor_value_comic": null,
+  "buddy_editor_value_note": {
+    "value": "Zettel",
+    "_ai": true
+  },
+  "buddy_editor_value_green": {
+    "value": "Grün",
+    "_ai": true
+  },
+  "buddy_editor_value_amber": {
+    "value": "Bernstein",
+    "_ai": true
+  },
+  "buddy_editor_value_white": {
+    "value": "Weiß",
+    "_ai": true
+  },
+  "buddy_editor_value_cyan": null,
+  "buddy_editor_value_red": {
+    "value": "Rot",
+    "_ai": true
+  },
+  "buddy_editor_value_violet": {
+    "value": "Violett",
+    "_ai": true
+  },
+  "buddy_editor_value_cream": {
+    "value": "Creme",
+    "_ai": true
+  },
+  "buddy_editor_value_grey": {
+    "value": "Grau",
+    "_ai": true
+  },
+  "buddy_editor_value_graphite": {
+    "value": "Graphit",
+    "_ai": true
+  },
+  "buddy_editor_value_sage": {
+    "value": "Salbei",
+    "_ai": true
+  },
+  "buddy_editor_value_brown": {
+    "value": "Braun",
+    "_ai": true
+  },
+  "buddy_editor_value_black": {
+    "value": "Schwarz",
+    "_ai": true
+  },
+  "buddy_editor_value_blond": null,
+  "buddy_editor_value_ginger": {
+    "value": "Rotblond",
+    "_ai": true
+  },
+  "buddy_editor_value_petrol": null,
+  "buddy_editor_value_burgundy": {
+    "value": "Bordeaux",
+    "_ai": true
+  },
+  "buddy_editor_value_forest": {
+    "value": "Waldgrün",
+    "_ai": true
+  },
+  "buddy_editor_value_mustard": {
+    "value": "Senf",
+    "_ai": true
+  },
+  "buddy_editor_value_charcoal": {
+    "value": "Anthrazit",
+    "_ai": true
+  },
+  "buddy_editor_value_navy": {
+    "value": "Marineblau",
+    "_ai": true
+  },
+  "buddy_editor_value_yellow": {
+    "value": "Gelb",
+    "_ai": true
+  },
+  "buddy_editor_value_purple": {
+    "value": "Lila",
+    "_ai": true
+  },
+  "buddy_editor_value_blue": {
+    "value": "Blau",
+    "_ai": true
+  },
+  "buddy_editor_value_orange": null,
+  "buddy_editor_value_dark": {
+    "value": "Dunkel",
+    "_ai": true
+  },
+  "buddy_dm__elektrovodka": {
+    "value": "{name} schreibt dir direkt. Das ist für dich. Klick, um es zu lesen.",
+    "_ai": true
+  },
+  "buddy_mention__elektrovodka": {
+    "value": "{name} erwähnt dich in {channel}. Jemand will etwas von dir. Klick, um hinzugehen.",
+    "_ai": true
+  },
+  "buddy_new_node__elektrovodka": {
+    "value": "Neuen Node gehört: {name}. Neu für diesen Node jedenfalls. Klick zum Ansehen.",
+    "_ai": true
+  },
+  "buddy_radio_disconnected__elektrovodka": {
+    "value": "Das Funkgerät ist weg. Ohne Funkgerät bin ich eine sehr kleine Webseite. Klick für die Funkeinstellungen.",
+    "_ai": true
+  },
+  "buddy_radio_connected__elektrovodka": {
+    "value": "Funkgerät ist wieder da. Weitermachen.",
+    "_ai": true
+  },
+  "buddy_send_failed__elektrovodka": {
+    "value": "Keine Bestätigung von {name}. Angekommen sein kann es trotzdem. So ist Funk. Klick, um den Chat zu öffnen.",
+    "_ai": true
+  },
+  "buddy_update_app__elektrovodka": {
+    "value": "Eine neue RTFM-EV-Version ist da. Erst den Changelog lesen. Klick für die Details.",
+    "_ai": true
+  },
+  "buddy_battery_own__elektrovodka": {
+    "value": "Akku bei {pct}%. Ich würde laden. Ich gebe es nur weiter.",
+    "_ai": true
+  },
+  "buddy_quiet_summary__elektrovodka": {
+    "value": "Während ich still war: {items}. Nichts hat gebrannt. Klick, um sie zu sehen.",
+    "_ai": true
+  },
+  "buddy_excuse_1__elektrovodka": {
+    "value": "Ich habe die Antenne geprüft.",
+    "_ai": true
+  },
+  "buddy_excuse_2__elektrovodka": {
+    "value": "Da lag ein Kabel. Das musste gerade.",
+    "_ai": true
+  },
+  "buddy_excuse_3__elektrovodka": {
+    "value": "Ich wollte Kaffee holen. Fürs Protokoll: es gab keinen.",
+    "_ai": true
+  },
+  "buddy_excuse_4__elektrovodka": {
+    "value": "Ich habe das Handbuch gelesen. Einer muss es ja tun.",
+    "_ai": true
+  },
+  "buddy_excuse_5__elektrovodka": {
+    "value": "Ein Repeater hat mich angeblinkt.",
+    "_ai": true
+  },
+  "buddy_excuse_6__elektrovodka": {
+    "value": "Ich war kurz weg. Du hast auch nichts gemacht.",
+    "_ai": true
+  },
+  "buddy_dm__sarkasper": {
+    "value": "{name} schreibt dir. Direkt. Ohne Publikum. Klick, um es zu lesen.",
+    "_ai": true
+  },
+  "buddy_mention__sarkasper": {
+    "value": "{name} nennt deinen Namen in {channel}. Endlich berühmt. Klick, um hinzugehen.",
+    "_ai": true
+  },
+  "buddy_new_node__sarkasper": {
+    "value": "Neuer Node: {name}. Neues Gesicht. Gib ihm einen Tag. Klick zum Ansehen.",
+    "_ai": true
+  },
+  "buddy_radio_disconnected__sarkasper": {
+    "value": "Das Funkgerät ist weg. Ernsthaft? Erst das Kabel prüfen. Klick für die Funkeinstellungen.",
+    "_ai": true
+  },
+  "buddy_radio_connected__sarkasper": {
+    "value": "Funkgerät ist wieder da. Wir reden nicht mehr darüber.",
+    "_ai": true
+  },
+  "buddy_send_failed__sarkasper": {
+    "value": "Keine Bestätigung von {name}. Funk behält seine Geheimnisse. Klick, um den Chat zu öffnen.",
+    "_ai": true
+  },
+  "buddy_update_app__sarkasper": {
+    "value": "Eine neue RTFM-EV-Version ist da. Neues, zu dem man eine Meinung haben kann. Klick für die Details.",
+    "_ai": true
+  },
+  "buddy_battery_own__sarkasper": {
+    "value": "Akku bei {pct}%. Aus Höflichkeit lädt er sich nicht selbst.",
+    "_ai": true
+  },
+  "buddy_quiet_summary__sarkasper": {
+    "value": "Du hast verpasst: {items}. Nichts Dringendes, ich habe nachgesehen. Klick, um sie zu sehen.",
+    "_ai": true
+  },
+  "buddy_excuse_1__sarkasper": {
+    "value": "Ich war weg? Hat keiner gemerkt. Interessant.",
+    "_ai": true
+  },
+  "buddy_excuse_2__sarkasper": {
+    "value": "Ich habe mir eine besser gestaltete Seite angesehen.",
+    "_ai": true
+  },
+  "buddy_excuse_3__sarkasper": {
+    "value": "Ich habe nachgesehen, wie das auf dem Analyzer aussieht.",
+    "_ai": true
+  },
+  "buddy_excuse_4__sarkasper": {
+    "value": "Ich habe im Kopf ein Label umformuliert.",
+    "_ai": true
+  },
+  "buddy_excuse_5__sarkasper": {
+    "value": "Die Abstände da drüben haben mich gebraucht.",
+    "_ai": true
+  },
+  "buddy_excuse_6__sarkasper": {
+    "value": "Ich bin wieder da. Versuch, deine Freude zu zügeln.",
+    "_ai": true
+  },
+  "buddy_dm__richard": {
+    "value": "Direktnachricht von {name}. An dich, nicht an stdout. Klick, um sie zu lesen.",
+    "_ai": true
+  },
+  "buddy_mention__richard": {
+    "value": "{name} erwähnt dich in {channel}. Klick, um zu der Zeile zu springen.",
+    "_ai": true
+  },
+  "buddy_new_node__richard": {
+    "value": "Neuer Node: {name}. Zur Liste hinzugefügt. Ich führe Listen. Klick zum Ansehen.",
+    "_ai": true
+  },
+  "buddy_radio_disconnected__richard": {
+    "value": "Das Funkgerät ist weg. Device not found. Port prüfen. Klick für die Funkeinstellungen.",
+    "_ai": true
+  },
+  "buddy_radio_connected__richard": {
+    "value": "Funkgerät ist wieder da. Ohne Neustart verbunden. So gehört es sich.",
+    "_ai": true
+  },
+  "buddy_send_failed__richard": {
+    "value": "Keine Bestätigung von {name}. Auch kein Fehler. Funk gibt nichts zurück. Klick, um den Chat zu öffnen.",
+    "_ai": true
+  },
+  "buddy_update_app__richard": {
+    "value": "Eine neue RTFM-EV-Version ist da. Erst der Changelog. Immer erst der Changelog. Klick für die Details.",
+    "_ai": true
+  },
+  "buddy_battery_own__richard": {
+    "value": "Akku bei {pct}%. Uptime ist eine Entscheidung.",
+    "_ai": true
+  },
+  "buddy_quiet_summary__richard": {
+    "value": "Während du weg warst: {items}. Nichts in Rot. Klick, um sie zu sehen.",
+    "_ai": true
+  },
+  "buddy_excuse_1__richard": {
+    "value": "Ich habe ein Log verfolgt.",
+    "_ai": true
+  },
+  "buddy_excuse_2__richard": {
+    "value": "Ein Spam-Node hat gezickt. Erledigt.",
+    "_ai": true
+  },
+  "buddy_excuse_3__richard": {
+    "value": "Da hat etwas kompiliert. Ich habe zugesehen.",
+    "_ai": true
+  },
+  "buddy_excuse_4__richard": {
+    "value": "Ich habe die Tasse nachgefüllt. Prioritäten.",
+    "_ai": true
+  },
+  "buddy_excuse_5__richard": {
+    "value": "cron hat gerufen.",
+    "_ai": true
+  },
+  "buddy_excuse_6__richard": {
+    "value": "Ich war nur im Leerlauf. Technisch gesehen war ich nie weg.",
+    "_ai": true
+  },
+  "buddy_tip_manual__elektrovodka": {
+    "value": "Du hast das Handbuch geöffnet. Von selbst. Ich bin fast gerührt.",
+    "_ai": true
+  },
+  "buddy_tip_settings__elektrovodka": {
+    "value": "Einstellungen. Jedes Etikett sagt, wo gespeichert wird: Dieser Browser, Server oder Funkgerät. Lies sie zuerst.",
+    "_ai": true
+  },
+  "buddy_tip_raw__sarkasper": {
+    "value": "Pakete: Live-Feed, Verlauf und der Analyzer, je ein Tab. Ja, das ist viel Hex. Nein, schöner wird es nicht.",
+    "_ai": true
+  },
+  "buddy_tip_visualizer__sarkasper": {
+    "value": "Der Mesh Visualizer: wer mit wem verbunden ist. Endlich etwas zum Anschauen.",
+    "_ai": true
+  },
+  "buddy_tip_lan_scan__richard": {
+    "value": "Netzwerk-Scan sucht MeshCore-Geräte in deinem LAN. Das Funkgerät bleibt außen vor. Wie nmap, nur höflich.",
+    "_ai": true
+  },
+  "buddy_tip_performance__richard": {
+    "value": "Leistung: CPU, Speicher, Event Loop, Hintergrundaufgaben. Es ist top, nur für RTFM-EV.",
+    "_ai": true
+  },
+  "contacts_page_blocked_toggle": {
+    "value": "Blockiert ({count})",
+    "_ai": true
+  },
+  "contacts_page_col_blocked_by": {
+    "value": "Blockiert über",
+    "_ai": true
+  },
+  "contacts_page_blocked_reason_key": {
+    "value": "Schlüssel",
+    "_ai": true
+  },
+  "contacts_page_blocked_reason_name": null,
+  "contacts_page_blocked_reason_both": {
+    "value": "Schlüssel und Name",
+    "_ai": true
+  },
+  "contacts_page_blocked_by_key": {
+    "value": "Über den Schlüssel blockiert",
+    "_ai": true
+  },
+  "contacts_page_blocked_by_name": {
+    "value": "Über den Namen blockiert",
+    "_ai": true
+  },
+  "contacts_page_blocked_by_both": {
+    "value": "Über Schlüssel und Namen blockiert",
+    "_ai": true
+  },
+  "contacts_page_unblock_row": {
+    "value": "Blockierung von {name} aufheben",
+    "_ai": true
+  },
+  "contacts_page_unblock_name_hint": {
+    "value": "Gibt auch den Namen „{name}“ für alle frei, die ihn verwenden",
+    "_ai": true
+  },
+  "contacts_page_blocked_none": {
+    "value": "Keine Kontakte sind blockiert.",
+    "_ai": true
+  },
+  "contacts_page_blocked_unmatched": {
+    "plural": {
+      "one": "{count} blockierter Name oder Schlüssel gehört zu keinem Kontakt.",
+      "other": "{count} blockierte Namen oder Schlüssel gehören zu keinem Kontakt."
+    },
+    "_ai": true
+  },
+  "contacts_page_blocked_unmatched_button": {
+    "value": "Blockierliste anzeigen",
+    "_ai": true
+  },
+  "contacts_page_groups_button": {
+    "value": "Gruppen bearbeiten",
+    "_ai": true
+  },
+  "contacts_page_groups_title": {
+    "value": "Kontaktgruppen",
+    "_ai": true
+  },
+  "contacts_page_groups_desc": {
+    "value": "Gruppen umbenennen oder löschen. Beim Löschen einer Gruppe wird nie ein Kontakt oder Kanal gelöscht.",
+    "_ai": true
+  },
+  "contacts_page_groups_empty": {
+    "value": "Noch keine Gruppen. Lege eine auf der Infoseite eines Kontakts an.",
+    "_ai": true
+  },
+  "contacts_page_groups_members": {
+    "value": "Kontakte: {contacts} · Kanäle: {channels}",
+    "_ai": true
+  },
+  "contact_group_name_required": {
+    "value": "Gib einen Gruppennamen ein.",
+    "_ai": true
+  },
+  "contact_group_exists": {
+    "value": "Eine Gruppe namens „{name}“ gibt es bereits.",
+    "_ai": true
+  },
+  "contact_group_merge_title": {
+    "value": "Gruppen zusammenführen?",
+    "_ai": true
+  },
+  "contact_group_merge_desc": {
+    "value": "Eine Gruppe namens „{into}“ gibt es bereits. Kontakte und Kanäle von „{from}“ dorthin verschieben und „{from}“ entfernen? Das lässt sich nicht rückgängig machen.",
+    "_ai": true
+  },
+  "contact_group_merge_confirm": {
+    "value": "Zusammenführen",
+    "_ai": true
+  },
+  "contact_blocked_by_key": {
+    "value": "Über den Schlüssel blockiert.",
+    "_ai": true
+  },
+  "contact_blocked_by_name": {
+    "value": "Blockiert, weil der Name „{name}“ blockiert ist.",
+    "_ai": true
+  },
+  "contact_blocked_by_both": {
+    "value": "Über den Schlüssel und den Namen „{name}“ blockiert.",
+    "_ai": true
+  },
+  "contact_blocked_effect": {
+    "value": "Die Nachrichten sind ausgeblendet, und der Kontakt fehlt in Seitenleiste, Chatliste und Karte.",
+    "_ai": true
+  },
+  "contact_blocked_lifted": {
+    "value": "Nicht mehr blockiert.",
     "_ai": true
   }
 }

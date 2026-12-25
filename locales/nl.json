@@ -488,10 +488,6 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
-  "nav_tab_more": {
-    "value": "Meer",
-    "_ai": true
-  },
   "nav_expand_sidebar": {
     "value": "Zijbalk uitklappen",
     "_ai": true
@@ -520,6 +516,22 @@
     "value": "Favoriete sensoren",
     "_ai": true,
     "_stale": true
+  },
+  "nav_favorite_tools": {
+    "value": "Favoriete hulpmiddelen",
+    "_ai": true
+  },
+  "nav_favorite_tools_empty": {
+    "value": "Nog geen favoriete hulpmiddelen. Gebruik de ster naast een hulpmiddel.",
+    "_ai": true
+  },
+  "nav_tool_favorite_add": {
+    "value": "{name} toevoegen aan favorieten",
+    "_ai": true
+  },
+  "nav_tool_favorite_remove": {
+    "value": "{name} verwijderen uit favorieten",
+    "_ai": true
   },
   "nav_favorites_order": {
     "value": "Favorietenvolgorde",
@@ -3627,6 +3639,66 @@
     "value": "> {threshold} flood-adverts",
     "_ai": true
   },
+  "mesh_health_ingest_heading": {
+    "value": "Ontvangstlimieten",
+    "_ai": true
+  },
+  "mesh_health_ingest_since": {
+    "value": "geteld sinds {time}",
+    "_ai": true
+  },
+  "mesh_health_ingest_new_contacts": {
+    "value": "Nieuwe contacten, laatste uur",
+    "_ai": true
+  },
+  "mesh_health_ingest_limit_sub": {
+    "value": "limiet {limit} per uur",
+    "_ai": true
+  },
+  "mesh_health_ingest_no_limit_sub": {
+    "value": "geen limiet ingesteld",
+    "_ai": true
+  },
+  "mesh_health_ingest_skipped": {
+    "value": "Nieuwe nodes niet toegevoegd",
+    "_ai": true
+  },
+  "mesh_health_ingest_skipped_sub": {
+    "value": "{count} in het laatste uur",
+    "_ai": true
+  },
+  "mesh_health_ingest_adverts": {
+    "value": "Adverts overgeslagen",
+    "_ai": true
+  },
+  "mesh_health_ingest_adverts_sub": {
+    "value": "{older} ouder, {repeated} herhaald",
+    "_ai": true
+  },
+  "mesh_health_ingest_routes": {
+    "value": "Route-updates overgeslagen",
+    "_ai": true
+  },
+  "mesh_health_ingest_routes_sub": {
+    "value": "herhaald, of over een werkende route",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan": {
+    "value": "Zoeken naar oude berichten",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan_value": {
+    "value": "{count} wachtend",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan_paused_sub": {
+    "value": "gepauzeerd: veel nieuwe contacten",
+    "_ai": true
+  },
+  "mesh_health_ingest_scan_runs_sub": {
+    "value": "{count} zoekrondes gedaan",
+    "_ai": true
+  },
   "mesh_health_stat_medium_alerts_label": {
     "value": "GEMIDDELDE meldingen",
     "_ai": true
@@ -4414,6 +4486,10 @@
     "_ai": true,
     "_stale": true
   },
+  "status_radio_details": {
+    "value": "Radiostatus",
+    "_ai": true
+  },
   "status_radio_ok": {
     "value": "Radio OK",
     "_ai": true,
@@ -5038,7 +5114,27 @@
     "_ai": true
   },
   "settings_chat_url_previews_desc": {
-    "value": "Toon een voorbeeld voor links. De server haalt de gelinkte pagina op om het te maken.",
+    "value": "Bied een voorbeeld aan onder links. Er wordt niets opgehaald tot je op Toon voorbeeld drukt. De server haalt dan de gelinkte pagina en de afbeelding op.",
+    "_ai": true
+  },
+  "settings_chat_url_previews_sites": {
+    "value": "Sites waarvan voorbeelden vanzelf laden (deze browser):",
+    "_ai": true
+  },
+  "settings_chat_url_previews_remove": {
+    "value": "{site} verwijderen",
+    "_ai": true
+  },
+  "link_preview_show": {
+    "value": "Toon voorbeeld",
+    "_ai": true
+  },
+  "link_preview_always": {
+    "value": "Altijd voor {site}",
+    "_ai": true
+  },
+  "link_preview_unavailable": {
+    "value": "Geen voorbeeld voor deze link",
     "_ai": true
   },
   "settings_chat_parse_pubkeys_label": {
@@ -5994,6 +6090,30 @@
   },
   "contact_forget_route": {
     "value": "Route vergeten",
+    "_ai": true
+  },
+  "contact_advert_clock_title": {
+    "value": "Adverts van deze node worden overgeslagen",
+    "_ai": true
+  },
+  "contact_advert_clock_desc": {
+    "value": "De adverts dragen een oudere tijd ({stale}) dan een die eerder is ontvangen ({newest}), dus ze veranderen hier niets. Dat gebeurt wanneer de klok van de node is teruggezet, bijvoorbeeld na een herstart. Overgeslagen: {count}, laatst om {when}.",
+    "_ai": true
+  },
+  "contact_advert_clock_reset": {
+    "value": "Adverts weer accepteren",
+    "_ai": true
+  },
+  "contact_advert_clock_reset_hint": {
+    "value": "Vergeet de opgeslagen tijd. De volgende advert wordt overgenomen, welke tijd die ook draagt.",
+    "_ai": true
+  },
+  "contact_advert_clock_reset_done": {
+    "value": "Opgeslagen adverttijd gewist",
+    "_ai": true
+  },
+  "contact_advert_clock_reset_error": {
+    "value": "Opgeslagen adverttijd wissen is mislukt",
     "_ai": true
   },
   "contact_forget_route_hint": {
@@ -8432,6 +8552,90 @@
     "value": "Er is een update beschikbaar",
     "_ai": true
   },
+  "shared_settings_heading": {
+    "value": "Hetzelfde op al je apparaten",
+    "_ai": true
+  },
+  "shared_settings_intro": {
+    "value": "Thema, CRT-effecten, kaartkleur, winter, geluiden en het maatje worden gedeeld door elke browser die deze app opent. Vink bij een ervan \"Alleen dit apparaat\" aan om hier iets anders te houden.",
+    "_ai": true
+  },
+  "shared_settings_this_device": {
+    "value": "Alleen dit apparaat",
+    "_ai": true
+  },
+  "shared_settings_this_device_aria": {
+    "value": "Alleen dit apparaat: {setting}",
+    "_ai": true
+  },
+  "shared_settings_following_hint": {
+    "value": "Volgt de instelling die al je browsers delen. Vink aan om in deze browser een eigen keuze te houden.",
+    "_ai": true
+  },
+  "shared_settings_own_hint": {
+    "value": "Deze browser houdt een eigen keuze. Vink uit om de instelling te volgen die al je browsers delen.",
+    "_ai": true
+  },
+  "shared_settings_status_follows": {
+    "value": "Deze browser volgt de gedeelde instellingen.",
+    "_ai": true
+  },
+  "shared_settings_status_own": {
+    "value": "Deze browser heeft een eigen keuze voor: {settings}.",
+    "_ai": true
+  },
+  "shared_settings_use_everywhere": {
+    "value": "Deze instellingen op al mijn apparaten gebruiken",
+    "_ai": true
+  },
+  "shared_settings_follow_here": {
+    "value": "Hier de gedeelde instellingen volgen",
+    "_ai": true
+  },
+  "shared_settings_actions_hint": {
+    "value": "Een browser met een eigen keuze houdt die tot je daar de gedeelde instellingen volgt. Wat nog niemand deelt, komt van deze browser.",
+    "_ai": true
+  },
+  "shared_settings_name_theme": {
+    "value": "Thema",
+    "_ai": true
+  },
+  "shared_settings_name_crt": {
+    "value": "CRT-effecten",
+    "_ai": true
+  },
+  "shared_settings_name_map_tint": {
+    "value": "Kaartkleur",
+    "_ai": true
+  },
+  "shared_settings_name_sounds": {
+    "value": "Geluiden",
+    "_ai": true
+  },
+  "shared_settings_name_buddy": {
+    "value": "Maatje",
+    "_ai": true
+  },
+  "shared_settings_ask_title": {
+    "value": "Op al je apparaten dezelfde instellingen volgen?",
+    "_ai": true
+  },
+  "shared_settings_ask_text": {
+    "value": "Thema, CRT-effecten, kaartkleur, winter, geluiden en het maatje kunnen nu in elke browser hetzelfde zijn. Deze browser heeft nog zijn eigen keuzes van voor de update.\n\nAls hij volgt, geldt wat je net veranderde voor elke browser die volgt, en neemt deze browser over wat een andere al deelt.\n\nJe kunt dit later wijzigen onder Instellingen > Weergave en toegankelijkheid.",
+    "_ai": true
+  },
+  "shared_settings_ask_follow": {
+    "value": "Vanaf nu volgen",
+    "_ai": true
+  },
+  "shared_settings_ask_keep": {
+    "value": "Deze browser laten zoals hij is",
+    "_ai": true
+  },
+  "settings_per_screen_note": {
+    "value": "Alleen in deze browser bewaard, want het hangt af van het scherm dat je gebruikt. Het volgt de gedeelde instellingen niet.",
+    "_ai": true
+  },
   "settings_theme_legend": {
     "value": "Kleurthema",
     "_ai": true
@@ -8955,7 +9159,7 @@
     "_ai": true
   },
   "settings_font_size_description": {
-    "value": "Schaalt de typografie van de app alleen voor deze browser. De schuifregelaar beweegt in stappen van 5%; het invoerveld accepteert elke waarde van 25% tot 400%.",
+    "value": "Schaalt de typografie van de app. De schuifregelaar beweegt in stappen van 5%; het invoerveld accepteert elke waarde van 25% tot 400%.",
     "_ai": true
   },
   "settings_accessibility_heading": {
@@ -8984,9 +9188,8 @@
     "_ai": true
   },
   "settings_cvd_mode_help": {
-    "value": "Vervangt status-, kaart- en grafiekkleuren door kleuren die dit type kleurenzien uit elkaar kan houden. Werkt met elk thema, alleen voor deze browser.",
-    "_ai": true,
-    "_stale": true
+    "value": "Vervangt status-, kaart- en grafiekkleuren door kleuren die dit type kleurenzien uit elkaar kan houden. Werkt met elk thema.",
+    "_ai": true
   },
   "settings_reading_font_label": {
     "value": "Leeslettertype",
@@ -10440,6 +10643,26 @@
     "value": "Indien ingeschakeld, probeert de server automatisch opgeslagen DM-pakketten te ontsleutelen wanneer een nieuw contact een advertentie verstuurt. Dit kan korte vertragingen veroorzaken bij grote pakketachterstanden.",
     "_ai": true,
     "_stale": true
+  },
+  "settings_db_new_contacts_heading": {
+    "value": "Nieuwe contacten",
+    "_ai": true
+  },
+  "settings_db_new_contacts_limit_label": {
+    "value": "Nieuwe contacten uit adverts per uur",
+    "_ai": true
+  },
+  "settings_db_new_contacts_limit_desc": {
+    "value": "Uit ontvangen adverts worden per uur hooguit zoveel nieuwe contacten gemaakt. Een node die wordt overgeslagen, komt erbij zodra een latere advert van die node binnenkomt. Contacten die je al hebt worden altijd bijgewerkt. 0 betekent geen limiet. Mesh Health toont de teller op het tabblad Adverts.",
+    "_ai": true
+  },
+  "settings_db_contact_cleanup_label": {
+    "value": "Ongebruikte contacten verwijderen die 30 dagen niet gehoord zijn",
+    "_ai": true
+  },
+  "settings_db_contact_cleanup_desc": {
+    "value": "Standaard uit. Loopt mee met het opschonen van bewaartermijnen. Een contact wordt alleen verwijderd als het 30 dagen niet gehoord is en niets laat zien dat je het gebruikt hebt: het is geen favoriet, heeft geen bericht in een van beide richtingen, geen bijnaam, notities, eigenaar, handmatige locatie, accu-, voedings- of vaartuiggegevens, geen routeoverride of vastgehouden route, staat niet op de radio en is niet vastgezet, heeft geen rechten en wordt niet genoemd in een botlijst, nodebewaking, fleet, sensor, SNMP, dashboard of andere instelling. Wat over de node is waargenomen gaat mee weg; berichten worden nooit verwijderd. Een latere advert voegt de node weer toe als nieuw contact.",
+    "_ai": true
   },
   "settings_db_toast_invalid_retention_title": {
     "value": "Ongeldig aantal bewaardagen",
@@ -16677,6 +16900,46 @@
   },
   "map_external_nodes_hint": {
     "value": "Nodes uit een externe lijst. Zet de bron aan en synchroniseer hem in Instellingen > Kaart en locatie.",
+    "_ai": true
+  },
+  "map_chip_nodes": null,
+  "map_chip_positions": {
+    "value": "Posities",
+    "_ai": true
+  },
+  "map_chip_positions_hint": {
+    "value": "Posities die mensen en trackers over het mesh hebben gestuurd.",
+    "_ai": true
+  },
+  "map_chip_packets": {
+    "value": "Live pakketten",
+    "_ai": true
+  },
+  "map_chip_options": {
+    "value": "Opties voor {layer}",
+    "_ai": true
+  },
+  "map_sheet_conversation": {
+    "value": "Gesprek openen",
+    "_ai": true
+  },
+  "map_filters_on": {
+    "plural": {
+      "one": "{count} filter aan",
+      "other": "{count} filters aan"
+    },
+    "_ai": true
+  },
+  "map_filters_clear": {
+    "value": "Wissen",
+    "_ai": true
+  },
+  "map_share": {
+    "value": "Kaart delen",
+    "_ai": true
+  },
+  "map_discover_needs_live_packets": {
+    "value": "Werkt alleen als Live pakketten aan staat.",
     "_ai": true
   },
   "map_group_active": {
@@ -25586,7 +25849,7 @@
     "_ai": true
   },
   "settings_host_repeater_filter_paths_desc": {
-    "value": "Drop floods die zijn doorgegeven door een repeater waarvan de ID met een van deze begint (2-8 hex-tekens, max 8). Een prefix die langer is dan de hops in het pakket matcht een 2- of 3-byte hop op de bytes die erin staan, dus A1B2C3 matcht ook hop A1B2. Hij matcht nooit een 1-byte hop: gebruik daarvoor A1, dat ook andere repeaters met hetzelfde begin vangt.",
+    "value": "Drop floods die zijn doorgegeven door een repeater waarvan de ID met een van deze begint (2-8 hex-tekens, max 16). Een prefix die langer is dan de hops in het pakket matcht een 2- of 3-byte hop op de bytes die erin staan, dus A1B2C3 matcht ook hop A1B2. Hij matcht nooit een 1-byte hop: gebruik daarvoor A1, dat ook andere repeaters met hetzelfde begin vangt.",
     "_ai": true
   },
   "settings_host_repeater_filter_path_placeholder": {
@@ -25814,6 +26077,179 @@
     "value": "Leeftijdslimiet inactief: de klok is niet ingesteld",
     "_ai": true
   },
+  "settings_host_repeater_filter_path_first": {
+    "value": "Geblokkeerde prefixen zoeken op",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_0": {
+    "value": "elke hop",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_1": {
+    "value": "alleen de eerste hop",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_2": {
+    "value": "de eerste 2 hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_3": {
+    "value": "de eerste 3 hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_path_first_desc": {
+    "value": "Elke hop dropt alles wat een repeater uit de lijst heeft doorgegeven. De eerste hops droppen alleen wat daar het mesh binnenkwam; pakketten die hij later alleen doorgaf, gaan nog wel door.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_more_heading": {
+    "value": "Meer controles",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_more_on": {
+    "value": "{count} aan",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_loop_check": {
+    "value": "Loopcontrole",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_loop_check_desc": {
+    "value": "Drop floods waarvan het pad dezelfde repeater-hash van 2 of 3 bytes twee keer bevat. Dit staat los van de loopdetectie hierboven, die alleen naar deze repeater zelf zoekt.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_time": {
+    "value": "Controle van de adverttijd",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_time_desc": {
+    "value": "Drop een flood-advert die niet nieuwer is dan de laatst doorgestuurde van dezelfde node, of die te ver vooruit is gedateerd.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_skew_minutes": {
+    "value": "Hoe ver vooruit een advert gedateerd mag zijn (minuten)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_advert_skew_minutes_desc": {
+    "value": "1-10080, standaard 60. Alleen gebruikt zolang de klok van deze server is ingesteld.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_heading": {
+    "value": "Hoplimiet zonder regio",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_desc": {
+    "value": "Een tweede, meestal lagere, hoplimiet per pakkettype voor floods zonder regio. Floods met zoveel hops of meer worden gedropt (0 dropt ze allemaal); floods met een regio houden de limiet uit de tabel hierboven.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_from": {
+    "value": "gedropt vanaf {hops} hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_type": {
+    "value": "Pakkettype voor de limiet zonder regio",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_unscoped_hops": {
+    "value": "Max hops zonder regio",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_heading": {
+    "value": "Kanaal-whitelist",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_enabled": {
+    "value": "Alleen kanalen uit de lijst doorsturen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_enabled_desc": {
+    "value": "Groepsberichten en groepsdata op elk ander kanaal worden gedropt, ook Public tenzij je het in de lijst zet. Een lege lijst heeft geen effect. Directe berichten, adverts en andere pakketten blijven ongemoeid. Geblokkeerde kanalen worden eerst gecontroleerd. Max 16.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_add_name": {
+    "value": "Kanaal toestaan",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_add_hash": {
+    "value": "Hash toestaan",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit": {
+    "value": "Daglimiet voor andere kanalen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit_desc": {
+    "value": "Pakketten per dag die een kanaal buiten de lijst nog mag sturen (0-9999, 0 = geen). Geteld per hash-byte, die kanalen kunnen delen. Een kanaal dat erover gaat, blijft ook de volgende dag geblokkeerd.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit_hour": {
+    "value": "Uur van de dagelijkse controle (UTC)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_whitelist_limit_hour_desc": {
+    "value": "0-23. Op dit uur beginnen de tellingen opnieuw.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_loop": null,
+  "settings_host_repeater_filter_stats_unscoped": {
+    "value": "Te veel hops zonder regio: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_path_later": {
+    "value": "Geblokkeerde prefix na de eerste hops, doorgestuurd: {count}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_advert_time": {
+    "value": "Adverttijd: {replay} niet nieuwer, {future} te ver vooruit",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_whitelist_empty": {
+    "value": "De kanaal-whitelist staat aan maar is leeg en heeft dus geen effect",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit": {
+    "value": "Andere kanalen ({limit} per dag): {passed} doorgelaten, {over} erover, {blocked} nu geblokkeerd.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_next": {
+    "value": "Volgende controle over ongeveer {hours} u.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_list": {
+    "value": "Vandaag per hash: {list}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_over": {
+    "value": "over de limiet",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_held": {
+    "value": "sinds gisteren geblokkeerd",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_limit_reset": {
+    "value": "Dagtellingen wissen",
+    "_ai": true
+  },
+  "settings_host_repeater_stats_hour_budget": {
+    "value": "Geteld voor deze band in het laatste uur: {used} van {budget}",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_loop": {
+    "value": "Filter: loop in het pad",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_unscoped": {
+    "value": "Filter: te veel hops zonder regio",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_advert_time": {
+    "value": "Filter: adverttijd",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_whitelist": {
+    "value": "Filter: kanaal niet op de whitelist",
+    "_ai": true
+  },
   "settings_host_repeater_neighbors_stats": {
     "value": "Buren: {count}",
     "_ai": true,
@@ -25933,7 +26369,7 @@
     "_ai": true
   },
   "settings_host_repeater_template_loop": {
-    "value": "de loopcontrole (floods in een loop worden hier niet weggegooid)",
+    "value": "Gemeten zonder de loopcontrole die dit sjabloon ook aanzet.",
     "_ai": true
   },
   "settings_host_repeater_template_dryrun": {
@@ -26057,6 +26493,42 @@
   },
   "settings_buddy_description": {
     "value": "Een bureaubladassistent die je vertelt over nieuwe nodes, lege batterijen, berichten en updates. Sleep hem waar je wilt, klik erop voor een menu, dubbelklik voor een kunstje, rechtsklik om hem weg te sturen tot je herlaadt. Clippy staat standaard aan met het Windows 95-thema; andere thema's beginnen met Uit.",
+    "_ai": true
+  },
+  "settings_buddy_size_label": {
+    "value": "Grootte",
+    "_ai": true
+  },
+  "settings_buddy_size_small": {
+    "value": "Klein",
+    "_ai": true
+  },
+  "settings_buddy_size_normal": {
+    "value": "Normaal",
+    "_ai": true
+  },
+  "settings_buddy_size_large": {
+    "value": "Groot",
+    "_ai": true
+  },
+  "settings_buddy_motion_label": {
+    "value": "Beweging",
+    "_ai": true
+  },
+  "settings_buddy_motion_system": {
+    "value": "Systeem volgen",
+    "_ai": true
+  },
+  "settings_buddy_motion_full": {
+    "value": "Altijd bewegen",
+    "_ai": true
+  },
+  "settings_buddy_motion_calm": {
+    "value": "Rustig",
+    "_ai": true
+  },
+  "settings_buddy_motion_description": {
+    "value": "Systeem volgen: het maatje blijft rustig als je systeem om minder beweging vraagt. Een rustig maatje staat stil, loopt niet en houdt zijn mond dicht; de tekst komt wel.",
     "_ai": true
   },
   "settings_buddy_battery_threshold_label": {
@@ -26339,7 +26811,7 @@
     "_ai": true
   },
   "buddy_tour_radio_text": {
-    "value": "Hier zie je of je radio verbonden is. Valt de verbinding weg, dan verschijnt ernaast een knop om opnieuw te verbinden.",
+    "value": "Hier zie je of je radio verbonden is. Valt de verbinding weg, dan verschijnt ernaast een knop om opnieuw te verbinden. Op een telefoon met een MCEU-thema tik je erop voor de batterij en die knop.",
     "_ai": true
   },
   "buddy_tour_sidebar_title": {
@@ -26347,7 +26819,7 @@
     "_ai": true
   },
   "buddy_tour_sidebar_text": {
-    "value": "Voeg hier een kanaal of contact toe. Het zoekveld er direct onder filtert de lijst. Op een telefoon zit de lijst achter de menuknop of het tabblad Chats.",
+    "value": "Voeg hier een kanaal of contact toe. Het zoekveld er direct onder filtert de lijst. Op een telefoon zit de lijst achter de menuknop.",
     "_ai": true
   },
   "buddy_tour_sidebar_rail_text": {
@@ -26396,7 +26868,7 @@
     "_ai": true
   },
   "buddy_tour_tools_text": {
-    "value": "Onder Hulpmiddelen vind je de andere pagina’s, zoals Mijn node, Meshgezondheid, Pakketten, Trace en Berichten zoeken. Op een telefoon zitten ze achter de menuknop of het tabblad Meer.",
+    "value": "Onder Hulpmiddelen vind je de andere pagina’s, zoals Mijn node, Meshgezondheid, Pakketten, Trace en Berichten zoeken. Op een telefoon zitten ze achter de menuknop. De ster aan het eind van een hulpmiddel zet het bij je favorieten; op een aanraakscherm houd je het hulpmiddel ingedrukt.",
     "_ai": true
   },
   "buddy_tour_my_node_title": {
@@ -26420,7 +26892,7 @@
     "_ai": true
   },
   "buddy_tour_appearance_text": {
-    "value": "Hiermee open je de thema-instellingen. Het taalmenu zit er direct naast. Op een telefoon vind je ze onder het tabblad Meer.",
+    "value": "Hiermee open je de thema-instellingen. Het taalmenu zit er direct naast. Op een telefoon met een MCEU-thema staan ze allebei onderaan het menu.",
     "_ai": true
   },
   "buddy_tour_guide_title": {
@@ -28029,9 +28501,20 @@
     "_ai": true
   },
   "spam_show_more": {
-    "value": "Meer tonen",
+    "value": "Meer tonen ({count})",
     "_ai": true
   },
+  "spam_group_hop": null,
+  "spam_group_suffix": null,
+  "spam_group_text": {
+    "value": "Teksten",
+    "_ai": true
+  },
+  "spam_group_words": {
+    "value": "Berichten met al deze woorden",
+    "_ai": true
+  },
+  "spam_group_links": null,
   "spam_reason_campaign": {
     "value": "Verstuurd onder {senders} verschillende namen",
     "_ai": true
@@ -28946,6 +29429,18 @@
     "value": "Alles wat erlangs komt houdt ook bekende mensen tegen, en elke repeater met dezelfde korte code. Geleerde routes vangen nooit een spammer wiens route telkens verandert.",
     "_ai": true
   },
+  "spam_set_mark_hop_catches_label": {
+    "value": "Markeer in de chat als spam wat een repeaterblokkade tegenhoudt",
+    "_ai": true
+  },
+  "spam_set_mark_hop_catches_help": {
+    "value": "Een repeaterblokkade zorgt er alleen voor dat je repeater berichten niet doorstuurt: in je eigen chat verschijnen ze nog. Met dit aan krijgen nieuwe berichten die zo'n blokkade tegenhoudt ook de markering Spam, en Spam verbergen verbergt ze. Vertrouwde namen en toegestane teksten worden niet gemarkeerd.",
+    "_ai": true
+  },
+  "spam_set_mark_hop_catches_risk": {
+    "value": "Een repeater draagt berichten van veel mensen. Met Spam verbergen aan zie je echte berichten die een repeaterblokkade tegenhoudt niet meer. Ze blijven staan onder Mogelijk echt, tegengehouden.",
+    "_ai": true
+  },
   "spam_set_hop_random_senders_label": {
     "value": "Willekeurig ogende namen voor blokkeren",
     "_ai": true
@@ -29582,10 +30077,6 @@
     "value": "Vergeten",
     "_ai": true
   },
-  "spam_known_more": {
-    "value": "Meer tonen ({count})",
-    "_ai": true
-  },
   "spam_activity_known_added": {
     "value": "{sender} met de hand toegevoegd aan Bekende mensen",
     "_ai": true
@@ -30068,6 +30559,577 @@
     "_ai": true,
     "_stale": true
   },
+  "nav_lan_observers": {
+    "value": "LAN-observers",
+    "_ai": true
+  },
+  "common_loading_lan_observers": {
+    "value": "LAN-observers laden...",
+    "_ai": true
+  },
+  "buddy_tip_lan_observers": {
+    "value": "LAN-observers toont wat de observers op je eigen netwerk melden. RTFM-EV leest alleen mee: er gaat niets terug naar de broker of het mesh op.",
+    "_ai": true
+  },
+  "lan_obs_intro": {
+    "value": "Observers op je eigen netwerk, gelezen van je eigen MQTT-broker. RTFM-EV leest alleen: er gaat niets naar de broker of het mesh.",
+    "_ai": true
+  },
+  "lan_obs_link_off": {
+    "value": "Uit",
+    "_ai": true
+  },
+  "lan_obs_link_connecting": {
+    "value": "Verbinden",
+    "_ai": true
+  },
+  "lan_obs_link_connected": {
+    "value": "Verbonden",
+    "_ai": true
+  },
+  "lan_obs_link_error": {
+    "value": "Geen verbinding",
+    "_ai": true
+  },
+  "lan_obs_link_failed": {
+    "value": "Geen verbinding met de broker: {error}. RTFM-EV blijft het proberen.",
+    "_ai": true
+  },
+  "lan_obs_link_event_loop": {
+    "value": "Deze server draait op een Windows-eventloop die geen MQTT kan gebruiken. Start hem met \"--loop none\", zoals de installatiehandleiding beschrijft.",
+    "_ai": true
+  },
+  "lan_obs_nothing_yet": {
+    "value": "Verbonden, maar er is nog niets binnengekomen. Status komt elke 5 minuten. Blijft het zo, controleer dan de regiocode op de observer, het topic-voorvoegsel en of deze login de topics mag lezen: niet elke broker meldt dat.",
+    "_ai": true
+  },
+  "lan_obs_load_failed": {
+    "value": "LAN-observers laden is mislukt: {error}",
+    "_ai": true
+  },
+  "lan_obs_save_failed": {
+    "value": "Niet opgeslagen: {error}",
+    "_ai": true
+  },
+  "lan_obs_broker_button": null,
+  "lan_obs_broker_title": {
+    "value": "Jouw broker",
+    "_ai": true
+  },
+  "lan_obs_broker_help": {
+    "value": "De MQTT-broker op je eigen netwerk waar je observers naartoe sturen. RTFM-EV verbindt er als lezer mee.",
+    "_ai": true
+  },
+  "lan_obs_bridge_warning": {
+    "value": "De broker is van jou. Staat hij ingesteld als bridge die berichten doorgeeft aan een andere broker, dan gebeurt dat buiten RTFM-EV om: het kan dat niet zien of tegenhouden.",
+    "_ai": true
+  },
+  "lan_obs_enabled": {
+    "value": "Observers lezen",
+    "_ai": true
+  },
+  "lan_obs_host": {
+    "value": "Adres",
+    "_ai": true
+  },
+  "lan_obs_host_missing": {
+    "value": "Vul het adres van je broker in om dit aan te zetten.",
+    "_ai": true
+  },
+  "lan_obs_port": {
+    "value": "Poort",
+    "_ai": true
+  },
+  "lan_obs_transport": {
+    "value": "Verbinding",
+    "_ai": true
+  },
+  "lan_obs_username": {
+    "value": "Gebruikersnaam",
+    "_ai": true
+  },
+  "lan_obs_password": {
+    "value": "Wachtwoord",
+    "_ai": true
+  },
+  "lan_obs_password_saved": {
+    "value": "Opgeslagen, leeg laten om te houden",
+    "_ai": true
+  },
+  "lan_obs_password_remove": {
+    "value": "Opgeslagen wachtwoord verwijderen",
+    "_ai": true
+  },
+  "lan_obs_password_removed": {
+    "value": "Het opgeslagen wachtwoord wordt verwijderd als je opslaat.",
+    "_ai": true
+  },
+  "lan_obs_password_again": {
+    "value": "Vul het wachtwoord opnieuw in: het opgeslagen wachtwoord wordt alleen gebruikt voor de broker waarvoor het is ingevuld, met dezelfde beveiliging.",
+    "_ai": true
+  },
+  "lan_obs_tls": {
+    "value": "Versleuteld (TLS)",
+    "_ai": true
+  },
+  "lan_obs_tls_insecure": {
+    "value": "Elk certificaat accepteren",
+    "_ai": true
+  },
+  "lan_obs_tls_off_note": {
+    "value": "Zonder TLS gaan de login en de meldingen onversleuteld over je netwerk.",
+    "_ai": true
+  },
+  "lan_obs_prefix": {
+    "value": "Topic-voorvoegsel",
+    "_ai": true
+  },
+  "lan_obs_prefix_help": {
+    "value": "Gelezen worden {prefix}/<sleutel>/status en config, en packets als dat aan staat, met of zonder regiocode voor de sleutel.",
+    "_ai": true
+  },
+  "lan_obs_ws_path": {
+    "value": "WebSocket-pad",
+    "_ai": true
+  },
+  "lan_obs_history_days": {
+    "value": "Geschiedenis bewaren (dagen)",
+    "_ai": true
+  },
+  "lan_obs_add": {
+    "value": "Observer toevoegen",
+    "_ai": true
+  },
+  "lan_obs_add_title": {
+    "value": "Een observer toevoegen",
+    "_ai": true
+  },
+  "lan_obs_edit_title": {
+    "value": "Observer wijzigen",
+    "_ai": true
+  },
+  "lan_obs_key": {
+    "value": "Publieke sleutel",
+    "_ai": true
+  },
+  "lan_obs_key_help": {
+    "value": "64 tekens, 0-9 en a-f. De sleutel van de radio die RTFM-EV zelf gebruikt wordt geweigerd.",
+    "_ai": true
+  },
+  "lan_obs_color": {
+    "value": "Kleur",
+    "_ai": true
+  },
+  "lan_obs_err_own_radio": {
+    "value": "dit is de radio die RTFM-EV zelf gebruikt",
+    "_ai": true
+  },
+  "lan_obs_err_already_listed": {
+    "value": "deze observer staat al op de lijst",
+    "_ai": true
+  },
+  "lan_obs_err_too_many": {
+    "value": "de lijst is vol",
+    "_ai": true
+  },
+  "lan_obs_empty": {
+    "value": "Nog geen observers op de lijst",
+    "_ai": true
+  },
+  "lan_obs_empty_help": {
+    "value": "Alleen de nodes die je hier toevoegt worden gelezen. Nodes die al naar je broker sturen verschijnen hieronder, klaar om toe te voegen.",
+    "_ai": true
+  },
+  "lan_obs_unlisted_title": {
+    "value": "Ook op je broker",
+    "_ai": true
+  },
+  "lan_obs_unlisted_help": {
+    "value": "Deze nodes sturen naar je broker maar staan niet op de lijst. Alleen hun sleutel is genoteerd; hun meldingen worden niet gelezen.",
+    "_ai": true
+  },
+  "lan_obs_add_node": {
+    "value": "Observer {key} toevoegen",
+    "_ai": true
+  },
+  "lan_obs_state_ok": {
+    "value": "Meldt zich",
+    "_ai": true
+  },
+  "lan_obs_state_waiting": {
+    "value": "Wacht op een bericht",
+    "_ai": true
+  },
+  "lan_obs_state_off": {
+    "value": "Wordt niet gelezen",
+    "_ai": true
+  },
+  "lan_obs_state_silent": {
+    "value": "Stil",
+    "_ai": true
+  },
+  "lan_obs_state_offline": null,
+  "lan_obs_state_own": {
+    "value": "Eigen radio",
+    "_ai": true
+  },
+  "lan_obs_own_note": {
+    "value": "Dit is de radio die RTFM-EV zelf gebruikt. Berichten ervan worden geweigerd, zodat niets dubbel telt.",
+    "_ai": true
+  },
+  "lan_obs_read_this": {
+    "value": "{name} lezen",
+    "_ai": true
+  },
+  "lan_obs_edit": {
+    "value": "{name} wijzigen",
+    "_ai": true
+  },
+  "lan_obs_delete": {
+    "value": "{name} verwijderen",
+    "_ai": true
+  },
+  "lan_obs_delete_confirm": {
+    "value": "Hij gaat van de lijst en de opgeslagen status, instellingen, geschiedenis en pakketten worden gewist.",
+    "_ai": true
+  },
+  "lan_obs_never_seen": {
+    "value": "Nog geen bericht ontvangen.",
+    "_ai": true
+  },
+  "lan_obs_last_message": {
+    "value": "Laatste bericht {ago}",
+    "_ai": true
+  },
+  "lan_obs_reported_at": {
+    "value": "Tijd op de observer in de laatste status: {time}",
+    "_ai": true
+  },
+  "lan_obs_no_clock": {
+    "value": "De observer heeft geen kloktijd; de tijden hier zijn die van deze server.",
+    "_ai": true
+  },
+  "lan_obs_battery": {
+    "value": "Batterij",
+    "_ai": true
+  },
+  "lan_obs_noise_floor": {
+    "value": "Ruisvloer",
+    "_ai": true
+  },
+  "lan_obs_uptime": null,
+  "lan_obs_tx_air": {
+    "value": "Zendtijd",
+    "_ai": true
+  },
+  "lan_obs_rx_air": {
+    "value": "Ontvangsttijd",
+    "_ai": true
+  },
+  "lan_obs_packets": {
+    "value": "Pakketten ontvangen",
+    "_ai": true
+  },
+  "lan_obs_packets_sent": {
+    "value": "{count} verzonden",
+    "_ai": true
+  },
+  "lan_obs_brokers": {
+    "value": "Eigen brokers actief",
+    "_ai": true
+  },
+  "lan_obs_hint_status_off": {
+    "value": "Hij stuurt geen status, dus deze kaart blijft leeg. Aanzetten:",
+    "_ai": true
+  },
+  "lan_obs_hint_packets_off": {
+    "value": "Hij meldt geen pakketten, dus op de pagina Pakketten staat er niets van. Aanzetten:",
+    "_ai": true
+  },
+  "lan_obs_hint_rx_off": {
+    "value": "Hij meldt de pakketten die hij ontvangt niet. Aanzetten:",
+    "_ai": true
+  },
+  "lan_obs_hint_tx_not_on": {
+    "value": "mqtt.tx staat niet aan, dus hij meldt niet alle pakketten die hij zelf verzendt. Aanzetten:",
+    "_ai": true
+  },
+  "lan_obs_hint_slot_filter": {
+    "value": "Slot {slot} geeft maar een deel van de pakkettypen door. Voor alle typen:",
+    "_ai": true
+  },
+  "lan_obs_settings": {
+    "value": "Instellingen van de observer",
+    "_ai": true
+  },
+  "lan_obs_settings_note": {
+    "value": "Alleen lezen. Namen, sleutels en de positie die de observer over zijn eigenaar meestuurt worden niet opgeslagen.",
+    "_ai": true
+  },
+  "lan_obs_no_settings": {
+    "value": "Nog geen instellingen ontvangen. De observer stuurt ze als \"set mqtt.config on\" en \"set mqttN.extras all\" zijn ingesteld, waarbij N het slot van je broker is.",
+    "_ai": true
+  },
+  "lan_obs_no_settings_role": {
+    "value": "Geen instellingen ontvangen. Alleen repeaters sturen ze.",
+    "_ai": true
+  },
+  "lan_obs_set_radio": null,
+  "lan_obs_set_power": {
+    "value": "Zendvermogen",
+    "_ai": true
+  },
+  "lan_obs_set_repeat": {
+    "value": "Herhalen",
+    "_ai": true
+  },
+  "lan_obs_set_slots": {
+    "value": "Brokerslots",
+    "_ai": true
+  },
+  "lan_obs_on": {
+    "value": "aan",
+    "_ai": true
+  },
+  "lan_obs_off": {
+    "value": "uit",
+    "_ai": true
+  },
+  "lan_obs_tx_advert": {
+    "value": "alleen eigen adverts",
+    "_ai": true
+  },
+  "lan_obs_history": {
+    "value": "Geschiedenis",
+    "_ai": true
+  },
+  "lan_obs_history_empty": {
+    "value": "Nog niet genoeg opgeslagen voor een grafiek.",
+    "_ai": true
+  },
+  "lan_obs_history_failed": {
+    "value": "Geschiedenis laden is mislukt.",
+    "_ai": true
+  },
+  "lan_obs_rejected": {
+    "value": "Niet gebruikt sinds de server startte: {counts}",
+    "_ai": true
+  },
+  "lan_obs_ignored": {
+    "value": "Andere berichten op de broker die niet gelezen zijn sinds de server startte: {counts}",
+    "_ai": true
+  },
+  "lan_obs_refusals": {
+    "plural": {
+      "one": "RTFM-EV heeft {count} poging tegengehouden om observergegevens naar buiten te sturen. Er is niets verstuurd, maar dit is een fout: meld het alsjeblieft.",
+      "other": "RTFM-EV heeft {count} pogingen tegengehouden om observergegevens naar buiten te sturen. Er is niets verstuurd, maar dit is een fout: meld het alsjeblieft."
+    },
+    "_ai": true
+  },
+  "lan_obs_reason_other_topic": {
+    "value": "op een ander topic",
+    "_ai": true
+  },
+  "lan_obs_reason_not_listed": {
+    "value": "van nodes die niet op de lijst staan",
+    "_ai": true
+  },
+  "lan_obs_reason_disabled": {
+    "value": "terwijl uitgeschakeld",
+    "_ai": true
+  },
+  "lan_obs_reason_own_radio": {
+    "value": "van je eigen radio",
+    "_ai": true
+  },
+  "lan_obs_reason_retained": {
+    "value": "oud, bewaard door de broker",
+    "_ai": true
+  },
+  "lan_obs_reason_rate_limited": {
+    "value": "te snel verstuurd",
+    "_ai": true
+  },
+  "lan_obs_reason_too_large": {
+    "value": "te groot",
+    "_ai": true
+  },
+  "lan_obs_reason_not_json": {
+    "value": "onleesbaar",
+    "_ai": true
+  },
+  "lan_obs_reason_wrong_origin": {
+    "value": "met een andere afzender erin",
+    "_ai": true
+  },
+  "lan_obs_reason_wrong_field": {
+    "value": "met een onmogelijke waarde",
+    "_ai": true
+  },
+  "lan_obs_reason_queue_full": {
+    "value": "weggelaten, te veel tegelijk",
+    "_ai": true
+  },
+  "lan_obs_reason_refused": {
+    "value": "gestopt door de verzendbewaking",
+    "_ai": true
+  },
+  "lan_obs_reason_error": {
+    "value": "niet opgeslagen door een fout",
+    "_ai": true
+  },
+  "packet_source_label": {
+    "value": "Bron",
+    "_ai": true
+  },
+  "packet_source_radio": {
+    "value": "Mijn radio",
+    "_ai": true
+  },
+  "packet_source_lan": {
+    "value": "LAN-observers",
+    "_ai": true
+  },
+  "packet_source_both": {
+    "value": "Beide",
+    "_ai": true
+  },
+  "lan_pkt_sent": {
+    "value": "verzonden",
+    "_ai": true
+  },
+  "lan_pkt_received": {
+    "value": "ontvangen",
+    "_ai": true
+  },
+  "lan_pkt_also_own": {
+    "value": "Ook mijn radio",
+    "_ai": true
+  },
+  "lan_pkt_also_own_title": {
+    "value": "Je eigen radio ontving dit pakket ook.",
+    "_ai": true
+  },
+  "lan_pkt_reported_title": {
+    "value": "Wanneer de melding binnenkwam. De observer kan het pakket eerder gehoord hebben.",
+    "_ai": true
+  },
+  "lan_pkt_empty": {
+    "value": "Geen pakketten van LAN-observers hier. Zet \"Pakketten lezen\" aan onder Broker op de pagina LAN-observers om ze te lezen. De filters hierboven tellen ook mee.",
+    "_ai": true
+  },
+  "lan_pkt_load_failed": {
+    "value": "Kon de pakketten van de LAN-observers niet laden: {error}",
+    "_ai": true
+  },
+  "lan_pkt_no_export": {
+    "value": "Pakketten van LAN-observers kun je niet selecteren en worden niet geëxporteerd.",
+    "_ai": true
+  },
+  "lan_pkt_loaded_back": {
+    "value": "Geladen tot {own} voor mijn radio en {lan} voor de LAN-observers.",
+    "_ai": true
+  },
+  "lan_pkt_details_title": {
+    "value": "Pakket van een LAN-observer",
+    "_ai": true
+  },
+  "lan_pkt_details_note": {
+    "value": "Gemeld door een observer op je eigen netwerk. Het blijft in RTFM-EV: je kunt het niet verzenden, delen, exporteren of elders opzoeken.",
+    "_ai": true
+  },
+  "lan_pkt_own_yes": {
+    "value": "Je eigen radio ontving dit pakket ook.",
+    "_ai": true
+  },
+  "lan_pkt_own_no": {
+    "value": "Dit pakket staat niet bij de opgeslagen pakketten van je eigen radio.",
+    "_ai": true
+  },
+  "lan_pkt_reported_by": {
+    "value": "Gemeld door",
+    "_ai": true
+  },
+  "lan_pkt_also_reported_by": {
+    "value": "Ook gemeld door",
+    "_ai": true
+  },
+  "lan_pkt_reports_note": {
+    "value": "Observers op je eigen netwerk, langs welke route het pakket daar ook kwam. De tijden zijn wanneer de melding binnenkwam.",
+    "_ai": true
+  },
+  "lan_pkt_col_what": {
+    "value": "Wat",
+    "_ai": true
+  },
+  "lan_pkt_col_hops": null,
+  "lan_pkt_col_reported": {
+    "value": "Gemeld",
+    "_ai": true
+  },
+  "lan_pkt_observer_clock": {
+    "value": "Klok van de observer",
+    "_ai": true
+  },
+  "lan_pkt_no_clock": {
+    "value": "niet ingesteld",
+    "_ai": true
+  },
+  "lan_obs_read_packets": {
+    "value": "Pakketten lezen",
+    "_ai": true
+  },
+  "lan_obs_read_packets_help": {
+    "value": "Bewaar ook de pakketten die je observers horen en verzenden. Je ziet ze op de pagina Pakketten als je daar LAN-observers kiest, en bij je eigen pakketten als \"Ook gemeld door\".",
+    "_ai": true
+  },
+  "lan_obs_packet_days": {
+    "value": "Pakketten bewaren (dagen)",
+    "_ai": true
+  },
+  "lan_obs_packet_max_rows": {
+    "value": "Hoogstens bewaren (meldingen)",
+    "_ai": true
+  },
+  "lan_obs_packets_read": {
+    "plural": {
+      "one": "{count} pakket gelezen sinds de server startte.",
+      "other": "{count} pakketten gelezen sinds de server startte."
+    },
+    "_ai": true
+  },
+  "lan_obs_reason_bad_packet": {
+    "value": "zonder leesbaar pakket",
+    "_ai": true
+  },
+  "lan_obs_reason_wrong_hash": {
+    "value": "met een hash die niet bij het pakket past",
+    "_ai": true
+  },
+  "lan_obs_reason_buffer_full": {
+    "value": "weggelaten, de database kon het niet bijhouden",
+    "_ai": true
+  },
+  "lan_obs_setup_title": {
+    "value": "Een observer instellen",
+    "_ai": true
+  },
+  "lan_obs_setup_slot": {
+    "value": "Geef de observer een vrij brokerslot van het type \"custom\" dat naar je broker wijst. Via USB of de admin-login, met je eigen adres, gebruiker en wachtwoord:",
+    "_ai": true
+  },
+  "lan_obs_setup_iata": {
+    "value": "Er moet een regiocode ingesteld zijn (get mqtt.iata), anders stuurt de observer niets. Status komt elke 5 minuten.",
+    "_ai": true
+  },
+  "lan_obs_setup_psram": {
+    "value": "Een bord zonder PSRAM, zoals de Heltec V3, houdt hooguit twee brokers actief. Zet eerst een van de andere slots op \"none\".",
+    "_ai": true
+  },
+  "lan_obs_setup_login": {
+    "value": "Gebruik voor RTFM-EV een aparte brokerlogin die alleen mag lezen. Dan dwingt de broker het ook af.",
+    "_ai": true
+  },
   "lan_scan_intro": {
     "value": "Vind MeshCore-apparaten op je lokale netwerk. De server controleert elk adres via het netwerk; er gaat niets via de radio.",
     "_ai": true
@@ -30510,6 +31572,10 @@
   },
   "share_msg_kicker_dm": {
     "value": "Privébericht met {name}, {time}",
+    "_ai": true
+  },
+  "share_msg_label_dm": {
+    "value": "Privébericht met {name}",
     "_ai": true
   },
   "share_msg_title": {
@@ -36775,6 +37841,10 @@
     "value": "Je chats zitten achter deze knop: Chats opent de chat die je het laatst open had, met de lijst van al je chats ernaast. Het getal telt je ongelezen berichten.",
     "_ai": true
   },
+  "buddy_tour_conversations_phone_text": {
+    "value": "Deze knop opent je favorieten en je laatste chats. Het getal telt je ongelezen berichten. Alle chats brengt je naar de volledige lijst, in secties die je kunt inklappen.",
+    "_ai": true
+  },
   "settings_chat_list_description": {
     "value": "De kolom heeft een scherm van 1100 px of breder nodig; smallere schermen en telefoons tonen de chats altijd in de zijbalk. Opgeslagen in deze browser.",
     "_ai": true
@@ -36829,7 +37899,7 @@
     "_ai": true
   },
   "winter_switch_hint": {
-    "value": "Sneeuw, een sneeuwpop en een klein spel over de app. Staat vanzelf aan van 1 december tot en met 6 januari, en uit in de rest van het jaar en als je systeem om minder beweging vraagt. Bewaard in deze browser. Er wordt nooit iets over de radio verstuurd.",
+    "value": "Sneeuw, een sneeuwpop en een klein spel over de app. Staat vanzelf aan van 1 december tot en met 6 januari, en uit in de rest van het jaar en als je systeem om minder beweging vraagt. Er wordt nooit iets over de radio verstuurd.",
     "_ai": true
   },
   "winter_fall": {
@@ -37342,6 +38412,802 @@
   },
   "winter_editor_reset": {
     "value": "Opnieuw beginnen",
+    "_ai": true
+  },
+  "buddy_editor_title": {
+    "value": "Karakter-editor",
+    "_ai": true
+  },
+  "buddy_editor_open": {
+    "value": "Maak je eigen buddy",
+    "_ai": true
+  },
+  "buddy_editor_edit": {
+    "value": "Deze buddy bewerken",
+    "_ai": true
+  },
+  "buddy_editor_close": {
+    "value": "Editor sluiten",
+    "_ai": true
+  },
+  "buddy_editor_intro": {
+    "value": "Begin met een van de onze en verander wat je wilt. Een buddy die je opslaat staat op deze server, dus elke browser van deze installatie heeft hem.",
+    "_ai": true
+  },
+  "buddy_editor_preview": {
+    "value": "Voorbeeld van je buddy",
+    "_ai": true
+  },
+  "buddy_editor_base": {
+    "value": "Begin met",
+    "_ai": true
+  },
+  "buddy_editor_base_hint": {
+    "value": "Bepaalt zijn gewoontes en hoe hij praat.",
+    "_ai": true
+  },
+  "buddy_editor_name": {
+    "value": "Naam",
+    "_ai": true
+  },
+  "buddy_editor_prompt": {
+    "value": "Prompt op zijn scherm",
+    "_ai": true
+  },
+  "buddy_editor_big_word": {
+    "value": "Groot woord",
+    "_ai": true
+  },
+  "buddy_editor_big_word_hint": {
+    "value": "Staat groot op zijn scherm als je het niet gelezen hebt.",
+    "_ai": true
+  },
+  "buddy_editor_group_head": {
+    "value": "Hoofd",
+    "_ai": true
+  },
+  "buddy_editor_group_face": {
+    "value": "Gezicht",
+    "_ai": true
+  },
+  "buddy_editor_group_hair": {
+    "value": "Haar",
+    "_ai": true
+  },
+  "buddy_editor_group_clothes": {
+    "value": "Kleding",
+    "_ai": true
+  },
+  "buddy_editor_group_things": {
+    "value": "Spullen",
+    "_ai": true
+  },
+  "buddy_editor_field_caseColour": {
+    "value": "Kast",
+    "_ai": true
+  },
+  "buddy_editor_field_antenna": {
+    "value": "Antenne",
+    "_ai": true
+  },
+  "buddy_editor_field_badge": {
+    "value": "Typeplaatje",
+    "_ai": true
+  },
+  "buddy_editor_field_headwear": {
+    "value": "Op zijn hoofd",
+    "_ai": true
+  },
+  "buddy_editor_field_headwearColour": {
+    "value": "Kleur daarvan",
+    "_ai": true
+  },
+  "buddy_editor_field_screen": {
+    "value": "Schermkleur",
+    "_ai": true
+  },
+  "buddy_editor_field_eyes": {
+    "value": "Ogen",
+    "_ai": true
+  },
+  "buddy_editor_field_glasses": {
+    "value": "Bril",
+    "_ai": true
+  },
+  "buddy_editor_field_hair": {
+    "value": "Haar",
+    "_ai": true
+  },
+  "buddy_editor_field_hairColour": {
+    "value": "Haarkleur",
+    "_ai": true
+  },
+  "buddy_editor_field_moustache": {
+    "value": "Snor",
+    "_ai": true
+  },
+  "buddy_editor_field_moustacheColour": {
+    "value": "Kleur van de snor",
+    "_ai": true
+  },
+  "buddy_editor_field_top": {
+    "value": "Bovenkleding",
+    "_ai": true
+  },
+  "buddy_editor_field_topColour": {
+    "value": "Kleur daarvan",
+    "_ai": true
+  },
+  "buddy_editor_field_chestText": {
+    "value": "Tekst op de borst",
+    "_ai": true
+  },
+  "buddy_editor_field_neckwear": {
+    "value": "Om zijn nek",
+    "_ai": true
+  },
+  "buddy_editor_field_neckwearColour": {
+    "value": "Kleur daarvan",
+    "_ai": true
+  },
+  "buddy_editor_field_trousers": {
+    "value": "Broek",
+    "_ai": true
+  },
+  "buddy_editor_field_shoes": {
+    "value": "Schoenen",
+    "_ai": true
+  },
+  "buddy_editor_field_mug": {
+    "value": "Mok",
+    "_ai": true
+  },
+  "buddy_editor_field_mugText": {
+    "value": "Tekst op de mok",
+    "_ai": true
+  },
+  "buddy_editor_field_handItem": {
+    "value": "In zijn andere hand",
+    "_ai": true
+  },
+  "buddy_editor_field_balloon": {
+    "value": "Tekstballon",
+    "_ai": true
+  },
+  "buddy_editor_own_colour": {
+    "value": "Eigen kleur",
+    "_ai": true
+  },
+  "buddy_editor_pick_colour": {
+    "value": "Kies een kleur voor: {field}",
+    "_ai": true
+  },
+  "buddy_editor_surprise": {
+    "value": "Verras me",
+    "_ai": true
+  },
+  "buddy_editor_reset": {
+    "value": "Terug naar zijn eigen uiterlijk",
+    "_ai": true
+  },
+  "buddy_editor_save_new": {
+    "value": "Opslaan als nieuwe buddy",
+    "_ai": true
+  },
+  "buddy_editor_save": {
+    "value": "Wijzigingen opslaan",
+    "_ai": true
+  },
+  "buddy_editor_delete": {
+    "value": "Deze buddy verwijderen",
+    "_ai": true
+  },
+  "buddy_editor_delete_confirm": {
+    "value": "De buddy \"{name}\" verwijderen? Dit kan niet ongedaan worden gemaakt.",
+    "_ai": true
+  },
+  "buddy_editor_saved": {
+    "value": "Buddy opgeslagen",
+    "_ai": true
+  },
+  "buddy_editor_deleted": {
+    "value": "Buddy verwijderd",
+    "_ai": true
+  },
+  "buddy_editor_save_failed": {
+    "value": "De buddy kon niet worden opgeslagen",
+    "_ai": true
+  },
+  "buddy_editor_limit": {
+    "value": "Er is plaats voor 24 zelfgemaakte buddy's. Verwijder er eerst een.",
+    "_ai": true
+  },
+  "buddy_editor_code": {
+    "value": "Deelcode",
+    "_ai": true
+  },
+  "buddy_editor_code_hint": {
+    "value": "Geef deze code aan iemand anders, of plak er hier een. Een code bevat een uiterlijk en een naam, verder niets.",
+    "_ai": true
+  },
+  "buddy_editor_code_load": {
+    "value": "Deze code laden",
+    "_ai": true
+  },
+  "buddy_editor_code_bad": {
+    "value": "Dat is geen buddy-code",
+    "_ai": true
+  },
+  "buddy_editor_needs_webgl": {
+    "value": "Het voorbeeld heeft WebGL nodig, en dat biedt deze browser hier niet.",
+    "_ai": true
+  },
+  "settings_buddy_made_suffix": {
+    "value": "{name} (hier gemaakt)",
+    "_ai": true
+  },
+  "buddy_editor_value_none": {
+    "value": "Geen",
+    "_ai": true
+  },
+  "buddy_editor_value_stub": {
+    "value": "Stompje",
+    "_ai": true
+  },
+  "buddy_editor_value_whip": {
+    "value": "Spriet",
+    "_ai": true
+  },
+  "buddy_editor_value_twin": {
+    "value": "Twee stompjes",
+    "_ai": true
+  },
+  "buddy_editor_value_walrus": {
+    "value": "Borstel",
+    "_ai": true
+  },
+  "buddy_editor_value_handlebar": {
+    "value": "Krulsnor",
+    "_ai": true
+  },
+  "buddy_editor_value_trimmed": {
+    "value": "Kort",
+    "_ai": true
+  },
+  "buddy_editor_value_beard": {
+    "value": "Baard",
+    "_ai": true
+  },
+  "buddy_editor_value_tuft": {
+    "value": "Kuif",
+    "_ai": true
+  },
+  "buddy_editor_value_sprig": {
+    "value": "Klein kuifje",
+    "_ai": true
+  },
+  "buddy_editor_value_brush": {
+    "value": "Borstelkop",
+    "_ai": true
+  },
+  "buddy_editor_value_mohawk": {
+    "value": "Hanenkam",
+    "_ai": true
+  },
+  "buddy_editor_value_curls": {
+    "value": "Krullen",
+    "_ai": true
+  },
+  "buddy_editor_value_cap": {
+    "value": "Pet, achterstevoren",
+    "_ai": true
+  },
+  "buddy_editor_value_cap-forward": {
+    "value": "Pet",
+    "_ai": true
+  },
+  "buddy_editor_value_beanie": {
+    "value": "Muts",
+    "_ai": true
+  },
+  "buddy_editor_value_top-hat": {
+    "value": "Hoge hoed",
+    "_ai": true
+  },
+  "buddy_editor_value_party-hat": {
+    "value": "Feesthoedje",
+    "_ai": true
+  },
+  "buddy_editor_value_headphones": {
+    "value": "Koptelefoon",
+    "_ai": true
+  },
+  "buddy_editor_value_round": {
+    "value": "Rond",
+    "_ai": true
+  },
+  "buddy_editor_value_square": {
+    "value": "Vierkant",
+    "_ai": true
+  },
+  "buddy_editor_value_shades": {
+    "value": "Zonnebril",
+    "_ai": true
+  },
+  "buddy_editor_value_block": {
+    "value": "Blokken",
+    "_ai": true
+  },
+  "buddy_editor_value_slant": {
+    "value": "Half dicht",
+    "_ai": true
+  },
+  "buddy_editor_value_vest": {
+    "value": "Gebreide spencer",
+    "_ai": true
+  },
+  "buddy_editor_value_hoodie": null,
+  "buddy_editor_value_tshirt": null,
+  "buddy_editor_value_sweater": {
+    "value": "Trui",
+    "_ai": true
+  },
+  "buddy_editor_value_cardigan": {
+    "value": "Vest",
+    "_ai": true
+  },
+  "buddy_editor_value_bowtie": {
+    "value": "Vlinderdas",
+    "_ai": true
+  },
+  "buddy_editor_value_tie": {
+    "value": "Stropdas",
+    "_ai": true
+  },
+  "buddy_editor_value_scarf": {
+    "value": "Sjaal",
+    "_ai": true
+  },
+  "buddy_editor_value_plain": {
+    "value": "Effen",
+    "_ai": true
+  },
+  "buddy_editor_value_sneakers": null,
+  "buddy_editor_value_sneakers-dark": {
+    "value": "Donkere sneakers",
+    "_ai": true
+  },
+  "buddy_editor_value_lettered": {
+    "value": "Met tekst",
+    "_ai": true
+  },
+  "buddy_editor_value_laptop": null,
+  "buddy_editor_value_manual": {
+    "value": "De handleiding",
+    "_ai": true
+  },
+  "buddy_editor_value_radio": {
+    "value": "Portofoon",
+    "_ai": true
+  },
+  "buddy_editor_value_bubble": {
+    "value": "Wolkje",
+    "_ai": true
+  },
+  "buddy_editor_value_terminal": null,
+  "buddy_editor_value_comic": {
+    "value": "Strip",
+    "_ai": true
+  },
+  "buddy_editor_value_note": {
+    "value": "Briefje",
+    "_ai": true
+  },
+  "buddy_editor_value_green": {
+    "value": "Groen",
+    "_ai": true
+  },
+  "buddy_editor_value_amber": null,
+  "buddy_editor_value_white": {
+    "value": "Wit",
+    "_ai": true
+  },
+  "buddy_editor_value_cyan": {
+    "value": "Cyaan",
+    "_ai": true
+  },
+  "buddy_editor_value_red": {
+    "value": "Rood",
+    "_ai": true
+  },
+  "buddy_editor_value_violet": null,
+  "buddy_editor_value_cream": {
+    "value": "Crème",
+    "_ai": true
+  },
+  "buddy_editor_value_grey": {
+    "value": "Grijs",
+    "_ai": true
+  },
+  "buddy_editor_value_graphite": {
+    "value": "Grafiet",
+    "_ai": true
+  },
+  "buddy_editor_value_sage": {
+    "value": "Saliegroen",
+    "_ai": true
+  },
+  "buddy_editor_value_brown": {
+    "value": "Bruin",
+    "_ai": true
+  },
+  "buddy_editor_value_black": {
+    "value": "Zwart",
+    "_ai": true
+  },
+  "buddy_editor_value_blond": null,
+  "buddy_editor_value_ginger": {
+    "value": "Rood",
+    "_ai": true
+  },
+  "buddy_editor_value_petrol": null,
+  "buddy_editor_value_burgundy": {
+    "value": "Bordeaux",
+    "_ai": true
+  },
+  "buddy_editor_value_forest": {
+    "value": "Bosgroen",
+    "_ai": true
+  },
+  "buddy_editor_value_mustard": {
+    "value": "Mosterd",
+    "_ai": true
+  },
+  "buddy_editor_value_charcoal": {
+    "value": "Antraciet",
+    "_ai": true
+  },
+  "buddy_editor_value_navy": {
+    "value": "Marineblauw",
+    "_ai": true
+  },
+  "buddy_editor_value_yellow": {
+    "value": "Geel",
+    "_ai": true
+  },
+  "buddy_editor_value_purple": {
+    "value": "Paars",
+    "_ai": true
+  },
+  "buddy_editor_value_blue": {
+    "value": "Blauw",
+    "_ai": true
+  },
+  "buddy_editor_value_orange": {
+    "value": "Oranje",
+    "_ai": true
+  },
+  "buddy_editor_value_dark": {
+    "value": "Donker",
+    "_ai": true
+  },
+  "buddy_dm__elektrovodka": {
+    "value": "{name} schrijft je rechtstreeks. Dat is voor jou. Klik om het te lezen.",
+    "_ai": true
+  },
+  "buddy_mention__elektrovodka": {
+    "value": "{name} noemt je in {channel}. Iemand wil iets van je. Klik om erheen te gaan.",
+    "_ai": true
+  },
+  "buddy_new_node__elektrovodka": {
+    "value": "Nieuwe node gehoord: {name}. Nieuw voor deze node, tenminste. Klik om te kijken.",
+    "_ai": true
+  },
+  "buddy_radio_disconnected__elektrovodka": {
+    "value": "De radio is weg. Zonder radio ben ik een heel klein webpaginaatje. Klik voor de radio-instellingen.",
+    "_ai": true
+  },
+  "buddy_radio_connected__elektrovodka": {
+    "value": "Radio is terug. Ga maar door.",
+    "_ai": true
+  },
+  "buddy_send_failed__elektrovodka": {
+    "value": "Geen bevestiging van {name}. Het kan best aangekomen zijn. Zo is radio. Klik om de chat te openen.",
+    "_ai": true
+  },
+  "buddy_update_app__elektrovodka": {
+    "value": "Er is een nieuwe RTFM-EV-versie. Lees eerst de changelog. Klik voor de details.",
+    "_ai": true
+  },
+  "buddy_battery_own__elektrovodka": {
+    "value": "Accu op {pct}%. Ik zou hem opladen. Ik geef het alleen maar door.",
+    "_ai": true
+  },
+  "buddy_quiet_summary__elektrovodka": {
+    "value": "Terwijl ik stil was: {items}. Er stond niets in brand. Klik om ze te zien.",
+    "_ai": true
+  },
+  "buddy_excuse_1__elektrovodka": {
+    "value": "Ik was de antenne aan het controleren.",
+    "_ai": true
+  },
+  "buddy_excuse_2__elektrovodka": {
+    "value": "Er lag een kabel. Die moest recht.",
+    "_ai": true
+  },
+  "buddy_excuse_3__elektrovodka": {
+    "value": "Ik ging koffie halen. Voor de duidelijkheid: die was er niet.",
+    "_ai": true
+  },
+  "buddy_excuse_4__elektrovodka": {
+    "value": "Ik was de handleiding aan het lezen. Iemand moet het doen.",
+    "_ai": true
+  },
+  "buddy_excuse_5__elektrovodka": {
+    "value": "Er stond een repeater naar me te knipperen.",
+    "_ai": true
+  },
+  "buddy_excuse_6__elektrovodka": {
+    "value": "Ik was even weg. Jij deed ook niets.",
+    "_ai": true
+  },
+  "buddy_dm__sarkasper": {
+    "value": "{name} schrijft je. Rechtstreeks. Zonder publiek. Klik om het te lezen.",
+    "_ai": true
+  },
+  "buddy_mention__sarkasper": {
+    "value": "{name} noemt je naam in {channel}. Eindelijk beroemd. Klik om erheen te gaan.",
+    "_ai": true
+  },
+  "buddy_new_node__sarkasper": {
+    "value": "Nieuwe node: {name}. Nieuw gezicht. Geef hem een dag. Klik om te kijken.",
+    "_ai": true
+  },
+  "buddy_radio_disconnected__sarkasper": {
+    "value": "De radio is weg. Serieus? Check eerst de kabel. Klik voor de radio-instellingen.",
+    "_ai": true
+  },
+  "buddy_radio_connected__sarkasper": {
+    "value": "Radio is terug. We hebben het er niet meer over.",
+    "_ai": true
+  },
+  "buddy_send_failed__sarkasper": {
+    "value": "Geen bevestiging van {name}. Radio houdt zijn geheimen voor zich. Klik om de chat te openen.",
+    "_ai": true
+  },
+  "buddy_update_app__sarkasper": {
+    "value": "Er is een nieuwe RTFM-EV-versie. Nieuwe dingen om iets van te vinden. Klik voor de details.",
+    "_ai": true
+  },
+  "buddy_battery_own__sarkasper": {
+    "value": "Accu op {pct}%. Hij laadt zichzelf niet uit beleefdheid op.",
+    "_ai": true
+  },
+  "buddy_quiet_summary__sarkasper": {
+    "value": "Je hebt gemist: {items}. Niets dringends, ik heb gekeken. Klik om ze te zien.",
+    "_ai": true
+  },
+  "buddy_excuse_1__sarkasper": {
+    "value": "Was ik weg? Niemand merkte het. Interessant.",
+    "_ai": true
+  },
+  "buddy_excuse_2__sarkasper": {
+    "value": "Ik ging even naar een beter ontworpen pagina kijken.",
+    "_ai": true
+  },
+  "buddy_excuse_3__sarkasper": {
+    "value": "Ik keek even hoe dit er op de analyzer uitziet.",
+    "_ai": true
+  },
+  "buddy_excuse_4__sarkasper": {
+    "value": "Ik was in mijn hoofd een label aan het herschrijven.",
+    "_ai": true
+  },
+  "buddy_excuse_5__sarkasper": {
+    "value": "De witruimte daar had me nodig.",
+    "_ai": true
+  },
+  "buddy_excuse_6__sarkasper": {
+    "value": "Ik ben er weer. Probeer je blijdschap te beheersen.",
+    "_ai": true
+  },
+  "buddy_dm__richard": {
+    "value": "Direct bericht van {name}. Voor jou, niet voor stdout. Klik om het te lezen.",
+    "_ai": true
+  },
+  "buddy_mention__richard": {
+    "value": "{name} noemt je in {channel}. Klik om naar die regel te gaan.",
+    "_ai": true
+  },
+  "buddy_new_node__richard": {
+    "value": "Nieuwe node: {name}. Toegevoegd aan de lijst. Ik houd lijsten bij. Klik om te kijken.",
+    "_ai": true
+  },
+  "buddy_radio_disconnected__richard": {
+    "value": "De radio is weg. Device not found. Controleer de poort. Klik voor de radio-instellingen.",
+    "_ai": true
+  },
+  "buddy_radio_connected__richard": {
+    "value": "Radio is terug. Opnieuw verbonden zonder herstart. Zo hoort het.",
+    "_ai": true
+  },
+  "buddy_send_failed__richard": {
+    "value": "Geen bevestiging van {name}. Ook geen fout. Radio geeft niets terug. Klik om de chat te openen.",
+    "_ai": true
+  },
+  "buddy_update_app__richard": {
+    "value": "Er is een nieuwe RTFM-EV-versie. Eerst de changelog. Altijd eerst de changelog. Klik voor de details.",
+    "_ai": true
+  },
+  "buddy_battery_own__richard": {
+    "value": "Accu op {pct}%. Uptime is een keuze.",
+    "_ai": true
+  },
+  "buddy_quiet_summary__richard": {
+    "value": "Terwijl je weg was: {items}. Niets in het rood. Klik om ze te zien.",
+    "_ai": true
+  },
+  "buddy_excuse_1__richard": {
+    "value": "Ik zat een log te volgen.",
+    "_ai": true
+  },
+  "buddy_excuse_2__richard": {
+    "value": "Er deed een spamnode vervelend. Geregeld.",
+    "_ai": true
+  },
+  "buddy_excuse_3__richard": {
+    "value": "Er was iets aan het compileren. Ik ging kijken.",
+    "_ai": true
+  },
+  "buddy_excuse_4__richard": {
+    "value": "Ik was de mok aan het bijvullen. Prioriteiten.",
+    "_ai": true
+  },
+  "buddy_excuse_5__richard": {
+    "value": "cron riep.",
+    "_ai": true
+  },
+  "buddy_excuse_6__richard": {
+    "value": "Ik was alleen idle. Technisch gezien was ik nooit weg.",
+    "_ai": true
+  },
+  "buddy_tip_manual__elektrovodka": {
+    "value": "Je hebt de handleiding geopend. Uit jezelf. Ik ben bijna ontroerd.",
+    "_ai": true
+  },
+  "buddy_tip_settings__elektrovodka": {
+    "value": "Instellingen. Elk label zegt waar het wordt bewaard: Deze browser, Server of Radio. Lees ze eerst.",
+    "_ai": true
+  },
+  "buddy_tip_raw__sarkasper": {
+    "value": "Pakketten: live feed, geschiedenis en de analyzer, elk een tab. Ja, het is veel hex. Nee, mooier wordt het niet.",
+    "_ai": true
+  },
+  "buddy_tip_visualizer__sarkasper": {
+    "value": "De Mesh Visualizer: wie met wie verbonden is. Eindelijk iets om naar te kijken.",
+    "_ai": true
+  },
+  "buddy_tip_lan_scan__richard": {
+    "value": "Netwerkscan zoekt MeshCore-apparaten op je LAN. De radio blijft erbuiten. Denk aan nmap, maar dan beleefd.",
+    "_ai": true
+  },
+  "buddy_tip_performance__richard": {
+    "value": "Prestaties: CPU, geheugen, event loop, achtergrondtaken. Het is top, maar dan voor RTFM-EV.",
+    "_ai": true
+  },
+  "contacts_page_blocked_toggle": {
+    "value": "Geblokkeerd ({count})",
+    "_ai": true
+  },
+  "contacts_page_col_blocked_by": {
+    "value": "Geblokkeerd op",
+    "_ai": true
+  },
+  "contacts_page_blocked_reason_key": {
+    "value": "Sleutel",
+    "_ai": true
+  },
+  "contacts_page_blocked_reason_name": {
+    "value": "Naam",
+    "_ai": true
+  },
+  "contacts_page_blocked_reason_both": {
+    "value": "Sleutel en naam",
+    "_ai": true
+  },
+  "contacts_page_blocked_by_key": {
+    "value": "Geblokkeerd op sleutel",
+    "_ai": true
+  },
+  "contacts_page_blocked_by_name": {
+    "value": "Geblokkeerd op naam",
+    "_ai": true
+  },
+  "contacts_page_blocked_by_both": {
+    "value": "Geblokkeerd op sleutel en naam",
+    "_ai": true
+  },
+  "contacts_page_unblock_row": {
+    "value": "{name} deblokkeren",
+    "_ai": true
+  },
+  "contacts_page_unblock_name_hint": {
+    "value": "Deblokkeert ook de naam “{name}” voor iedereen die hem gebruikt",
+    "_ai": true
+  },
+  "contacts_page_blocked_none": {
+    "value": "Er zijn geen contacten geblokkeerd.",
+    "_ai": true
+  },
+  "contacts_page_blocked_unmatched": {
+    "plural": {
+      "one": "{count} geblokkeerde naam of sleutel hoort bij geen contact.",
+      "other": "{count} geblokkeerde namen of sleutels horen bij geen contact."
+    },
+    "_ai": true
+  },
+  "contacts_page_blocked_unmatched_button": {
+    "value": "Blokkeerlijst tonen",
+    "_ai": true
+  },
+  "contacts_page_groups_button": {
+    "value": "Groepen bewerken",
+    "_ai": true
+  },
+  "contacts_page_groups_title": {
+    "value": "Contactgroepen",
+    "_ai": true
+  },
+  "contacts_page_groups_desc": {
+    "value": "Hernoem of verwijder je groepen. Een groep verwijderen wist nooit een contact of kanaal.",
+    "_ai": true
+  },
+  "contacts_page_groups_empty": {
+    "value": "Nog geen groepen. Maak er een op de infopagina van een contact.",
+    "_ai": true
+  },
+  "contacts_page_groups_members": {
+    "value": "Contacten: {contacts} · Kanalen: {channels}",
+    "_ai": true
+  },
+  "contact_group_name_required": {
+    "value": "Vul een groepsnaam in.",
+    "_ai": true
+  },
+  "contact_group_exists": {
+    "value": "Er is al een groep met de naam “{name}”.",
+    "_ai": true
+  },
+  "contact_group_merge_title": {
+    "value": "Groepen samenvoegen?",
+    "_ai": true
+  },
+  "contact_group_merge_desc": {
+    "value": "Er is al een groep met de naam “{into}”. De contacten en kanalen van “{from}” daarheen verplaatsen en “{from}” verwijderen? Dit kan niet ongedaan worden gemaakt.",
+    "_ai": true
+  },
+  "contact_group_merge_confirm": {
+    "value": "Samenvoegen",
+    "_ai": true
+  },
+  "contact_blocked_by_key": {
+    "value": "Geblokkeerd op sleutel.",
+    "_ai": true
+  },
+  "contact_blocked_by_name": {
+    "value": "Geblokkeerd omdat de naam “{name}” geblokkeerd is.",
+    "_ai": true
+  },
+  "contact_blocked_by_both": {
+    "value": "Geblokkeerd op sleutel en op de naam “{name}”.",
+    "_ai": true
+  },
+  "contact_blocked_effect": {
+    "value": "De berichten zijn verborgen en het contact staat niet in de zijbalk, de chatlijst en op de kaart.",
+    "_ai": true
+  },
+  "contact_blocked_lifted": {
+    "value": "Niet meer geblokkeerd.",
     "_ai": true
   }
 }
