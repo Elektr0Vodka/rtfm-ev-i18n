@@ -5363,6 +5363,10 @@
     "value": "MeshCoreNG-tracker",
     "_ai": true
   },
+  "tracker_popup_keyless": {
+    "value": "Verzonden zonder sleutel: de afzender is niet geverifieerd",
+    "_ai": true
+  },
   "tracker_popup_team": {
     "value": "Team: {team}",
     "_ai": true,
@@ -8086,6 +8090,14 @@
     "value": "Kanaal toevoegen",
     "_ai": true
   },
+  "channel_link_confirm_title_clash": {
+    "value": "Je hebt al een kanaal met deze naam",
+    "_ai": true
+  },
+  "channel_link_confirm_clash": {
+    "value": "Je hebt al een kanaal met de naam {name}, met een andere sleutel. Deze link opent dat kanaal niet: hij voegt een tweede kanaal met dezelfde naam toe, en wie de link maakte kan lezen wat daar wordt geschreven.",
+    "_ai": true
+  },
   "channel_link_confirm_title": {
     "value": "Dit kanaal toevoegen?",
     "_ai": true
@@ -8096,6 +8108,42 @@
   },
   "channel_link_confirm_region": {
     "value": "Kanaal {name} toevoegen met de sleutel uit deze link, en er in regio {region} op verzenden. Er wordt nu niets verzonden.",
+    "_ai": true
+  },
+  "channel_link_fingerprint": {
+    "value": "De sleutel begint met {fingerprint}.",
+    "_ai": true
+  },
+  "channel_link_check_failed": {
+    "value": "Je kanalen konden niet worden gecontroleerd, dus er is niets toegevoegd. Probeer het opnieuw.",
+    "_ai": true
+  },
+  "channel_link_clash_again": {
+    "value": "Klik nogmaals op Aanmaken om het toch toe te voegen.",
+    "_ai": true
+  },
+  "channel_import_name_clash": {
+    "value": "Meer dan één kanaal zou dan deze naam hebben, met verschillende sleutels: {names}. Wie deze lijst heeft gemaakt kan meelezen in de kanalen die erbij komen.",
+    "_ai": true
+  },
+  "channel_import_name_clash_again": {
+    "value": "Klik op Toch toevoegen om ze toe te voegen.",
+    "_ai": true
+  },
+  "channel_import_add_anyway": {
+    "value": "Toch toevoegen",
+    "_ai": true
+  },
+  "channel_import_name_hidden": {
+    "value": "{name} (niet getoond: {chars})",
+    "_ai": true
+  },
+  "channel_import_name_blank": {
+    "value": "een naam waarvan niets wordt getoond",
+    "_ai": true
+  },
+  "channel_import_not_added": {
+    "value": "De kanalen zijn niet toegevoegd.",
     "_ai": true
   },
   "channel_link_added": {
@@ -14784,7 +14832,7 @@
     "_ai": true
   },
   "repeater_clock_sync_hint": {
-    "value": "Wordt gecontroleerd bij elke telemetrieronde die de repeater bereikt. Er gaat alleen een tijdcommando over de radio als zijn adverts laten zien dat de klok meer dan 2 minuten achterloopt, en alleen als de meeste nodes die de afgelopen dag zijn gehoord het eens zijn met de klok van deze server. Vereist beheerrechten op de repeater. Een klok die voorloopt kan zo niet worden teruggezet.",
+    "value": "Wordt gecontroleerd bij elke telemetrieronde die de repeater bereikt. Er gaat alleen een tijdcommando over de radio als zijn adverts laten zien dat de klok meer dan 2 minuten achterloopt, en alleen als de meeste nodes die de afgelopen dag zijn gehoord en die deze server al langer dan een dag kent het eens zijn met zijn klok. Vereist beheerrechten op de repeater. Een klok die voorloopt kan zo niet worden teruggezet.",
     "_ai": true
   },
   "repeater_clock_sync_failed": {
@@ -17610,6 +17658,10 @@
     "value": "MeshCoreNG-tracker",
     "_ai": true
   },
+  "map_legend_tracker_ng_keyless": {
+    "value": "MeshCoreNG-tracker zonder sleutel (naam eindigt op ?)",
+    "_ai": true
+  },
   "map_legend_tracker_object": {
     "value": "Gedeeld kaartobject",
     "_ai": true
@@ -18733,6 +18785,18 @@
   },
   "settings_map_home_heading": {
     "value": "Startweergave kaart",
+    "_ai": true
+  },
+  "settings_keyless_trackers_heading": {
+    "value": "Trackers zonder sleutel",
+    "_ai": true
+  },
+  "settings_keyless_trackers_label": {
+    "value": "Toon Location-pakketten van MeshCoreNG als trackers",
+    "_ai": true
+  },
+  "settings_keyless_trackers_desc": {
+    "value": "Deze oudere pakketten hebben geen sleutel en geen handtekening, dus de afzender is niet te controleren. Uit: ze staan alleen in de pakketlijst. Aan: ze staan op de kaartlaag Trackers, de popup zegt dat de afzender niet is geverifieerd, en een melding zonder naam toont zijn node-id. Per uur worden hooguit 60 verschillende trackers aangenomen. Ze gaan nooit naar de TAK Stream. Trackers op het MeshCoreNG-trackerkanaal en ATAK-gebruikers hebben dit niet nodig. Op de kaart is zo'n tracker een open ring en eindigt de naam op een vraagteken.",
     "_ai": true
   },
   "settings_manual_loc_heading": {
@@ -20070,7 +20134,7 @@
     "_ai": true
   },
   "chat_words_mentions_help": {
-    "value": "Elke #kanaalnaam die in ontvangen kanaalchat wordt genoemd, op elk kanaal. \"Bekend\" betekent dat een kanaal met die naam in je kanalenlijst staat. De namen gaan naar de zoeker via de woordenlijst \"Genoemde #kanalen\". Beweeg over een rij om het laatste bericht te zien.",
+    "value": "De #kanaalnamen die in ontvangen kanaalchat worden genoemd, op elk kanaal. Berichten die een filter heeft gemarkeerd en afzenders die je hebt geblokkeerd tellen niet mee, en voor elk uur chat komen er hooguit 300 nieuwe namen bij. \"Bekend\" betekent dat een kanaal met die naam in je kanalenlijst staat. De namen gaan naar de zoeker via de woordenlijst \"Genoemde #kanalen\". Beweeg over een rij om het laatste bericht te zien.",
     "_ai": true
   },
   "chat_words_mentions_empty": {
@@ -21635,6 +21699,30 @@
     "_stale": true
   },
   "message_details_title": null,
+  "message_details_sender": {
+    "value": "Afzender",
+    "_ai": true
+  },
+  "message_details_sender_name_match": {
+    "value": "{name}, alleen op naam. Een kanaalbericht bewijst niet wie het heeft verzonden; dit is het contact met die naam.",
+    "_ai": true
+  },
+  "message_details_sender_signed": {
+    "value": "{name}, ondertekend met de sleutel van dit contact",
+    "_ai": true
+  },
+  "message_details_sender_hidden": {
+    "value": "Getoond als {name}. De naam zoals verzonden bevat ook tekens die niet worden getoond: {chars}",
+    "_ai": true
+  },
+  "message_details_sender_hidden_more": {
+    "value": "{chars} en nog {count}",
+    "_ai": true
+  },
+  "message_details_sender_hidden_only": {
+    "value": "Van deze naam wordt niets getoond. Hij bevat alleen tekens die niet worden getoond: {chars}",
+    "_ai": true
+  },
   "message_details_sent": {
     "value": "Verzonden",
     "_ai": true
@@ -27556,7 +27644,7 @@
     "_ai": true
   },
   "bot_lists_add_desc": {
-    "value": "De naam wordt exact vergeleken. Iedereen die precies deze naam gebruikt, wordt als bot gemarkeerd.",
+    "value": "De naam wordt vergeleken zoals je hem leest, hoofdletters inbegrepen. Iedereen die deze naam gebruikt, wordt als bot gemarkeerd.",
     "_ai": true
   },
   "bot_lists_add_list_label": {
@@ -27600,7 +27688,7 @@
     "_ai": true
   },
   "settings_bot_lists_desc": {
-    "value": "Lijsten met bekende bots. Een ingeschakelde lijst markeert de afzenders in de chat. Namen worden exact vergeleken, dus iemand met dezelfde naam wordt ook gemarkeerd.",
+    "value": "Lijsten met bekende bots. Een ingeschakelde lijst markeert de afzenders in de chat. Namen worden vergeleken zoals je ze leest, dus iemand met dezelfde naam wordt ook gemarkeerd.",
     "_ai": true
   },
   "settings_bot_lists_hide_label": {
@@ -29146,7 +29234,7 @@
     "_ai": true
   },
   "spam_contacts_help": {
-    "value": "De namen van je favorieten, contacten die op de radio zijn vastgezet en mensen met wie je directe berichten hebt uitgewisseld tellen als vertrouwd, nu {count}. Een contact dat je alleen hebt gehoord telt niet mee. De lijst volgt je contacten vanzelf en overleeft elke reset.",
+    "value": "De namen van je favorieten, contacten die op de radio zijn vastgezet en mensen met wie je directe berichten hebt uitgewisseld tellen als vertrouwd, nu {count}. Daarvoor is een bericht nodig dat vanuit deze app is verzonden; na de update telt het zodra er een is bevestigd of je opnieuw schrijft. Een contact dat je alleen hebt gehoord telt niet mee. De lijst volgt je contacten vanzelf en overleeft elke reset.",
     "_ai": true
   },
   "spam_contacts_risk": {
@@ -31055,7 +31143,7 @@
     "_ai": true
   },
   "viewpoint_not_own": {
-    "value": "Niet gehoord door mijn radio",
+    "value": "Niet in mijn eigen gegevens",
     "_ai": true
   },
   "viewpoint_not_own_sub": {
@@ -31096,6 +31184,238 @@
   },
   "viewpoint_trends_rest": {
     "value": "Live en de andere delen van Trends tonen alleen je eigen radio.",
+    "_ai": true
+  },
+  "viewpoint_heard_by": {
+    "value": "Gehoord door",
+    "_ai": true
+  },
+  "viewpoint_itself": {
+    "value": "de observer zelf",
+    "_ai": true
+  },
+  "viewpoint_direct": {
+    "value": "rechtstreeks gehoord",
+    "_ai": true
+  },
+  "viewpoint_relays": null,
+  "viewpoint_snr": null,
+  "viewpoint_show_links": {
+    "value": "Toon links",
+    "_ai": true
+  },
+  "viewpoint_mesh_filling": {
+    "value": "Eerder opgeslagen pakketten worden nog gelezen, dus er komen nog nodes en links bij.",
+    "_ai": true
+  },
+  "viewpoint_mesh_more": {
+    "value": "Er is meer dan hier past. Je ziet de laatst gehoorde nodes en de vaakst gemelde links.",
+    "_ai": true
+  },
+  "viewpoint_map_links": null,
+  "viewpoint_map_counts": {
+    "value": "Nodes: {count}, met een positie: {placed}",
+    "_ai": true
+  },
+  "viewpoint_map_link_count": {
+    "value": "Getekende links: {count}",
+    "_ai": true
+  },
+  "viewpoint_map_hour": {
+    "value": "Gehoord in het laatste uur",
+    "_ai": true
+  },
+  "viewpoint_map_day": {
+    "value": "Laatste 24 uur",
+    "_ai": true
+  },
+  "viewpoint_map_three_days": {
+    "value": "Laatste 3 dagen",
+    "_ai": true
+  },
+  "viewpoint_map_older": {
+    "value": "Langer geleden",
+    "_ai": true
+  },
+  "viewpoint_map_extra": {
+    "value": "Niet in mijn eigen gegevens (ring of lijn)",
+    "_ai": true
+  },
+  "viewpoint_map_unknown": {
+    "value": "Weggelaten meldingen, omdat het begin van een sleutel bij geen of bij meer dan één relay past: {count}",
+    "_ai": true
+  },
+  "viewpoint_map_details": null,
+  "viewpoint_link_from": {
+    "value": "gemeld door {names}",
+    "_ai": true
+  },
+  "viewpoint_nodes_caption": {
+    "value": "Nodes waarvan de gekozen bronnen adverts hoorden. Deze lijst is alleen om te lezen: een node die alleen een observer hoorde, staat niet in je contacten.",
+    "_ai": true
+  },
+  "viewpoint_nodes_search": {
+    "value": "Zoek op naam of sleutel",
+    "_ai": true
+  },
+  "viewpoint_nodes_role": null,
+  "viewpoint_nodes_all_roles": {
+    "value": "Alle types",
+    "_ai": true
+  },
+  "viewpoint_nodes_which": {
+    "value": "Welke nodes",
+    "_ai": true
+  },
+  "viewpoint_nodes_all": {
+    "value": "Alle nodes",
+    "_ai": true
+  },
+  "viewpoint_nodes_sort": {
+    "value": "Sorteer op",
+    "_ai": true
+  },
+  "viewpoint_nodes_sort_heard": {
+    "value": "Laatst gehoord",
+    "_ai": true
+  },
+  "viewpoint_nodes_sort_name": {
+    "value": "Naam",
+    "_ai": true
+  },
+  "viewpoint_nodes_count": null,
+  "viewpoint_nodes_show_more": {
+    "value": "Meer tonen",
+    "_ai": true
+  },
+  "viewpoint_walk_caption": {
+    "value": "Links in de paden en buurmeldingen van de gekozen bronnen, over de laatste {days} dagen. Er wordt niets verzonden om ze te vinden.",
+    "_ai": true
+  },
+  "viewpoint_walk_empty": {
+    "value": "In de laatste {days} dagen zijn er geen links van deze node gemeld.",
+    "_ai": true
+  },
+  "viewpoint_walk_unsure": {
+    "value": "Weggelaten meldingen, omdat het begin van de sleutel ook bij een andere node past, of bij geen bekende relay: {count}",
+    "_ai": true
+  },
+  "viewpoint_link_open": {
+    "value": "Link openen",
+    "_ai": true
+  },
+  "viewpoint_link_caption": {
+    "value": "Pakketten die in de laatste {days} dagen over deze link gingen, zoals de gekozen bronnen ze hoorden. Er wordt niets verzonden, en niets hiervan kun je delen of exporteren.",
+    "_ai": true
+  },
+  "viewpoint_link_empty": {
+    "value": "In de laatste {days} dagen is er niets over deze link gemeld.",
+    "_ai": true
+  },
+  "viewpoint_link_own": {
+    "value": "mijn radio: {count} pakketten",
+    "_ai": true
+  },
+  "viewpoint_link_totals": {
+    "value": "Wat er gemeld is",
+    "_ai": true
+  },
+  "viewpoint_link_direction": {
+    "value": "Richting",
+    "_ai": true
+  },
+  "viewpoint_link_how": {
+    "value": "Gezien als",
+    "_ai": true
+  },
+  "viewpoint_link_kind_path": {
+    "value": "in een pad",
+    "_ai": true
+  },
+  "viewpoint_link_kind_heard": {
+    "value": "gehoord door de observer",
+    "_ai": true
+  },
+  "viewpoint_link_kind_neighbour": {
+    "value": "in de buurmelding",
+    "_ai": true
+  },
+  "viewpoint_link_traffic": {
+    "value": "Pakketten per uur, per bron",
+    "_ai": true
+  },
+  "viewpoint_link_signal": {
+    "value": "Signaal in de tijd",
+    "_ai": true
+  },
+  "viewpoint_link_signal_at": {
+    "value": "SNR zoals ontvangen bij {name}",
+    "_ai": true
+  },
+  "viewpoint_link_packets": {
+    "value": "Nieuwste pakketten van de observers",
+    "_ai": true
+  },
+  "viewpoint_packets_since": {
+    "value": "Pakketten van observers zijn er vanaf {time}: oudere zijn niet opgeslagen of passen niet in één antwoord.",
+    "_ai": true
+  },
+  "viewpoint_adverts_caption": {
+    "value": "Adverts die in dit venster gehoord zijn, elk één keer geteld, hoe vaak het ook gemeld is. Een node die te vaak flood-adverts stuurt, is gemarkeerd.",
+    "_ai": true
+  },
+  "viewpoint_adverts_empty": {
+    "value": "Geen adverts gehoord in dit venster.",
+    "_ai": true
+  },
+  "viewpoint_adverts_unknown": {
+    "value": "Weggelaten adverts, omdat RTFM-EV niet weet of je eigen radio ze ook hoorde: {count}",
+    "_ai": true
+  },
+  "viewpoint_adverts_more": {
+    "value": "Er zijn meer nodes dan hier passen. Je ziet die met de meeste adverts.",
+    "_ai": true
+  },
+  "viewpoint_adverts_nodes": null,
+  "viewpoint_adverts_total": null,
+  "viewpoint_clocks_caption": {
+    "value": "Hoeveel de klok van elke node afweek in de nieuwste advert, vergeleken met deze server. In Samengevoegd gaat een meting van je eigen radio voor. Je ziet de klokken hier alleen; gelijkzetten doe je vanuit Mijn radio.",
+    "_ai": true
+  },
+  "viewpoint_clocks_off": {
+    "value": "Nodes die niet gelijk lopen ({count})",
+    "_ai": true
+  },
+  "viewpoint_clocks_none_off": {
+    "value": "Alle nodes lopen gelijk.",
+    "_ai": true
+  },
+  "viewpoint_prefix_caption": {
+    "value": "Nodes die de gekozen bronnen kennen en waarvan de sleutel met dezelfde bytes begint. Een pad bevat alleen die bytes, dus daarin zijn zulke nodes niet te onderscheiden.",
+    "_ai": true
+  },
+  "viewpoint_relays_caption": {
+    "value": "Welke relay de flood-pakketten afleverde, en het signaal bij de radio die het hoorde. Elke radio heeft een eigen rij, want een signaal zegt alleen iets over één plek.",
+    "_ai": true
+  },
+  "viewpoint_relays_sender": {
+    "value": "(de afzender zelf)",
+    "_ai": true
+  },
+  "viewpoint_relays_packets": {
+    "value": "Nieuwste pakketten die vaker gehoord zijn",
+    "_ai": true
+  },
+  "viewpoint_relays_packets_caption": {
+    "value": "Alleen wat observers hoorden; de kopieën van je eigen radio staan onder Mijn radio.",
+    "_ai": true
+  },
+  "viewpoint_relays_ways": {
+    "value": "Hoe het binnenkwam",
+    "_ai": true
+  },
+  "viewpoint_relays_way": {
+    "value": "{relay}, gehoord door {name}",
     "_ai": true
   },
   "lan_pkt_sent": {
@@ -34732,6 +35052,14 @@
     "value": "Op kaart tonen",
     "_ai": true
   },
+  "distress_held_mark": {
+    "value": "vastgehouden, geen sirene",
+    "_ai": true
+  },
+  "distress_held_summary": {
+    "value": "Zonder sirene of push bewaard: {count}. Er waren meer alarmen dan de limieten toelaten. Bevestig om de uurlimiet op te heffen; de limieten per afzender en per minuut blijven.",
+    "_ai": true
+  },
   "distress_acknowledge": {
     "value": "Bevestigen",
     "_ai": true
@@ -35120,6 +35448,14 @@
     "value": "Het signaal van {name} is {drop} dB gezakt.",
     "_ai": true
   },
+  "push_distress_held_title": {
+    "value": "Verdere alarmen zijn stil",
+    "_ai": true
+  },
+  "push_distress_held_body": {
+    "value": "Meer dan {count} alarmen in een uur. Nieuwe blijven zonder sirene of push in de balk staan tot je ze bevestigt.",
+    "_ai": true
+  },
   "push_node_watch_silent_title": {
     "value": "{name} is stil gevallen",
     "_ai": true
@@ -35166,6 +35502,14 @@
   },
   "nav_expand_sidebar_shortcut": {
     "value": "Zijbalk uitklappen ([)",
+    "_ai": true
+  },
+  "nav_sidebar_width": {
+    "value": "Breedte zijbalk",
+    "_ai": true
+  },
+  "nav_sidebar_width_hint": {
+    "value": "Breedte zijbalk: sleep om te wijzigen, dubbelklik voor standaard",
     "_ai": true
   },
   "nav_rail_chats": null,
@@ -35319,11 +35663,11 @@
     "_ai": true
   },
   "clocks_sync_host_disagrees": {
-    "value": "De meeste nodes van de afgelopen dag zijn het niet eens met de klok van deze server. Controleer de servertijd voordat je doorgaat.",
+    "value": "De meeste nodes van de afgelopen dag, van de nodes die langer dan een dag bekend zijn, zijn het niet eens met de klok van deze server. Controleer de servertijd voordat je doorgaat.",
     "_ai": true
   },
   "clocks_sync_host_unverified": {
-    "value": "Te weinig nodes gehoord in de afgelopen dag om de klok van deze server met de mesh te vergelijken.",
+    "value": "Te weinig nodes die langer dan een dag bekend zijn gehoord in de afgelopen dag om de klok van deze server met de mesh te vergelijken.",
     "_ai": true
   },
   "clocks_sync_confirm": {
@@ -38041,6 +38385,14 @@
     "value": "{count}u",
     "_ai": true
   },
+  "chat_list_width": {
+    "value": "Breedte chatlijst",
+    "_ai": true
+  },
+  "chat_list_width_hint": {
+    "value": "Breedte chatlijst: sleep om aan te passen, dubbelklik om te herstellen",
+    "_ai": true
+  },
   "settings_chat_list_label": {
     "value": "Chatlijst",
     "_ai": true
@@ -39442,6 +39794,332 @@
     "value": "Niet meer geblokkeerd.",
     "_ai": true
   },
+  "cockpit_i_scope_unknown": {
+    "value": "richting onbekend: {count}",
+    "_ai": true
+  },
+  "cockpit_i_scope_no_position": {
+    "value": "eigen positie niet ingesteld",
+    "_ai": true
+  },
+  "cockpit_i_radio": null,
+  "cockpit_i_radio_noise": {
+    "value": "Ruisvloer",
+    "_ai": true
+  },
+  "cockpit_i_radio_signal": {
+    "value": "Laatste signaal",
+    "_ai": true
+  },
+  "cockpit_i_radio_airtime": {
+    "value": "Zendtijd",
+    "_ai": true
+  },
+  "cockpit_i_radio_battery": {
+    "value": "Accu",
+    "_ai": true
+  },
+  "cockpit_i_radio_lost": {
+    "value": "Radioverbinding weg",
+    "_ai": true
+  },
+  "cockpit_i_radio_lost_for": {
+    "value": "sinds {age}",
+    "_ai": true
+  },
+  "cockpit_i_radio_engines": {
+    "value": "Motoren gestopt",
+    "_ai": true
+  },
+  "cockpit_i_chat": null,
+  "cockpit_i_chat_hidden": {
+    "value": "Chat wordt hier niet getoond",
+    "_ai": true
+  },
+  "cockpit_i_chat_channels": {
+    "value": "Kanalen",
+    "_ai": true
+  },
+  "cockpit_i_chat_direct": null,
+  "cockpit_i_chat_mention": {
+    "value": "je bent genoemd",
+    "_ai": true
+  },
+  "cockpit_i_chat_last": {
+    "value": "laatste bericht {age} geleden",
+    "_ai": true
+  },
+  "cockpit_i_chat_quiet": {
+    "value": "nog geen bericht",
+    "_ai": true
+  },
+  "cockpit_i_chat_direct_new": {
+    "value": "nieuw: {count}",
+    "_ai": true
+  },
+  "cockpit_i_chat_lockdown": null,
+  "cockpit_i_chat_distress": {
+    "value": "Noodoproep",
+    "_ai": true
+  },
+  "cockpit_i_chat_distress_from": {
+    "value": "Noodoproep: {name}",
+    "_ai": true
+  },
+  "cockpit_i_speed_unit": {
+    "value": "pakketten/min",
+    "_ai": true
+  },
+  "cockpit_i_speed_no_radio": {
+    "value": "Geen radio",
+    "_ai": true
+  },
+  "cockpit_i_kind_advert": null,
+  "cockpit_i_kind_channel": {
+    "value": "kanaal",
+    "_ai": true
+  },
+  "cockpit_i_kind_direct": null,
+  "cockpit_i_kind_request": {
+    "value": "verzoek",
+    "_ai": true
+  },
+  "cockpit_i_kind_other": {
+    "value": "overig",
+    "_ai": true
+  },
+  "cockpit_i_facts_next": {
+    "value": "Volgende stop",
+    "_ai": true
+  },
+  "cockpit_i_facts_here": {
+    "value": "Gestopt bij",
+    "_ai": true
+  },
+  "cockpit_i_facts_last": {
+    "value": "Vorige stop",
+    "_ai": true
+  },
+  "cockpit_i_facts_cruising": {
+    "value": "Onderweg",
+    "_ai": true
+  },
+  "cockpit_i_facts_heard": {
+    "value": "gehoord",
+    "_ai": true
+  },
+  "cockpit_i_facts_hops": null,
+  "cockpit_i_facts_direct": null,
+  "cockpit_i_facts_signal": {
+    "value": "signaal",
+    "_ai": true
+  },
+  "cockpit_i_facts_guessed": {
+    "value": "positie is een schatting",
+    "_ai": true
+  },
+  "cockpit_i_role_companion": null,
+  "cockpit_i_role_repeater": null,
+  "cockpit_i_role_room": {
+    "value": "Roomserver",
+    "_ai": true
+  },
+  "cockpit_i_role_sensor": null,
+  "cockpit_i_role_other": null,
+  "cockpit_i_watch": {
+    "value": "Node-bewaking",
+    "_ai": true
+  },
+  "cockpit_i_watch_silent": {
+    "value": "stil",
+    "_ai": true
+  },
+  "cockpit_i_watch_battery": {
+    "value": "accu laag",
+    "_ai": true
+  },
+  "cockpit_i_watch_snr": {
+    "value": "signaal gezakt",
+    "_ai": true
+  },
+  "cockpit_i_cabin": {
+    "value": "Cabine",
+    "_ai": true
+  },
+  "cockpit_i_standby": {
+    "value": "Stand-by",
+    "_ai": true
+  },
+  "nav_cockpit": null,
+  "common_loading_cockpit": {
+    "value": "Cockpit laden...",
+    "_ai": true
+  },
+  "cockpit_page_intro": {
+    "value": "Je buddy vliegt een klein schip, en alles wat beweegt of oplicht is wat je eigen radio hoort. Het laat alleen zien; niets hier verstuurt iets.",
+    "_ai": true
+  },
+  "cockpit_close": {
+    "value": "Cockpit verlaten",
+    "_ai": true
+  },
+  "cockpit_settings": {
+    "value": "Cockpit-instellingen",
+    "_ai": true
+  },
+  "cockpit_no_webgl": {
+    "value": "Deze browser heeft geen WebGL, dus de cockpit kan niet worden getekend. De cockpit-schermbeveiliging start ook niet.",
+    "_ai": true
+  },
+  "cockpit_overlay_label": {
+    "value": "Cockpit-schermbeveiliging. Druk op een toets om terug te gaan.",
+    "_ai": true
+  },
+  "cockpit_scene_label": {
+    "value": "Cockpit: je buddy vliegt een schip door het verkeer dat je radio hoort.",
+    "_ai": true
+  },
+  "cockpit_set_heading": {
+    "value": "Cockpit en schermbeveiliging",
+    "_ai": true
+  },
+  "cockpit_set_per_browser": {
+    "value": "Deze instellingen horen bij deze browser.",
+    "_ai": true
+  },
+  "cockpit_set_screensaver": {
+    "value": "Schermbeveiliging",
+    "_ai": true
+  },
+  "cockpit_set_screensaver_off": {
+    "value": "Uit",
+    "_ai": true
+  },
+  "cockpit_set_screensaver_map": {
+    "value": "Kaartcamera",
+    "_ai": true
+  },
+  "cockpit_set_screensaver_cockpit": null,
+  "cockpit_set_screensaver_hint": {
+    "value": "Uit: niets start vanzelf. Kaartcamera: de Node Map beweegt zijn camera als je hem met rust laat. Cockpit: de cockpit start over elke pagina. Elke toets, klik, aanraking of muisbeweging stopt hem, en de pagina is zoals je hem achterliet.",
+    "_ai": true
+  },
+  "cockpit_set_idle": {
+    "value": "Minuten inactief voordat hij start",
+    "_ai": true
+  },
+  "cockpit_set_chat": {
+    "value": "Chat op de instrumenten",
+    "_ai": true
+  },
+  "cockpit_set_chat_off": {
+    "value": "Uit",
+    "_ai": true
+  },
+  "cockpit_set_chat_counts": {
+    "value": "Alleen aantallen",
+    "_ai": true
+  },
+  "cockpit_set_chat_text": {
+    "value": "Namen en tekst",
+    "_ai": true
+  },
+  "cockpit_set_chat_hint": {
+    "value": "Een schermbeveiliging wordt gezien door wie er langsloopt. Gemarkeerde berichten, geblokkeerde contacten en gedempte kanalen verschijnen nooit, op geen enkel niveau.",
+    "_ai": true
+  },
+  "cockpit_set_dm_text": {
+    "value": "Toon ook de tekst van directe berichten",
+    "_ai": true
+  },
+  "cockpit_set_dm_text_hint": {
+    "value": "Zonder dit toont een direct bericht alleen de afzender en een aantal.",
+    "_ai": true
+  },
+  "cockpit_set_motion": {
+    "value": "Beweging",
+    "_ai": true
+  },
+  "cockpit_set_motion_full": {
+    "value": "Volledig",
+    "_ai": true
+  },
+  "cockpit_set_motion_calm": {
+    "value": "Rustig",
+    "_ai": true
+  },
+  "cockpit_set_motion_hint": {
+    "value": "Rustig heeft geen vliegende strepen en geen camerabeweging; de instrumenten blijven bijwerken.",
+    "_ai": true
+  },
+  "cockpit_set_motion_system": {
+    "value": "Je systeem vraagt om minder beweging, dus de cockpit start rustig. De schermbeveiliging start pas vanzelf als je hier een beweging hebt gekozen.",
+    "_ai": true
+  },
+  "cockpit_set_quality": {
+    "value": "Kwaliteit",
+    "_ai": true
+  },
+  "cockpit_set_quality_low": {
+    "value": "Laag",
+    "_ai": true
+  },
+  "cockpit_set_quality_normal": {
+    "value": "Normaal",
+    "_ai": true
+  },
+  "cockpit_set_quality_hint": {
+    "value": "Laag tekent minder strepen met een lagere beeldsnelheid, zonder gloed. Voor een traag apparaat of een scherm dat urenlang aan staat.",
+    "_ai": true
+  },
+  "cockpit_set_layout": {
+    "value": "Indeling",
+    "_ai": true
+  },
+  "cockpit_set_layout_auto": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "cockpit_set_layout_full": {
+    "value": "Volledig",
+    "_ai": true
+  },
+  "cockpit_set_layout_compact": null,
+  "cockpit_set_layout_hint": {
+    "value": "Automatisch kiest op de grootte van het venster: een smal rechtopstaand venster (een telefoon) begint compact, met de scope, één scherm dat wisselt en de snelheidsstrook. Volledig en Compact gelden op elke grootte.",
+    "_ai": true
+  },
+  "cockpit_set_warp": {
+    "value": "Warp-intensiteit",
+    "_ai": true
+  },
+  "cockpit_set_warp_hint": {
+    "value": "Hoeveel een pakket de scène beweegt. Bij 0% drijft het schip met één snelheid, wat het verkeer ook doet.",
+    "_ai": true
+  },
+  "map_screensaver_cockpit_note": {
+    "value": "De cockpit is nu de schermbeveiliging van deze browser. Als je dit aanzet wordt het weer de kaartcamera.",
+    "_ai": true
+  },
+  "cockpit_set_instruments": {
+    "value": "Getoonde instrumenten",
+    "_ai": true
+  },
+  "cockpit_set_instruments_hint": {
+    "value": "Zet uit wat je niet op dit scherm wilt. Een plek zonder instrument klapt zijn scherm weg.",
+    "_ai": true
+  },
+  "cockpit_instrument_scope": null,
+  "cockpit_instrument_radio": null,
+  "cockpit_instrument_chat": null,
+  "cockpit_instrument_speed": {
+    "value": "Snelheid",
+    "_ai": true
+  },
+  "cockpit_instrument_node_facts": {
+    "value": "Nodegegevens",
+    "_ai": true
+  },
   "nav_event_log": {
     "value": "Gebeurtenissen",
     "_ai": true
@@ -39561,6 +40239,26 @@
     "value": "Notitie",
     "_ai": true
   },
+  "event_note_more": {
+    "value": "Hele notitie tonen",
+    "_ai": true
+  },
+  "event_note_less": {
+    "value": "Minder tonen",
+    "_ai": true
+  },
+  "event_order": {
+    "value": "Volgorde",
+    "_ai": true
+  },
+  "event_order_newest": {
+    "value": "Nieuwste eerst",
+    "_ai": true
+  },
+  "event_order_oldest": {
+    "value": "Oudste eerst",
+    "_ai": true
+  },
   "event_hide": {
     "value": "Verbergen op grafieken",
     "_ai": true
@@ -39669,6 +40367,130 @@
     "value": "Markeringen op deze grafiek",
     "_ai": true
   },
+  "event_marks_pick": {
+    "value": "Dit moment markeren",
+    "_ai": true
+  },
+  "event_marks_pick_hint": {
+    "value": "Klik op een moment of sleep een periode. Esc annuleert.",
+    "_ai": true
+  },
+  "event_marks_set_by_card": {
+    "value": "Ingesteld bij de instellingen van deze kaart.",
+    "_ai": true
+  },
+  "event_export_json": {
+    "value": "Exporteren als JSON",
+    "_ai": true
+  },
+  "event_csv_separator": {
+    "value": "CSV-scheidingsteken",
+    "_ai": true
+  },
+  "event_csv_comma": {
+    "value": "Komma (,)",
+    "_ai": true
+  },
+  "event_csv_semicolon": {
+    "value": "Puntkomma (;)",
+    "_ai": true
+  },
+  "event_import_utc": {
+    "value": "Importeren: een tijd zonder tijdverschil geldt als UTC.",
+    "_ai": true
+  },
+  "event_import_too_large": {
+    "value": "Het bestand is te groot (hooguit {max} miljoen tekens).",
+    "_ai": true
+  },
+  "event_import_categories": {
+    "value": "Categorieën aangemaakt: {count}",
+    "_ai": true
+  },
+  "event_import_moved": {
+    "value": "Regels naar Notitie verplaatst omdat hun categorie niet kon worden aangemaakt: {count} ({names}).",
+    "_ai": true
+  },
+  "event_import_more": {
+    "value": "Nog {count} regels zijn niet geïmporteerd.",
+    "_ai": true
+  },
+  "event_export_csv": {
+    "value": "Exporteren als CSV",
+    "_ai": true
+  },
+  "event_export_md": {
+    "value": "Exporteren als Markdown",
+    "_ai": true
+  },
+  "event_export_scope": {
+    "value": "Welke gebeurtenissen exporteren",
+    "_ai": true
+  },
+  "event_export_all": {
+    "value": "Alle gebeurtenissen",
+    "_ai": true
+  },
+  "event_export_filtered": {
+    "value": "Wat het filter toont",
+    "_ai": true
+  },
+  "event_import": {
+    "value": "Importeren",
+    "_ai": true
+  },
+  "event_import_done": {
+    "value": "Geïmporteerd: {added} toegevoegd, {skipped} stond(en) er al.",
+    "_ai": true
+  },
+  "event_import_errors": {
+    "value": "Niet geïmporteerde regels",
+    "_ai": true
+  },
+  "event_import_failed": {
+    "value": "Importeren mislukt",
+    "_ai": true
+  },
+  "share_chart_marks": {
+    "value": "Gebeurtenissen",
+    "_ai": true
+  },
+  "share_chart_marks_more": {
+    "value": "+{count} meer",
+    "_ai": true
+  },
+  "dashboards_card_marks_label": {
+    "value": "Gebeurtenismarkeringen op deze kaart",
+    "_ai": true
+  },
+  "dashboards_card_marks_graph": {
+    "value": "Zoals bij de grafiek ingesteld",
+    "_ai": true
+  },
+  "dashboards_card_marks_show": {
+    "value": "Tonen",
+    "_ai": true
+  },
+  "dashboards_card_marks_hide": {
+    "value": "Verbergen",
+    "_ai": true
+  },
+  "dashboards_card_recent_events_title": {
+    "value": "Recente gebeurtenissen",
+    "_ai": true
+  },
+  "dashboards_card_recent_events_desc": {
+    "value": "De laatste vermeldingen uit Gebeurtenissen.",
+    "_ai": true
+  },
+  "dashboards_app_events_count": {
+    "value": "Aantal gebeurtenissen",
+    "_ai": true
+  },
+  "dashboards_app_events_none": {
+    "value": "Nog geen gebeurtenissen.",
+    "_ai": true
+  },
   "event_marks_button_on": {
     "value": "Markeringen (aan)",
     "_ai": true
@@ -39691,6 +40513,10 @@
   },
   "event_categories": {
     "value": "Categorieën",
+    "_ai": true
+  },
+  "event_categories_manage": {
+    "value": "Categorieën beheren",
     "_ai": true
   },
   "event_categories_intro": {

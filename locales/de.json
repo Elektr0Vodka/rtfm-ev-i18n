@@ -5364,6 +5364,10 @@
     "value": "MeshCoreNG-Tracker",
     "_ai": true
   },
+  "tracker_popup_keyless": {
+    "value": "Ohne Schlüssel gesendet: der Absender ist nicht geprüft",
+    "_ai": true
+  },
   "tracker_popup_team": {
     "value": "Team: {team}",
     "_ai": true,
@@ -8101,6 +8105,14 @@
     "value": "Kanal hinzufügen",
     "_ai": true
   },
+  "channel_link_confirm_title_clash": {
+    "value": "Du hast schon einen Kanal mit diesem Namen",
+    "_ai": true
+  },
+  "channel_link_confirm_clash": {
+    "value": "Du hast schon einen Kanal namens {name}, mit einem anderen Schlüssel. Dieser Link öffnet nicht diesen Kanal: Er fügt einen zweiten mit demselben Namen hinzu, und wer den Link erstellt hat, kann lesen, was dort geschrieben wird.",
+    "_ai": true
+  },
   "channel_link_confirm_title": {
     "value": "Diesen Kanal hinzufügen?",
     "_ai": true
@@ -8111,6 +8123,42 @@
   },
   "channel_link_confirm_region": {
     "value": "Den Kanal {name} mit dem Schlüssel aus diesem Link hinzufügen und darauf in der Region {region} senden. Jetzt wird nichts gesendet.",
+    "_ai": true
+  },
+  "channel_link_fingerprint": {
+    "value": "Der Schlüssel beginnt mit {fingerprint}.",
+    "_ai": true
+  },
+  "channel_link_check_failed": {
+    "value": "Deine Kanäle konnten nicht geprüft werden, daher wurde nichts hinzugefügt. Versuch es noch einmal.",
+    "_ai": true
+  },
+  "channel_link_clash_again": {
+    "value": "Klicke noch einmal auf Erstellen, um ihn trotzdem hinzuzufügen.",
+    "_ai": true
+  },
+  "channel_import_name_clash": {
+    "value": "Mehr als ein Kanal hätte dann diesen Namen, mit verschiedenen Schlüsseln: {names}. Wer diese Liste erstellt hat, kann in den Kanälen mitlesen, die hinzukommen.",
+    "_ai": true
+  },
+  "channel_import_name_clash_again": {
+    "value": "Klicke auf Trotzdem hinzufügen, um sie hinzuzufügen.",
+    "_ai": true
+  },
+  "channel_import_add_anyway": {
+    "value": "Trotzdem hinzufügen",
+    "_ai": true
+  },
+  "channel_import_name_hidden": {
+    "value": "{name} (nicht angezeigt: {chars})",
+    "_ai": true
+  },
+  "channel_import_name_blank": {
+    "value": "ein Name, von dem nichts angezeigt wird",
+    "_ai": true
+  },
+  "channel_import_not_added": {
+    "value": "Die Kanäle wurden nicht hinzugefügt.",
     "_ai": true
   },
   "channel_link_added": {
@@ -14887,7 +14935,7 @@
     "_ai": true
   },
   "repeater_clock_sync_hint": {
-    "value": "Wird bei jeder Telemetrieabfrage geprüft, die den Repeater erreicht. Ein Zeitbefehl geht nur dann über Funk, wenn seine Adverts zeigen, dass die Uhr mehr als 2 Minuten nachgeht, und nur, wenn die meisten am letzten Tag gehörten Nodes mit der Uhr dieses Servers übereinstimmen. Erfordert Admin-Rechte auf dem Repeater. Eine vorgehende Uhr lässt sich so nicht zurückstellen.",
+    "value": "Wird bei jeder Telemetrieabfrage geprüft, die den Repeater erreicht. Ein Zeitbefehl geht nur dann über Funk, wenn seine Adverts zeigen, dass die Uhr mehr als 2 Minuten nachgeht, und nur, wenn die meisten am letzten Tag gehörten Nodes, die dieser Server seit mehr als einem Tag kennt, mit seiner Uhr übereinstimmen. Erfordert Admin-Rechte auf dem Repeater. Eine vorgehende Uhr lässt sich so nicht zurückstellen.",
     "_ai": true
   },
   "repeater_clock_sync_failed": {
@@ -17712,6 +17760,10 @@
     "value": "MeshCoreNG-Tracker",
     "_ai": true
   },
+  "map_legend_tracker_ng_keyless": {
+    "value": "MeshCoreNG-Tracker ohne Schlüssel (Name endet auf ?)",
+    "_ai": true
+  },
   "map_legend_tracker_object": {
     "value": "Geteiltes Kartenobjekt",
     "_ai": true
@@ -18827,6 +18879,18 @@
   },
   "settings_map_home_heading": {
     "value": "Karten-Startansicht",
+    "_ai": true
+  },
+  "settings_keyless_trackers_heading": {
+    "value": "Tracker ohne Schlüssel",
+    "_ai": true
+  },
+  "settings_keyless_trackers_label": {
+    "value": "Location-Pakete von MeshCoreNG als Tracker anzeigen",
+    "_ai": true
+  },
+  "settings_keyless_trackers_desc": {
+    "value": "Diese älteren Pakete tragen keinen Schlüssel und keine Signatur, der Absender lässt sich also nicht prüfen. Aus: sie stehen nur in der Paketliste. An: sie erscheinen auf der Kartenebene Tracker, das Popup sagt, dass der Absender nicht geprüft ist, und eine Meldung ohne Namen zeigt ihre Knoten-ID. Pro Stunde werden höchstens 60 verschiedene Tracker angenommen. Sie gehen nie an den TAK Stream. Tracker auf dem MeshCoreNG-Trackerkanal und ATAK-Nutzer brauchen das nicht. Auf der Karte ist ein solcher Tracker ein offener Ring, und sein Name endet auf ein Fragezeichen.",
     "_ai": true
   },
   "settings_manual_loc_heading": {
@@ -20172,7 +20236,7 @@
     "_ai": true
   },
   "chat_words_mentions_help": {
-    "value": "Jeder #Kanalname, der im empfangenen Kanal-Chat genannt wird, auf jedem Kanal. \"Bekannt\" heißt, dass ein Kanal mit diesem Namen in deiner Kanalliste ist. Die Namen gehen über die Wortliste \"Erwähnte #Kanäle\" an die Suche. Fahre über eine Zeile, um die letzte Nachricht zu sehen.",
+    "value": "Die #Kanalnamen, die im empfangenen Kanal-Chat genannt werden, auf jedem Kanal. Nachrichten, die ein Filter markiert hat, und Absender, die du blockiert hast, zählen nicht, und für jede Stunde Chat kommen höchstens 300 neue Namen dazu. \"Bekannt\" heißt, dass ein Kanal mit diesem Namen in deiner Kanalliste ist. Die Namen gehen über die Wortliste \"Erwähnte #Kanäle\" an die Suche. Fahre über eine Zeile, um die letzte Nachricht zu sehen.",
     "_ai": true
   },
   "chat_words_mentions_empty": {
@@ -21736,6 +21800,30 @@
     "_stale": true
   },
   "message_details_title": null,
+  "message_details_sender": {
+    "value": "Absender",
+    "_ai": true
+  },
+  "message_details_sender_name_match": {
+    "value": "{name}, nur dem Namen nach. Eine Kanalnachricht belegt nicht, wer sie gesendet hat; das ist der Kontakt mit diesem Namen.",
+    "_ai": true
+  },
+  "message_details_sender_signed": {
+    "value": "{name}, signiert mit dem Schlüssel dieses Kontakts",
+    "_ai": true
+  },
+  "message_details_sender_hidden": {
+    "value": "Angezeigt als {name}. Der Name wie gesendet enthält auch Zeichen, die nicht angezeigt werden: {chars}",
+    "_ai": true
+  },
+  "message_details_sender_hidden_more": {
+    "value": "{chars} und {count} weitere",
+    "_ai": true
+  },
+  "message_details_sender_hidden_only": {
+    "value": "Von diesem Namen wird nichts angezeigt. Er enthält nur Zeichen, die nicht angezeigt werden: {chars}",
+    "_ai": true
+  },
   "message_details_sent": {
     "value": "Gesendet",
     "_ai": true
@@ -27662,7 +27750,7 @@
     "_ai": true
   },
   "bot_lists_add_desc": {
-    "value": "Der Name wird exakt verglichen. Jeder, der genau diesen Namen verwendet, wird als Bot markiert.",
+    "value": "Der Name wird so verglichen, wie man ihn liest, Großschreibung eingeschlossen. Jeder, der diesen Namen verwendet, wird als Bot markiert.",
     "_ai": true
   },
   "bot_lists_add_list_label": {
@@ -27706,7 +27794,7 @@
     "_ai": true
   },
   "settings_bot_lists_desc": {
-    "value": "Listen bekannter Bots. Eine aktivierte Liste markiert ihre Absender im Chat. Namen werden exakt verglichen, daher wird auch eine Person mit demselben Namen markiert.",
+    "value": "Listen bekannter Bots. Eine aktivierte Liste markiert ihre Absender im Chat. Namen werden so verglichen, wie man sie liest, daher wird auch eine Person mit demselben Namen markiert.",
     "_ai": true
   },
   "settings_bot_lists_hide_label": {
@@ -29261,7 +29349,7 @@
     "_ai": true
   },
   "spam_contacts_help": {
-    "value": "Die Namen deiner Favoriten, am Funkgerät angehefteter Kontakte und von Personen, mit denen du Direktnachrichten ausgetauscht hast, gelten als vertraut, derzeit {count}. Ein Kontakt, den du nur gehört hast, zählt nicht. Die Liste folgt deinen Kontakten von selbst und übersteht jeden Reset.",
+    "value": "Die Namen deiner Favoriten, am Funkgerät angehefteter Kontakte und von Personen, mit denen du Direktnachrichten ausgetauscht hast, gelten als vertraut, derzeit {count}. Dafür braucht es eine aus dieser App gesendete Nachricht; nach dem Update zählt es, sobald eine bestätigt wurde oder du wieder schreibst. Ein Kontakt, den du nur gehört hast, zählt nicht. Die Liste folgt deinen Kontakten von selbst und übersteht jeden Reset.",
     "_ai": true
   },
   "spam_contacts_risk": {
@@ -31171,7 +31259,7 @@
     "_ai": true
   },
   "viewpoint_not_own": {
-    "value": "Nicht von meinem Funkgerät gehört",
+    "value": "Nicht in meinen eigenen Daten",
     "_ai": true
   },
   "viewpoint_not_own_sub": {
@@ -31212,6 +31300,241 @@
   },
   "viewpoint_trends_rest": {
     "value": "Live und die übrigen Teile von Trends zeigen nur dein eigenes Funkgerät.",
+    "_ai": true
+  },
+  "viewpoint_heard_by": {
+    "value": "Gehört von",
+    "_ai": true
+  },
+  "viewpoint_itself": {
+    "value": "der Observer selbst",
+    "_ai": true
+  },
+  "viewpoint_direct": {
+    "value": "direkt gehört",
+    "_ai": true
+  },
+  "viewpoint_relays": {
+    "value": "Relays: {count}",
+    "_ai": true
+  },
+  "viewpoint_snr": null,
+  "viewpoint_show_links": {
+    "value": "Links zeigen",
+    "_ai": true
+  },
+  "viewpoint_mesh_filling": {
+    "value": "Früher gespeicherte Pakete werden noch gelesen, es kommen also noch Nodes und Links dazu.",
+    "_ai": true
+  },
+  "viewpoint_mesh_more": {
+    "value": "Es gibt mehr, als hier Platz hat. Gezeigt werden die zuletzt gehörten Nodes und die am häufigsten gemeldeten Links.",
+    "_ai": true
+  },
+  "viewpoint_map_links": null,
+  "viewpoint_map_counts": {
+    "value": "Nodes: {count}, mit Position: {placed}",
+    "_ai": true
+  },
+  "viewpoint_map_link_count": {
+    "value": "Gezeichnete Links: {count}",
+    "_ai": true
+  },
+  "viewpoint_map_hour": {
+    "value": "In der letzten Stunde gehört",
+    "_ai": true
+  },
+  "viewpoint_map_day": {
+    "value": "Letzte 24 Stunden",
+    "_ai": true
+  },
+  "viewpoint_map_three_days": {
+    "value": "Letzte 3 Tage",
+    "_ai": true
+  },
+  "viewpoint_map_older": {
+    "value": "Länger her",
+    "_ai": true
+  },
+  "viewpoint_map_extra": {
+    "value": "Nicht in meinen eigenen Daten (Ring oder Linie)",
+    "_ai": true
+  },
+  "viewpoint_map_unknown": {
+    "value": "Weggelassene Meldungen, weil der Anfang eines Schlüssels zu keinem oder zu mehr als einem Relay passt: {count}",
+    "_ai": true
+  },
+  "viewpoint_map_details": null,
+  "viewpoint_link_from": {
+    "value": "gemeldet von {names}",
+    "_ai": true
+  },
+  "viewpoint_nodes_caption": {
+    "value": "Nodes, deren Adverts die gewählten Quellen gehört haben. Diese Liste ist nur zum Lesen: Ein Node, den nur ein Observer gehört hat, steht nicht in deinen Kontakten.",
+    "_ai": true
+  },
+  "viewpoint_nodes_search": {
+    "value": "Name oder Schlüssel suchen",
+    "_ai": true
+  },
+  "viewpoint_nodes_role": {
+    "value": "Typ",
+    "_ai": true
+  },
+  "viewpoint_nodes_all_roles": {
+    "value": "Alle Typen",
+    "_ai": true
+  },
+  "viewpoint_nodes_which": {
+    "value": "Welche Nodes",
+    "_ai": true
+  },
+  "viewpoint_nodes_all": {
+    "value": "Alle Nodes",
+    "_ai": true
+  },
+  "viewpoint_nodes_sort": {
+    "value": "Sortieren nach",
+    "_ai": true
+  },
+  "viewpoint_nodes_sort_heard": {
+    "value": "Zuletzt gehört",
+    "_ai": true
+  },
+  "viewpoint_nodes_sort_name": null,
+  "viewpoint_nodes_count": null,
+  "viewpoint_nodes_show_more": {
+    "value": "Mehr zeigen",
+    "_ai": true
+  },
+  "viewpoint_walk_caption": {
+    "value": "Links aus den Pfaden und Nachbarmeldungen der gewählten Quellen, über die letzten {days} Tage. Um sie zu finden, wird nichts gesendet.",
+    "_ai": true
+  },
+  "viewpoint_walk_empty": {
+    "value": "In den letzten {days} Tagen wurden keine Links dieses Nodes gemeldet.",
+    "_ai": true
+  },
+  "viewpoint_walk_unsure": {
+    "value": "Weggelassene Meldungen, weil der Anfang des Schlüssels auch zu einem anderen Node passt oder zu keinem bekannten Relay: {count}",
+    "_ai": true
+  },
+  "viewpoint_link_open": {
+    "value": "Link öffnen",
+    "_ai": true
+  },
+  "viewpoint_link_caption": {
+    "value": "Pakete, die in den letzten {days} Tagen über diesen Link gingen, wie die gewählten Quellen sie gehört haben. Es wird nichts gesendet, und nichts davon lässt sich teilen oder exportieren.",
+    "_ai": true
+  },
+  "viewpoint_link_empty": {
+    "value": "In den letzten {days} Tagen wurde nichts über diesen Link gemeldet.",
+    "_ai": true
+  },
+  "viewpoint_link_own": {
+    "value": "mein Funkgerät: {count} Pakete",
+    "_ai": true
+  },
+  "viewpoint_link_totals": {
+    "value": "Was gemeldet wurde",
+    "_ai": true
+  },
+  "viewpoint_link_direction": {
+    "value": "Richtung",
+    "_ai": true
+  },
+  "viewpoint_link_how": {
+    "value": "Gesehen als",
+    "_ai": true
+  },
+  "viewpoint_link_kind_path": {
+    "value": "in einem Pfad",
+    "_ai": true
+  },
+  "viewpoint_link_kind_heard": {
+    "value": "vom Observer gehört",
+    "_ai": true
+  },
+  "viewpoint_link_kind_neighbour": {
+    "value": "in seiner Nachbarmeldung",
+    "_ai": true
+  },
+  "viewpoint_link_traffic": {
+    "value": "Pakete pro Stunde, je Quelle",
+    "_ai": true
+  },
+  "viewpoint_link_signal": {
+    "value": "Signal im Zeitverlauf",
+    "_ai": true
+  },
+  "viewpoint_link_signal_at": {
+    "value": "SNR beim Empfang bei {name}",
+    "_ai": true
+  },
+  "viewpoint_link_packets": {
+    "value": "Neueste Pakete der Observer",
+    "_ai": true
+  },
+  "viewpoint_packets_since": {
+    "value": "Pakete der Observer gibt es hier ab {time}: Ältere sind nicht gespeichert oder passen nicht in eine Antwort.",
+    "_ai": true
+  },
+  "viewpoint_adverts_caption": {
+    "value": "In diesem Zeitfenster gehörte Adverts, jedes einmal gezählt, egal wie oft es gemeldet wurde. Ein Node, der zu oft Flood-Adverts sendet, ist markiert.",
+    "_ai": true
+  },
+  "viewpoint_adverts_empty": {
+    "value": "In diesem Zeitfenster wurden keine Adverts gehört.",
+    "_ai": true
+  },
+  "viewpoint_adverts_unknown": {
+    "value": "Weggelassene Adverts, weil RTFM-EV nicht weiß, ob dein eigenes Funkgerät sie auch gehört hat: {count}",
+    "_ai": true
+  },
+  "viewpoint_adverts_more": {
+    "value": "Es gibt mehr Nodes, als hier Platz haben. Gezeigt werden die mit den meisten Adverts.",
+    "_ai": true
+  },
+  "viewpoint_adverts_nodes": null,
+  "viewpoint_adverts_total": null,
+  "viewpoint_clocks_caption": {
+    "value": "Wie weit die Uhr jedes Nodes in seinem neuesten Advert abwich, verglichen mit diesem Server. In Zusammengeführt geht eine Messung deines eigenen Funkgeräts vor. Hier siehst du die Uhren nur; gestellt werden sie unter Mein Funkgerät.",
+    "_ai": true
+  },
+  "viewpoint_clocks_off": {
+    "value": "Nodes, deren Uhr falsch geht ({count})",
+    "_ai": true
+  },
+  "viewpoint_clocks_none_off": {
+    "value": "Alle Uhren gehen richtig.",
+    "_ai": true
+  },
+  "viewpoint_prefix_caption": {
+    "value": "Nodes, die die gewählten Quellen kennen und deren Schlüssel mit denselben Bytes beginnt. Ein Pfad enthält nur diese Bytes und kann solche Nodes daher nicht unterscheiden.",
+    "_ai": true
+  },
+  "viewpoint_relays_caption": {
+    "value": "Welches Relay die Flood-Pakete geliefert hat, und das Signal an dem Funkgerät, das sie gehört hat. Jedes Funkgerät hat eine eigene Zeile, denn ein Signal sagt nur etwas über einen Ort.",
+    "_ai": true
+  },
+  "viewpoint_relays_sender": {
+    "value": "(der Absender selbst)",
+    "_ai": true
+  },
+  "viewpoint_relays_packets": {
+    "value": "Neueste mehrfach gehörte Pakete",
+    "_ai": true
+  },
+  "viewpoint_relays_packets_caption": {
+    "value": "Nur, was Observer gehört haben; die Kopien deines eigenen Funkgeräts stehen unter Mein Funkgerät.",
+    "_ai": true
+  },
+  "viewpoint_relays_ways": {
+    "value": "Wie es ankam",
+    "_ai": true
+  },
+  "viewpoint_relays_way": {
+    "value": "{relay}, gehört von {name}",
     "_ai": true
   },
   "lan_pkt_sent": {
@@ -34913,6 +35236,14 @@
     "value": "Auf Karte zeigen",
     "_ai": true
   },
+  "distress_held_mark": {
+    "value": "zurückgehalten, keine Sirene",
+    "_ai": true
+  },
+  "distress_held_summary": {
+    "value": "Ohne Sirene und Push behalten: {count}. Es gab mehr Alarme, als die Limits zulassen. Bestätige, um das Stundenlimit aufzuheben; die Limits pro Absender und pro Minute bleiben.",
+    "_ai": true
+  },
   "distress_acknowledge": {
     "value": "Bestätigen",
     "_ai": true
@@ -35325,6 +35656,14 @@
     "value": "Das Signal von {name} ist um {drop} dB gesunken.",
     "_ai": true
   },
+  "push_distress_held_title": {
+    "value": "Weitere Alarme sind still",
+    "_ai": true
+  },
+  "push_distress_held_body": {
+    "value": "Mehr als {count} Alarme in einer Stunde. Neue bleiben ohne Sirene und Push im Balken, bis du sie bestätigst.",
+    "_ai": true
+  },
   "push_node_watch_silent_title": {
     "value": "{name} ist verstummt",
     "_ai": true
@@ -35371,6 +35710,14 @@
   },
   "nav_expand_sidebar_shortcut": {
     "value": "Seitenleiste ausklappen ([)",
+    "_ai": true
+  },
+  "nav_sidebar_width": {
+    "value": "Breite der Seitenleiste",
+    "_ai": true
+  },
+  "nav_sidebar_width_hint": {
+    "value": "Breite der Seitenleiste: zum Ändern ziehen, Doppelklick für Standard",
     "_ai": true
   },
   "nav_rail_chats": null,
@@ -35533,11 +35880,11 @@
     "_ai": true
   },
   "clocks_sync_host_disagrees": {
-    "value": "Die meisten Knoten des letzten Tages weichen von der Uhr dieses Servers ab. Prüfe die Serverzeit, bevor du fortfährst.",
+    "value": "Die meisten Knoten des letzten Tages, von denen, die länger als einen Tag bekannt sind, weichen von der Uhr dieses Servers ab. Prüfe die Serverzeit, bevor du fortfährst.",
     "_ai": true
   },
   "clocks_sync_host_unverified": {
-    "value": "Am letzten Tag wurden zu wenige Knoten gehört, um die Uhr dieses Servers mit dem Mesh zu vergleichen.",
+    "value": "Am letzten Tag wurden zu wenige Knoten gehört, die länger als einen Tag bekannt sind, um die Uhr dieses Servers mit dem Mesh zu vergleichen.",
     "_ai": true
   },
   "clocks_sync_confirm": {
@@ -38270,6 +38617,14 @@
     "value": "{count} Std.",
     "_ai": true
   },
+  "chat_list_width": {
+    "value": "Breite der Chatliste",
+    "_ai": true
+  },
+  "chat_list_width_hint": {
+    "value": "Breite der Chatliste: zum Ändern ziehen, Doppelklick setzt zurück",
+    "_ai": true
+  },
   "settings_chat_list_label": {
     "value": "Chatliste",
     "_ai": true
@@ -39662,6 +40017,359 @@
     "value": "Nicht mehr blockiert.",
     "_ai": true
   },
+  "cockpit_i_scope_unknown": {
+    "value": "Richtung unbekannt: {count}",
+    "_ai": true
+  },
+  "cockpit_i_scope_no_position": {
+    "value": "eigene Position nicht gesetzt",
+    "_ai": true
+  },
+  "cockpit_i_radio": {
+    "value": "Funkgerät",
+    "_ai": true
+  },
+  "cockpit_i_radio_noise": {
+    "value": "Rauschpegel",
+    "_ai": true
+  },
+  "cockpit_i_radio_signal": {
+    "value": "Letztes Signal",
+    "_ai": true
+  },
+  "cockpit_i_radio_airtime": {
+    "value": "Sendezeit",
+    "_ai": true
+  },
+  "cockpit_i_radio_battery": {
+    "value": "Akku",
+    "_ai": true
+  },
+  "cockpit_i_radio_lost": {
+    "value": "Funkverbindung weg",
+    "_ai": true
+  },
+  "cockpit_i_radio_lost_for": {
+    "value": "seit {age}",
+    "_ai": true
+  },
+  "cockpit_i_radio_engines": {
+    "value": "Triebwerke gestoppt",
+    "_ai": true
+  },
+  "cockpit_i_chat": null,
+  "cockpit_i_chat_hidden": {
+    "value": "Chat wird hier nicht gezeigt",
+    "_ai": true
+  },
+  "cockpit_i_chat_channels": {
+    "value": "Kanäle",
+    "_ai": true
+  },
+  "cockpit_i_chat_direct": {
+    "value": "Direkt",
+    "_ai": true
+  },
+  "cockpit_i_chat_mention": {
+    "value": "du wurdest erwähnt",
+    "_ai": true
+  },
+  "cockpit_i_chat_last": {
+    "value": "letzte Nachricht vor {age}",
+    "_ai": true
+  },
+  "cockpit_i_chat_quiet": {
+    "value": "noch keine Nachricht",
+    "_ai": true
+  },
+  "cockpit_i_chat_direct_new": {
+    "value": "neu: {count}",
+    "_ai": true
+  },
+  "cockpit_i_chat_lockdown": {
+    "value": "Spam Guard Lockdown",
+    "_ai": true
+  },
+  "cockpit_i_chat_distress": {
+    "value": "Notruf",
+    "_ai": true
+  },
+  "cockpit_i_chat_distress_from": {
+    "value": "Notruf: {name}",
+    "_ai": true
+  },
+  "cockpit_i_speed_unit": {
+    "value": "Pakete/min",
+    "_ai": true
+  },
+  "cockpit_i_speed_no_radio": {
+    "value": "Kein Funkgerät",
+    "_ai": true
+  },
+  "cockpit_i_kind_advert": {
+    "value": "Advert",
+    "_ai": true
+  },
+  "cockpit_i_kind_channel": {
+    "value": "Kanal",
+    "_ai": true
+  },
+  "cockpit_i_kind_direct": {
+    "value": "direkt",
+    "_ai": true
+  },
+  "cockpit_i_kind_request": {
+    "value": "Anfrage",
+    "_ai": true
+  },
+  "cockpit_i_kind_other": {
+    "value": "sonstige",
+    "_ai": true
+  },
+  "cockpit_i_facts_next": {
+    "value": "Nächster Halt",
+    "_ai": true
+  },
+  "cockpit_i_facts_here": {
+    "value": "Halt bei",
+    "_ai": true
+  },
+  "cockpit_i_facts_last": {
+    "value": "Letzter Halt",
+    "_ai": true
+  },
+  "cockpit_i_facts_cruising": {
+    "value": "Unterwegs",
+    "_ai": true
+  },
+  "cockpit_i_facts_heard": {
+    "value": "gehört",
+    "_ai": true
+  },
+  "cockpit_i_facts_hops": {
+    "value": "Hops",
+    "_ai": true
+  },
+  "cockpit_i_facts_direct": {
+    "value": "direkt",
+    "_ai": true
+  },
+  "cockpit_i_facts_signal": {
+    "value": "Signal",
+    "_ai": true
+  },
+  "cockpit_i_facts_guessed": {
+    "value": "Position ist geschätzt",
+    "_ai": true
+  },
+  "cockpit_i_role_companion": null,
+  "cockpit_i_role_repeater": null,
+  "cockpit_i_role_room": {
+    "value": "Raumserver",
+    "_ai": true
+  },
+  "cockpit_i_role_sensor": null,
+  "cockpit_i_role_other": {
+    "value": "Knoten",
+    "_ai": true
+  },
+  "cockpit_i_watch": {
+    "value": "Knotenwache",
+    "_ai": true
+  },
+  "cockpit_i_watch_silent": {
+    "value": "still",
+    "_ai": true
+  },
+  "cockpit_i_watch_battery": {
+    "value": "Akku schwach",
+    "_ai": true
+  },
+  "cockpit_i_watch_snr": {
+    "value": "Signal gefallen",
+    "_ai": true
+  },
+  "cockpit_i_cabin": {
+    "value": "Kabine",
+    "_ai": true
+  },
+  "cockpit_i_standby": {
+    "value": "Bereit",
+    "_ai": true
+  },
+  "nav_cockpit": null,
+  "common_loading_cockpit": {
+    "value": "Cockpit wird geladen...",
+    "_ai": true
+  },
+  "cockpit_page_intro": {
+    "value": "Dein Buddy fliegt ein kleines Schiff, und alles, was sich bewegt oder aufleuchtet, ist das, was dein eigenes Funkgerät hört. Es zeigt nur; nichts hier sendet etwas.",
+    "_ai": true
+  },
+  "cockpit_close": {
+    "value": "Cockpit verlassen",
+    "_ai": true
+  },
+  "cockpit_settings": {
+    "value": "Cockpit-Einstellungen",
+    "_ai": true
+  },
+  "cockpit_no_webgl": {
+    "value": "Dieser Browser hat kein WebGL, daher kann das Cockpit nicht gezeichnet werden. Der Cockpit-Bildschirmschoner startet auch nicht.",
+    "_ai": true
+  },
+  "cockpit_overlay_label": {
+    "value": "Cockpit-Bildschirmschoner. Drücke eine Taste, um zurückzukehren.",
+    "_ai": true
+  },
+  "cockpit_scene_label": {
+    "value": "Cockpit: dein Buddy fliegt ein Schiff durch den Verkehr, den dein Funkgerät hört.",
+    "_ai": true
+  },
+  "cockpit_set_heading": {
+    "value": "Cockpit und Bildschirmschoner",
+    "_ai": true
+  },
+  "cockpit_set_per_browser": {
+    "value": "Diese Einstellungen gehören zu diesem Browser.",
+    "_ai": true
+  },
+  "cockpit_set_screensaver": {
+    "value": "Bildschirmschoner",
+    "_ai": true
+  },
+  "cockpit_set_screensaver_off": {
+    "value": "Aus",
+    "_ai": true
+  },
+  "cockpit_set_screensaver_map": {
+    "value": "Kartenkamera",
+    "_ai": true
+  },
+  "cockpit_set_screensaver_cockpit": null,
+  "cockpit_set_screensaver_hint": {
+    "value": "Aus: nichts startet von selbst. Kartenkamera: die Node Map bewegt ihre Kamera, wenn du sie in Ruhe lässt. Cockpit: das Cockpit startet über jeder Seite. Jede Taste, jeder Klick, jede Berührung oder Mausbewegung beendet es, und die Seite ist so, wie du sie verlassen hast.",
+    "_ai": true
+  },
+  "cockpit_set_idle": {
+    "value": "Minuten Inaktivität bis zum Start",
+    "_ai": true
+  },
+  "cockpit_set_chat": {
+    "value": "Chat auf den Instrumenten",
+    "_ai": true
+  },
+  "cockpit_set_chat_off": {
+    "value": "Aus",
+    "_ai": true
+  },
+  "cockpit_set_chat_counts": {
+    "value": "Nur Anzahl",
+    "_ai": true
+  },
+  "cockpit_set_chat_text": {
+    "value": "Namen und Text",
+    "_ai": true
+  },
+  "cockpit_set_chat_hint": {
+    "value": "Einen Bildschirmschoner sieht, wer gerade vorbeigeht. Markierte Nachrichten, blockierte Kontakte und stummgeschaltete Kanäle erscheinen nie, auf keiner Stufe.",
+    "_ai": true
+  },
+  "cockpit_set_dm_text": {
+    "value": "Auch den Text von Direktnachrichten zeigen",
+    "_ai": true
+  },
+  "cockpit_set_dm_text_hint": {
+    "value": "Ohne dies zeigt eine Direktnachricht nur den Absender und eine Anzahl.",
+    "_ai": true
+  },
+  "cockpit_set_motion": {
+    "value": "Bewegung",
+    "_ai": true
+  },
+  "cockpit_set_motion_full": {
+    "value": "Voll",
+    "_ai": true
+  },
+  "cockpit_set_motion_calm": {
+    "value": "Ruhig",
+    "_ai": true
+  },
+  "cockpit_set_motion_hint": {
+    "value": "Ruhig hat keine fliegenden Streifen und keine Kamerabewegung; die Instrumente aktualisieren sich weiter.",
+    "_ai": true
+  },
+  "cockpit_set_motion_system": {
+    "value": "Dein System wünscht weniger Bewegung, daher startet das Cockpit ruhig. Der Bildschirmschoner startet erst von selbst, wenn du hier eine Bewegung gewählt hast.",
+    "_ai": true
+  },
+  "cockpit_set_quality": {
+    "value": "Qualität",
+    "_ai": true
+  },
+  "cockpit_set_quality_low": {
+    "value": "Niedrig",
+    "_ai": true
+  },
+  "cockpit_set_quality_normal": null,
+  "cockpit_set_quality_hint": {
+    "value": "Niedrig zeichnet weniger Streifen mit geringerer Bildrate, ohne Leuchten. Für ein langsames Gerät oder einen Bildschirm, der stundenlang läuft.",
+    "_ai": true
+  },
+  "cockpit_set_layout": {
+    "value": "Anordnung",
+    "_ai": true
+  },
+  "cockpit_set_layout_auto": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "cockpit_set_layout_full": {
+    "value": "Voll",
+    "_ai": true
+  },
+  "cockpit_set_layout_compact": {
+    "value": "Kompakt",
+    "_ai": true
+  },
+  "cockpit_set_layout_hint": {
+    "value": "Automatisch wählt nach der Größe des Fensters: ein schmales, hochkant stehendes (ein Telefon) beginnt kompakt, mit dem Scope, einem Bildschirm, der wechselt, und dem Tempostreifen. Voll und Kompakt gelten auf jeder Größe.",
+    "_ai": true
+  },
+  "cockpit_set_warp": {
+    "value": "Warp-Intensität",
+    "_ai": true
+  },
+  "cockpit_set_warp_hint": {
+    "value": "Wie stark ein Paket die Szene bewegt. Bei 0 % treibt das Schiff mit einer Geschwindigkeit, was auch immer der Verkehr tut.",
+    "_ai": true
+  },
+  "map_screensaver_cockpit_note": {
+    "value": "Das Cockpit ist jetzt der Bildschirmschoner dieses Browsers. Wenn du dies einschaltest, wird es wieder die Kartenkamera.",
+    "_ai": true
+  },
+  "cockpit_set_instruments": {
+    "value": "Gezeigte Instrumente",
+    "_ai": true
+  },
+  "cockpit_set_instruments_hint": {
+    "value": "Schalte aus, was du auf diesem Bildschirm nicht willst. Ein Platz ohne Instrument klappt seinen Bildschirm weg.",
+    "_ai": true
+  },
+  "cockpit_instrument_scope": null,
+  "cockpit_instrument_radio": {
+    "value": "Funkgerät",
+    "_ai": true
+  },
+  "cockpit_instrument_chat": null,
+  "cockpit_instrument_speed": {
+    "value": "Tempo",
+    "_ai": true
+  },
+  "cockpit_instrument_node_facts": {
+    "value": "Knotendaten",
+    "_ai": true
+  },
   "nav_event_log": {
     "value": "Ereignisse",
     "_ai": true
@@ -39781,6 +40489,26 @@
     "value": "Notiz",
     "_ai": true
   },
+  "event_note_more": {
+    "value": "Ganze Notiz anzeigen",
+    "_ai": true
+  },
+  "event_note_less": {
+    "value": "Weniger anzeigen",
+    "_ai": true
+  },
+  "event_order": {
+    "value": "Reihenfolge",
+    "_ai": true
+  },
+  "event_order_newest": {
+    "value": "Neueste zuerst",
+    "_ai": true
+  },
+  "event_order_oldest": {
+    "value": "Älteste zuerst",
+    "_ai": true
+  },
   "event_hide": {
     "value": "In Diagrammen ausblenden",
     "_ai": true
@@ -39889,6 +40617,130 @@
     "value": "Markierungen in diesem Diagramm",
     "_ai": true
   },
+  "event_marks_pick": {
+    "value": "Diesen Moment markieren",
+    "_ai": true
+  },
+  "event_marks_pick_hint": {
+    "value": "Klicke auf einen Moment oder ziehe einen Zeitraum. Esc bricht ab.",
+    "_ai": true
+  },
+  "event_marks_set_by_card": {
+    "value": "In den Einstellungen dieser Karte festgelegt.",
+    "_ai": true
+  },
+  "event_export_json": {
+    "value": "Als JSON exportieren",
+    "_ai": true
+  },
+  "event_csv_separator": {
+    "value": "CSV-Trennzeichen",
+    "_ai": true
+  },
+  "event_csv_comma": {
+    "value": "Komma (,)",
+    "_ai": true
+  },
+  "event_csv_semicolon": {
+    "value": "Semikolon (;)",
+    "_ai": true
+  },
+  "event_import_utc": {
+    "value": "Import: Eine Zeit ohne Zeitversatz gilt als UTC.",
+    "_ai": true
+  },
+  "event_import_too_large": {
+    "value": "Die Datei ist zu groß (höchstens {max} Millionen Zeichen).",
+    "_ai": true
+  },
+  "event_import_categories": {
+    "value": "Angelegte Kategorien: {count}",
+    "_ai": true
+  },
+  "event_import_moved": {
+    "value": "Zeilen nach Notiz verschoben, weil ihre Kategorie nicht angelegt werden konnte: {count} ({names}).",
+    "_ai": true
+  },
+  "event_import_more": {
+    "value": "{count} weitere Zeilen wurden nicht importiert.",
+    "_ai": true
+  },
+  "event_export_csv": {
+    "value": "Als CSV exportieren",
+    "_ai": true
+  },
+  "event_export_md": {
+    "value": "Als Markdown exportieren",
+    "_ai": true
+  },
+  "event_export_scope": {
+    "value": "Welche Ereignisse exportieren",
+    "_ai": true
+  },
+  "event_export_all": {
+    "value": "Alle Ereignisse",
+    "_ai": true
+  },
+  "event_export_filtered": {
+    "value": "Was der Filter zeigt",
+    "_ai": true
+  },
+  "event_import": {
+    "value": "Importieren",
+    "_ai": true
+  },
+  "event_import_done": {
+    "value": "Importiert: {added} hinzugefügt, {skipped} schon vorhanden.",
+    "_ai": true
+  },
+  "event_import_errors": {
+    "value": "Nicht importierte Zeilen",
+    "_ai": true
+  },
+  "event_import_failed": {
+    "value": "Import fehlgeschlagen",
+    "_ai": true
+  },
+  "share_chart_marks": {
+    "value": "Ereignisse",
+    "_ai": true
+  },
+  "share_chart_marks_more": {
+    "value": "+{count} weitere",
+    "_ai": true
+  },
+  "dashboards_card_marks_label": {
+    "value": "Ereignismarkierungen auf dieser Karte",
+    "_ai": true
+  },
+  "dashboards_card_marks_graph": {
+    "value": "Wie am Diagramm eingestellt",
+    "_ai": true
+  },
+  "dashboards_card_marks_show": {
+    "value": "Anzeigen",
+    "_ai": true
+  },
+  "dashboards_card_marks_hide": {
+    "value": "Ausblenden",
+    "_ai": true
+  },
+  "dashboards_card_recent_events_title": {
+    "value": "Letzte Ereignisse",
+    "_ai": true
+  },
+  "dashboards_card_recent_events_desc": {
+    "value": "Die neuesten Einträge unter Ereignisse.",
+    "_ai": true
+  },
+  "dashboards_app_events_count": {
+    "value": "Anzahl der Ereignisse",
+    "_ai": true
+  },
+  "dashboards_app_events_none": {
+    "value": "Noch keine Ereignisse.",
+    "_ai": true
+  },
   "event_marks_button_on": {
     "value": "Markierungen (an)",
     "_ai": true
@@ -39911,6 +40763,10 @@
   },
   "event_categories": {
     "value": "Kategorien",
+    "_ai": true
+  },
+  "event_categories_manage": {
+    "value": "Kategorien verwalten",
     "_ai": true
   },
   "event_categories_intro": {
