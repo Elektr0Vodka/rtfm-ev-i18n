@@ -6831,6 +6831,102 @@
     "value": "Durch Verwerfen gesparte TX-Sendezeit (geschätzt)",
     "_ai": true
   },
+  "snmp_field_filter_forged_listed": {
+    "value": "Erfundene Hops auf der Liste",
+    "_ai": true
+  },
+  "snmp_field_filter_forged_run": {
+    "value": "Erfundene Hops: Anzahl Hops, die passen müssen",
+    "_ai": true
+  },
+  "snmp_field_filter_forged_drops": {
+    "value": "Verworfen: erfundene Hops",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_enabled": {
+    "value": "Sendezeitsperre an",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_limit_percent": {
+    "value": "Grenze der Sendezeitsperre",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_drops": {
+    "value": "Verworfen: Sendezeitsperre",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_over": {
+    "value": "Nachbarn an der Sendezeitgrenze",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged": {
+    "value": "Erfundene Hops",
+    "_ai": true
+  },
+  "snmp_filter_rules_air_gate": {
+    "value": "Sendezeitsperre",
+    "_ai": true
+  },
+  "snmp_filter_rules_unknown": {
+    "value": "unbekannt",
+    "_ai": true
+  },
+  "snmp_filter_rules_off": {
+    "value": "aus",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged_on": {
+    "value": "{listed} Hashes auf der Liste, Folge {run}",
+    "_ai": true
+  },
+  "snmp_filter_rules_gate_on": {
+    "value": "an, {limit}",
+    "_ai": true
+  },
+  "snmp_filter_rules_gate_off": {
+    "value": "aus, {limit}",
+    "_ai": true
+  },
+  "snmp_filter_rules_limit": {
+    "value": "Grenze {limit} % einer Stunde",
+    "_ai": true
+  },
+  "snmp_filter_rules_no_limit": {
+    "value": "keine Grenze gesetzt",
+    "_ai": true
+  },
+  "snmp_filter_rules_limit_unknown": {
+    "value": "Grenze unbekannt",
+    "_ai": true
+  },
+  "snmp_filter_rules_dropped": {
+    "value": "Verworfen: {count}",
+    "_ai": true
+  },
+  "snmp_filter_rules_over": {
+    "value": "Nachbarn an der Grenze: {count}",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged_run": {
+    "value": "Listengröße unbekannt, Folge {run}",
+    "_ai": true
+  },
+  "snmp_filter_rules_gate_unknown": {
+    "value": "an oder aus unbekannt, {limit}",
+    "_ai": true
+  },
+  "snmp_filter_rules_filter_off": {
+    "value": "{state} (der ganze Filter ist aus)",
+    "_ai": true
+  },
+  "snmp_filter_rules_dry_run": {
+    "value": "{state} (Probelauf)",
+    "_ai": true
+  },
+  "snmp_filter_rules_help": {
+    "value": "Sind diese Regeln an, leitet ein Repeater weniger weiter als er hört. Fehlen Weiterleitungen von Kanalnachrichten oder Adverts, kann das am Filter liegen und nicht an einem Funkproblem.",
+    "_ai": true
+  },
   "snmp_field_neighbour_count": {
     "value": "Nachbarn",
     "_ai": true,
@@ -17789,7 +17885,7 @@
     "_ai": true
   },
   "visualizer_fullscreen_page_title": {
-    "value": "RemoteTerm MeshCore-Visualisierung",
+    "value": "RTFM-EV Mesh-Visualisierung",
     "_ai": true
   },
   "visualizer_exit_fullscreen": {
@@ -17804,8 +17900,45 @@
     "value": "Vollbild aktivieren",
     "_ai": true
   },
-  "visualizer_tab_label": {
-    "value": "Visualisierung",
+  "visualizer_scope_window": {
+    "value": "Was {radio} in den letzten {minutes} Min. gehört hat. Das ist nicht das ganze Mesh.",
+    "_ai": true
+  },
+  "visualizer_scope_since": {
+    "value": "Was {radio} seit {time} gehört hat. Das ist nicht das ganze Mesh.",
+    "_ai": true
+  },
+  "visualizer_scope_nothing": {
+    "value": "Bisher hat {radio} kein Paket gehört. Diese Seite zeigt nie das ganze Mesh.",
+    "_ai": true
+  },
+  "visualizer_scope_your_radio": {
+    "value": "dein Funkgerät",
+    "_ai": true
+  },
+  "visualizer_scope_title": {
+    "value": "Eine Linie bedeutet, dass ein Paket diesen Hop wirklich genommen hat. Wem ein kurzer Repeater-Code gehört, kann trotzdem ein Abgleich mit deinen Kontakten sein und keine Gewissheit. Andere direkte Pakete als der lokale Advert eines Knotens, und Traces, tragen die Route, die noch vor ihnen liegt, und werden deshalb weggelassen.",
+    "_ai": true
+  },
+  "visualizer_3d_switch": null,
+  "visualizer_3d_switch_title": {
+    "value": "Zwischen flachem und 3D-Graphen wechseln",
+    "_ai": true
+  },
+  "visualizer_fit_button": {
+    "value": "Einpassen",
+    "_ai": true
+  },
+  "visualizer_fit_title": {
+    "value": "Den ganzen Graphen zeigen und im Bild halten, bis du ihn selbst bewegst",
+    "_ai": true
+  },
+  "visualizer_controls_toggle_button": {
+    "value": "Bedienelemente",
+    "_ai": true
+  },
+  "visualizer_controls_reduced_motion_note": {
+    "value": "Dein Gerät bittet um weniger Bewegung. Deshalb sind diese aus, und eine Verbindung leuchtet auf statt eines wandernden Punkts.",
     "_ai": true
   },
   "visualizer_loading_packet_message": {
@@ -17830,19 +17963,11 @@
     "_ai": true
   },
   "visualizer_controls_toggle_title": {
-    "value": "Sichtbarkeit von Legenden und Steuerung umschalten",
-    "_ai": true
-  },
-  "visualizer_controls_show_controls": {
-    "value": "Steuerung anzeigen",
+    "value": "Bedienelemente und Legende ein- oder ausblenden",
     "_ai": true
   },
   "visualizer_controls_packet_feed_sidebar_title": {
     "value": "Seitenleiste mit Paket-Feed anzeigen oder ausblenden",
-    "_ai": true
-  },
-  "visualizer_controls_show_packet_feed_sidebar": {
-    "value": "Seitenleiste mit Paket-Feed anzeigen",
     "_ai": true
   },
   "visualizer_controls_ambiguous_repeaters_title": {
@@ -17958,7 +18083,7 @@
     "_ai": true
   },
   "visualizer_controls_clear_reset_title": {
-    "value": "Alle Knoten und Verbindungen aus der Visualisierung entfernen - Pakete bleiben erhalten",
+    "value": "Leert den Graphen. Ab dann wird nur gezeichnet, was dein Funkgerät danach hört; die gespeicherten Pakete bleiben erhalten",
     "_ai": true
   },
   "visualizer_controls_clear_reset_button": {
@@ -18051,7 +18176,7 @@
     "_ai": true
   },
   "visualizer_tooltip_traffic_exchanged": {
-    "value": "Datenverkehr ausgetauscht mit:",
+    "value": "Neben diesem Knoten in Paketpfaden:",
     "_ai": true
   },
   "visualizer_tooltip_hidden": {
@@ -18064,7 +18189,7 @@
     "_seeded": "2026-10-20"
   },
   "visualizer_3d_aria_label": {
-    "value": "3D-Mesh-Netzwerkvisualisierung mit Funkknoten als farbige Kugeln und Paketübertragungen als animierte Bögen dazwischen",
+    "value": "Graph der Knoten, die dein Funkgerät gehört hat, und der Verbindungen, die ihre Pakete genommen haben",
     "_ai": true
   },
   "settings_section_radio": {
@@ -19468,6 +19593,14 @@
   },
   "command_jump_to_placeholder": {
     "value": "Gehe zu...",
+    "_ai": true
+  },
+  "command_blocked_contacts": {
+    "value": "Blockierte Kontakte ({count})",
+    "_ai": true
+  },
+  "command_start_cockpit_screensaver": {
+    "value": "Cockpit-Bildschirmschoner starten",
     "_ai": true
   },
   "command_no_results": {
@@ -24735,6 +24868,97 @@
   },
   "loadout_disconnect_anyway": {
     "value": "Trotzdem trennen",
+    "_ai": true
+  },
+  "channels_kept_label": {
+    "value": "Kanäle auf dem Funkgerät lassen",
+    "_ai": true
+  },
+  "channels_kept_desc": {
+    "value": "Normalerweise leert RTFM-EV die Kanalplätze deines Funkgeräts beim Verbinden, daher sehen andere Apps am selben Funkgerät deine Kanäle nicht. An: Die Kanäle bleiben, wo sie sind, und werden nur kopiert. Ein- oder Ausschalten gilt ab der nächsten Verbindung. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "channels_kept_limits": {
+    "value": "Um auf einem Kanal zu senden, der nicht auf dem Funkgerät ist, braucht RTFM-EV einen freien Kanalplatz. Sind alle Plätze belegt, gibt das Senden einen Fehler. Ein Kanal, den du in RTFM-EV löschst, bleibt auf dem Funkgerät. Nutze dies nicht mit einem Funkgerät, das du über einen TCP-Proxy mit anderen Apps teilst: Eine Nachricht kann dann auf einem anderen Kanal hinausgehen.",
+    "_ai": true
+  },
+  "channels_put_back_desc_kept": {
+    "value": "Ist 'Kanäle auf dem Funkgerät lassen' an, gibt es nichts zurückzulegen. Beim geplanten Trennen entfernt dies dann nur die Kanäle, die RTFM-EV selbst zum Senden geladen hat.",
+    "_ai": true
+  },
+  "channels_put_back_label": {
+    "value": "Kanäle beim Trennen zurücklegen",
+    "_ai": true
+  },
+  "channels_put_back_desc": {
+    "value": "RTFM-EV leert die Kanalplätze deines Funkgeräts, solange es verbunden ist. Andere Apps am selben Funkgerät sehen deine Kanäle in dieser Zeit nicht. An: Es merkt sich, welche Kanäle auf dem Funkgerät waren, und legt sie zurück, wenn du auf Trennen drückst oder RTFM-EV normal beendet wird. Das beginnt mit der nächsten Verbindung. Es wird nichts gesendet.",
+    "_ai": true
+  },
+  "channels_put_back_limits": {
+    "value": "Es kann nicht funktionieren, wenn das WLAN ausfällt, das Funkgerät neu startet oder RTFM-EV abstürzt. Die Kanäle bleiben dann gespeichert und gehen beim nächsten geplanten Trennen zurück.",
+    "_ai": true
+  },
+  "channels_put_back_what_label": {
+    "value": "Was aufs Funkgerät kommt",
+    "_ai": true
+  },
+  "channels_put_back_what_original": {
+    "value": "Die Kanäle, die darauf waren",
+    "_ai": true
+  },
+  "channels_put_back_what_loadout": {
+    "value": "Das Standard-Loadout",
+    "_ai": true
+  },
+  "channels_put_back_what_both": {
+    "value": "Beides, die ursprünglichen Kanäle zuerst",
+    "_ai": true
+  },
+  "channels_put_back_set_label": {
+    "value": "Standard-Loadout",
+    "_ai": true
+  },
+  "channels_put_back_set_note": {
+    "value": "Nur die Kanäle dieses Loadouts werden geladen, nicht die Kontakte.",
+    "_ai": true
+  },
+  "channels_put_back_set_gone": {
+    "value": "Das Standard-Loadout gibt es nicht mehr, also gehen die ursprünglichen Kanäle zurück. Wähle ein anderes.",
+    "_ai": true
+  },
+  "channels_put_back_done": {
+    "plural": {
+      "one": "{count} Kanal ist wieder auf dem Funkgerät",
+      "other": "{count} Kanäle sind wieder auf dem Funkgerät"
+    },
+    "_ai": true
+  },
+  "channels_put_back_partly": {
+    "value": "Kanäle zurückgelegt: {count}, nicht zurückgelegt: {failed}",
+    "_ai": true
+  },
+  "channels_put_back_kept": {
+    "value": "Sie bleiben für das nächste Trennen gespeichert.",
+    "_ai": true
+  },
+  "channels_put_back_reason_no_free_slot": {
+    "value": "kein freier Kanalplatz",
+    "_ai": true
+  },
+  "channels_put_back_reason_radio_error": {
+    "value": "das Funkgerät hat den Kanal abgelehnt",
+    "_ai": true
+  },
+  "channels_put_back_reason_no_answer": {
+    "value": "das Funkgerät hat nicht geantwortet",
+    "_ai": true
+  },
+  "channels_put_back_reason_no_time": {
+    "value": "keine Zeit mehr",
+    "_ai": true
+  },
+  "loadout_disconnect_puts_back": {
+    "value": "RTFM-EV legt beim Trennen auch selbst Kanäle zurück (Einstellungen > Kontakte und Kanäle). Was du hier lädst, kommt dazu.",
     "_ai": true
   },
   "radio_identity_label": {
@@ -30797,7 +31021,7 @@
     "_ai": true
   },
   "lan_obs_link_event_loop": {
-    "value": "Dieser Server läuft auf einer Windows-Ereignisschleife, die kein MQTT nutzen kann. Starte ihn mit \"--loop none\", wie in der Installationsanleitung beschrieben.",
+    "value": "Dieser Server läuft auf einer Windows-Ereignisschleife, die kein MQTT nutzen kann. Starte ihn mit \"--loop asyncio:SelectorEventLoop\", wie in der Installationsanleitung beschrieben.",
     "_ai": true
   },
   "lan_obs_nothing_yet": {
@@ -30883,7 +31107,7 @@
     "_ai": true
   },
   "lan_obs_prefix_help": {
-    "value": "Gelesen werden {prefix}/<Schlüssel>/status und config, und packets, wenn das an ist, mit oder ohne Regionscode vor dem Schlüssel.",
+    "value": "Gelesen werden {prefix}/<Schlüssel>/status und config, und filter und packets, wenn die an sind, mit oder ohne Regionscode vor dem Schlüssel.",
     "_ai": true
   },
   "lan_obs_ws_path": {
@@ -30988,7 +31212,7 @@
     "_ai": true
   },
   "lan_obs_delete_confirm": {
-    "value": "Er wird von der Liste genommen, und gespeicherter Status, Einstellungen, Verlauf und Pakete werden gelöscht.",
+    "value": "Er wird von der Liste genommen, und gespeicherter Status, Einstellungen, Filterstatistik, Verlauf und Pakete werden gelöscht.",
     "_ai": true
   },
   "lan_obs_never_seen": {
@@ -31198,6 +31422,70 @@
     "value": "Beide",
     "_ai": true
   },
+  "lan_obs_snmp_nodes": {
+    "value": "Knoten nur mit SNMP als Blickpunkt anbieten",
+    "_ai": true
+  },
+  "lan_obs_snmp_nodes_help": {
+    "value": "Knoten mit eingerichtetem SNMP, die keine Observer sind, erscheinen in der Blickpunkt-Auswahl: nur Status, Zähler und Anzahl der Nachbarn. In diesem Browser gespeichert; wirkt sofort.",
+    "_ai": true
+  },
+  "viewpoint_snmp_choice": {
+    "value": "{name} (nur SNMP)",
+    "_ai": true
+  },
+  "viewpoint_banner_snmp": {
+    "value": "{name} über SNMP: nur Status und Zähler.",
+    "_ai": true
+  },
+  "viewpoint_snmp_only": {
+    "value": "Dieser Knoten antwortet nur auf SNMP",
+    "_ai": true
+  },
+  "viewpoint_snmp_only_help": {
+    "value": "Von ihm gibt es keine Pakete, Karte oder Chats: nur Status, Zähler und Anzahl der Nachbarn.",
+    "_ai": true
+  },
+  "viewpoint_snmp_show": {
+    "value": "Status anzeigen",
+    "_ai": true
+  },
+  "viewpoint_snmp_caption": {
+    "value": "Werte aus den gespeicherten SNMP-Abfragen dieses Knotens. Nichts davon kann geteilt oder exportiert werden.",
+    "_ai": true
+  },
+  "viewpoint_snmp_failed": {
+    "value": "Die letzte SNMP-Abfrage ist fehlgeschlagen ({when}): {error}",
+    "_ai": true
+  },
+  "viewpoint_snmp_no_poll": {
+    "value": "Noch keine SNMP-Abfrage war erfolgreich, die Werte sind daher unbekannt.",
+    "_ai": true
+  },
+  "viewpoint_snmp_load_failed": {
+    "value": "Die SNMP-Werte konnten nicht geladen werden.",
+    "_ai": true
+  },
+  "viewpoint_snmp_neighbours": {
+    "value": "SNMP meldet nur, wie viele Nachbarn ein Knoten hat, nicht welche, daher werden keine auf der Karte gezeichnet.",
+    "_ai": true
+  },
+  "viewpoint_unknown_value": {
+    "value": "unbekannt",
+    "_ai": true
+  },
+  "viewpoint_mqtt_load_failed": {
+    "value": "Der MQTT-Status konnte nicht gelesen werden.",
+    "_ai": true
+  },
+  "viewpoint_mqtt_stale": {
+    "value": "Der MQTT-Status konnte nicht erneut gelesen werden; dies sind ältere Werte.",
+    "_ai": true
+  },
+  "viewpoint_snmp_stale": {
+    "value": "Die SNMP-Werte konnten nicht erneut gelesen werden; dies sind ältere Werte.",
+    "_ai": true
+  },
   "viewpoint_own": {
     "value": "Mein Funkgerät",
     "_ai": true
@@ -31357,7 +31645,7 @@
     "_ai": true
   },
   "viewpoint_map_extra": {
-    "value": "Nicht in meinen eigenen Daten (Ring oder Linie)",
+    "value": "Ring: nicht in meinen eigenen Daten. Linie: nicht in meinen eigenen Paketen dieses Zeitraums.",
     "_ai": true
   },
   "viewpoint_map_unknown": {
@@ -31370,7 +31658,7 @@
     "_ai": true
   },
   "viewpoint_nodes_caption": {
-    "value": "Nodes, deren Adverts die gewählten Quellen gehört haben. Diese Liste ist nur zum Lesen: Ein Node, den nur ein Observer gehört hat, steht nicht in deinen Kontakten.",
+    "value": "Nodes, deren Adverts die gewählten Quellen gehört haben. Ein Node, den nur ein Observer gehört hat, steht nicht in deinen Kontakten.",
     "_ai": true
   },
   "viewpoint_nodes_search": {
@@ -31417,6 +31705,98 @@
   },
   "viewpoint_walk_unsure": {
     "value": "Weggelassene Meldungen, weil der Anfang des Schlüssels auch zu einem anderen Node passt oder zu keinem bekannten Relay: {count}",
+    "_ai": true
+  },
+  "viewpoint_search_open": {
+    "value": "Kanal öffnen",
+    "_ai": true
+  },
+  "viewpoint_search_none": {
+    "value": "Keine Nachrichten gefunden.",
+    "_ai": true
+  },
+  "viewpoint_search_words": {
+    "value": "Wörter, nach denen gesucht wird",
+    "_ai": true
+  },
+  "viewpoint_search_caption": {
+    "value": "Durchsucht die Nachrichten in deinen Kanälen, die die gewählten Quellen gehört haben, nach Wörtern im Text oder im Namen.",
+    "_ai": true
+  },
+  "viewpoint_action_off": {
+    "value": "Das ist auf der Seite LAN-Observer ausgeschaltet.",
+    "_ai": true
+  },
+  "viewpoint_add_exists": {
+    "value": "Dieser Node ist schon in deinen Kontakten. Es wurde nichts geändert.",
+    "_ai": true
+  },
+  "viewpoint_add_own": {
+    "value": "Das ist dein eigenes Funkgerät.",
+    "_ai": true
+  },
+  "viewpoint_reply_failed": {
+    "value": "Antwort konnte nicht begonnen werden",
+    "_ai": true
+  },
+  "viewpoint_add_failed": {
+    "value": "Der Kontakt konnte nicht hinzugefügt werden",
+    "_ai": true
+  },
+  "viewpoint_added": {
+    "value": "Zu deinen Kontakten hinzugefügt",
+    "_ai": true
+  },
+  "viewpoint_add_confirm": {
+    "value": "Dieser Node ist nicht in deinen Kontakten; ein Observer in deinem Netzwerk hat ihn gehört. Schlüssel, Name und Typ werden in deinen Kontakten gespeichert, die Position nicht.\n\nAb dann ist es ein normaler Kontakt, für alles, was Kontakte verwendet:\n• Integrationen, die Kontakte weitergeben, bekommen ihn\n• verbundene Handy-Apps und KI-Clients können ihn lesen\n• er kommt auf dein Funkgerät, zum Beispiel wenn du ihm schreibst, ihn anheftest oder als Favorit markierst\n• der Host-Repeater zählt ihn als Kontakt, wenn du eingestellt hast, dass Verkehr von Kontakten immer weitergeht",
+    "_ai": true
+  },
+  "viewpoint_add_title": {
+    "value": "{name} als Kontakt hinzufügen?",
+    "_ai": true
+  },
+  "viewpoint_add": {
+    "value": "Als Kontakt hinzufügen",
+    "_ai": true
+  },
+  "viewpoint_reply_confirm": {
+    "value": "Diese Nachricht ist nicht unter denen deines eigenen Funkgeräts, also hört der Absender dich vielleicht auch nicht.\n\nDas kommt ins Nachrichtenfeld, und sonst nichts:\n{text}\n\nDen Namen hat der Absender gewählt. Es wird nichts gesendet, bis du auf Senden drückst. Dann geht es zusammen mit deinem Text über dein Funkgerät raus, als deine eigene Nachricht, und auch an Integrationen, die deine eigenen Nachrichten bekommen.",
+    "_ai": true
+  },
+  "viewpoint_reply_title": {
+    "value": "{name} antworten?",
+    "_ai": true
+  },
+  "viewpoint_reply": {
+    "value": "Antworten",
+    "_ai": true
+  },
+  "viewpoint_chat_note_observer": {
+    "value": "Was du sendest, geht über dein eigenes Funkgerät. Es steht erst hier, wenn dieser Observer es hört.",
+    "_ai": true
+  },
+  "viewpoint_chat_note": {
+    "value": "Was du sendest, geht über dein eigenes Funkgerät.",
+    "_ai": true
+  },
+  "viewpoint_chat_filling": {
+    "value": "Früher gespeicherte Pakete werden noch gelesen, es können also noch ältere Nachrichten dazukommen.",
+    "_ai": true
+  },
+  "viewpoint_chat_messages": {
+    "value": "Nachrichten",
+    "_ai": true
+  },
+  "viewpoint_chat_empty": {
+    "value": "Hier wurden keine Nachrichten dieses Kanals gehört.",
+    "_ai": true
+  },
+  "viewpoint_chat_older": {
+    "value": "Ältere Nachrichten",
+    "_ai": true
+  },
+  "viewpoint_chat_not_own": {
+    "value": "nicht von deinem Funkgerät gehört",
     "_ai": true
   },
   "viewpoint_link_open": {
@@ -31618,6 +31998,231 @@
     "value": "nicht gestellt",
     "_ai": true
   },
+  "lan_obs_read_filter": {
+    "value": "Filterstatistik lesen",
+    "_ai": true
+  },
+  "lan_obs_read_filter_help": {
+    "value": "Auch lesen, was der Paketfilter deiner Repeater verworfen hat, je Regel. Es steht auf der Seite jedes Observers und bleibt in RTFM-EV. Muster, Namen und Kanäle in der Meldung werden nicht gespeichert.",
+    "_ai": true
+  },
+  "lan_obs_filter": {
+    "value": "Paketfilter",
+    "_ai": true
+  },
+  "lan_obs_need_filter": {
+    "value": "Schalte Filterstatistik lesen unter Broker auf der Seite LAN-Observer ein, um zu sehen, was sein Paketfilter verwirft.",
+    "_ai": true
+  },
+  "lan_obs_filter_none": {
+    "value": "Noch keine Filterstatistik empfangen. Ein Repeater sendet sie jede Minute, wenn \"set mqtt.filter.interval 60\" und \"set mqttN.extras all\" gesetzt sind, wobei N der Slot deines Brokers ist.",
+    "_ai": true
+  },
+  "filter_rule_hop_limit": {
+    "value": "Hop-Limit",
+    "_ai": true
+  },
+  "filter_rule_rate_limit": {
+    "value": "Ratenlimit",
+    "_ai": true
+  },
+  "filter_rule_channel": {
+    "value": "Gesperrter Kanal",
+    "_ai": true
+  },
+  "filter_rule_path_hash": {
+    "value": "Pfad-Hash-Größe",
+    "_ai": true
+  },
+  "filter_rule_malformed": {
+    "value": "Fehlerhaft",
+    "_ai": true
+  },
+  "filter_rule_advert": {
+    "value": "Advert-Fenster",
+    "_ai": true
+  },
+  "filter_rule_path_prefix": {
+    "value": "Pfad-Präfix-Sperre",
+    "_ai": true
+  },
+  "filter_rule_sender": {
+    "value": "Absenderregel",
+    "_ai": true
+  },
+  "filter_rule_text": {
+    "value": "Textregel",
+    "_ai": true
+  },
+  "filter_rule_age": {
+    "value": "Nachrichtenalter",
+    "_ai": true
+  },
+  "filter_rule_forged": {
+    "value": "Erfundene Hops",
+    "_ai": true
+  },
+  "filter_rule_air_gate": {
+    "value": "Sendezeitsperre",
+    "_ai": true
+  },
+  "filter_rule_snr": {
+    "value": "Mindest-SNR",
+    "_ai": true
+  },
+  "filter_rule_loop": {
+    "value": "Schleifenprüfung",
+    "_ai": true
+  },
+  "filter_rule_whitelist": {
+    "value": "Kanal nicht auf der Whitelist",
+    "_ai": true
+  },
+  "filter_rule_unscoped": {
+    "value": "Hop-Limit ohne Region",
+    "_ai": true
+  },
+  "filter_rule_multipart": {
+    "value": "Multipart-Prüfung",
+    "_ai": true
+  },
+  "filter_rule_advert_time": {
+    "value": "Advert-Zeitstempel",
+    "_ai": true
+  },
+  "filter_rule_flow": {
+    "value": "Limit je Verbindung",
+    "_ai": true
+  },
+  "filter_rule_key": {
+    "value": "Regel auf vollen Schlüssel",
+    "_ai": true
+  },
+  "filter_rule_sweep": {
+    "value": "Login-Reihe",
+    "_ai": true
+  },
+  "filter_rule_dead": {
+    "value": "Ziel antwortet nicht",
+    "_ai": true
+  },
+  "filter_would_by_rule": {
+    "value": "Wäre verworfen worden, nach Regel",
+    "_ai": true
+  },
+  "filter_would_air_saved": {
+    "value": "TX-Sendezeit, die das Verwerfen gespart hätte (geschätzt)",
+    "_ai": true
+  },
+  "filter_dry_stretch": {
+    "value": "Schattiert: Probelauf. Dabei wurde nichts verworfen; das Diagramm zeigt, was verworfen worden wäre.",
+    "_ai": true
+  },
+  "lan_obs_filter_would_drop": {
+    "value": "Wäre verworfen worden",
+    "_ai": true
+  },
+  "lan_obs_filter_would_save": {
+    "value": "Sendezeit, die es gespart hätte",
+    "_ai": true
+  },
+  "lan_obs_filter_would_zero": {
+    "value": "Weitere Regeln, die nichts verworfen hätten: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_would_all_zero": {
+    "value": "Keine Regel hätte etwas verworfen.",
+    "_ai": true
+  },
+  "lan_obs_filter_would_allow": {
+    "value": "Wäre wegen einer Ausnahme weitergeleitet worden: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_would_rate_all": {
+    "value": "Wäre verworfen worden pro Stunde, alle Regeln",
+    "_ai": true
+  },
+  "lan_obs_filter_would_rate_forged": {
+    "value": "Wäre verworfen worden pro Stunde, erfundene Hops",
+    "_ai": true
+  },
+  "lan_obs_filter_would_rate_air_gate": {
+    "value": "Wäre verworfen worden pro Stunde, Sendezeitsperre",
+    "_ai": true
+  },
+  "snmp_filter_rules_would_drop": {
+    "value": "Wäre verworfen worden: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_maybe_mixed": {
+    "value": "Diese Summen können Pakete enthalten, die in einem Probelauf gezählt und nicht verworfen wurden. Der Repeater zählt mit denselben Zählern weiter, wenn ein Probelauf endet, bis er neu startet oder seine Statistik gelöscht wird.",
+    "_ai": true
+  },
+  "lan_obs_filter_maybe_mixed_dry": {
+    "value": "Diese Summen können Pakete enthalten, die wirklich verworfen wurden, bevor der Probelauf begann. Der Repeater zählt mit denselben Zählern weiter, wenn ein Probelauf beginnt, bis er neu startet oder seine Statistik gelöscht wird.",
+    "_ai": true
+  },
+  "lan_obs_filter_mixed": {
+    "value": "Diese Summen enthalten Pakete, die in einem Probelauf gezählt und nicht verworfen wurden. Der Repeater zählt mit denselben Zählern weiter, wenn ein Probelauf endet, bis er neu startet oder seine Statistik gelöscht wird.",
+    "_ai": true
+  },
+  "lan_obs_filter_mixed_dry": {
+    "value": "Diese Summen enthalten Pakete, die wirklich verworfen wurden, bevor der Probelauf begann. Der Repeater zählt mit denselben Zählern weiter, wenn ein Probelauf beginnt, bis er neu startet oder seine Statistik gelöscht wird.",
+    "_ai": true
+  },
+  "lan_obs_filter_state": null,
+  "lan_obs_filter_dry_run": {
+    "value": "Probelauf: gezählt, nicht verworfen",
+    "_ai": true
+  },
+  "lan_obs_filter_dropped": {
+    "value": "Verworfen",
+    "_ai": true
+  },
+  "lan_obs_filter_since": {
+    "value": "seit dem Start oder dem Löschen seiner Statistik",
+    "_ai": true
+  },
+  "lan_obs_filter_air_saved": {
+    "value": "Gesparte Sendezeit",
+    "_ai": true
+  },
+  "lan_obs_filter_estimate": {
+    "value": "geschätzt",
+    "_ai": true
+  },
+  "lan_obs_filter_by_rule": {
+    "value": "Verworfen nach Regel",
+    "_ai": true
+  },
+  "lan_obs_filter_zero": {
+    "value": "Weitere Regeln, die nichts verworfen haben: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_all_zero": {
+    "value": "Keine Regel hat etwas verworfen.",
+    "_ai": true
+  },
+  "lan_obs_filter_allow": {
+    "value": "Wegen einer Ausnahme weitergeleitet: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_rate_all": {
+    "value": "Verworfen pro Stunde, alle Regeln",
+    "_ai": true
+  },
+  "lan_obs_filter_rate_forged": {
+    "value": "Verworfen pro Stunde, erfundene Hops",
+    "_ai": true
+  },
+  "lan_obs_filter_rate_air_gate": {
+    "value": "Verworfen pro Stunde, Sendezeitsperre",
+    "_ai": true
+  },
+  "lan_obs_filter_caption": {
+    "value": "Gemeldet {ago}, vom Repeater selbst über MQTT. \"unbekannt\" heißt, dass seine Firmware den Wert nicht meldet, was nicht dasselbe ist wie 0.",
+    "_ai": true
+  },
   "lan_obs_read_packets": {
     "value": "Pakete lesen",
     "_ai": true
@@ -31631,7 +32236,31 @@
     "_ai": true
   },
   "lan_obs_viewpoints_help": {
-    "value": "Zeigt in der oberen Leiste einen Schalter, um durch einen Observer zu schauen, oder durch mehrere zusammen mit deinem eigenen Funkgerät, auf den Seiten, die das können. RTFM-EV zählt dafür Pakete pro Stunde. Was du so siehst, bleibt in RTFM-EV: Es lässt sich nicht teilen oder exportieren.",
+    "value": "Zeigt in der oberen Leiste einen Schalter, um durch einen Observer zu schauen, oder durch mehrere zusammen mit deinem eigenen Funkgerät, auf den Seiten, die das können. RTFM-EV zählt dafür Pakete pro Stunde und öffnet die Nachrichten in deinen eigenen Kanälen. Was du so siehst, bleibt in RTFM-EV: Es lässt sich nicht teilen oder exportieren.",
+    "_ai": true
+  },
+  "lan_obs_reply_help": {
+    "value": "Zeigt \"Antworten\" bei einer Nachricht im Chat eines Blickpunkts. Der Name kommt ins Nachrichtenfeld; den Rest schreibst und sendest du selbst. Das entscheidet nur, ob die Schaltfläche funktioniert: Einmal gesendet ist es eine Nachricht von dir wie jede andere.",
+    "_ai": true
+  },
+  "lan_obs_reply": {
+    "value": "Auf eine Nachricht antworten",
+    "_ai": true
+  },
+  "lan_obs_add_contacts_help": {
+    "value": "Zeigt \"Als Kontakt hinzufügen\" bei einem Node in der Node-Liste und auf der Karte eines Blickpunkts. Solange das aus ist, lehnt auch der Server es ab.",
+    "_ai": true
+  },
+  "lan_obs_add_contacts": {
+    "value": "Einen Node als Kontakt hinzufügen",
+    "_ai": true
+  },
+  "lan_obs_actions_help": {
+    "value": "Alles ist standardmäßig aus und gilt für jeden Browser, der dieses RTFM-EV benutzt. RTFM-EV tut nichts davon von selbst und fragt noch einmal nach, wenn du es tust.",
+    "_ai": true
+  },
+  "lan_obs_actions": {
+    "value": "Was du mit etwas tun darfst, das nur ein Observer gehört hat",
     "_ai": true
   },
   "lan_obs_packet_days": {
@@ -40222,6 +40851,14 @@
     "value": "Cockpit-Bildschirmschoner. Drücke eine Taste, um zurückzukehren.",
     "_ai": true
   },
+  "cockpit_alarm_announce": {
+    "value": "Notruf von {name}. Der Bildschirmschoner wurde beendet.",
+    "_ai": true
+  },
+  "cockpit_alarm_announce_unknown": {
+    "value": "Notruf. Der Bildschirmschoner wurde beendet.",
+    "_ai": true
+  },
   "cockpit_scene_label": {
     "value": "Cockpit: dein Buddy fliegt ein Schiff durch den Verkehr, den dein Funkgerät hört.",
     "_ai": true
@@ -40253,6 +40890,38 @@
   },
   "cockpit_set_idle": {
     "value": "Minuten Inaktivität bis zum Start",
+    "_ai": true
+  },
+  "cockpit_start_now": {
+    "value": "Bildschirmschoner jetzt starten",
+    "_ai": true
+  },
+  "cockpit_start_full_screen": {
+    "value": "Im Vollbild starten",
+    "_ai": true
+  },
+  "cockpit_start_now_full_screen": {
+    "value": "Bildschirmschoner jetzt starten, im Vollbild",
+    "_ai": true
+  },
+  "cockpit_start_now_hint": {
+    "value": "Startet das Cockpit einmal, was auch immer oben gewählt ist, und ändert keine Einstellung. Jede Taste, jeder Klick und jede Berührung beendet es.",
+    "_ai": true
+  },
+  "cockpit_start_refused_full_screen": {
+    "value": "Ein Teil der Seite ist im Vollbild, und das Cockpit würde dahinter laufen. Verlasse zuerst das Vollbild.",
+    "_ai": true
+  },
+  "cockpit_start_refused_map": {
+    "value": "Der Bildschirmschoner der Karte läuft. Beende ihn zuerst.",
+    "_ai": true
+  },
+  "cockpit_start_refused_distress": {
+    "value": "Ein Notruf ist offen. Der Bildschirmschoner startet erst, wenn er bestätigt ist.",
+    "_ai": true
+  },
+  "cockpit_start_refused_unavailable": {
+    "value": "Das Cockpit kann hier nicht gestartet werden.",
     "_ai": true
   },
   "cockpit_set_chat": {
@@ -40370,6 +41039,379 @@
     "value": "Knotendaten",
     "_ai": true
   },
+  "cockpit_instrument_protection": {
+    "value": "Schutz",
+    "_ai": true
+  },
+  "cockpit_instrument_watches": {
+    "value": "Wachen",
+    "_ai": true
+  },
+  "cockpit_instrument_clock": {
+    "value": "Uhr",
+    "_ai": true
+  },
+  "cockpit_instrument_packet_kinds": {
+    "value": "Paketarten",
+    "_ai": true
+  },
+  "cockpit_instrument_text": null,
+  "cockpit_i_clock": {
+    "value": "Uhr",
+    "_ai": true
+  },
+  "cockpit_i_clock_radio_up": {
+    "value": "Funkgerät läuft seit {time}",
+    "_ai": true
+  },
+  "cockpit_i_clock_radio_down": {
+    "value": "Funkverbindung verloren",
+    "_ai": true
+  },
+  "cockpit_i_text": {
+    "value": "Eigener Text",
+    "_ai": true
+  },
+  "cockpit_i_text_empty": {
+    "value": "kein Text gesetzt",
+    "_ai": true
+  },
+  "cockpit_i_kinds": {
+    "value": "Pakete pro Minute, nach Art",
+    "_ai": true
+  },
+  "cockpit_i_protection": {
+    "value": "Schutz",
+    "_ai": true
+  },
+  "cockpit_i_protection_guard": null,
+  "cockpit_i_protection_on": {
+    "value": "An",
+    "_ai": true
+  },
+  "cockpit_i_protection_off": {
+    "value": "Aus",
+    "_ai": true
+  },
+  "cockpit_i_protection_lockdown": null,
+  "cockpit_i_protection_unknown": {
+    "value": "Noch kein Status",
+    "_ai": true
+  },
+  "cockpit_i_watches": {
+    "value": "Wachen",
+    "_ai": true
+  },
+  "cockpit_i_watches_quiet": {
+    "value": "Alles ruhig",
+    "_ai": true
+  },
+  "cockpit_i_watches_unknown": {
+    "value": "Noch kein Status",
+    "_ai": true
+  },
+  "cockpit_customise": {
+    "value": "Cockpit anpassen",
+    "_ai": true
+  },
+  "cockpit_editor_intro": {
+    "value": "Änderungen sind sofort im Cockpit zu sehen und bleiben in diesem Browser. Speichern legt eine Kopie auf dem Server ab, damit du es auf einem anderen Gerät wählen kannst.",
+    "_ai": true
+  },
+  "cockpit_editor_cockpit": null,
+  "cockpit_editor_pick": {
+    "value": "Beginnen mit",
+    "_ai": true
+  },
+  "cockpit_editor_pick_starting": {
+    "value": "Das Start-Cockpit",
+    "_ai": true
+  },
+  "cockpit_editor_pick_current": {
+    "value": "Dieses Cockpit (nicht gespeichert)",
+    "_ai": true
+  },
+  "cockpit_editor_pick_presets": {
+    "value": "Vorgefertigt",
+    "_ai": true
+  },
+  "cockpit_editor_pick_saved": {
+    "value": "Gespeichert",
+    "_ai": true
+  },
+  "cockpit_editor_name": null,
+  "cockpit_editor_new_name": {
+    "value": "Mein Cockpit",
+    "_ai": true
+  },
+  "cockpit_editor_save": {
+    "value": "Speichern",
+    "_ai": true
+  },
+  "cockpit_editor_save_new": {
+    "value": "Als neu speichern",
+    "_ai": true
+  },
+  "cockpit_editor_delete": {
+    "value": "Gespeicherte Kopie löschen",
+    "_ai": true
+  },
+  "cockpit_editor_delete_confirm": {
+    "value": "Wirklich löschen",
+    "_ai": true
+  },
+  "cockpit_editor_saved": {
+    "value": "Gespeichert als \"{name}\".",
+    "_ai": true
+  },
+  "cockpit_editor_save_full": {
+    "value": "Nicht gespeichert: die Liste der gespeicherten Cockpits ist voll. Lösche zuerst eines.",
+    "_ai": true
+  },
+  "cockpit_editor_save_failed": {
+    "value": "Das hat nicht geklappt. Das Cockpit auf dem Bildschirm bleibt in diesem Browser erhalten.",
+    "_ai": true
+  },
+  "cockpit_editor_deleted": {
+    "value": "Die gespeicherte Kopie ist gelöscht. Das Cockpit auf dem Bildschirm bleibt.",
+    "_ai": true
+  },
+  "cockpit_editor_gone": {
+    "value": "Dieses Cockpit wurde in einem anderen Browser gelöscht. Es ist noch auf dem Bildschirm und in diesem Browser: Speichern legt es als neues ab.",
+    "_ai": true
+  },
+  "cockpit_editor_saved_copy": {
+    "value": "Dieses Cockpit wurde inzwischen in einem anderen Browser gespeichert. Deines wurde daneben als \"{name}\" behalten.",
+    "_ai": true
+  },
+  "cockpit_editor_stale_full": {
+    "value": "Dieses Cockpit wurde inzwischen in einem anderen Browser gespeichert, und die Liste ist voll, daher konnte deines nicht daneben gespeichert werden. Es bleibt auf dem Bildschirm und in diesem Browser; lösche ein gespeichertes Cockpit und speichere erneut.",
+    "_ai": true
+  },
+  "cockpit_editor_left_out": {
+    "value": "Dieses Cockpit enthält Dinge, die diese Version nicht kennt. Sie wurden weggelassen:",
+    "_ai": true
+  },
+  "cockpit_editor_unreadable": {
+    "value": "Gespeicherte Cockpits, die diese Version nicht lesen kann: {count}. Sie stammen aus einer neueren Version oder sind beschädigt und belegen Platz in der Liste von 40.",
+    "_ai": true
+  },
+  "cockpit_editor_unreadable_one": {
+    "value": "Unlesbares Cockpit {number}",
+    "_ai": true
+  },
+  "cockpit_editor_unreadable_delete": {
+    "value": "Löschen",
+    "_ai": true
+  },
+  "cockpit_editor_hull": {
+    "value": "Rumpf",
+    "_ai": true
+  },
+  "cockpit_editor_instruments": {
+    "value": "Instrumente",
+    "_ai": true
+  },
+  "cockpit_editor_instruments_hint": {
+    "value": "Jeder Platz fasst bis zu vier Instrumente. Mehrere wechseln sich auf dem Bildschirm ab. Ein leerer Platz klappt seinen Bildschirm weg. Bei einem Buddy auf dem Kabinenbildschirm belegt dieser den linken Seitenbildschirm.",
+    "_ai": true
+  },
+  "cockpit_editor_layout_full": {
+    "value": "Dieses Fenster zeigt alle sechs Plätze. Die Anordnung ist eine Einstellung dieses Browsers, nicht des Cockpits.",
+    "_ai": true
+  },
+  "cockpit_editor_layout_compact": {
+    "value": "Dieses Fenster zeigt die kompakte Anordnung: drei Bildschirme (Mitte, rechts und die Leiste oben). Die Instrumente der anderen Plätze wechseln sich auf dem rechten Bildschirm ab. Wähle Voll, damit auch hier jeder Platz seinen eigenen Bildschirm bekommt.",
+    "_ai": true
+  },
+  "cockpit_editor_slot_folded": {
+    "value": "Kein eigener Bildschirm in dieser Anordnung: was hier steht, wechselt sich auf dem rechten Bildschirm ab.",
+    "_ai": true
+  },
+  "cockpit_editor_show_scene": {
+    "value": "Cockpit zeigen",
+    "_ai": true
+  },
+  "cockpit_editor_show_editor": {
+    "value": "Zurück zum Editor",
+    "_ai": true
+  },
+  "cockpit_editor_slot_empty": {
+    "value": "Leer",
+    "_ai": true
+  },
+  "cockpit_editor_remove": {
+    "value": "{name} von {slot} entfernen",
+    "_ai": true
+  },
+  "cockpit_editor_add_to": {
+    "value": "Instrument zu {slot} hinzufügen",
+    "_ai": true
+  },
+  "cockpit_editor_add": {
+    "value": "Instrument hinzufügen...",
+    "_ai": true
+  },
+  "cockpit_editor_add_turn": {
+    "value": "Eines hinzufügen, das sich abwechselt...",
+    "_ai": true
+  },
+  "cockpit_editor_turn": {
+    "value": "Sekunden je Instrument",
+    "_ai": true
+  },
+  "cockpit_editor_turn_shared": {
+    "value": "Sekunden je Instrument (auch für die Plätze, die diesen Bildschirm teilen)",
+    "_ai": true
+  },
+  "cockpit_editor_text": {
+    "value": "Text auf diesem Bildschirm",
+    "_ai": true
+  },
+  "cockpit_editor_colours": {
+    "value": "Farben",
+    "_ai": true
+  },
+  "cockpit_editor_own_colours": {
+    "value": "Eigene Farben",
+    "_ai": true
+  },
+  "cockpit_editor_own_colours_hint": {
+    "value": "Aus: das Cockpit folgt dem Theme. An: die hier gewählten Farben gelten; eine nicht geänderte Farbe behält die Farbe des Themes.",
+    "_ai": true
+  },
+  "cockpit_editor_contrast": {
+    "value": "Mit diesen Farben schwer lesbar: die Instrumentenfarbe oder die Farbe einer Meldung liegt zu nah an der Bildschirmfarbe. Das Cockpit zeigt wo nötig einen anderen Ton. Wähle eine hellere Instrumentenfarbe oder einen dunkleren Bildschirm.",
+    "_ai": true
+  },
+  "cockpit_editor_warp": {
+    "value": "Weltraum draußen",
+    "_ai": true
+  },
+  "cockpit_editor_own_warp": {
+    "value": "Eigene Warpstärke für dieses Cockpit",
+    "_ai": true
+  },
+  "cockpit_editor_own_warp_hint": {
+    "value": "Aus: es gilt die Stärke aus den Cockpit-Einstellungen dieses Browsers.",
+    "_ai": true
+  },
+  "cockpit_hull_dart": {
+    "value": "Pfeil",
+    "_ai": true
+  },
+  "cockpit_hull_barge": {
+    "value": "Kahn",
+    "_ai": true
+  },
+  "cockpit_hull_pod": {
+    "value": "Kapsel",
+    "_ai": true
+  },
+  "cockpit_slot_left": {
+    "value": "Links",
+    "_ai": true
+  },
+  "cockpit_slot_centre": {
+    "value": "Mitte",
+    "_ai": true
+  },
+  "cockpit_slot_right": {
+    "value": "Rechts",
+    "_ai": true
+  },
+  "cockpit_slot_overhead": {
+    "value": "Leiste oben",
+    "_ai": true
+  },
+  "cockpit_slot_side_left": {
+    "value": "Seitenbildschirm links",
+    "_ai": true
+  },
+  "cockpit_slot_side_right": {
+    "value": "Seitenbildschirm rechts",
+    "_ai": true
+  },
+  "cockpit_warp_streaks": {
+    "value": "Streifen",
+    "_ai": true
+  },
+  "cockpit_warp_stars": {
+    "value": "Langsame Sterne",
+    "_ai": true
+  },
+  "cockpit_warp_field": {
+    "value": "Sternenfeld",
+    "_ai": true
+  },
+  "cockpit_colour_hull": {
+    "value": "Rumpf",
+    "_ai": true
+  },
+  "cockpit_colour_trim": {
+    "value": "Zierleisten",
+    "_ai": true
+  },
+  "cockpit_colour_cabin_light": {
+    "value": "Kabinenlicht",
+    "_ai": true
+  },
+  "cockpit_colour_glow": {
+    "value": "Instrumente",
+    "_ai": true
+  },
+  "cockpit_colour_screen": {
+    "value": "Bildschirme",
+    "_ai": true
+  },
+  "cockpit_colour_space": {
+    "value": "Weltraum",
+    "_ai": true
+  },
+  "cockpit_colour_streak_advert": {
+    "value": "Streifen: Advert",
+    "_ai": true
+  },
+  "cockpit_colour_streak_channel": {
+    "value": "Streifen: Kanal",
+    "_ai": true
+  },
+  "cockpit_colour_streak_direct": {
+    "value": "Streifen: direkt",
+    "_ai": true
+  },
+  "cockpit_colour_streak_request": {
+    "value": "Streifen: Anfrage",
+    "_ai": true
+  },
+  "cockpit_colour_streak_other": {
+    "value": "Streifen: sonstige",
+    "_ai": true
+  },
+  "cockpit_preset_watch": {
+    "value": "Nachtwache",
+    "_ai": true
+  },
+  "cockpit_preset_traffic": {
+    "value": "Verkehrsposten",
+    "_ai": true
+  },
+  "cockpit_preset_amber": {
+    "value": "Bernstein-Kapsel",
+    "_ai": true
+  },
+  "cockpit_colours_amber": {
+    "value": "Bernstein",
+    "_ai": true
+  },
+  "cockpit_colours_ice": {
+    "value": "Eis",
+    "_ai": true
+  },
+  "cockpit_colours_moss": {
+    "value": "Moos",
+    "_ai": true
+  },
   "nav_event_log": {
     "value": "Ereignisse",
     "_ai": true
@@ -40382,8 +41424,357 @@
     "value": "Schreib auf, was du geändert hast, und sieh es als Markierung in den Diagrammen wieder.",
     "_ai": true
   },
+  "event_log_tab_sources": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "event_auto_badge": {
+    "value": "Von der App gefunden",
+    "_ai": true
+  },
+  "event_sources_intro": {
+    "value": "Die App kann selbst Ereignisse aus dem ergänzen, was sie bereits speichert, und aus einer Spam-Website, wenn du das wählst. Jede Quelle ist aus, bis du sie einschaltest. Solche Ereignisse kannst du bearbeiten, ausblenden oder löschen; das Ausschalten einer Quelle entfernt nichts.",
+    "_ai": true
+  },
+  "event_source_failed": {
+    "value": "Letzter Lauf fehlgeschlagen: {error}",
+    "_ai": true
+  },
+  "event_subject_spam_site": {
+    "value": "Niederlande (Spam-Website)",
+    "_ai": true
+  },
+  "event_source_spam_site": {
+    "value": "Verlauf der Spam-Website (optional)",
+    "_ai": true
+  },
+  "event_source_spam_site_hint": {
+    "value": "Fügt die Spamwellen hinzu, die eine niederländische Spam-Website dokumentiert hat, von der Adresse ihrer data.json oder aus einer heruntergeladenen Datei. Übernommen werden nur Tage und Anzahlen. Die Anfrage verrät nichts über deine Installation.",
+    "_ai": true
+  },
+  "event_spam_site_address": {
+    "value": "Adresse der Datendatei (data.json)",
+    "_ai": true
+  },
+  "event_spam_site_kinds": {
+    "value": "Welche Wellen",
+    "_ai": true
+  },
+  "event_spam_site_kind_packet_flood": {
+    "value": "Paketspitzen",
+    "_ai": true
+  },
+  "event_spam_site_kind_direct_flood": {
+    "value": "Fluten von Direktnachrichten",
+    "_ai": true
+  },
+  "event_spam_site_kind_copies": {
+    "value": "Wellen von Kopien",
+    "_ai": true
+  },
+  "event_spam_site_kind_chatter": {
+    "value": "Plauderwellen",
+    "_ai": true
+  },
+  "event_spam_site_kind_new_nodes": {
+    "value": "Wellen neuer Nodes",
+    "_ai": true
+  },
+  "event_spam_site_from": {
+    "value": "Nur Wellen ab diesem Tag (leer: alle)",
+    "_ai": true
+  },
+  "event_spam_site_daily": {
+    "value": "Einmal am Tag von dieser Adresse abrufen",
+    "_ai": true
+  },
+  "event_spam_site_import": {
+    "value": "Heruntergeladene Datei importieren",
+    "_ai": true
+  },
+  "event_spam_site_too_large": {
+    "value": "Die Datei ist größer als 1 MB.",
+    "_ai": true
+  },
+  "event_spam_site_imported": {
+    "value": "Hinzugefügt {added}, aktualisiert {updated}, so belassen {unchanged}, wegen eines Limits ausgelassen {refused}.",
+    "_ai": true
+  },
+  "event_spam_site_error_address_long": {
+    "value": "Die Adresse ist zu lang.",
+    "_ai": true
+  },
+  "event_spam_site_error_bad_address": {
+    "value": "Die Adresse muss eine http- oder https-Adresse ohne Benutzernamen sein.",
+    "_ai": true
+  },
+  "event_spam_site_error_certificate": {
+    "value": "Das Zertifikat der Website konnte nicht geprüft werden.",
+    "_ai": true
+  },
+  "event_spam_site_error_compressed": {
+    "value": "Die Website hat die Daten komprimiert geschickt, das wird nicht angenommen.",
+    "_ai": true
+  },
+  "event_spam_site_error_count": {
+    "value": "Eine Anzahl an einem Tag ist keine plausible Zahl.",
+    "_ai": true
+  },
+  "event_spam_site_error_day": {
+    "value": "Eine Zeile der Daten hat keinen lesbaren Tag.",
+    "_ai": true
+  },
+  "event_spam_site_error_day_range": {
+    "value": "Ein Tag in den Daten liegt vor 2024 oder in der Zukunft.",
+    "_ai": true
+  },
+  "event_spam_site_error_duplicate_day": {
+    "value": "Ein Tag steht zweimal in den Daten.",
+    "_ai": true
+  },
+  "event_spam_site_error_host_not_found": {
+    "value": "Der Hostname wurde nicht gefunden.",
+    "_ai": true
+  },
+  "event_spam_site_error_no_address": {
+    "value": "Gib zuerst die Adresse der Daten der Spam-Website ein.",
+    "_ai": true
+  },
+  "event_spam_site_error_not_allowed": {
+    "value": "Die Adresse zeigt an einen Ort, von dem nicht geladen werden darf: ein öffentlicher Name in dein eigenes Netz oder eine Link-local-Adresse.",
+    "_ai": true
+  },
+  "event_spam_site_error_not_data": {
+    "value": "Das ist nicht die data.json der Spam-Website.",
+    "_ai": true
+  },
+  "event_spam_site_error_redirect_elsewhere": {
+    "value": "Die Website leitet den Download woandershin.",
+    "_ai": true
+  },
+  "event_spam_site_error_redirects": {
+    "value": "Die Website leitet zu oft weiter.",
+    "_ai": true
+  },
+  "event_spam_site_error_status": {
+    "value": "Die Website antwortete mit Status {value}.",
+    "_ai": true
+  },
+  "event_spam_site_error_timeout": {
+    "value": "Die Website hat nicht rechtzeitig geantwortet.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_large": {
+    "value": "Die Daten sind größer als {value} MB.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_many_days": {
+    "value": "Die Daten haben mehr als {value} Tage.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_many_events": {
+    "value": "Die Daten ergeben mehr als {value} Wellen. Wähle weniger Arten oder einen späteren ersten Tag.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_soon": {
+    "value": "Höchstens eine Anfrage pro Minute. Versuche es gleich noch einmal.",
+    "_ai": true
+  },
+  "event_spam_site_error_unreachable": {
+    "value": "Die Website ist nicht erreichbar.",
+    "_ai": true
+  },
+  "event_category_spam_site": {
+    "value": "Spam-Website",
+    "_ai": true
+  },
+  "event_spam_site_address_hint": {
+    "value": "Ein Name im Internet, der in dein Heimnetz zeigt, wird abgelehnt: nimm die IP-Adresse oder einen .lan- oder .local-Namen.",
+    "_ai": true
+  },
+  "event_spam_site_full": {
+    "value": "Das Protokoll enthält so viele Ereignisse dieser Quelle, wie erlaubt sind ({count}): neue Wellen werden nicht hinzugefügt. Lösche einzelne Ereignisse oder entferne alle, um Platz zu schaffen.",
+    "_ai": true
+  },
+  "event_spam_site_waiting": {
+    "value": "Wartet auf den Abruf: höchstens eine Anfrage pro Minute.",
+    "_ai": true
+  },
+  "event_spam_site_fetch_failed": {
+    "value": "Abruf fehlgeschlagen",
+    "_ai": true
+  },
+  "event_spam_site_fetch_now": {
+    "value": "Jetzt abrufen",
+    "_ai": true
+  },
+  "event_source_remove": {
+    "value": "Ereignisse entfernen",
+    "_ai": true
+  },
+  "event_source_remove_yes": {
+    "value": "Entfernen",
+    "_ai": true
+  },
+  "event_source_remove_title": {
+    "value": "Ereignisse dieser Quelle entfernen?",
+    "_ai": true
+  },
+  "event_source_remove_confirm": {
+    "plural": {
+      "one": "Das Ereignis entfernen, das „{name}“ hinzugefügt hat, auch wenn du es bearbeitet oder ausgeblendet hast? Die Quelle wird ausgeschaltet. Einzeln Gelöschtes bleibt gelöscht.",
+      "other": "Alle {count} Ereignisse entfernen, die „{name}“ hinzugefügt hat, auch bearbeitete und ausgeblendete? Die Quelle wird ausgeschaltet. Einzeln Gelöschtes bleibt gelöscht."
+    },
+    "_ai": true
+  },
+  "event_source_removed": {
+    "plural": {
+      "one": "{count} Ereignis entfernt.",
+      "other": "{count} Ereignisse entfernt."
+    },
+    "_ai": true
+  },
+  "event_source_capped": {
+    "value": "Das Tageslimit ist erreicht: einige Ereignisse wurden nicht hinzugefügt.",
+    "_ai": true
+  },
+  "event_source_preview_failed": {
+    "value": "Ereignisse konnten nicht gezählt werden: {error}",
+    "_ai": true
+  },
+  "event_source_how_far": {
+    "value": "Wie weit zurück",
+    "_ai": true
+  },
+  "event_source_from_now": {
+    "value": "Ab jetzt",
+    "_ai": true
+  },
+  "event_source_look_back": {
+    "value": "Auch aus gespeicherten Daten",
+    "_ai": true
+  },
+  "event_source_turn_on": {
+    "value": "Einschalten",
+    "_ai": true
+  },
+  "event_source_save_level": {
+    "value": "Schwelle speichern",
+    "_ai": true
+  },
+  "event_source_multiple": {
+    "value": "Mal die normale Stunde",
+    "_ai": true
+  },
+  "event_source_minimum": {
+    "value": "Und mindestens",
+    "_ai": true
+  },
+  "event_source_firmware": {
+    "value": "Firmware-Änderungen",
+    "_ai": true
+  },
+  "event_source_firmware_hint": {
+    "value": "Eine neue Version auf deinem eigenen Funkgerät oder auf einem Repeater, dessen Dashboard du ausgelesen hast.",
+    "_ai": true
+  },
+  "event_source_radio_settings": {
+    "value": "Änderungen der Funkeinstellungen",
+    "_ai": true
+  },
+  "event_source_radio_settings_hint": {
+    "value": "Frequenz, Bandbreite, Spreading Factor oder Coding Rate deines eigenen Funkgeräts.",
+    "_ai": true
+  },
+  "event_source_app_update": {
+    "value": "App-Updates",
+    "_ai": true
+  },
+  "event_source_app_update_hint": {
+    "value": "Eine neue Version von RTFM-EV.",
+    "_ai": true
+  },
+  "event_source_radio_identity": {
+    "value": "Funkgerät hinzugefügt oder ersetzt",
+    "_ai": true
+  },
+  "event_source_radio_identity_hint": {
+    "value": "Ein Funkgerät, das diese Installation noch nicht gesehen hatte.",
+    "_ai": true
+  },
+  "event_source_spam_new_nodes": {
+    "value": "Spam: Welle neuer Nodes",
+    "_ai": true
+  },
+  "event_source_spam_new_nodes_hint": {
+    "value": "Weit mehr neue Nodes in einer Stunde als hier üblich.",
+    "_ai": true
+  },
+  "event_source_spam_packet_flood": {
+    "value": "Paketspitze",
+    "_ai": true
+  },
+  "event_source_spam_packet_flood_hint": {
+    "value": "Weit mehr Text-, Anfrage- und Gruppendatenpakete in einer Stunde als hier üblich. Starkes Request-Polling zählt mit, und das ist kein Spam.",
+    "_ai": true
+  },
+  "event_source_spam_direct_flood": {
+    "value": "Spam: Flut von Direktnachrichten",
+    "_ai": true
+  },
+  "event_source_spam_direct_flood_hint": {
+    "value": "Geflutete Nachrichten und Anfragen an sehr viele verschiedene Ziele in einer Stunde.",
+    "_ai": true
+  },
+  "event_source_spam_copies": {
+    "value": "Spam: Welle von Kopien",
+    "_ai": true
+  },
+  "event_source_spam_copies_hint": {
+    "value": "Viele Kanalnachrichten, die Spam Guard als Wiederholung abgefangen hat. Braucht Spam Guard.",
+    "_ai": true
+  },
+  "event_source_spam_chatter": {
+    "value": "Spam: Plauderwelle",
+    "_ai": true
+  },
+  "event_source_spam_chatter_hint": {
+    "value": "Viele Absendernamen, die Spam Guard in einer Stunde abgefangen hat. Braucht Spam Guard.",
+    "_ai": true
+  },
+  "event_source_spam_forged_path": {
+    "value": "Spam: gefälschte Pfadanfänge",
+    "_ai": true
+  },
+  "event_source_spam_forged_path_hint": {
+    "value": "Links und Hop-Zahlen aus so einem Zeitraum stimmen möglicherweise nicht. Braucht Spam Guard.",
+    "_ai": true
+  },
+  "event_source_spam_lockdown": {
+    "value": "Spam Guard Lockdowns",
+    "_ai": true
+  },
+  "event_source_spam_lockdown_hint": {
+    "value": "Vom Beginn eines Lockdowns bis zu seinem Ende.",
+    "_ai": true
+  },
+  "event_source_host_repeater": {
+    "value": "Host-Repeater scharfgeschaltet",
+    "_ai": true
+  },
+  "event_source_host_repeater_hint": {
+    "value": "Die Zeit, in der dein Host-Repeater weitergeleitet hat.",
+    "_ai": true
+  },
+  "event_source_preview": {
+    "plural": {
+      "one": "Das fügt jetzt {count} Ereignis hinzu.",
+      "other": "Das fügt jetzt {count} Ereignisse hinzu."
+    },
+    "_ai": true
+  },
   "event_log_subtitle": {
-    "value": "Was du geändert oder bemerkt hast, als Markierungen in den Diagrammen. Nichts wird von selbst festgehalten.",
+    "value": "Was du geändert oder bemerkt hast, als Markierungen in den Diagrammen. Die App ergänzt selbst nur Ereignisse für Quellen, die du einschaltest.",
     "_ai": true
   },
   "event_log_tab_events": {
@@ -40399,7 +41790,7 @@
     "_ai": true
   },
   "event_log_empty_hint": {
-    "value": "Schreib ein Firmware-Update, eine neue Antenne oder einen Ausfall auf und sieh in den Diagrammen, was sich dabei geändert hat. Nichts wird festgehalten, bis du etwas hinzufügst.",
+    "value": "Schreib ein Firmware-Update, eine neue Antenne oder einen Ausfall auf und sieh in den Diagrammen, was sich dabei geändert hat. Nichts wird festgehalten, bis du etwas hinzufügst oder eine automatische Quelle einschaltest.",
     "_ai": true
   },
   "event_log_no_match": {
@@ -40455,6 +41846,10 @@
   },
   "event_period": {
     "value": "{start} bis {end}",
+    "_ai": true
+  },
+  "event_ongoing": {
+    "value": "{start}, läuft noch",
     "_ai": true
   },
   "event_subject": {
@@ -40949,6 +42344,658 @@
   },
   "shared_settings_name_event_marks": {
     "value": "Markierungen",
+    "_ai": true
+  },
+  "theme_editor_title": {
+    "value": "Themen-Editor",
+    "_ai": true
+  },
+  "theme_editor_description": {
+    "value": "Farben, Schriften und Form eines Themas ändern und sofort in der App sehen.",
+    "_ai": true
+  },
+  "theme_editor_yours": {
+    "value": "Deine Themen",
+    "_ai": true
+  },
+  "theme_editor_new": {
+    "value": "Neues Thema",
+    "_ai": true
+  },
+  "theme_editor_none": {
+    "value": "Erstelle ein eigenes Thema: Farben, Schriften, Ecken, Linien und Schatten. Es beginnt mit dem Thema, das du gerade benutzt.",
+    "_ai": true
+  },
+  "theme_editor_new_name": {
+    "value": "Mein Thema",
+    "_ai": true
+  },
+  "theme_editor_copy_name": {
+    "value": "{name} (Kopie)",
+    "_ai": true
+  },
+  "theme_editor_edit": {
+    "value": "{name} bearbeiten",
+    "_ai": true
+  },
+  "theme_editor_duplicate": {
+    "value": "Kopie von {name} erstellen",
+    "_ai": true
+  },
+  "theme_editor_delete": {
+    "value": "{name} löschen",
+    "_ai": true
+  },
+  "theme_editor_delete_confirm": {
+    "value": "Das Thema \"{name}\" löschen? Es verschwindet für jeden Browser. Browser, die es benutzen, bekommen das eingebaute Thema, auf dem es beruht.",
+    "_ai": true
+  },
+  "theme_editor_delete_failed": {
+    "value": "Das Thema konnte nicht gelöscht werden",
+    "_ai": true
+  },
+  "theme_editor_unreadable": {
+    "value": "Ein Thema, das diese Version der App nicht lesen kann",
+    "_ai": true
+  },
+  "theme_editor_delete_unreadable": {
+    "value": "Das nicht lesbare Thema löschen",
+    "_ai": true
+  },
+  "theme_editor_delete_unreadable_confirm": {
+    "value": "Dieses Thema löschen? Diese Version der App kann es nicht lesen, eine neuere vielleicht. Es verschwindet für jeden Browser.",
+    "_ai": true
+  },
+  "theme_editor_changed_elsewhere": {
+    "value": "Ein anderer Browser hat \"{name}\" gespeichert, während du es geändert hast. Das bleibt auch erhalten, und deines ist ein neues Thema.",
+    "_ai": true
+  },
+  "theme_editor_draft": {
+    "value": "\"{name}\" hat Änderungen, die nicht gespeichert sind.",
+    "_ai": true
+  },
+  "theme_editor_continue": {
+    "value": "Weiter bearbeiten",
+    "_ai": true
+  },
+  "theme_editor_discard": {
+    "value": "Verwerfen",
+    "_ai": true
+  },
+  "theme_editor_discard_confirm": {
+    "value": "Deine Änderungen an \"{name}\" verwerfen?",
+    "_ai": true
+  },
+  "theme_editor_replace_draft": {
+    "value": "\"{name}\" hat Änderungen, die nicht gespeichert sind. Verwerfen und weitermachen?",
+    "_ai": true
+  },
+  "theme_editor_kept": {
+    "value": "Deine Änderungen bleiben in diesem Browser. Du findest sie unter \"Deine Themen\".",
+    "_ai": true
+  },
+  "theme_editor_way_back": {
+    "value": "Kannst du die App nicht mehr lesen? Öffne sie mit ?theme=reset in der Adresse, vor dem #.",
+    "_ai": true
+  },
+  "theme_editor_undo": {
+    "value": "Rückgängig",
+    "_ai": true
+  },
+  "theme_editor_redo": {
+    "value": "Wiederholen",
+    "_ai": true
+  },
+  "theme_editor_versions": {
+    "value": "Helle und dunkle Version",
+    "_ai": true
+  },
+  "theme_editor_light": {
+    "value": "Hell",
+    "_ai": true
+  },
+  "theme_editor_dark": {
+    "value": "Dunkel",
+    "_ai": true
+  },
+  "theme_editor_add_light": {
+    "value": "Helle Version hinzufügen",
+    "_ai": true
+  },
+  "theme_editor_add_dark": {
+    "value": "Dunkle Version hinzufügen",
+    "_ai": true
+  },
+  "theme_editor_remove_light": {
+    "value": "Helle Version entfernen",
+    "_ai": true
+  },
+  "theme_editor_remove_dark": {
+    "value": "Dunkle Version entfernen",
+    "_ai": true
+  },
+  "theme_editor_versions_hint": {
+    "value": "Mit beiden Versionen folgt das Thema der hellen oder dunklen Einstellung des Geräts.",
+    "_ai": true
+  },
+  "theme_editor_base": {
+    "value": "Beruht auf",
+    "_ai": true
+  },
+  "theme_editor_base_hint": {
+    "value": "Was du nicht änderst, bleibt wie in diesem Thema, auch der Aufbau der Seite. Manche eingebauten Themen haben auch eigene Details, die ihre Farbe behalten.",
+    "_ai": true
+  },
+  "theme_editor_about": {
+    "value": "Autor und Beschreibung",
+    "_ai": true
+  },
+  "theme_editor_author": {
+    "value": "Autor",
+    "_ai": true
+  },
+  "theme_editor_about_text": {
+    "value": "Beschreibung",
+    "_ai": true
+  },
+  "theme_editor_tab_colors": {
+    "value": "Farben",
+    "_ai": true
+  },
+  "theme_editor_tab_shape": {
+    "value": "Schrift und Form",
+    "_ai": true
+  },
+  "theme_editor_tab_contrast": {
+    "value": "Kontrast",
+    "_ai": true
+  },
+  "theme_editor_changed": {
+    "value": "{count} geändert",
+    "_ai": true
+  },
+  "theme_editor_hex": {
+    "value": "{name}, Wert",
+    "_ai": true
+  },
+  "theme_editor_reset_value": {
+    "value": "{name}: zurück zum eingebauten Thema",
+    "_ai": true
+  },
+  "theme_editor_cvd": {
+    "value": "Der Farbenblindmodus ist an. Er geht vor den Statusfarben eines Themas, Änderungen daran siehst du hier nicht.",
+    "_ai": true
+  },
+  "theme_editor_contrast_low": {
+    "value": "{pair}: Kontrast {ratio}:1 ist schwer lesbar.",
+    "_ai": true
+  },
+  "theme_editor_contrast_hint": {
+    "value": "Text ist ab einem Kontrast von 4,5:1 gut lesbar, eine Linie oder ein Punkt ab 3:1. Was am schwersten lesbar ist, steht oben. Die Zahlen gelten für die Farben, wie du sie gewählt hast, auch wo die App eine andere zeigt.",
+    "_ai": true
+  },
+  "theme_editor_replaced": {
+    "value": "Die App zeigt eine andere Farbe für: {names}. So bleiben Alarme, Fehler, Knöpfe und der Text von Fenstern lesbar.",
+    "_ai": true
+  },
+  "theme_editor_name_taken": {
+    "value": "Ein eingebautes Thema hat diesen Namen. Gib deinem einen anderen.",
+    "_ai": true
+  },
+  "theme_editor_name_empty": {
+    "value": "Gib dem Thema einen Namen.",
+    "_ai": true
+  },
+  "theme_editor_pair": {
+    "value": "{text} auf {ground}",
+    "_ai": true
+  },
+  "theme_editor_sample": null,
+  "theme_editor_weak": {
+    "value": "Zu niedrig: mindestens {min}:1 ist nötig",
+    "_ai": true
+  },
+  "theme_editor_weak_built_in": {
+    "value": "Zu niedrig: mindestens {min}:1 ist nötig. Im eingebauten Thema ist es genauso niedrig oder niedriger.",
+    "_ai": true
+  },
+  "theme_editor_fine": {
+    "value": "Gut: mindestens {min}:1",
+    "_ai": true
+  },
+  "theme_editor_weak_count": {
+    "plural": {
+      "one": "Durch deine Farben ist ein Farbpaar schwer lesbar. Siehe Kontrast.",
+      "other": "Durch deine Farben sind {count} Farbpaare schwer lesbar. Siehe Kontrast."
+    },
+    "_ai": true
+  },
+  "theme_editor_save": {
+    "value": "Speichern und benutzen",
+    "_ai": true
+  },
+  "theme_editor_save_weak_title": {
+    "value": "Ein schwer lesbares Thema speichern?",
+    "_ai": true
+  },
+  "theme_editor_save_weak_confirm": {
+    "value": "Mit den Farben, die du gewählt hast, ist mancher Text schwer lesbar: {names}. Die App zeigt wo möglich eine andere Farbe.",
+    "_ai": true
+  },
+  "theme_editor_not_saved": {
+    "value": "Es wurde nichts gespeichert. Deine Änderungen sind noch im Editor.",
+    "_ai": true
+  },
+  "theme_editor_saved": {
+    "value": "Thema \"{name}\" ist gespeichert",
+    "_ai": true
+  },
+  "theme_editor_save_failed": {
+    "value": "Das Thema konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "theme_editor_load_failed": {
+    "value": "Der Themen-Editor konnte nicht geladen werden",
+    "_ai": true
+  },
+  "theme_editor_load_failed_body": {
+    "value": "Vielleicht wurde die App aktualisiert, oder die Verbindung war kurz weg. Lade die Seite neu und öffne ihn noch einmal. Was du geändert hattest, ist aufbewahrt.",
+    "_ai": true
+  },
+  "theme_file_open": {
+    "value": "Datei öffnen",
+    "_ai": true
+  },
+  "theme_file_failed": {
+    "value": "Die Themendatei konnte nicht geöffnet werden",
+    "_ai": true
+  },
+  "theme_file_too_large": {
+    "value": "Sie ist größer als {kb} KB.",
+    "_ai": true
+  },
+  "theme_file_not_a_theme": {
+    "value": "Das ist keine Themendatei.",
+    "_ai": true
+  },
+  "theme_file_newer": {
+    "value": "Sie wurde mit einer neueren Version der App erstellt. Aktualisiere die App, um sie zu öffnen.",
+    "_ai": true
+  },
+  "theme_file_reserved_name": {
+    "value": "Sie hat den Namen eines eingebauten Themas.",
+    "_ai": true
+  },
+  "theme_file_bad_value": {
+    "value": "Ein Wert darin ist nicht erlaubt: {path}.",
+    "_ai": true
+  },
+  "theme_file_base": {
+    "value": "Dieses Thema beruht auf einem Thema, das diese Version der App nicht kennt. Es beruht jetzt auf {names} und kann anders aussehen.",
+    "_ai": true
+  },
+  "theme_file_left_out": {
+    "value": "Diese Version der App kennt nicht alles in der Datei. Weggelassen: {names}.",
+    "_ai": true
+  },
+  "theme_editor_save_shared": {
+    "value": "Jeder Browser, der dem gemeinsamen Thema folgt, bekommt es auch.",
+    "_ai": true
+  },
+  "theme_editor_save_own": {
+    "value": "Nur dieser Browser wechselt dazu. Jeder Browser kann es wählen.",
+    "_ai": true
+  },
+  "theme_editor_save_used": {
+    "value": "Jeder Browser, der dieses Thema benutzt, bekommt deine Änderungen.",
+    "_ai": true
+  },
+  "theme_editor_as_built_in": {
+    "value": "Wie im eingebauten Thema",
+    "_ai": true
+  },
+  "theme_editor_fonts": {
+    "value": "Schriften",
+    "_ai": true
+  },
+  "theme_editor_font_sans": null,
+  "theme_editor_font_heading": {
+    "value": "Überschriften",
+    "_ai": true
+  },
+  "theme_editor_font_mono": {
+    "value": "Codes und Pakete",
+    "_ai": true
+  },
+  "theme_editor_reading_font": {
+    "value": "Deine Leseschrift ist an und geht vor den Schriften eines Themas.",
+    "_ai": true
+  },
+  "theme_font_system": {
+    "value": "Schrift des Geräts",
+    "_ai": true
+  },
+  "theme_font_system_mono": {
+    "value": "Festbreitenschrift des Geräts",
+    "_ai": true
+  },
+  "theme_editor_shape": {
+    "value": "Form",
+    "_ai": true
+  },
+  "theme_editor_radius": {
+    "value": "Runde Ecken",
+    "_ai": true
+  },
+  "theme_editor_border_width": {
+    "value": "Linienbreite",
+    "_ai": true
+  },
+  "theme_editor_border_style": {
+    "value": "Linienart",
+    "_ai": true
+  },
+  "theme_editor_double_hint": {
+    "value": "Eine doppelte Linie sieht man ab einer Breite von 3 px.",
+    "_ai": true
+  },
+  "theme_border_solid": {
+    "value": "Durchgezogen",
+    "_ai": true
+  },
+  "theme_border_dashed": {
+    "value": "Gestrichelt",
+    "_ai": true
+  },
+  "theme_border_dotted": {
+    "value": "Gepunktet",
+    "_ai": true
+  },
+  "theme_border_double": {
+    "value": "Doppelt",
+    "_ai": true
+  },
+  "theme_editor_shadow": {
+    "value": "Schatten",
+    "_ai": true
+  },
+  "theme_shadow_none": {
+    "value": "Keine",
+    "_ai": true
+  },
+  "theme_shadow_soft": {
+    "value": "Weich",
+    "_ai": true
+  },
+  "theme_shadow_strong": {
+    "value": "Stark",
+    "_ai": true
+  },
+  "theme_shadow_hard": {
+    "value": "Harte Kante",
+    "_ai": true
+  },
+  "theme_shadow_glow": {
+    "value": "Leuchten",
+    "_ai": true
+  },
+  "theme_editor_effects": {
+    "value": "Bildschirmeffekte",
+    "_ai": true
+  },
+  "theme_editor_effects_hint": {
+    "value": "Ein Effekt, den du nicht anfasst, ist wie im eingebauten Thema. Ein CRT-Bildschirmeffekt, der in den Einstellungen ein- oder ausgeschaltet wurde, geht vor. Flackern braucht Scanlinien und bleibt aus, wenn das Gerät weniger Bewegung wünscht.",
+    "_ai": true
+  },
+  "theme_editor_effects_reset": {
+    "value": "Wie im eingebauten Thema",
+    "_ai": true
+  },
+  "theme_group_page": {
+    "value": "Seite",
+    "_ai": true
+  },
+  "theme_group_surfaces": {
+    "value": "Karten und Menüs",
+    "_ai": true
+  },
+  "theme_group_controls": {
+    "value": "Knöpfe und Akzent",
+    "_ai": true
+  },
+  "theme_group_messages": {
+    "value": "Nachrichten",
+    "_ai": true
+  },
+  "theme_group_status": null,
+  "theme_group_badges": {
+    "value": "Zähler und Abzeichen",
+    "_ai": true
+  },
+  "theme_group_sidebar": {
+    "value": "Seitenleiste",
+    "_ai": true
+  },
+  "theme_group_console": {
+    "value": "Konsole und Code",
+    "_ai": true
+  },
+  "theme_group_categories": {
+    "value": "Diagramme und Kategorien",
+    "_ai": true
+  },
+  "theme_color_background": {
+    "value": "Hintergrund",
+    "_ai": true
+  },
+  "theme_color_foreground": null,
+  "theme_color_muted": {
+    "value": "Ruhige Fläche",
+    "_ai": true
+  },
+  "theme_color_muted_foreground": {
+    "value": "Ruhiger Text",
+    "_ai": true
+  },
+  "theme_color_border": {
+    "value": "Linien",
+    "_ai": true
+  },
+  "theme_color_input": {
+    "value": "Rand von Feldern",
+    "_ai": true
+  },
+  "theme_color_ring": {
+    "value": "Fokusrahmen",
+    "_ai": true
+  },
+  "theme_color_overlay": {
+    "value": "Schatten hinter Dialogen",
+    "_ai": true
+  },
+  "theme_color_scrollbar": {
+    "value": "Bildlaufleiste",
+    "_ai": true
+  },
+  "theme_color_scrollbar_hover": {
+    "value": "Bildlaufleiste, unter der Maus",
+    "_ai": true
+  },
+  "theme_color_card": {
+    "value": "Karte",
+    "_ai": true
+  },
+  "theme_color_card_foreground": {
+    "value": "Text auf Karten",
+    "_ai": true
+  },
+  "theme_color_popover": {
+    "value": "Menü",
+    "_ai": true
+  },
+  "theme_color_popover_foreground": {
+    "value": "Text in Menüs",
+    "_ai": true
+  },
+  "theme_color_primary": {
+    "value": "Akzent",
+    "_ai": true
+  },
+  "theme_color_primary_foreground": {
+    "value": "Text auf dem Akzent",
+    "_ai": true
+  },
+  "theme_color_secondary": {
+    "value": "Zweiter Knopf",
+    "_ai": true
+  },
+  "theme_color_secondary_foreground": {
+    "value": "Text auf dem zweiten Knopf",
+    "_ai": true
+  },
+  "theme_color_accent": {
+    "value": "Gewählt und unter der Maus",
+    "_ai": true
+  },
+  "theme_color_accent_foreground": {
+    "value": "Text auf Gewähltem",
+    "_ai": true
+  },
+  "theme_color_msg_outgoing": {
+    "value": "Deine Nachricht",
+    "_ai": true
+  },
+  "theme_color_msg_incoming": {
+    "value": "Empfangene Nachricht",
+    "_ai": true
+  },
+  "theme_color_region_override": {
+    "value": "Region einer Nachricht",
+    "_ai": true
+  },
+  "theme_color_favorite": {
+    "value": "Favoritenstern",
+    "_ai": true
+  },
+  "theme_color_success": {
+    "value": "Gut",
+    "_ai": true
+  },
+  "theme_color_success_foreground": {
+    "value": "Text auf gut",
+    "_ai": true
+  },
+  "theme_color_warning": {
+    "value": "Warnung",
+    "_ai": true
+  },
+  "theme_color_warning_foreground": {
+    "value": "Text auf einer Warnung",
+    "_ai": true
+  },
+  "theme_color_info": null,
+  "theme_color_info_foreground": {
+    "value": "Text auf Information",
+    "_ai": true
+  },
+  "theme_color_destructive": {
+    "value": "Fehler und Löschen",
+    "_ai": true
+  },
+  "theme_color_destructive_foreground": {
+    "value": "Text auf Fehler und Löschen",
+    "_ai": true
+  },
+  "theme_color_status_connected": {
+    "value": "Verbunden",
+    "_ai": true
+  },
+  "theme_color_status_disconnected": {
+    "value": "Nicht verbunden",
+    "_ai": true
+  },
+  "theme_color_toast_error": {
+    "value": "Fehlermeldung",
+    "_ai": true
+  },
+  "theme_color_toast_error_foreground": {
+    "value": "Text einer Fehlermeldung",
+    "_ai": true
+  },
+  "theme_color_toast_error_border": {
+    "value": "Rand einer Fehlermeldung",
+    "_ai": true
+  },
+  "theme_color_badge_unread": {
+    "value": "Zähler ungelesen",
+    "_ai": true
+  },
+  "theme_color_badge_unread_foreground": {
+    "value": "Text auf dem Zähler ungelesen",
+    "_ai": true
+  },
+  "theme_color_badge_mention": {
+    "value": "Zähler Erwähnungen",
+    "_ai": true
+  },
+  "theme_color_badge_mention_foreground": {
+    "value": "Text auf dem Zähler Erwähnungen",
+    "_ai": true
+  },
+  "theme_color_badge_new": {
+    "value": "Abzeichen Neu",
+    "_ai": true
+  },
+  "theme_color_badge_new_foreground": {
+    "value": "Text auf dem Abzeichen Neu",
+    "_ai": true
+  },
+  "theme_color_sidebar_icon_color": {
+    "value": "Symbol",
+    "_ai": true
+  },
+  "theme_color_sidebar_icon_hover_color": {
+    "value": "Symbol, unter der Maus",
+    "_ai": true
+  },
+  "theme_color_sidebar_icon_active_color": {
+    "value": "Symbol, gewählt",
+    "_ai": true
+  },
+  "theme_color_sidebar_label_color": {
+    "value": "Text der Seitenleiste",
+    "_ai": true
+  },
+  "theme_color_sidebar_label_hover_color": {
+    "value": "Text der Seitenleiste, unter der Maus",
+    "_ai": true
+  },
+  "theme_color_sidebar_label_active_color": {
+    "value": "Text der Seitenleiste, gewählt",
+    "_ai": true
+  },
+  "theme_color_console": {
+    "value": "Text der Konsole",
+    "_ai": true
+  },
+  "theme_color_console_command": {
+    "value": "Befehl der Konsole",
+    "_ai": true
+  },
+  "theme_color_console_bg": {
+    "value": "Hintergrund der Konsole",
+    "_ai": true
+  },
+  "theme_color_code_editor_bg": {
+    "value": "Hintergrund des Code-Editors",
+    "_ai": true
+  },
+  "theme_color_crt_phosphor": {
+    "value": "CRT-Leuchten",
+    "_ai": true
+  },
+  "theme_editor_tab_general": {
+    "value": "Thema",
     "_ai": true
   }
 }

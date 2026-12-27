@@ -6822,6 +6822,102 @@
     "value": "Bespaarde TX-zendtijd door weggooien (schatting)",
     "_ai": true
   },
+  "snmp_field_filter_forged_listed": {
+    "value": "Verzonnen hops op de lijst",
+    "_ai": true
+  },
+  "snmp_field_filter_forged_run": {
+    "value": "Verzonnen hops: aantal hops dat moet kloppen",
+    "_ai": true
+  },
+  "snmp_field_filter_forged_drops": {
+    "value": "Weggegooid: verzonnen hops",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_enabled": {
+    "value": "Zendtijdpoort aan",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_limit_percent": {
+    "value": "Limiet van de zendtijdpoort",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_drops": {
+    "value": "Weggegooid: zendtijdpoort",
+    "_ai": true
+  },
+  "snmp_field_filter_air_gate_over": {
+    "value": "Buren op de zendtijdlimiet",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged": {
+    "value": "Verzonnen hops",
+    "_ai": true
+  },
+  "snmp_filter_rules_air_gate": {
+    "value": "Zendtijdpoort",
+    "_ai": true
+  },
+  "snmp_filter_rules_unknown": {
+    "value": "onbekend",
+    "_ai": true
+  },
+  "snmp_filter_rules_off": {
+    "value": "uit",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged_on": {
+    "value": "{listed} hashes op de lijst, reeks {run}",
+    "_ai": true
+  },
+  "snmp_filter_rules_gate_on": {
+    "value": "aan, {limit}",
+    "_ai": true
+  },
+  "snmp_filter_rules_gate_off": {
+    "value": "uit, {limit}",
+    "_ai": true
+  },
+  "snmp_filter_rules_limit": {
+    "value": "limiet {limit} % van een uur",
+    "_ai": true
+  },
+  "snmp_filter_rules_no_limit": {
+    "value": "geen limiet ingesteld",
+    "_ai": true
+  },
+  "snmp_filter_rules_limit_unknown": {
+    "value": "limiet onbekend",
+    "_ai": true
+  },
+  "snmp_filter_rules_dropped": {
+    "value": "Weggegooid: {count}",
+    "_ai": true
+  },
+  "snmp_filter_rules_over": {
+    "value": "Buren op de limiet: {count}",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged_run": {
+    "value": "lijstgrootte onbekend, reeks {run}",
+    "_ai": true
+  },
+  "snmp_filter_rules_gate_unknown": {
+    "value": "aan of uit onbekend, {limit}",
+    "_ai": true
+  },
+  "snmp_filter_rules_filter_off": {
+    "value": "{state} (het hele filter staat uit)",
+    "_ai": true
+  },
+  "snmp_filter_rules_dry_run": {
+    "value": "{state} (proefdraaien)",
+    "_ai": true
+  },
+  "snmp_filter_rules_help": {
+    "value": "Met deze regels aan geeft een repeater minder door dan hij hoort. Ontbreken er doorgiften van kanaalberichten of adverts, dan kan dat door het filter komen en niet door een radioprobleem.",
+    "_ai": true
+  },
   "snmp_field_neighbour_count": {
     "value": "Buren",
     "_ai": true,
@@ -17687,7 +17783,7 @@
     "_ai": true
   },
   "visualizer_fullscreen_page_title": {
-    "value": "RemoteTerm MeshCore-visualisatie",
+    "value": "RTFM-EV Mesh-visualisatie",
     "_ai": true
   },
   "visualizer_exit_fullscreen": {
@@ -17702,8 +17798,45 @@
     "value": "Volledig scherm openen",
     "_ai": true
   },
-  "visualizer_tab_label": {
-    "value": "Visualisatie",
+  "visualizer_scope_window": {
+    "value": "Wat {radio} in de laatste {minutes} min hoorde. Dit is niet de hele mesh.",
+    "_ai": true
+  },
+  "visualizer_scope_since": {
+    "value": "Wat {radio} hoorde sinds {time}. Dit is niet de hele mesh.",
+    "_ai": true
+  },
+  "visualizer_scope_nothing": {
+    "value": "Nog niets gehoord door {radio}. Deze pagina toont nooit de hele mesh.",
+    "_ai": true
+  },
+  "visualizer_scope_your_radio": {
+    "value": "je radio",
+    "_ai": true
+  },
+  "visualizer_scope_title": {
+    "value": "Een lijn betekent dat een pakket die hop echt heeft afgelegd. Van wie een korte repeatercode is, kan nog wel een match met je contacten zijn en geen zekerheid. Andere directe pakketten dan de lokale advert van een node, en traces, dragen de route die ze nog moeten afleggen en worden daarom weggelaten.",
+    "_ai": true
+  },
+  "visualizer_3d_switch": null,
+  "visualizer_3d_switch_title": {
+    "value": "Wissel tussen een platte en een 3D-grafiek",
+    "_ai": true
+  },
+  "visualizer_fit_button": {
+    "value": "Passend",
+    "_ai": true
+  },
+  "visualizer_fit_title": {
+    "value": "Toon de hele grafiek en houd hem in beeld tot je hem zelf verschuift",
+    "_ai": true
+  },
+  "visualizer_controls_toggle_button": {
+    "value": "Bediening",
+    "_ai": true
+  },
+  "visualizer_controls_reduced_motion_note": {
+    "value": "Je apparaat vraagt om minder beweging. Daarom staan deze uit en licht een verbinding op in plaats van een bewegende stip.",
     "_ai": true
   },
   "visualizer_loading_packet_message": {
@@ -17729,19 +17862,11 @@
     "_seeded": "2026-10-20"
   },
   "visualizer_controls_toggle_title": {
-    "value": "Zichtbaarheid van legenda's en bediening in-/uitschakelen",
-    "_ai": true
-  },
-  "visualizer_controls_show_controls": {
-    "value": "Bediening tonen",
+    "value": "Toon of verberg de bediening en de legenda",
     "_ai": true
   },
   "visualizer_controls_packet_feed_sidebar_title": {
     "value": "Zijbalk met pakketfeed tonen of verbergen",
-    "_ai": true
-  },
-  "visualizer_controls_show_packet_feed_sidebar": {
-    "value": "Zijbalk met pakketfeed tonen",
     "_ai": true
   },
   "visualizer_controls_ambiguous_repeaters_title": {
@@ -17859,7 +17984,7 @@
     "_ai": true
   },
   "visualizer_controls_clear_reset_title": {
-    "value": "Alle nodes en verbindingen uit de visualisatie wissen - pakketten blijven bewaard",
+    "value": "Maak de grafiek leeg. Vanaf dan wordt alleen getekend wat je radio daarna hoort; de opgeslagen pakketten blijven bewaard",
     "_ai": true
   },
   "visualizer_controls_clear_reset_button": {
@@ -17956,7 +18081,7 @@
     "_ai": true
   },
   "visualizer_tooltip_traffic_exchanged": {
-    "value": "Verkeer uitgewisseld met:",
+    "value": "Naast deze node in pakketpaden:",
     "_ai": true
   },
   "visualizer_tooltip_hidden": {
@@ -17969,7 +18094,7 @@
     "_seeded": "2026-10-20"
   },
   "visualizer_3d_aria_label": {
-    "value": "3D-meshnetwerkvisualisatie met radio-nodes als gekleurde bollen en pakketoverdrachten als geanimeerde bogen daartussen",
+    "value": "Grafiek van de nodes die je radio hoorde en de verbindingen die hun pakketten aflegden",
     "_ai": true
   },
   "settings_section_radio": {
@@ -19376,6 +19501,14 @@
   },
   "command_jump_to_placeholder": {
     "value": "Ga naar...",
+    "_ai": true
+  },
+  "command_blocked_contacts": {
+    "value": "Geblokkeerde contacten ({count})",
+    "_ai": true
+  },
+  "command_start_cockpit_screensaver": {
+    "value": "Cockpit-schermbeveiliging starten",
     "_ai": true
   },
   "command_no_results": {
@@ -24635,6 +24768,97 @@
   },
   "loadout_disconnect_anyway": {
     "value": "Toch verbreken",
+    "_ai": true
+  },
+  "channels_kept_label": {
+    "value": "Kanalen op de radio laten staan",
+    "_ai": true
+  },
+  "channels_kept_desc": {
+    "value": "Normaal maakt RTFM-EV de kanaalslots van je radio leeg bij het verbinden, dus andere apps op dezelfde radio zien je kanalen niet. Aan: de kanalen blijven staan en worden alleen gekopieerd. Aan- of uitzetten telt vanaf de volgende verbinding. Er wordt niets uitgezonden.",
+    "_ai": true
+  },
+  "channels_kept_limits": {
+    "value": "Om te zenden op een kanaal dat niet op de radio staat, heeft RTFM-EV een vrij kanaalslot nodig. Zijn alle slots bezet, dan geeft zenden een foutmelding. Een kanaal dat je in RTFM-EV verwijdert, blijft op de radio staan. Gebruik dit niet op een radio die je via een TCP-proxy met andere apps deelt: een bericht kan dan op een ander kanaal uitgaan.",
+    "_ai": true
+  },
+  "channels_put_back_desc_kept": {
+    "value": "Met 'Kanalen op de radio laten staan' aan is er niets om terug te zetten. Bij een geplande verbreking haalt dit dan alleen de kanalen weg die RTFM-EV zelf heeft geladen om te zenden.",
+    "_ai": true
+  },
+  "channels_put_back_label": {
+    "value": "Kanalen terugzetten bij verbreken van de verbinding",
+    "_ai": true
+  },
+  "channels_put_back_desc": {
+    "value": "RTFM-EV maakt de kanaalslots van je radio leeg zolang het verbonden is, dus andere apps op dezelfde radio zien je kanalen in die tijd niet. Aan: het onthoudt welke kanalen op de radio stonden en zet ze terug als je op Verbinding verbreken drukt of als RTFM-EV normaal afsluit. Dit begint bij de volgende verbinding. Er wordt niets uitgezonden.",
+    "_ai": true
+  },
+  "channels_put_back_limits": {
+    "value": "Het kan niet werken als de wifi wegvalt, de radio herstart of RTFM-EV crasht. De kanalen blijven dan bewaard en gaan terug bij de volgende geplande verbreking.",
+    "_ai": true
+  },
+  "channels_put_back_what_label": {
+    "value": "Wat er op de radio komt",
+    "_ai": true
+  },
+  "channels_put_back_what_original": {
+    "value": "De kanalen die erop stonden",
+    "_ai": true
+  },
+  "channels_put_back_what_loadout": {
+    "value": "De standaard-loadout",
+    "_ai": true
+  },
+  "channels_put_back_what_both": {
+    "value": "Allebei, de oorspronkelijke kanalen eerst",
+    "_ai": true
+  },
+  "channels_put_back_set_label": {
+    "value": "Standaard-loadout",
+    "_ai": true
+  },
+  "channels_put_back_set_note": {
+    "value": "Alleen de kanalen van deze loadout worden geladen, niet de contacten.",
+    "_ai": true
+  },
+  "channels_put_back_set_gone": {
+    "value": "De standaard-loadout bestaat niet meer, dus de oorspronkelijke kanalen gaan terug. Kies een andere.",
+    "_ai": true
+  },
+  "channels_put_back_done": {
+    "plural": {
+      "one": "{count} kanaal staat weer op de radio",
+      "other": "{count} kanalen staan weer op de radio"
+    },
+    "_ai": true
+  },
+  "channels_put_back_partly": {
+    "value": "Kanalen teruggezet: {count}, niet teruggezet: {failed}",
+    "_ai": true
+  },
+  "channels_put_back_kept": {
+    "value": "Ze blijven bewaard voor de volgende verbreking.",
+    "_ai": true
+  },
+  "channels_put_back_reason_no_free_slot": {
+    "value": "geen vrij kanaalslot",
+    "_ai": true
+  },
+  "channels_put_back_reason_radio_error": {
+    "value": "de radio weigerde het kanaal",
+    "_ai": true
+  },
+  "channels_put_back_reason_no_answer": {
+    "value": "de radio gaf geen antwoord",
+    "_ai": true
+  },
+  "channels_put_back_reason_no_time": {
+    "value": "geen tijd meer",
+    "_ai": true
+  },
+  "loadout_disconnect_puts_back": {
+    "value": "RTFM-EV zet bij het verbreken ook zelf kanalen terug (Instellingen > Contacten en kanalen). Wat je hier laadt, komt daarbij.",
     "_ai": true
   },
   "radio_identity_label": {
@@ -30684,7 +30908,7 @@
     "_ai": true
   },
   "lan_obs_link_event_loop": {
-    "value": "Deze server draait op een Windows-eventloop die geen MQTT kan gebruiken. Start hem met \"--loop none\", zoals de installatiehandleiding beschrijft.",
+    "value": "Deze server draait op een Windows-eventloop die geen MQTT kan gebruiken. Start hem met \"--loop asyncio:SelectorEventLoop\", zoals de installatiehandleiding beschrijft.",
     "_ai": true
   },
   "lan_obs_nothing_yet": {
@@ -30773,7 +30997,7 @@
     "_ai": true
   },
   "lan_obs_prefix_help": {
-    "value": "Gelezen worden {prefix}/<sleutel>/status en config, en packets als dat aan staat, met of zonder regiocode voor de sleutel.",
+    "value": "Gelezen worden {prefix}/<sleutel>/status en config, en filter en packets als die aan staan, met of zonder regiocode voor de sleutel.",
     "_ai": true
   },
   "lan_obs_ws_path": {
@@ -30878,7 +31102,7 @@
     "_ai": true
   },
   "lan_obs_delete_confirm": {
-    "value": "Hij gaat van de lijst en de opgeslagen status, instellingen, geschiedenis en pakketten worden gewist.",
+    "value": "Hij gaat van de lijst en de opgeslagen status, instellingen, filterstatistieken, geschiedenis en pakketten worden gewist.",
     "_ai": true
   },
   "lan_obs_never_seen": {
@@ -31082,6 +31306,70 @@
     "value": "Beide",
     "_ai": true
   },
+  "lan_obs_snmp_nodes": {
+    "value": "Nodes met alleen SNMP als kijkpunt aanbieden",
+    "_ai": true
+  },
+  "lan_obs_snmp_nodes_help": {
+    "value": "Nodes met SNMP die geen observer zijn, verschijnen in de kijkpuntkiezer: alleen status, tellers en aantal buren. Bewaard in deze browser; werkt meteen.",
+    "_ai": true
+  },
+  "viewpoint_snmp_choice": {
+    "value": "{name} (alleen SNMP)",
+    "_ai": true
+  },
+  "viewpoint_banner_snmp": {
+    "value": "{name} via SNMP: alleen status en tellers.",
+    "_ai": true
+  },
+  "viewpoint_snmp_only": {
+    "value": "Deze node antwoordt alleen op SNMP",
+    "_ai": true
+  },
+  "viewpoint_snmp_only_help": {
+    "value": "Er zijn geen pakketten, kaart of chat van: alleen de status, tellers en het aantal buren.",
+    "_ai": true
+  },
+  "viewpoint_snmp_show": {
+    "value": "Toon de status",
+    "_ai": true
+  },
+  "viewpoint_snmp_caption": {
+    "value": "Waarden uit de opgeslagen SNMP-polls van deze node. Niets hier kan worden gedeeld of geëxporteerd.",
+    "_ai": true
+  },
+  "viewpoint_snmp_failed": {
+    "value": "De laatste SNMP-poll is mislukt ({when}): {error}",
+    "_ai": true
+  },
+  "viewpoint_snmp_no_poll": {
+    "value": "Nog geen SNMP-poll is gelukt, dus de waarden zijn onbekend.",
+    "_ai": true
+  },
+  "viewpoint_snmp_load_failed": {
+    "value": "De SNMP-waarden konden niet worden geladen.",
+    "_ai": true
+  },
+  "viewpoint_snmp_neighbours": {
+    "value": "SNMP meldt alleen hoeveel buren een node heeft, niet welke, dus er worden geen op de kaart getekend.",
+    "_ai": true
+  },
+  "viewpoint_unknown_value": {
+    "value": "onbekend",
+    "_ai": true
+  },
+  "viewpoint_mqtt_load_failed": {
+    "value": "De MQTT-status kon niet worden gelezen.",
+    "_ai": true
+  },
+  "viewpoint_mqtt_stale": {
+    "value": "De MQTT-status kon niet opnieuw worden gelezen; dit zijn oudere waarden.",
+    "_ai": true
+  },
+  "viewpoint_snmp_stale": {
+    "value": "De SNMP-waarden konden niet opnieuw worden gelezen; dit zijn oudere waarden.",
+    "_ai": true
+  },
   "viewpoint_own": {
     "value": "Mijn radio",
     "_ai": true
@@ -31238,7 +31526,7 @@
     "_ai": true
   },
   "viewpoint_map_extra": {
-    "value": "Niet in mijn eigen gegevens (ring of lijn)",
+    "value": "Ring: niet in mijn eigen gegevens. Lijn: niet in mijn eigen pakketten van deze periode.",
     "_ai": true
   },
   "viewpoint_map_unknown": {
@@ -31251,7 +31539,7 @@
     "_ai": true
   },
   "viewpoint_nodes_caption": {
-    "value": "Nodes waarvan de gekozen bronnen adverts hoorden. Deze lijst is alleen om te lezen: een node die alleen een observer hoorde, staat niet in je contacten.",
+    "value": "Nodes waarvan de gekozen bronnen adverts hoorden. Een node die alleen een observer hoorde, staat niet in je contacten.",
     "_ai": true
   },
   "viewpoint_nodes_search": {
@@ -31298,6 +31586,98 @@
   },
   "viewpoint_walk_unsure": {
     "value": "Weggelaten meldingen, omdat het begin van de sleutel ook bij een andere node past, of bij geen bekende relay: {count}",
+    "_ai": true
+  },
+  "viewpoint_search_open": {
+    "value": "Kanaal openen",
+    "_ai": true
+  },
+  "viewpoint_search_none": {
+    "value": "Geen berichten gevonden.",
+    "_ai": true
+  },
+  "viewpoint_search_words": {
+    "value": "Woorden om te zoeken",
+    "_ai": true
+  },
+  "viewpoint_search_caption": {
+    "value": "Zoekt in de berichten in je kanalen die de gekozen bronnen hoorden, op woorden in de tekst of de naam.",
+    "_ai": true
+  },
+  "viewpoint_action_off": {
+    "value": "Dit staat uit op de pagina LAN-observers.",
+    "_ai": true
+  },
+  "viewpoint_add_exists": {
+    "value": "Deze node staat al in je contacten. Er is niets veranderd.",
+    "_ai": true
+  },
+  "viewpoint_add_own": {
+    "value": "Dit is je eigen radio.",
+    "_ai": true
+  },
+  "viewpoint_reply_failed": {
+    "value": "Kon geen antwoord beginnen",
+    "_ai": true
+  },
+  "viewpoint_add_failed": {
+    "value": "Kon het contact niet toevoegen",
+    "_ai": true
+  },
+  "viewpoint_added": {
+    "value": "Toegevoegd aan je contacten",
+    "_ai": true
+  },
+  "viewpoint_add_confirm": {
+    "value": "Deze node staat niet in je contacten; een observer op je netwerk hoorde hem. De sleutel, de naam en het type worden in je contacten opgeslagen, de positie niet.\n\nVanaf dan is het een gewoon contact, voor alles wat contacten gebruikt:\n• integraties die contacten doorgeven krijgen het\n• verbonden telefoon-apps en AI-clients kunnen het lezen\n• het komt op je radio, bijvoorbeeld als je het een bericht stuurt, vastzet of favoriet maakt\n• de host-repeater telt het als contact, als je hebt ingesteld dat verkeer van contacten altijd doorgaat",
+    "_ai": true
+  },
+  "viewpoint_add_title": {
+    "value": "{name} toevoegen als contact?",
+    "_ai": true
+  },
+  "viewpoint_add": {
+    "value": "Toevoegen als contact",
+    "_ai": true
+  },
+  "viewpoint_reply_confirm": {
+    "value": "Dit bericht zit niet bij die van je eigen radio, dus de afzender hoort jou misschien ook niet.\n\nDit komt in het berichtvak, en verder niets:\n{text}\n\nDe afzender heeft die naam gekozen. Er wordt niets verstuurd tot je op Verzenden drukt. Dan gaat het samen met wat jij schrijft via je radio de lucht in, als een bericht van jezelf, en ook naar integraties die je eigen berichten krijgen.",
+    "_ai": true
+  },
+  "viewpoint_reply_title": {
+    "value": "{name} antwoorden?",
+    "_ai": true
+  },
+  "viewpoint_reply": {
+    "value": "Antwoorden",
+    "_ai": true
+  },
+  "viewpoint_chat_note_observer": {
+    "value": "Wat je verstuurt, gaat via je eigen radio. Het staat hier pas als deze observer het hoort.",
+    "_ai": true
+  },
+  "viewpoint_chat_note": {
+    "value": "Wat je verstuurt, gaat via je eigen radio.",
+    "_ai": true
+  },
+  "viewpoint_chat_filling": {
+    "value": "Eerder opgeslagen pakketten worden nog gelezen, dus er kunnen nog oudere berichten bij komen.",
+    "_ai": true
+  },
+  "viewpoint_chat_messages": {
+    "value": "Berichten",
+    "_ai": true
+  },
+  "viewpoint_chat_empty": {
+    "value": "Hier zijn geen berichten van dit kanaal gehoord.",
+    "_ai": true
+  },
+  "viewpoint_chat_older": {
+    "value": "Oudere berichten",
+    "_ai": true
+  },
+  "viewpoint_chat_not_own": {
+    "value": "niet gehoord door je radio",
     "_ai": true
   },
   "viewpoint_link_open": {
@@ -31499,6 +31879,231 @@
     "value": "niet ingesteld",
     "_ai": true
   },
+  "lan_obs_read_filter": {
+    "value": "Filterstatistieken lezen",
+    "_ai": true
+  },
+  "lan_obs_read_filter_help": {
+    "value": "Lees ook wat het pakketfilter van je repeaters weggooide, per regel. Het staat op de pagina van elke observer en blijft in RTFM-EV. Patronen, namen en kanalen in de melding worden niet opgeslagen.",
+    "_ai": true
+  },
+  "lan_obs_filter": {
+    "value": "Pakketfilter",
+    "_ai": true
+  },
+  "lan_obs_need_filter": {
+    "value": "Zet Filterstatistieken lezen aan onder Broker op de pagina LAN-observers om te zien wat zijn pakketfilter weggooit.",
+    "_ai": true
+  },
+  "lan_obs_filter_none": {
+    "value": "Nog geen filterstatistieken ontvangen. Een repeater stuurt ze elke minuut als \"set mqtt.filter.interval 60\" en \"set mqttN.extras all\" zijn ingesteld, waarbij N het slot van je broker is.",
+    "_ai": true
+  },
+  "filter_rule_hop_limit": {
+    "value": "Hoplimiet",
+    "_ai": true
+  },
+  "filter_rule_rate_limit": {
+    "value": "Snelheidslimiet",
+    "_ai": true
+  },
+  "filter_rule_channel": {
+    "value": "Geblokkeerd kanaal",
+    "_ai": true
+  },
+  "filter_rule_path_hash": {
+    "value": "Pad-hashgrootte",
+    "_ai": true
+  },
+  "filter_rule_malformed": {
+    "value": "Misvormd",
+    "_ai": true
+  },
+  "filter_rule_advert": {
+    "value": "Advertvenster",
+    "_ai": true
+  },
+  "filter_rule_path_prefix": {
+    "value": "Padprefix-blokkade",
+    "_ai": true
+  },
+  "filter_rule_sender": {
+    "value": "Afzenderregel",
+    "_ai": true
+  },
+  "filter_rule_text": {
+    "value": "Tekstregel",
+    "_ai": true
+  },
+  "filter_rule_age": {
+    "value": "Berichtleeftijd",
+    "_ai": true
+  },
+  "filter_rule_forged": {
+    "value": "Verzonnen hops",
+    "_ai": true
+  },
+  "filter_rule_air_gate": {
+    "value": "Zendtijdpoort",
+    "_ai": true
+  },
+  "filter_rule_snr": {
+    "value": "Minimale SNR",
+    "_ai": true
+  },
+  "filter_rule_loop": {
+    "value": "Luscontrole",
+    "_ai": true
+  },
+  "filter_rule_whitelist": {
+    "value": "Kanaal niet op de witte lijst",
+    "_ai": true
+  },
+  "filter_rule_unscoped": {
+    "value": "Hoplimiet zonder regio",
+    "_ai": true
+  },
+  "filter_rule_multipart": {
+    "value": "Multipartcontrole",
+    "_ai": true
+  },
+  "filter_rule_advert_time": {
+    "value": "Tijdstempel van advert",
+    "_ai": true
+  },
+  "filter_rule_flow": {
+    "value": "Limiet per stroom",
+    "_ai": true
+  },
+  "filter_rule_key": {
+    "value": "Regel op volledige sleutel",
+    "_ai": true
+  },
+  "filter_rule_sweep": {
+    "value": "Reeks inlogpogingen",
+    "_ai": true
+  },
+  "filter_rule_dead": {
+    "value": "Doel antwoordt niet",
+    "_ai": true
+  },
+  "filter_would_by_rule": {
+    "value": "Zou zijn weggegooid, per regel",
+    "_ai": true
+  },
+  "filter_would_air_saved": {
+    "value": "TX-zendtijd die weggooien zou hebben bespaard (schatting)",
+    "_ai": true
+  },
+  "filter_dry_stretch": {
+    "value": "Gearceerd: proefdraaien. Toen werd niets weggegooid; de grafiek toont wat er zou zijn weggegooid.",
+    "_ai": true
+  },
+  "lan_obs_filter_would_drop": {
+    "value": "Zou zijn weggegooid",
+    "_ai": true
+  },
+  "lan_obs_filter_would_save": {
+    "value": "Zendtijd die het zou hebben bespaard",
+    "_ai": true
+  },
+  "lan_obs_filter_would_zero": {
+    "value": "Andere regels die niets zouden hebben weggegooid: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_would_all_zero": {
+    "value": "Geen enkele regel zou iets hebben weggegooid.",
+    "_ai": true
+  },
+  "lan_obs_filter_would_allow": {
+    "value": "Zou door een uitzondering zijn doorgegeven: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_would_rate_all": {
+    "value": "Zou zijn weggegooid per uur, alle regels",
+    "_ai": true
+  },
+  "lan_obs_filter_would_rate_forged": {
+    "value": "Zou zijn weggegooid per uur, verzonnen hops",
+    "_ai": true
+  },
+  "lan_obs_filter_would_rate_air_gate": {
+    "value": "Zou zijn weggegooid per uur, zendtijdpoort",
+    "_ai": true
+  },
+  "snmp_filter_rules_would_drop": {
+    "value": "Zou zijn weggegooid: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_maybe_mixed": {
+    "value": "In deze totalen kunnen pakketten zitten die tijdens proefdraaien zijn geteld en dus niet weggegooid. De repeater telt door in dezelfde tellers als het proefdraaien stopt, tot hij herstart of zijn statistieken worden gewist.",
+    "_ai": true
+  },
+  "lan_obs_filter_maybe_mixed_dry": {
+    "value": "In deze totalen kunnen pakketten zitten die echt zijn weggegooid, voordat het proefdraaien begon. De repeater telt door in dezelfde tellers als het proefdraaien begint, tot hij herstart of zijn statistieken worden gewist.",
+    "_ai": true
+  },
+  "lan_obs_filter_mixed": {
+    "value": "In deze totalen zitten pakketten die tijdens proefdraaien zijn geteld en dus niet weggegooid. De repeater telt door in dezelfde tellers als het proefdraaien stopt, tot hij herstart of zijn statistieken worden gewist.",
+    "_ai": true
+  },
+  "lan_obs_filter_mixed_dry": {
+    "value": "In deze totalen zitten pakketten die echt zijn weggegooid, voordat het proefdraaien begon. De repeater telt door in dezelfde tellers als het proefdraaien begint, tot hij herstart of zijn statistieken worden gewist.",
+    "_ai": true
+  },
+  "lan_obs_filter_state": null,
+  "lan_obs_filter_dry_run": {
+    "value": "proefdraaien: geteld, niet weggegooid",
+    "_ai": true
+  },
+  "lan_obs_filter_dropped": {
+    "value": "Weggegooid",
+    "_ai": true
+  },
+  "lan_obs_filter_since": {
+    "value": "sinds de start of het wissen van zijn statistieken",
+    "_ai": true
+  },
+  "lan_obs_filter_air_saved": {
+    "value": "Bespaarde zendtijd",
+    "_ai": true
+  },
+  "lan_obs_filter_estimate": {
+    "value": "schatting",
+    "_ai": true
+  },
+  "lan_obs_filter_by_rule": {
+    "value": "Weggegooid per regel",
+    "_ai": true
+  },
+  "lan_obs_filter_zero": {
+    "value": "Andere regels die niets weggooiden: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_all_zero": {
+    "value": "Geen enkele regel gooide iets weg.",
+    "_ai": true
+  },
+  "lan_obs_filter_allow": {
+    "value": "Doorgegeven door een uitzondering: {count}",
+    "_ai": true
+  },
+  "lan_obs_filter_rate_all": {
+    "value": "Weggegooid per uur, alle regels",
+    "_ai": true
+  },
+  "lan_obs_filter_rate_forged": {
+    "value": "Weggegooid per uur, verzonnen hops",
+    "_ai": true
+  },
+  "lan_obs_filter_rate_air_gate": {
+    "value": "Weggegooid per uur, zendtijdpoort",
+    "_ai": true
+  },
+  "lan_obs_filter_caption": {
+    "value": "Gemeld {ago}, door de repeater zelf via MQTT. \"onbekend\" betekent dat zijn firmware de waarde niet meldt, en dat is niet hetzelfde als 0.",
+    "_ai": true
+  },
   "lan_obs_read_packets": {
     "value": "Pakketten lezen",
     "_ai": true
@@ -31512,7 +32117,31 @@
     "_ai": true
   },
   "lan_obs_viewpoints_help": {
-    "value": "Zet een schakelaar in de bovenbalk om door één observer te kijken, of door meerdere samen met je eigen radio, op de pagina's die dat kunnen. RTFM-EV telt daarvoor pakketten per uur. Wat je zo ziet blijft in RTFM-EV: je kunt het niet delen of exporteren.",
+    "value": "Zet een schakelaar in de bovenbalk om door één observer te kijken, of door meerdere samen met je eigen radio, op de pagina's die dat kunnen. RTFM-EV telt daarvoor pakketten per uur en opent de berichten in je eigen kanalen. Wat je zo ziet blijft in RTFM-EV: je kunt het niet delen of exporteren.",
+    "_ai": true
+  },
+  "lan_obs_reply_help": {
+    "value": "Toont \"Antwoorden\" bij een bericht in de chat van een kijkpunt. De naam komt in het berichtvak; de rest schrijf en verstuur je zelf. Dit bepaalt alleen of de knop werkt: eenmaal verstuurd is het een bericht van jou zoals elk ander.",
+    "_ai": true
+  },
+  "lan_obs_reply": {
+    "value": "Antwoorden op een bericht",
+    "_ai": true
+  },
+  "lan_obs_add_contacts_help": {
+    "value": "Toont \"Toevoegen als contact\" bij een node in de nodelijst en op de kaart van een kijkpunt. Zolang dit uit staat, weigert de server het ook.",
+    "_ai": true
+  },
+  "lan_obs_add_contacts": {
+    "value": "Een node toevoegen als contact",
+    "_ai": true
+  },
+  "lan_obs_actions_help": {
+    "value": "Staat standaard allemaal uit, en geldt voor elke browser die deze RTFM-EV gebruikt. RTFM-EV doet dit nooit uit zichzelf, en vraagt het nog een keer als jij het doet.",
+    "_ai": true
+  },
+  "lan_obs_actions": {
+    "value": "Wat je mag doen met iets dat alleen een observer hoorde",
     "_ai": true
   },
   "lan_obs_packet_days": {
@@ -39975,6 +40604,14 @@
     "value": "Cockpit-schermbeveiliging. Druk op een toets om terug te gaan.",
     "_ai": true
   },
+  "cockpit_alarm_announce": {
+    "value": "Noodoproep van {name}. De schermbeveiliging is gestopt.",
+    "_ai": true
+  },
+  "cockpit_alarm_announce_unknown": {
+    "value": "Noodoproep. De schermbeveiliging is gestopt.",
+    "_ai": true
+  },
   "cockpit_scene_label": {
     "value": "Cockpit: je buddy vliegt een schip door het verkeer dat je radio hoort.",
     "_ai": true
@@ -40006,6 +40643,38 @@
   },
   "cockpit_set_idle": {
     "value": "Minuten inactief voordat hij start",
+    "_ai": true
+  },
+  "cockpit_start_now": {
+    "value": "Schermbeveiliging nu starten",
+    "_ai": true
+  },
+  "cockpit_start_full_screen": {
+    "value": "Starten op volledig scherm",
+    "_ai": true
+  },
+  "cockpit_start_now_full_screen": {
+    "value": "Schermbeveiliging nu starten, op volledig scherm",
+    "_ai": true
+  },
+  "cockpit_start_now_hint": {
+    "value": "Start de cockpit één keer, wat hierboven ook is gekozen, en verandert geen instelling. Elke toets, klik of aanraking beëindigt hem.",
+    "_ai": true
+  },
+  "cockpit_start_refused_full_screen": {
+    "value": "Een deel van de pagina staat op volledig scherm, en de cockpit zou erachter draaien. Verlaat eerst het volledige scherm.",
+    "_ai": true
+  },
+  "cockpit_start_refused_map": {
+    "value": "De schermbeveiliging van de kaart draait. Beëindig die eerst.",
+    "_ai": true
+  },
+  "cockpit_start_refused_distress": {
+    "value": "Er staat een noodoproep open. De schermbeveiliging start pas als die is bevestigd.",
+    "_ai": true
+  },
+  "cockpit_start_refused_unavailable": {
+    "value": "De cockpit kan hier niet worden gestart.",
     "_ai": true
   },
   "cockpit_set_chat": {
@@ -40120,6 +40789,382 @@
     "value": "Nodegegevens",
     "_ai": true
   },
+  "cockpit_instrument_protection": {
+    "value": "Bescherming",
+    "_ai": true
+  },
+  "cockpit_instrument_watches": {
+    "value": "Bewaking",
+    "_ai": true
+  },
+  "cockpit_instrument_clock": {
+    "value": "Klok",
+    "_ai": true
+  },
+  "cockpit_instrument_packet_kinds": {
+    "value": "Pakketsoorten",
+    "_ai": true
+  },
+  "cockpit_instrument_text": {
+    "value": "Tekst",
+    "_ai": true
+  },
+  "cockpit_i_clock": {
+    "value": "Klok",
+    "_ai": true
+  },
+  "cockpit_i_clock_radio_up": {
+    "value": "Radio aan sinds {time}",
+    "_ai": true
+  },
+  "cockpit_i_clock_radio_down": {
+    "value": "Radioverbinding weg",
+    "_ai": true
+  },
+  "cockpit_i_text": {
+    "value": "Eigen tekst",
+    "_ai": true
+  },
+  "cockpit_i_text_empty": {
+    "value": "geen tekst ingesteld",
+    "_ai": true
+  },
+  "cockpit_i_kinds": {
+    "value": "Pakketten per minuut, per soort",
+    "_ai": true
+  },
+  "cockpit_i_protection": {
+    "value": "Bescherming",
+    "_ai": true
+  },
+  "cockpit_i_protection_guard": null,
+  "cockpit_i_protection_on": {
+    "value": "Aan",
+    "_ai": true
+  },
+  "cockpit_i_protection_off": {
+    "value": "Uit",
+    "_ai": true
+  },
+  "cockpit_i_protection_lockdown": null,
+  "cockpit_i_protection_unknown": {
+    "value": "Nog geen status",
+    "_ai": true
+  },
+  "cockpit_i_watches": {
+    "value": "Bewaking",
+    "_ai": true
+  },
+  "cockpit_i_watches_quiet": {
+    "value": "Alles rustig",
+    "_ai": true
+  },
+  "cockpit_i_watches_unknown": {
+    "value": "Nog geen status",
+    "_ai": true
+  },
+  "cockpit_customise": {
+    "value": "Cockpit aanpassen",
+    "_ai": true
+  },
+  "cockpit_editor_intro": {
+    "value": "Wijzigingen zie je direct in de cockpit en blijven in deze browser bewaard. Opslaan zet een kopie op de server, zodat je hem op een ander apparaat kunt kiezen.",
+    "_ai": true
+  },
+  "cockpit_editor_cockpit": null,
+  "cockpit_editor_pick": {
+    "value": "Begin met",
+    "_ai": true
+  },
+  "cockpit_editor_pick_starting": {
+    "value": "De begincockpit",
+    "_ai": true
+  },
+  "cockpit_editor_pick_current": {
+    "value": "Deze cockpit (niet opgeslagen)",
+    "_ai": true
+  },
+  "cockpit_editor_pick_presets": {
+    "value": "Kant-en-klaar",
+    "_ai": true
+  },
+  "cockpit_editor_pick_saved": {
+    "value": "Opgeslagen",
+    "_ai": true
+  },
+  "cockpit_editor_name": {
+    "value": "Naam",
+    "_ai": true
+  },
+  "cockpit_editor_new_name": {
+    "value": "Mijn cockpit",
+    "_ai": true
+  },
+  "cockpit_editor_save": {
+    "value": "Opslaan",
+    "_ai": true
+  },
+  "cockpit_editor_save_new": {
+    "value": "Opslaan als nieuw",
+    "_ai": true
+  },
+  "cockpit_editor_delete": {
+    "value": "Opgeslagen kopie verwijderen",
+    "_ai": true
+  },
+  "cockpit_editor_delete_confirm": {
+    "value": "Echt verwijderen",
+    "_ai": true
+  },
+  "cockpit_editor_saved": {
+    "value": "Opgeslagen als \"{name}\".",
+    "_ai": true
+  },
+  "cockpit_editor_save_full": {
+    "value": "Niet opgeslagen: de lijst met opgeslagen cockpits is vol. Verwijder er eerst een.",
+    "_ai": true
+  },
+  "cockpit_editor_save_failed": {
+    "value": "Dat is niet gelukt. De cockpit op het scherm blijft in deze browser bewaard.",
+    "_ai": true
+  },
+  "cockpit_editor_deleted": {
+    "value": "De opgeslagen kopie is verwijderd. De cockpit op het scherm blijft.",
+    "_ai": true
+  },
+  "cockpit_editor_gone": {
+    "value": "Deze cockpit is in een andere browser verwijderd. Hij staat nog op het scherm en in deze browser: Opslaan bewaart hem als nieuwe.",
+    "_ai": true
+  },
+  "cockpit_editor_saved_copy": {
+    "value": "Deze cockpit is intussen in een andere browser opgeslagen. Die van jou is ernaast bewaard als \"{name}\".",
+    "_ai": true
+  },
+  "cockpit_editor_stale_full": {
+    "value": "Deze cockpit is intussen in een andere browser opgeslagen, en de lijst is vol, dus die van jou kon er niet naast worden opgeslagen. Hij blijft op het scherm en in deze browser; verwijder een opgeslagen cockpit en sla opnieuw op.",
+    "_ai": true
+  },
+  "cockpit_editor_left_out": {
+    "value": "Deze cockpit bevat dingen die deze versie niet kent. Ze zijn weggelaten:",
+    "_ai": true
+  },
+  "cockpit_editor_unreadable": {
+    "value": "Opgeslagen cockpits die deze versie niet kan lezen: {count}. Ze komen van een nieuwere versie, of zijn beschadigd, en nemen plaats in de lijst van 40 in.",
+    "_ai": true
+  },
+  "cockpit_editor_unreadable_one": {
+    "value": "Onleesbare cockpit {number}",
+    "_ai": true
+  },
+  "cockpit_editor_unreadable_delete": {
+    "value": "Verwijderen",
+    "_ai": true
+  },
+  "cockpit_editor_hull": {
+    "value": "Romp",
+    "_ai": true
+  },
+  "cockpit_editor_instruments": {
+    "value": "Instrumenten",
+    "_ai": true
+  },
+  "cockpit_editor_instruments_hint": {
+    "value": "Elke plek kan tot vier instrumenten bevatten. Meer dan één wisselen elkaar af op het scherm. Een lege plek klapt zijn scherm weg. Bij een buddy die op het cabinescherm staat, neemt dat scherm het linker zijscherm in.",
+    "_ai": true
+  },
+  "cockpit_editor_layout_full": {
+    "value": "Dit venster toont alle zes plekken. De indeling is een instelling van deze browser, niet van de cockpit.",
+    "_ai": true
+  },
+  "cockpit_editor_layout_compact": {
+    "value": "Dit venster toont de compacte indeling: drie schermen (midden, rechts en de strook boven). De instrumenten van de andere plekken wisselen elkaar af op het rechterscherm. Kies Volledig om ook hier elke plek een eigen scherm te geven.",
+    "_ai": true
+  },
+  "cockpit_editor_slot_folded": {
+    "value": "Geen eigen scherm in deze indeling: wat hier staat wisselt af op het rechterscherm.",
+    "_ai": true
+  },
+  "cockpit_editor_show_scene": {
+    "value": "Cockpit tonen",
+    "_ai": true
+  },
+  "cockpit_editor_show_editor": {
+    "value": "Terug naar de editor",
+    "_ai": true
+  },
+  "cockpit_editor_slot_empty": {
+    "value": "Leeg",
+    "_ai": true
+  },
+  "cockpit_editor_remove": {
+    "value": "{name} weghalen van {slot}",
+    "_ai": true
+  },
+  "cockpit_editor_add_to": {
+    "value": "Instrument toevoegen aan {slot}",
+    "_ai": true
+  },
+  "cockpit_editor_add": {
+    "value": "Instrument toevoegen...",
+    "_ai": true
+  },
+  "cockpit_editor_add_turn": {
+    "value": "Eentje toevoegen dat afwisselt...",
+    "_ai": true
+  },
+  "cockpit_editor_turn": {
+    "value": "Seconden per instrument",
+    "_ai": true
+  },
+  "cockpit_editor_turn_shared": {
+    "value": "Seconden per instrument (ook voor de plekken die dit scherm delen)",
+    "_ai": true
+  },
+  "cockpit_editor_text": {
+    "value": "Tekst op dit scherm",
+    "_ai": true
+  },
+  "cockpit_editor_colours": {
+    "value": "Kleuren",
+    "_ai": true
+  },
+  "cockpit_editor_own_colours": {
+    "value": "Eigen kleuren",
+    "_ai": true
+  },
+  "cockpit_editor_own_colours_hint": {
+    "value": "Uit: de cockpit volgt het thema. Aan: de kleuren die je hier kiest worden gebruikt; een kleur die je niet wijzigt houdt de kleur van het thema.",
+    "_ai": true
+  },
+  "cockpit_editor_contrast": {
+    "value": "Slecht leesbaar met deze kleuren: de instrumentkleur, of de kleur van een melding, ligt te dicht bij de schermkleur. De cockpit toont waar nodig een andere tint. Kies een lichtere instrumentkleur of een donkerder scherm.",
+    "_ai": true
+  },
+  "cockpit_editor_warp": {
+    "value": "Ruimte buiten",
+    "_ai": true
+  },
+  "cockpit_editor_own_warp": {
+    "value": "Eigen warpsterkte voor deze cockpit",
+    "_ai": true
+  },
+  "cockpit_editor_own_warp_hint": {
+    "value": "Uit: de sterkte uit de cockpitinstellingen van deze browser wordt gebruikt.",
+    "_ai": true
+  },
+  "cockpit_hull_dart": {
+    "value": "Pijl",
+    "_ai": true
+  },
+  "cockpit_hull_barge": {
+    "value": "Schuit",
+    "_ai": true
+  },
+  "cockpit_hull_pod": {
+    "value": "Capsule",
+    "_ai": true
+  },
+  "cockpit_slot_left": {
+    "value": "Links",
+    "_ai": true
+  },
+  "cockpit_slot_centre": {
+    "value": "Midden",
+    "_ai": true
+  },
+  "cockpit_slot_right": {
+    "value": "Rechts",
+    "_ai": true
+  },
+  "cockpit_slot_overhead": {
+    "value": "Strook boven",
+    "_ai": true
+  },
+  "cockpit_slot_side_left": {
+    "value": "Zijscherm links",
+    "_ai": true
+  },
+  "cockpit_slot_side_right": {
+    "value": "Zijscherm rechts",
+    "_ai": true
+  },
+  "cockpit_warp_streaks": {
+    "value": "Strepen",
+    "_ai": true
+  },
+  "cockpit_warp_stars": {
+    "value": "Trage sterren",
+    "_ai": true
+  },
+  "cockpit_warp_field": {
+    "value": "Sterrenveld",
+    "_ai": true
+  },
+  "cockpit_colour_hull": {
+    "value": "Romp",
+    "_ai": true
+  },
+  "cockpit_colour_trim": {
+    "value": "Sierlijsten",
+    "_ai": true
+  },
+  "cockpit_colour_cabin_light": {
+    "value": "Cabinelicht",
+    "_ai": true
+  },
+  "cockpit_colour_glow": {
+    "value": "Instrumenten",
+    "_ai": true
+  },
+  "cockpit_colour_screen": {
+    "value": "Schermen",
+    "_ai": true
+  },
+  "cockpit_colour_space": {
+    "value": "Ruimte",
+    "_ai": true
+  },
+  "cockpit_colour_streak_advert": {
+    "value": "Streep: advert",
+    "_ai": true
+  },
+  "cockpit_colour_streak_channel": {
+    "value": "Streep: kanaal",
+    "_ai": true
+  },
+  "cockpit_colour_streak_direct": {
+    "value": "Streep: direct",
+    "_ai": true
+  },
+  "cockpit_colour_streak_request": {
+    "value": "Streep: verzoek",
+    "_ai": true
+  },
+  "cockpit_colour_streak_other": {
+    "value": "Streep: overig",
+    "_ai": true
+  },
+  "cockpit_preset_watch": {
+    "value": "Nachtwacht",
+    "_ai": true
+  },
+  "cockpit_preset_traffic": {
+    "value": "Verkeerspost",
+    "_ai": true
+  },
+  "cockpit_preset_amber": {
+    "value": "Amberen capsule",
+    "_ai": true
+  },
+  "cockpit_colours_amber": null,
+  "cockpit_colours_ice": {
+    "value": "IJs",
+    "_ai": true
+  },
+  "cockpit_colours_moss": {
+    "value": "Mos",
+    "_ai": true
+  },
   "nav_event_log": {
     "value": "Gebeurtenissen",
     "_ai": true
@@ -40132,8 +41177,357 @@
     "value": "Schrijf op wat je hebt veranderd en zie het terug als markering op de grafieken.",
     "_ai": true
   },
+  "event_log_tab_sources": {
+    "value": "Automatisch",
+    "_ai": true
+  },
+  "event_auto_badge": {
+    "value": "Door de app gevonden",
+    "_ai": true
+  },
+  "event_sources_intro": {
+    "value": "De app kan zelf gebeurtenissen toevoegen uit wat hij al bewaart, en uit een spamsite als je daarvoor kiest. Elke bron staat uit tot je hem aanzet. Zo'n gebeurtenis kun je bewerken, verbergen of verwijderen; een bron uitzetten verwijdert niets.",
+    "_ai": true
+  },
+  "event_source_failed": {
+    "value": "Laatste keer mislukt: {error}",
+    "_ai": true
+  },
+  "event_subject_spam_site": {
+    "value": "Nederland (spamsite)",
+    "_ai": true
+  },
+  "event_source_spam_site": {
+    "value": "Geschiedenis van de spamsite (optioneel)",
+    "_ai": true
+  },
+  "event_source_spam_site_hint": {
+    "value": "Voegt de spamgolven toe die een Nederlandse spamsite heeft vastgelegd, via het adres van zijn data.json of uit een gedownload bestand. Alleen dagen en aantallen worden overgenomen. Het verzoek zegt niets over jouw installatie.",
+    "_ai": true
+  },
+  "event_spam_site_address": {
+    "value": "Adres van het databestand (data.json)",
+    "_ai": true
+  },
+  "event_spam_site_kinds": {
+    "value": "Welke golven",
+    "_ai": true
+  },
+  "event_spam_site_kind_packet_flood": {
+    "value": "Pieken in pakketten",
+    "_ai": true
+  },
+  "event_spam_site_kind_direct_flood": {
+    "value": "Vloeden van directe berichten",
+    "_ai": true
+  },
+  "event_spam_site_kind_copies": {
+    "value": "Golven van kopieën",
+    "_ai": true
+  },
+  "event_spam_site_kind_chatter": {
+    "value": "Golven van praatspam",
+    "_ai": true
+  },
+  "event_spam_site_kind_new_nodes": {
+    "value": "Golven van nieuwe nodes",
+    "_ai": true
+  },
+  "event_spam_site_from": {
+    "value": "Alleen golven vanaf deze dag (leeg: alle)",
+    "_ai": true
+  },
+  "event_spam_site_daily": {
+    "value": "Eén keer per dag van dit adres ophalen",
+    "_ai": true
+  },
+  "event_spam_site_import": {
+    "value": "Gedownload bestand importeren",
+    "_ai": true
+  },
+  "event_spam_site_too_large": {
+    "value": "Het bestand is groter dan 1 MB.",
+    "_ai": true
+  },
+  "event_spam_site_imported": {
+    "value": "Toegevoegd {added}, bijgewerkt {updated}, zo gelaten {unchanged}, weggelaten door een limiet {refused}.",
+    "_ai": true
+  },
+  "event_spam_site_error_address_long": {
+    "value": "Het adres is te lang.",
+    "_ai": true
+  },
+  "event_spam_site_error_bad_address": {
+    "value": "Het adres moet een http- of https-adres zijn zonder gebruikersnaam.",
+    "_ai": true
+  },
+  "event_spam_site_error_certificate": {
+    "value": "Het certificaat van de site kon niet worden gecontroleerd.",
+    "_ai": true
+  },
+  "event_spam_site_error_compressed": {
+    "value": "De site stuurde de gegevens gecomprimeerd; dat wordt niet aangenomen.",
+    "_ai": true
+  },
+  "event_spam_site_error_count": {
+    "value": "Een aantal bij een dag is geen aannemelijk getal.",
+    "_ai": true
+  },
+  "event_spam_site_error_day": {
+    "value": "Een regel in de gegevens heeft geen leesbare dag.",
+    "_ai": true
+  },
+  "event_spam_site_error_day_range": {
+    "value": "Een dag in de gegevens ligt vóór 2024 of in de toekomst.",
+    "_ai": true
+  },
+  "event_spam_site_error_duplicate_day": {
+    "value": "Een dag staat twee keer in de gegevens.",
+    "_ai": true
+  },
+  "event_spam_site_error_host_not_found": {
+    "value": "De hostnaam is niet gevonden.",
+    "_ai": true
+  },
+  "event_spam_site_error_no_address": {
+    "value": "Vul eerst het adres van de gegevens van de spamsite in.",
+    "_ai": true
+  },
+  "event_spam_site_error_not_allowed": {
+    "value": "Het adres wijst naar een plek waar niet gedownload mag worden: een openbare naam naar je eigen netwerk, of een link-local adres.",
+    "_ai": true
+  },
+  "event_spam_site_error_not_data": {
+    "value": "Dit is niet de data.json van de spamsite.",
+    "_ai": true
+  },
+  "event_spam_site_error_redirect_elsewhere": {
+    "value": "De site stuurt de download ergens anders heen.",
+    "_ai": true
+  },
+  "event_spam_site_error_redirects": {
+    "value": "De site verwijst te vaak door.",
+    "_ai": true
+  },
+  "event_spam_site_error_status": {
+    "value": "De site antwoordde met status {value}.",
+    "_ai": true
+  },
+  "event_spam_site_error_timeout": {
+    "value": "De site antwoordde niet op tijd.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_large": {
+    "value": "De gegevens zijn groter dan {value} MB.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_many_days": {
+    "value": "De gegevens hebben meer dan {value} dagen.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_many_events": {
+    "value": "De gegevens leveren meer dan {value} golven op. Kies minder soorten of een latere eerste dag.",
+    "_ai": true
+  },
+  "event_spam_site_error_too_soon": {
+    "value": "Hoogstens één verzoek per minuut. Probeer het zo weer.",
+    "_ai": true
+  },
+  "event_spam_site_error_unreachable": {
+    "value": "De site is niet bereikbaar.",
+    "_ai": true
+  },
+  "event_category_spam_site": {
+    "value": "Spamsite",
+    "_ai": true
+  },
+  "event_spam_site_address_hint": {
+    "value": "Een naam op internet die naar je thuisnetwerk wijst wordt geweigerd: gebruik het IP-adres of een .lan- of .local-naam.",
+    "_ai": true
+  },
+  "event_spam_site_full": {
+    "value": "Het logboek heeft zoveel gebeurtenissen van deze bron als mag ({count}): nieuwe golven worden niet toegevoegd. Verwijder losse gebeurtenissen of allemaal om ruimte te maken.",
+    "_ai": true
+  },
+  "event_spam_site_waiting": {
+    "value": "Wacht met ophalen: hoogstens één verzoek per minuut.",
+    "_ai": true
+  },
+  "event_spam_site_fetch_failed": {
+    "value": "Ophalen is niet gelukt",
+    "_ai": true
+  },
+  "event_spam_site_fetch_now": {
+    "value": "Nu ophalen",
+    "_ai": true
+  },
+  "event_source_remove": {
+    "value": "Gebeurtenissen verwijderen",
+    "_ai": true
+  },
+  "event_source_remove_yes": {
+    "value": "Verwijderen",
+    "_ai": true
+  },
+  "event_source_remove_title": {
+    "value": "Gebeurtenissen van deze bron verwijderen?",
+    "_ai": true
+  },
+  "event_source_remove_confirm": {
+    "plural": {
+      "one": "De gebeurtenis die “{name}” heeft toegevoegd verwijderen, ook als je die hebt bewerkt of verborgen? De bron wordt uitgezet. Wat je los hebt verwijderd blijft verwijderd.",
+      "other": "Alle {count} gebeurtenissen die “{name}” heeft toegevoegd verwijderen, ook de bewerkte en verborgen? De bron wordt uitgezet. Wat je los hebt verwijderd blijft verwijderd."
+    },
+    "_ai": true
+  },
+  "event_source_removed": {
+    "plural": {
+      "one": "{count} gebeurtenis verwijderd.",
+      "other": "{count} gebeurtenissen verwijderd."
+    },
+    "_ai": true
+  },
+  "event_source_capped": {
+    "value": "De daglimiet is bereikt: sommige gebeurtenissen zijn niet toegevoegd.",
+    "_ai": true
+  },
+  "event_source_preview_failed": {
+    "value": "Gebeurtenissen tellen mislukt: {error}",
+    "_ai": true
+  },
+  "event_source_how_far": {
+    "value": "Hoe ver terug",
+    "_ai": true
+  },
+  "event_source_from_now": {
+    "value": "Vanaf nu",
+    "_ai": true
+  },
+  "event_source_look_back": {
+    "value": "Ook uit bewaarde gegevens",
+    "_ai": true
+  },
+  "event_source_turn_on": {
+    "value": "Aanzetten",
+    "_ai": true
+  },
+  "event_source_save_level": {
+    "value": "Niveau opslaan",
+    "_ai": true
+  },
+  "event_source_multiple": {
+    "value": "Keer het normale uur",
+    "_ai": true
+  },
+  "event_source_minimum": {
+    "value": "En minstens",
+    "_ai": true
+  },
+  "event_source_firmware": {
+    "value": "Firmwarewijzigingen",
+    "_ai": true
+  },
+  "event_source_firmware_hint": {
+    "value": "Een nieuwe versie op je eigen radio, of op een repeater waarvan je het dashboard hebt uitgelezen.",
+    "_ai": true
+  },
+  "event_source_radio_settings": {
+    "value": "Wijzigingen radio-instellingen",
+    "_ai": true
+  },
+  "event_source_radio_settings_hint": {
+    "value": "Frequentie, bandbreedte, spreading factor of coding rate van je eigen radio.",
+    "_ai": true
+  },
+  "event_source_app_update": {
+    "value": "App-updates",
+    "_ai": true
+  },
+  "event_source_app_update_hint": {
+    "value": "Een nieuwe versie van RTFM-EV.",
+    "_ai": true
+  },
+  "event_source_radio_identity": {
+    "value": "Radio toegevoegd of vervangen",
+    "_ai": true
+  },
+  "event_source_radio_identity_hint": {
+    "value": "Een radio die deze installatie nog niet eerder zag.",
+    "_ai": true
+  },
+  "event_source_spam_new_nodes": {
+    "value": "Spam: golf van nieuwe nodes",
+    "_ai": true
+  },
+  "event_source_spam_new_nodes_hint": {
+    "value": "Veel meer nieuwe nodes in een uur dan hier normaal is.",
+    "_ai": true
+  },
+  "event_source_spam_packet_flood": {
+    "value": "Piek in pakketten",
+    "_ai": true
+  },
+  "event_source_spam_packet_flood_hint": {
+    "value": "Veel meer tekst-, aanvraag- en groepsdatapakketten in een uur dan hier normaal is. Druk request-polling telt ook mee, en dat is geen spam.",
+    "_ai": true
+  },
+  "event_source_spam_direct_flood": {
+    "value": "Spam: vloed van directe berichten",
+    "_ai": true
+  },
+  "event_source_spam_direct_flood_hint": {
+    "value": "Gefloode berichten en aanvragen naar heel veel verschillende bestemmingen in een uur.",
+    "_ai": true
+  },
+  "event_source_spam_copies": {
+    "value": "Spam: golf van kopieën",
+    "_ai": true
+  },
+  "event_source_spam_copies_hint": {
+    "value": "Veel kanaalberichten die Spam Guard als herhaling tegenhield. Vereist Spam Guard.",
+    "_ai": true
+  },
+  "event_source_spam_chatter": {
+    "value": "Spam: golf van praatspam",
+    "_ai": true
+  },
+  "event_source_spam_chatter_hint": {
+    "value": "Veel afzendernamen die Spam Guard in een uur tegenhield. Vereist Spam Guard.",
+    "_ai": true
+  },
+  "event_source_spam_forged_path": {
+    "value": "Spam: vervalste padbeginnen",
+    "_ai": true
+  },
+  "event_source_spam_forged_path_hint": {
+    "value": "Links en aantallen hops uit zo'n periode kloppen mogelijk niet. Vereist Spam Guard.",
+    "_ai": true
+  },
+  "event_source_spam_lockdown": {
+    "value": "Spam Guard-lockdowns",
+    "_ai": true
+  },
+  "event_source_spam_lockdown_hint": {
+    "value": "Van het begin van een lockdown tot het einde.",
+    "_ai": true
+  },
+  "event_source_host_repeater": {
+    "value": "Host-repeater ingeschakeld",
+    "_ai": true
+  },
+  "event_source_host_repeater_hint": {
+    "value": "De tijd dat je host-repeater doorstuurde.",
+    "_ai": true
+  },
+  "event_source_preview": {
+    "plural": {
+      "one": "Dit voegt nu {count} gebeurtenis toe.",
+      "other": "Dit voegt nu {count} gebeurtenissen toe."
+    },
+    "_ai": true
+  },
   "event_log_subtitle": {
-    "value": "Wat je hebt veranderd of gemerkt, als markeringen op de grafieken. Er wordt niets vanzelf vastgelegd.",
+    "value": "Wat je hebt veranderd of gemerkt, als markeringen in de grafieken. De app voegt alleen zelf gebeurtenissen toe voor de bronnen die je aanzet.",
     "_ai": true
   },
   "event_log_tab_events": {
@@ -40149,7 +41543,7 @@
     "_ai": true
   },
   "event_log_empty_hint": {
-    "value": "Schrijf een firmware-update, een nieuwe antenne of een storing op en zie op de grafieken wat er rondom veranderde. Er wordt niets vastgelegd tot je zelf iets toevoegt.",
+    "value": "Schrijf een firmware-update, een nieuwe antenne of een storing op en zie op de grafieken wat er rondom veranderde. Er wordt niets vastgelegd tot je zelf iets toevoegt of een automatische bron aanzet.",
     "_ai": true
   },
   "event_log_no_match": {
@@ -40205,6 +41599,10 @@
   },
   "event_period": {
     "value": "{start} tot {end}",
+    "_ai": true
+  },
+  "event_ongoing": {
+    "value": "{start}, nog bezig",
     "_ai": true
   },
   "event_subject": {
@@ -40699,6 +42097,658 @@
   },
   "shared_settings_name_event_marks": {
     "value": "Markeringen",
+    "_ai": true
+  },
+  "theme_editor_title": {
+    "value": "Thema-editor",
+    "_ai": true
+  },
+  "theme_editor_description": {
+    "value": "Verander de kleuren, lettertypen en vorm van een thema en zie ze meteen in de app.",
+    "_ai": true
+  },
+  "theme_editor_yours": {
+    "value": "Je thema's",
+    "_ai": true
+  },
+  "theme_editor_new": {
+    "value": "Nieuw thema",
+    "_ai": true
+  },
+  "theme_editor_none": {
+    "value": "Maak een eigen thema: kleuren, lettertypen, hoeken, lijnen en schaduwen. Het begint bij het thema dat je nu gebruikt.",
+    "_ai": true
+  },
+  "theme_editor_new_name": {
+    "value": "Mijn thema",
+    "_ai": true
+  },
+  "theme_editor_copy_name": {
+    "value": "{name} (kopie)",
+    "_ai": true
+  },
+  "theme_editor_edit": {
+    "value": "{name} bewerken",
+    "_ai": true
+  },
+  "theme_editor_duplicate": {
+    "value": "Kopie maken van {name}",
+    "_ai": true
+  },
+  "theme_editor_delete": {
+    "value": "{name} verwijderen",
+    "_ai": true
+  },
+  "theme_editor_delete_confirm": {
+    "value": "Het thema \"{name}\" verwijderen? Het verdwijnt voor elke browser. Browsers die het gebruiken krijgen het ingebouwde thema waarop het gebaseerd is.",
+    "_ai": true
+  },
+  "theme_editor_delete_failed": {
+    "value": "Het thema kon niet worden verwijderd",
+    "_ai": true
+  },
+  "theme_editor_unreadable": {
+    "value": "Een thema dat deze versie van de app niet kan lezen",
+    "_ai": true
+  },
+  "theme_editor_delete_unreadable": {
+    "value": "Het thema dat niet te lezen is verwijderen",
+    "_ai": true
+  },
+  "theme_editor_delete_unreadable_confirm": {
+    "value": "Dit thema verwijderen? Deze versie van de app kan het niet lezen, een nieuwere misschien wel. Het verdwijnt voor elke browser.",
+    "_ai": true
+  },
+  "theme_editor_changed_elsewhere": {
+    "value": "Een andere browser heeft \"{name}\" opgeslagen terwijl je het aan het wijzigen was. Dat thema blijft ook bestaan en het jouwe is een nieuw thema.",
+    "_ai": true
+  },
+  "theme_editor_draft": {
+    "value": "\"{name}\" heeft wijzigingen die niet zijn opgeslagen.",
+    "_ai": true
+  },
+  "theme_editor_continue": {
+    "value": "Verdergaan",
+    "_ai": true
+  },
+  "theme_editor_discard": {
+    "value": "Weggooien",
+    "_ai": true
+  },
+  "theme_editor_discard_confirm": {
+    "value": "Je wijzigingen aan \"{name}\" weggooien?",
+    "_ai": true
+  },
+  "theme_editor_replace_draft": {
+    "value": "\"{name}\" heeft wijzigingen die niet zijn opgeslagen. Weggooien en doorgaan?",
+    "_ai": true
+  },
+  "theme_editor_kept": {
+    "value": "Je wijzigingen blijven bewaard in deze browser. Ga ermee verder onder \"Je thema's\".",
+    "_ai": true
+  },
+  "theme_editor_way_back": {
+    "value": "Kun je de app niet meer lezen? Open hem met ?theme=reset in het adres, voor de #.",
+    "_ai": true
+  },
+  "theme_editor_undo": {
+    "value": "Ongedaan maken",
+    "_ai": true
+  },
+  "theme_editor_redo": {
+    "value": "Opnieuw",
+    "_ai": true
+  },
+  "theme_editor_versions": {
+    "value": "Lichte en donkere versie",
+    "_ai": true
+  },
+  "theme_editor_light": {
+    "value": "Licht",
+    "_ai": true
+  },
+  "theme_editor_dark": {
+    "value": "Donker",
+    "_ai": true
+  },
+  "theme_editor_add_light": {
+    "value": "Lichte versie toevoegen",
+    "_ai": true
+  },
+  "theme_editor_add_dark": {
+    "value": "Donkere versie toevoegen",
+    "_ai": true
+  },
+  "theme_editor_remove_light": {
+    "value": "Lichte versie verwijderen",
+    "_ai": true
+  },
+  "theme_editor_remove_dark": {
+    "value": "Donkere versie verwijderen",
+    "_ai": true
+  },
+  "theme_editor_versions_hint": {
+    "value": "Met beide versies volgt het thema de lichte of donkere instelling van het apparaat.",
+    "_ai": true
+  },
+  "theme_editor_base": {
+    "value": "Gebaseerd op",
+    "_ai": true
+  },
+  "theme_editor_base_hint": {
+    "value": "Wat je niet verandert blijft zoals in dit thema, en de indeling van de pagina ook. Sommige ingebouwde thema's hebben ook eigen details die hun kleur houden.",
+    "_ai": true
+  },
+  "theme_editor_about": {
+    "value": "Maker en beschrijving",
+    "_ai": true
+  },
+  "theme_editor_author": {
+    "value": "Maker",
+    "_ai": true
+  },
+  "theme_editor_about_text": {
+    "value": "Beschrijving",
+    "_ai": true
+  },
+  "theme_editor_tab_colors": {
+    "value": "Kleuren",
+    "_ai": true
+  },
+  "theme_editor_tab_shape": {
+    "value": "Letters en vorm",
+    "_ai": true
+  },
+  "theme_editor_tab_contrast": null,
+  "theme_editor_changed": {
+    "value": "{count} gewijzigd",
+    "_ai": true
+  },
+  "theme_editor_hex": {
+    "value": "{name}, waarde",
+    "_ai": true
+  },
+  "theme_editor_reset_value": {
+    "value": "{name}: terug naar het ingebouwde thema",
+    "_ai": true
+  },
+  "theme_editor_cvd": {
+    "value": "De kleurenblindmodus staat aan. Die gaat voor de statuskleuren van een thema, dus wijzigingen daaraan zie je hier niet.",
+    "_ai": true
+  },
+  "theme_editor_contrast_low": {
+    "value": "{pair}: contrast {ratio}:1 is slecht leesbaar.",
+    "_ai": true
+  },
+  "theme_editor_contrast_hint": {
+    "value": "Tekst is goed leesbaar vanaf een contrast van 4,5:1, een lijn of stip vanaf 3:1. De slechtst leesbare staan bovenaan. De getallen gelden voor de kleuren zoals jij ze koos, ook waar de app een andere toont.",
+    "_ai": true
+  },
+  "theme_editor_replaced": {
+    "value": "De app toont een andere kleur voor: {names}. Zo blijven alarmen, fouten, knoppen en de tekst van vensters leesbaar.",
+    "_ai": true
+  },
+  "theme_editor_name_taken": {
+    "value": "Een ingebouwd thema heeft deze naam. Geef het jouwe een andere.",
+    "_ai": true
+  },
+  "theme_editor_name_empty": {
+    "value": "Geef het thema een naam.",
+    "_ai": true
+  },
+  "theme_editor_pair": {
+    "value": "{text} op {ground}",
+    "_ai": true
+  },
+  "theme_editor_sample": null,
+  "theme_editor_weak": {
+    "value": "Te laag: minstens {min}:1 is nodig",
+    "_ai": true
+  },
+  "theme_editor_weak_built_in": {
+    "value": "Te laag: minstens {min}:1 is nodig. In het ingebouwde thema is het net zo laag of lager.",
+    "_ai": true
+  },
+  "theme_editor_fine": {
+    "value": "Goed: minstens {min}:1",
+    "_ai": true
+  },
+  "theme_editor_weak_count": {
+    "plural": {
+      "one": "Door jouw kleuren is één kleurenpaar slecht leesbaar. Zie Contrast.",
+      "other": "Door jouw kleuren zijn {count} kleurenparen slecht leesbaar. Zie Contrast."
+    },
+    "_ai": true
+  },
+  "theme_editor_save": {
+    "value": "Opslaan en gebruiken",
+    "_ai": true
+  },
+  "theme_editor_save_weak_title": {
+    "value": "Een slecht leesbaar thema opslaan?",
+    "_ai": true
+  },
+  "theme_editor_save_weak_confirm": {
+    "value": "Met de kleuren die je koos is sommige tekst slecht leesbaar: {names}. De app toont waar het kan een andere kleur.",
+    "_ai": true
+  },
+  "theme_editor_not_saved": {
+    "value": "Er is niets opgeslagen. Je wijzigingen staan nog in de editor.",
+    "_ai": true
+  },
+  "theme_editor_saved": {
+    "value": "Thema \"{name}\" is opgeslagen",
+    "_ai": true
+  },
+  "theme_editor_save_failed": {
+    "value": "Het thema kon niet worden opgeslagen",
+    "_ai": true
+  },
+  "theme_editor_load_failed": {
+    "value": "De thema-editor kon niet worden geladen",
+    "_ai": true
+  },
+  "theme_editor_load_failed_body": {
+    "value": "Misschien is de app bijgewerkt, of was de verbinding even weg. Laad de pagina opnieuw en open hem nog een keer. Wat je had gewijzigd is bewaard.",
+    "_ai": true
+  },
+  "theme_file_open": {
+    "value": "Bestand openen",
+    "_ai": true
+  },
+  "theme_file_failed": {
+    "value": "Het themabestand kon niet worden geopend",
+    "_ai": true
+  },
+  "theme_file_too_large": {
+    "value": "Het is groter dan {kb} KB.",
+    "_ai": true
+  },
+  "theme_file_not_a_theme": {
+    "value": "Dit is geen themabestand.",
+    "_ai": true
+  },
+  "theme_file_newer": {
+    "value": "Het is gemaakt met een nieuwere versie van de app. Werk de app bij om het te openen.",
+    "_ai": true
+  },
+  "theme_file_reserved_name": {
+    "value": "Het heeft de naam van een ingebouwd thema.",
+    "_ai": true
+  },
+  "theme_file_bad_value": {
+    "value": "Er staat een waarde in die niet kan: {path}.",
+    "_ai": true
+  },
+  "theme_file_base": {
+    "value": "Dit thema bouwt voort op een thema dat deze versie van de app niet kent. Het bouwt nu voort op {names}; dat kan er anders uitzien.",
+    "_ai": true
+  },
+  "theme_file_left_out": {
+    "value": "Deze versie van de app kent niet alles in het bestand. Weggelaten: {names}.",
+    "_ai": true
+  },
+  "theme_editor_save_shared": {
+    "value": "Elke browser die het gedeelde thema volgt krijgt het ook.",
+    "_ai": true
+  },
+  "theme_editor_save_own": {
+    "value": "Alleen deze browser gaat het gebruiken. Elke browser kan het kiezen.",
+    "_ai": true
+  },
+  "theme_editor_save_used": {
+    "value": "Elke browser die dit thema gebruikt krijgt je wijzigingen.",
+    "_ai": true
+  },
+  "theme_editor_as_built_in": {
+    "value": "Zoals in het ingebouwde thema",
+    "_ai": true
+  },
+  "theme_editor_fonts": {
+    "value": "Lettertypen",
+    "_ai": true
+  },
+  "theme_editor_font_sans": {
+    "value": "Tekst",
+    "_ai": true
+  },
+  "theme_editor_font_heading": {
+    "value": "Koppen",
+    "_ai": true
+  },
+  "theme_editor_font_mono": {
+    "value": "Codes en pakketten",
+    "_ai": true
+  },
+  "theme_editor_reading_font": {
+    "value": "Je leeslettertype staat aan en gaat voor de lettertypen van een thema.",
+    "_ai": true
+  },
+  "theme_font_system": {
+    "value": "Lettertype van het apparaat",
+    "_ai": true
+  },
+  "theme_font_system_mono": {
+    "value": "Lettertype met vaste breedte van het apparaat",
+    "_ai": true
+  },
+  "theme_editor_shape": {
+    "value": "Vorm",
+    "_ai": true
+  },
+  "theme_editor_radius": {
+    "value": "Ronde hoeken",
+    "_ai": true
+  },
+  "theme_editor_border_width": {
+    "value": "Lijndikte",
+    "_ai": true
+  },
+  "theme_editor_border_style": {
+    "value": "Lijnstijl",
+    "_ai": true
+  },
+  "theme_editor_double_hint": {
+    "value": "Een dubbele lijn zie je vanaf een dikte van 3 px.",
+    "_ai": true
+  },
+  "theme_border_solid": {
+    "value": "Doorgetrokken",
+    "_ai": true
+  },
+  "theme_border_dashed": {
+    "value": "Streepjes",
+    "_ai": true
+  },
+  "theme_border_dotted": {
+    "value": "Stippels",
+    "_ai": true
+  },
+  "theme_border_double": {
+    "value": "Dubbel",
+    "_ai": true
+  },
+  "theme_editor_shadow": {
+    "value": "Schaduwen",
+    "_ai": true
+  },
+  "theme_shadow_none": {
+    "value": "Geen",
+    "_ai": true
+  },
+  "theme_shadow_soft": {
+    "value": "Zacht",
+    "_ai": true
+  },
+  "theme_shadow_strong": {
+    "value": "Sterk",
+    "_ai": true
+  },
+  "theme_shadow_hard": {
+    "value": "Harde rand",
+    "_ai": true
+  },
+  "theme_shadow_glow": {
+    "value": "Gloed",
+    "_ai": true
+  },
+  "theme_editor_effects": {
+    "value": "Schermeffecten",
+    "_ai": true
+  },
+  "theme_editor_effects_hint": {
+    "value": "Een effect dat je niet aanraakt is zoals in het ingebouwde thema. Een CRT-schermeffect dat bij Instellingen is aan- of uitgezet gaat voor deze. Flikkeren heeft scanlijnen nodig, en blijft uit als het apparaat om minder beweging vraagt.",
+    "_ai": true
+  },
+  "theme_editor_effects_reset": {
+    "value": "Zoals in het ingebouwde thema",
+    "_ai": true
+  },
+  "theme_group_page": {
+    "value": "Pagina",
+    "_ai": true
+  },
+  "theme_group_surfaces": {
+    "value": "Kaarten en menu's",
+    "_ai": true
+  },
+  "theme_group_controls": {
+    "value": "Knoppen en accent",
+    "_ai": true
+  },
+  "theme_group_messages": {
+    "value": "Berichten",
+    "_ai": true
+  },
+  "theme_group_status": null,
+  "theme_group_badges": {
+    "value": "Tellers en labels",
+    "_ai": true
+  },
+  "theme_group_sidebar": {
+    "value": "Zijbalk",
+    "_ai": true
+  },
+  "theme_group_console": {
+    "value": "Console en code",
+    "_ai": true
+  },
+  "theme_group_categories": {
+    "value": "Grafieken en categorieën",
+    "_ai": true
+  },
+  "theme_color_background": {
+    "value": "Achtergrond",
+    "_ai": true
+  },
+  "theme_color_foreground": {
+    "value": "Tekst",
+    "_ai": true
+  },
+  "theme_color_muted": {
+    "value": "Rustig vlak",
+    "_ai": true
+  },
+  "theme_color_muted_foreground": {
+    "value": "Rustige tekst",
+    "_ai": true
+  },
+  "theme_color_border": {
+    "value": "Lijnen",
+    "_ai": true
+  },
+  "theme_color_input": {
+    "value": "Rand van velden",
+    "_ai": true
+  },
+  "theme_color_ring": {
+    "value": "Focusrand",
+    "_ai": true
+  },
+  "theme_color_overlay": {
+    "value": "Schaduw achter vensters",
+    "_ai": true
+  },
+  "theme_color_scrollbar": {
+    "value": "Schuifbalk",
+    "_ai": true
+  },
+  "theme_color_scrollbar_hover": {
+    "value": "Schuifbalk, aangewezen",
+    "_ai": true
+  },
+  "theme_color_card": {
+    "value": "Kaart",
+    "_ai": true
+  },
+  "theme_color_card_foreground": {
+    "value": "Tekst op kaarten",
+    "_ai": true
+  },
+  "theme_color_popover": null,
+  "theme_color_popover_foreground": {
+    "value": "Tekst in menu's",
+    "_ai": true
+  },
+  "theme_color_primary": null,
+  "theme_color_primary_foreground": {
+    "value": "Tekst op het accent",
+    "_ai": true
+  },
+  "theme_color_secondary": {
+    "value": "Tweede knop",
+    "_ai": true
+  },
+  "theme_color_secondary_foreground": {
+    "value": "Tekst op de tweede knop",
+    "_ai": true
+  },
+  "theme_color_accent": {
+    "value": "Gekozen en aangewezen",
+    "_ai": true
+  },
+  "theme_color_accent_foreground": {
+    "value": "Tekst op gekozen",
+    "_ai": true
+  },
+  "theme_color_msg_outgoing": {
+    "value": "Jouw bericht",
+    "_ai": true
+  },
+  "theme_color_msg_incoming": {
+    "value": "Ontvangen bericht",
+    "_ai": true
+  },
+  "theme_color_region_override": {
+    "value": "Regio van een bericht",
+    "_ai": true
+  },
+  "theme_color_favorite": {
+    "value": "Favorietenster",
+    "_ai": true
+  },
+  "theme_color_success": {
+    "value": "Goed",
+    "_ai": true
+  },
+  "theme_color_success_foreground": {
+    "value": "Tekst op goed",
+    "_ai": true
+  },
+  "theme_color_warning": {
+    "value": "Waarschuwing",
+    "_ai": true
+  },
+  "theme_color_warning_foreground": {
+    "value": "Tekst op een waarschuwing",
+    "_ai": true
+  },
+  "theme_color_info": {
+    "value": "Informatie",
+    "_ai": true
+  },
+  "theme_color_info_foreground": {
+    "value": "Tekst op informatie",
+    "_ai": true
+  },
+  "theme_color_destructive": {
+    "value": "Fout en verwijderen",
+    "_ai": true
+  },
+  "theme_color_destructive_foreground": {
+    "value": "Tekst op fout en verwijderen",
+    "_ai": true
+  },
+  "theme_color_status_connected": {
+    "value": "Verbonden",
+    "_ai": true
+  },
+  "theme_color_status_disconnected": {
+    "value": "Niet verbonden",
+    "_ai": true
+  },
+  "theme_color_toast_error": {
+    "value": "Foutmelding",
+    "_ai": true
+  },
+  "theme_color_toast_error_foreground": {
+    "value": "Tekst van een foutmelding",
+    "_ai": true
+  },
+  "theme_color_toast_error_border": {
+    "value": "Rand van een foutmelding",
+    "_ai": true
+  },
+  "theme_color_badge_unread": {
+    "value": "Teller ongelezen",
+    "_ai": true
+  },
+  "theme_color_badge_unread_foreground": {
+    "value": "Tekst op de teller ongelezen",
+    "_ai": true
+  },
+  "theme_color_badge_mention": {
+    "value": "Teller vermeldingen",
+    "_ai": true
+  },
+  "theme_color_badge_mention_foreground": {
+    "value": "Tekst op de teller vermeldingen",
+    "_ai": true
+  },
+  "theme_color_badge_new": {
+    "value": "Label Nieuw",
+    "_ai": true
+  },
+  "theme_color_badge_new_foreground": {
+    "value": "Tekst op het label Nieuw",
+    "_ai": true
+  },
+  "theme_color_sidebar_icon_color": {
+    "value": "Pictogram",
+    "_ai": true
+  },
+  "theme_color_sidebar_icon_hover_color": {
+    "value": "Pictogram, aangewezen",
+    "_ai": true
+  },
+  "theme_color_sidebar_icon_active_color": {
+    "value": "Pictogram, gekozen",
+    "_ai": true
+  },
+  "theme_color_sidebar_label_color": {
+    "value": "Tekst in de zijbalk",
+    "_ai": true
+  },
+  "theme_color_sidebar_label_hover_color": {
+    "value": "Tekst in de zijbalk, aangewezen",
+    "_ai": true
+  },
+  "theme_color_sidebar_label_active_color": {
+    "value": "Tekst in de zijbalk, gekozen",
+    "_ai": true
+  },
+  "theme_color_console": {
+    "value": "Tekst in de console",
+    "_ai": true
+  },
+  "theme_color_console_command": {
+    "value": "Opdracht in de console",
+    "_ai": true
+  },
+  "theme_color_console_bg": {
+    "value": "Achtergrond van de console",
+    "_ai": true
+  },
+  "theme_color_code_editor_bg": {
+    "value": "Achtergrond van de code-editor",
+    "_ai": true
+  },
+  "theme_color_crt_phosphor": {
+    "value": "CRT-gloed",
+    "_ai": true
+  },
+  "theme_editor_tab_general": {
+    "value": "Thema",
     "_ai": true
   }
 }
