@@ -493,6 +493,14 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
+  "nav_chats_hide_list": {
+    "value": "Chatliste ausblenden",
+    "_ai": true
+  },
+  "nav_chats_show_list": {
+    "value": "Chatliste einblenden",
+    "_ai": true
+  },
   "nav_expand_sidebar": {
     "value": "Seitenleiste ausklappen",
     "_ai": true
@@ -616,6 +624,21 @@
   },
   "nav_contacts_pill_sensors": {
     "value": "Sensoren",
+    "_ai": true
+  },
+  "nav_contacts_pill_blocked": {
+    "value": "Blockiert",
+    "_ai": true
+  },
+  "nav_blocked_manage": {
+    "value": "In der Kontaktübersicht verwalten",
+    "_ai": true
+  },
+  "nav_blocked_unmatched": {
+    "plural": {
+      "one": "{count} Sperre ohne Kontakt: siehe Kontaktübersicht",
+      "other": "{count} Sperren ohne Kontakt: siehe Kontaktübersicht"
+    },
     "_ai": true
   },
   "a11y_contacts_filter": {
@@ -5624,7 +5647,7 @@
     "_ai": true
   },
   "chat_scroll_up_older": {
-    "value": "Nach oben scrollen für ältere Nachrichten",
+    "value": "Nach oben scrollen oder hier drücken für ältere Nachrichten",
     "_ai": true
   },
   "chat_select_conversation": {
@@ -15276,6 +15299,22 @@
     "value": "Keine geänderten Felder",
     "_ai": true
   },
+  "repeater_config_history_added": {
+    "value": "Hinzugefügt",
+    "_ai": true
+  },
+  "repeater_config_history_removed": {
+    "value": "Entfernt",
+    "_ai": true
+  },
+  "repeater_config_history_region_under": {
+    "value": "unter {name}",
+    "_ai": true
+  },
+  "repeater_config_history_order_changed": {
+    "value": "Nur die Reihenfolge hat sich geändert",
+    "_ai": true
+  },
   "repeater_config_history_show_all": {
     "value": "Alle anzeigen ({count})",
     "_ai": true
@@ -17920,11 +17959,133 @@
     "value": "Eine Linie bedeutet, dass ein Paket diesen Hop wirklich genommen hat. Wem ein kurzer Repeater-Code gehört, kann trotzdem ein Abgleich mit deinen Kontakten sein und keine Gewissheit. Andere direkte Pakete als der lokale Advert eines Knotens, und Traces, tragen die Route, die noch vor ihnen liegt, und werden deshalb weggelassen.",
     "_ai": true
   },
-  "visualizer_3d_switch": null,
-  "visualizer_3d_switch_title": {
-    "value": "Zwischen flachem und 3D-Graphen wechseln",
+  "visualizer_find": {
+    "value": "Knoten suchen",
     "_ai": true
   },
+  "visualizer_find_none": {
+    "value": "Nicht in diesem Graphen",
+    "_ai": true
+  },
+  "visualizer_card_label": {
+    "value": "Knoten",
+    "_ai": true
+  },
+  "visualizer_list_button": {
+    "value": "Liste",
+    "_ai": true
+  },
+  "visualizer_list_button_title": {
+    "value": "Die Knoten des Graphen als Liste zeigen oder ausblenden",
+    "_ai": true
+  },
+  "visualizer_list_caption": {
+    "value": "Knoten: {nodes}, Verbindungen: {links}. Wähle einen, um ihn im Graphen zu sehen.",
+    "_ai": true
+  },
+  "visualizer_list_role": {
+    "value": "Rolle",
+    "_ai": true
+  },
+  "visualizer_list_hops": null,
+  "visualizer_list_hops_title": {
+    "value": "Wenigste Hops zu deinem Funkgerät über die Verbindungen im Graphen",
+    "_ai": true
+  },
+  "visualizer_list_neighbours": {
+    "value": "Nachbarn",
+    "_ai": true
+  },
+  "visualizer_list_packets": {
+    "value": "Pakete",
+    "_ai": true
+  },
+  "visualizer_list_packets_title": {
+    "value": "Die Pakete aller seiner Verbindungen zusammen. Ein Paket, das ankam und weiterging, zählt bei beiden Verbindungen.",
+    "_ai": true
+  },
+  "visualizer_list_folded": {
+    "value": "eingeklappt in {name}",
+    "_ai": true
+  },
+  "visualizer_layout_label": {
+    "value": "Anordnung",
+    "_ai": true
+  },
+  "visualizer_layout_rings": {
+    "value": "Ringe",
+    "_ai": true
+  },
+  "visualizer_layout_rings_title": {
+    "value": "Dein Funkgerät in der Mitte, jeder Knoten auf dem Ring seiner Hop-Anzahl. Knoten bleiben, wo sie sind.",
+    "_ai": true
+  },
+  "visualizer_layout_free": {
+    "value": "Frei",
+    "_ai": true
+  },
+  "visualizer_layout_free_title": {
+    "value": "Knoten stoßen sich ab und Verbindungen ziehen sie zusammen, daher bewegt sich das Bild, wenn etwas dazukommt oder verschwindet.",
+    "_ai": true
+  },
+  "visualizer_layout_3d_title": {
+    "value": "Die freie Anordnung in 3D: zum Drehen ziehen",
+    "_ai": true
+  },
+  "visualizer_ring": {
+    "plural": {
+      "one": "{count} Hop",
+      "other": "{count} Hops"
+    },
+    "_ai": true
+  },
+  "visualizer_ring_loose": {
+    "value": "keine Route gesehen",
+    "_ai": true
+  },
+  "visualizer_fold_button": {
+    "value": "Companions einklappen",
+    "_ai": true
+  },
+  "visualizer_fold_title": {
+    "value": "Companions, die an einem einzigen Repeater hängen, als Zahl an diesem Repeater zeigen, etwa +5. Tippe auf den Repeater, um sie zu öffnen.",
+    "_ai": true
+  },
+  "visualizer_folded_scope": {
+    "plural": {
+      "one": "{count} Companion ist in seinen Repeater eingeklappt (+1).",
+      "other": "{count} Companions sind in ihren Repeater eingeklappt (die + Zahlen)."
+    },
+    "_ai": true
+  },
+  "visualizer_folded_here": {
+    "plural": {
+      "one": "{count} Companion eingeklappt",
+      "other": "{count} Companions eingeklappt"
+    },
+    "_ai": true
+  },
+  "visualizer_unfold": {
+    "value": "Anzeigen",
+    "_ai": true
+  },
+  "visualizer_fold_again": {
+    "value": "Wieder einklappen",
+    "_ai": true
+  },
+  "visualizer_tooltip_folded": {
+    "value": "(eingeklappt)",
+    "_ai": true
+  },
+  "visualizer_arrange_again": {
+    "value": "Neu anordnen",
+    "_ai": true
+  },
+  "visualizer_arrange_again_title": {
+    "value": "Die gemerkten Plätze auf den Ringen vergessen und alle Knoten neu anordnen",
+    "_ai": true
+  },
+  "visualizer_3d_switch": null,
   "visualizer_fit_button": {
     "value": "Einpassen",
     "_ai": true
@@ -18130,12 +18291,8 @@
     "value": "Sonstiges",
     "_ai": true
   },
-  "visualizer_legend_node_node": {
-    "value": "Knoten",
-    "_ai": true
-  },
-  "visualizer_legend_node_ambiguous": {
-    "value": "Mehrdeutig",
+  "visualizer_legend_node_unknown": {
+    "value": "Unbekannt oder geraten",
     "_ai": true
   },
   "visualizer_tooltip_self_label": {
@@ -18187,6 +18344,268 @@
     "value": "({names})",
     "_ai": true,
     "_seeded": "2026-10-20"
+  },
+  "visualizer_time_hours_ago": {
+    "value": "vor {h} Std.",
+    "_ai": true
+  },
+  "visualizer_time_days_ago": {
+    "value": "vor {d} Tagen",
+    "_ai": true
+  },
+  "visualizer_period_label": {
+    "value": "Zeitraum",
+    "_ai": true
+  },
+  "visualizer_period_live": null,
+  "visualizer_period_1h": {
+    "value": "1 Std.",
+    "_ai": true
+  },
+  "visualizer_period_24h": {
+    "value": "24 Std.",
+    "_ai": true
+  },
+  "visualizer_period_7d": {
+    "value": "7 T",
+    "_ai": true
+  },
+  "visualizer_period_30d": {
+    "value": "30 T",
+    "_ai": true
+  },
+  "visualizer_period_live_title": {
+    "value": "Die Pakete zeichnen, die diese Seite hat",
+    "_ai": true
+  },
+  "visualizer_period_stored_title": {
+    "value": "Jede Verbindung zeichnen, die in diesem Zeitraum gespeichert wurde. Neue Pakete leuchten darauf auf",
+    "_ai": true
+  },
+  "visualizer_period_phrase_1h": {
+    "value": "in der letzten Stunde",
+    "_ai": true
+  },
+  "visualizer_period_phrase_24h": {
+    "value": "in den letzten 24 Stunden",
+    "_ai": true
+  },
+  "visualizer_period_phrase_7d": {
+    "value": "in den letzten 7 Tagen",
+    "_ai": true
+  },
+  "visualizer_period_phrase_30d": {
+    "value": "in den letzten 30 Tagen",
+    "_ai": true
+  },
+  "visualizer_stored_scope": {
+    "value": "Was {radio} selbst {when} gehört hat. Das ist nicht das ganze Mesh.",
+    "_ai": true
+  },
+  "visualizer_stored_loading": {
+    "value": "Gespeicherte Verbindungen {when} werden gelesen...",
+    "_ai": true
+  },
+  "visualizer_stored_empty": {
+    "value": "Es sind {when} keine Verbindungen gespeichert: {radio} hat kein Paket gehört, das eine beweist. Neue Verbindungen erscheinen hier, sobald sie eintreffen.",
+    "_ai": true
+  },
+  "visualizer_stored_too_strict": {
+    "plural": {
+      "one": "Keine Verbindung wurde {when} mindestens {count}-mal gesehen.",
+      "other": "Keine Verbindung wurde {when} mindestens {count}-mal gesehen. Verringere die Zahl, um mehr zu sehen."
+    },
+    "_ai": true
+  },
+  "visualizer_stored_first": {
+    "value": "Die erste gespeicherte Verbindung ist von {time}.",
+    "_ai": true
+  },
+  "visualizer_stored_left_out": {
+    "value": "Zu viele zum Zeichnen: Die {shown} aktivsten von {total} Knoten sind zu sehen, {count} sind weggelassen.",
+    "_ai": true
+  },
+  "visualizer_stored_failed": {
+    "value": "Die Verbindungen {when} konnten nicht gelesen werden. Gleich folgt ein neuer Versuch.",
+    "_ai": true
+  },
+  "visualizer_stored_stale": {
+    "value": "Die letzte Aktualisierung ist fehlgeschlagen, daher kann das veraltet sein.",
+    "_ai": true
+  },
+  "visualizer_stored_no_radio": {
+    "value": "Die gespeicherten Verbindungen können gezeichnet werden, sobald dein Funkgerät verbunden war: Bis dahin weiß diese Seite nicht, welcher Knoten es ist.",
+    "_ai": true
+  },
+  "visualizer_playback_button": {
+    "value": "Wiedergeben",
+    "_ai": true
+  },
+  "visualizer_playback_button_title": {
+    "value": "Die gespeicherten Pakete der letzten Stunden wiedergeben. Nach dem Schließen kommt dieser Zeitraum zurück",
+    "_ai": true
+  },
+  "visualizer_playback_label": {
+    "value": "Wiedergabe",
+    "_ai": true
+  },
+  "visualizer_playback_close": {
+    "value": "Wiedergabe schließen",
+    "_ai": true
+  },
+  "visualizer_playback_scope": {
+    "value": "Wiedergabe dessen, was {radio} selbst von {from} bis {to} gehört hat. Das ist nicht das ganze Mesh.",
+    "_ai": true
+  },
+  "visualizer_playback_hours": {
+    "value": "Wie weit zurück",
+    "_ai": true
+  },
+  "visualizer_playback_hours_value": {
+    "value": "{n} Std.",
+    "_ai": true
+  },
+  "visualizer_playback_speed_seconds": {
+    "plural": {
+      "one": "{count} Sekunde von damals in jeder Sekunde",
+      "other": "{count} Sekunden von damals in jeder Sekunde"
+    },
+    "_ai": true
+  },
+  "visualizer_playback_speed_minutes": {
+    "plural": {
+      "one": "{count} Minute von damals in jeder Sekunde",
+      "other": "{count} Minuten von damals in jeder Sekunde"
+    },
+    "_ai": true
+  },
+  "visualizer_playback_lines": {
+    "plural": {
+      "one": "Linien: Pakete der {count} Minute vor diesem Moment.",
+      "other": "Linien: Pakete der {count} Minuten vor diesem Moment."
+    },
+    "_ai": true
+  },
+  "visualizer_playback_lines_start": {
+    "value": "Linien: Pakete seit {time}, dem Anfang dieser Wiedergabe.",
+    "_ai": true
+  },
+  "visualizer_playback_lines_gap": {
+    "value": "Linien: Pakete seit {time}. Davor wurde nichts aufgezeichnet.",
+    "_ai": true
+  },
+  "visualizer_playback_gap": {
+    "value": "Die App hat von {from} bis {to} nicht zugehört.",
+    "_ai": true
+  },
+  "visualizer_playback_gap_unsure": {
+    "value": "Von {from} bis {to} wurde nichts aufgezeichnet: Die App hat nicht zugehört, oder es gab nichts zu hören.",
+    "_ai": true
+  },
+  "visualizer_playback_no_picture": {
+    "value": "Kein Bild von diesem Moment: Es wurde nichts aufgezeichnet.",
+    "_ai": true
+  },
+  "visualizer_playback_legend_gap": {
+    "value": "nicht zugehört",
+    "_ai": true
+  },
+  "visualizer_playback_legend_gap_unsure": {
+    "value": "nichts aufgezeichnet",
+    "_ai": true
+  },
+  "visualizer_playback_stored_from": {
+    "value": "Gespeichert ab {time}",
+    "_ai": true
+  },
+  "visualizer_playback_events": {
+    "value": "Ereignisse in dieser Zeit",
+    "_ai": true
+  },
+  "visualizer_playback_loading": {
+    "value": "Gespeicherte Pakete werden gelesen...",
+    "_ai": true
+  },
+  "visualizer_playback_failed": {
+    "value": "Die gespeicherten Pakete konnten nicht gelesen werden.",
+    "_ai": true
+  },
+  "visualizer_playback_retry": {
+    "value": "Erneut versuchen",
+    "_ai": true
+  },
+  "visualizer_playback_empty": {
+    "value": "Es gibt noch keine gespeicherten Pakete zum Wiedergeben. Sie werden aufbewahrt, sobald dein Funkgerät sie hört.",
+    "_ai": true
+  },
+  "visualizer_min_seen_label": {
+    "value": "Mindestens gesehen",
+    "_ai": true
+  },
+  "visualizer_min_seen_value": {
+    "plural": {
+      "one": "{count}-mal",
+      "other": "{count}-mal"
+    },
+    "_ai": true
+  },
+  "visualizer_min_seen_title": {
+    "value": "Verbindungen ausblenden, die in diesem Zeitraum weniger Pakete genutzt haben",
+    "_ai": true
+  },
+  "visualizer_lines_legend": {
+    "value": "Was die Linien bedeuten",
+    "_ai": true
+  },
+  "visualizer_legend_packets": {
+    "value": "Pakete",
+    "_ai": true
+  },
+  "visualizer_legend_fresh": {
+    "value": "gehört in den letzten {time}",
+    "_ai": true
+  },
+  "visualizer_legend_old": {
+    "value": "länger her",
+    "_ai": true
+  },
+  "visualizer_legend_guess": {
+    "value": "geraten",
+    "_ai": true
+  },
+  "visualizer_legend_guess_title": {
+    "value": "Die Verbindung wurde genutzt, kann aber bei einem anderen Knoten enden als gezeichnet: Ein Repeater-Code darin passt zu mehreren Knoten, oder nur zu einem Knoten, der nicht weiterleitet.",
+    "_ai": true
+  },
+  "visualizer_age_minutes": {
+    "value": "{n} Min.",
+    "_ai": true
+  },
+  "visualizer_age_hours": {
+    "value": "{n} Std.",
+    "_ai": true
+  },
+  "visualizer_age_days": {
+    "value": "{n} Tagen",
+    "_ai": true
+  },
+  "visualizer_controls_clear_reset_stored_title": {
+    "value": "Nur für Live: Ein gespeicherter Zeitraum kommt aus dem Verbindungsprotokoll, das hiermit nicht geleert wird",
+    "_ai": true
+  },
+  "visualizer_tooltip_count": {
+    "plural": {
+      "one": "{count} Paket",
+      "other": "{count} Pakete"
+    },
+    "_ai": true
+  },
+  "visualizer_tooltip_count_guess": {
+    "plural": {
+      "one": "{count} Paket, geraten",
+      "other": "{count} Pakete, geraten"
+    },
+    "_ai": true
   },
   "visualizer_3d_aria_label": {
     "value": "Graph der Knoten, die dein Funkgerät gehört hat, und der Verbindungen, die ihre Pakete genommen haben",
@@ -23004,6 +23423,10 @@
     "value": "Sicherung herunterladen",
     "_ai": true
   },
+  "settings_db_backup_download_failed": {
+    "value": "Herunterladen fehlgeschlagen",
+    "_ai": true
+  },
   "settings_db_upstream_export_download": {
     "value": "Für originales Remote Terminal herunterladen",
     "_ai": true
@@ -23722,7 +24145,7 @@
     "_ai": true
   },
   "settings_host_repeater_rearm_desc": {
-    "value": "Verliert das Funkgerät im scharfen Zustand die Verbindung, automatisch wieder scharfschalten, sobald es wieder verbunden ist und alle Prüfungen bestehen. Aus: entschärft bleiben, bis du erneut scharfschaltest.",
+    "value": "Verliert das Funkgerät im scharfen Zustand die Verbindung, automatisch wieder scharfschalten, sobald dasselbe Funkgerät mit denselben Funkeinstellungen wieder verbunden ist und alle Prüfungen bestehen. Aus: entschärft bleiben, bis du erneut scharfschaltest.",
     "_ai": true
   },
   "settings_host_repeater_timing_heading": {
@@ -24006,7 +24429,7 @@
     "_ai": true
   },
   "settings_host_repeater_filter_desc": {
-    "value": "Portierung des DMC-Repeater-RF-Paketfilters. Gilt nur für Floods; direkte Pakete werden nie gefiltert.",
+    "value": "Portierung des DMC-Repeater-RF-Paketfilters. Er betrachtet Floods. Direkte Pakete gehen durch, außer eine Regel nach öffentlichem Schlüssel oder \"Auch direkte Pakete prüfen\" unten sagt etwas anderes.",
     "_ai": true
   },
   "settings_host_repeater_filter_enabled": {
@@ -24018,7 +24441,7 @@
     "_ai": true
   },
   "settings_host_repeater_acl_bypass_desc": {
-    "value": "Ersetzt die DMC-ACL-Client-Ausnahme, verglichen am 1-Byte-Hash.",
+    "value": "Ersetzt die DMC-ACL-Client-Ausnahme, verglichen am 1-Byte-Hash. Eine Regel nach öffentlichem Schlüssel gilt auch für sie.",
     "_ai": true
   },
   "settings_host_repeater_acl_off": {
@@ -24087,7 +24510,7 @@
     "_ai": true
   },
   "settings_host_repeater_channels_desc": {
-    "value": "Ein Name blockiert nur diesen Kanal: Das Paket muss zum Schlüssel passen. Ein Hash-Byte blockiert jeden Kanal mit demselben Byte, etwa 1 von 256.",
+    "value": "Ein Name blockiert nur diesen Kanal: Das Paket muss zum Schlüssel passen. Ein Hash-Byte, oder ein Name nur nach dem Hash-Byte, blockiert jeden Kanal mit demselben Byte, etwa 1 von 256.",
     "_ai": true
   },
   "settings_host_repeater_channel_name_placeholder": {
@@ -24503,7 +24926,7 @@
     "_ai": true
   },
   "settings_host_repeater_blocker_identity_unknown": {
-    "value": "Funkidentität unbekannt",
+    "value": "das Funkgerät hat noch nicht mitgeteilt, welches es ist",
     "_ai": true
   },
   "settings_host_repeater_blocker_sub_band_below_minimum": {
@@ -24524,6 +24947,10 @@
   },
   "settings_host_repeater_rearm_pending": {
     "value": "Schaltet automatisch wieder scharf, sobald das Funkgerät wieder verbunden ist.",
+    "_ai": true
+  },
+  "settings_host_repeater_rearm_cancel": {
+    "value": "Wiederscharfschalten abbrechen",
     "_ai": true
   },
   "settings_host_repeater_disarm_user": {
@@ -26658,6 +27085,323 @@
   },
   "settings_host_repeater_reason_filter_loop": {
     "value": "Filter: Schleife im Pfad",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_name_hash_only": {
+    "value": "nur nach dem Hash-Byte",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_heading": {
+    "value": "Erfundene Hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_desc": {
+    "value": "Mancher Spam setzt Hops aus einer festen Liste vor seinen Pfad, damit er weitergeleitet aussieht. Eine Kanalnachricht oder Kanaldaten werden verworfen, wenn die ersten Hops alle auf dieser Liste stehen, in beliebiger Reihenfolge. Eine leere Liste verwirft nichts.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_fill": {
+    "value": "Die {count} bekannten Hashes eintragen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_real": {
+    "value": "Die bekannten Hashes stammen aus der Dokumentation der DMC-Firmware, für den Spam im niederländischen Mesh. Sie gehören zu echten Repeatern, die mit dem Spam nichts zu tun haben. Blockiere diese Repeater nicht und setze sie nicht auf die blockierten Pfad-Präfixe. Eine gewöhnliche Nachricht, die wirklich bei Repeatern der Liste beginnt, nacheinander, wird auch verworfen: Teste die Liste zuerst im Probelauf und entferne Hashes, mit denen Routen in deiner Nähe beginnen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_count": {
+    "value": "{count} von {max} auf der Liste. Wähle einen Hash, um ihn zu entfernen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_clear": {
+    "value": "Liste leeren",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_remove": {
+    "value": "{hash} entfernen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_placeholder": {
+    "value": "Hashes, z. B. 011E, 01C8",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_bad": {
+    "value": "Nutze 4 oder 6 Hex-Zeichen pro Hash, insgesamt höchstens {max} Hashes.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_run": {
+    "value": "Hops, die auf der Liste stehen müssen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_run_desc": {
+    "value": "Vom Anfang des Pfads gezählt: 2-8, Standard 3.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_heading": {
+    "value": "Sendezeit pro Nachbar",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_gate": {
+    "value": "Sendezeitsperre",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_gate_desc": {
+    "value": "Kanalverkehr und Adverts eines Nachbarn nicht mehr weiterleiten, der in der letzten Stunde die Grenze erreicht hat. Direktnachrichten, Logins und Kanäle auf einer aktiven Whitelist gehen weiter durch. Auch ein gut gelegener, viel genutzter Repeater erreicht die Grenze: Sieh dir erst ein paar Tage die Sendezeit pro Nachbar in der Statistik an.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_limit": {
+    "value": "Grenze pro Nachbar (% einer Stunde)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_limit_desc": {
+    "value": "1-100, oder 0 für die gesetzliche Grenze deiner Frequenz. Außerhalb von 863-870 MHz gibt es keine, und die Sperre tut nichts, bis du eine einstellst.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_limit_auto": {
+    "value": "gesetzliche Grenze",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_vs_budget": {
+    "value": "Hier zählt, was ein einzelner Nachbar sendet. Das Sendezeitbudget weiter oben auf dieser Seite ist davon getrennt: Es begrenzt, was dieser Repeater selbst sendet.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_gate_on": {
+    "value": "Sperre an, Grenze {limit}, {drops} verworfen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_gate_off": {
+    "value": "Sperre aus, Grenze {limit}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_no_limit": {
+    "value": "keine",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_inactive": {
+    "value": "Die Sperre verwirft nichts: Diese Frequenz hat keine gesetzliche Grenze. Stelle eine ein.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_over": {
+    "value": "an der Grenze",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_none": {
+    "value": "Noch keine Nachbarn gehört",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_desc": {
+    "value": "Anteil der letzten Stunde, nach den ersten 2 Bytes des Repeaters, der den Flood gesendet hat. Das ist ein Hinweis, kein Beweis. Beginnt nach einem Neustart leer.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_clear": {
+    "value": "Sendezeit pro Nachbar löschen",
+    "_ai": true
+  },
+  "settings_host_repeater_hop_names": {
+    "value": "Namen anzeigen",
+    "_ai": true
+  },
+  "settings_host_repeater_hop_names_desc": {
+    "value": "Aus den Repeatern in deinen Kontakten. Ein Hash ist nur der Anfang eines Schlüssels: Passt mehr als ein Repeater, bleibt der Hash vor den Namen stehen.",
+    "_ai": true
+  },
+  "settings_host_repeater_hop_names_none": {
+    "value": "Keiner dieser Hashes passt zu einem Repeater mit Namen in deinen Kontakten.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_heading": {
+    "value": "Regeln nach öffentlichem Schlüssel",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_desc": {
+    "value": "Einen Node anhand seines öffentlichen Schlüssels blockieren oder bremsen. Das gilt für Floods und direkte Pakete, auch wenn der Node einer deiner Kontakte ist. Der Node muss nicht in deinen Kontakten stehen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_limits": {
+    "value": "Eine Regel wirkt auf Adverts und Logins, die Pakete mit dem ganzen Schlüssel des Absenders.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_unknown": {
+    "value": "nicht in deinen Kontakten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_every": {
+    "value": "eins pro {secs} s",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_remove": {
+    "value": "Regel für {key} entfernen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_placeholder": {
+    "value": "Öffentlicher Schlüssel oder Anfang",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_hint": {
+    "value": "8 bis 16 Hexziffern; von einem ganzen Schlüssel werden die ersten 16 verwendet. Sekunden 0 blockiert; bei 1-65535 geht ein Paket pro so vielen Sekunden durch. Passen mehrere Regeln, zählt die längste. Höchstens {max} Regeln.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_heading": {
+    "value": "Prüfungen pro Gespräch",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_try": {
+    "value": "Teste diese Prüfungen zuerst im Probelauf: Sie können auch gewöhnlichen Verkehr verwerfen. Nodes werden am ersten Byte ihres Schlüssels unterschieden, außer beim Absender eines Logins, verschiedene Nodes können sich also ein Budget oder eine Wartezeit teilen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow": {
+    "value": "Grenze pro Gespräch",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_desc": {
+    "value": "Gib jedem Gespräch ein eigenes Paketbudget, noch vor den Grenzen, die sich alle teilen. Zwei Nodes, die sich ständig abfragen, brauchen ihr Budget auf, und der Rest des Mesh behält seinen Anteil. Ein Gespräch mit Paketen in gleichmäßigem Takt bekommt sein Budget halb so schnell zurück.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_req": {
+    "value": "Anfragen und Antworten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_conv": {
+    "value": "Direktnachrichten und Pfade",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_group": {
+    "value": "Kanalnachrichten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_anon": null,
+  "settings_host_repeater_filter_flow_burst": {
+    "value": "Am Stück",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_secs": {
+    "value": "Auffüllen (s)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_budget": {
+    "value": "{burst} am Stück, auffüllen {secs} s",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_classes_desc": {
+    "value": "Am Stück: wie viele Pakete ein Gespräch direkt nacheinander senden darf (0 = keine Grenze). Auffüllen: Sekunden, bis ein leeres Budget wieder voll ist. Bei 3 am Stück wird die vierte schnelle Anfrage schon verworfen. Bei Kanalnachrichten ist ein Gespräch ein Kanal über einen ersten Repeater.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_acl": {
+    "value": "Budget für deine Kontakte (mal)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_acl_desc": {
+    "value": "1-16. Ein Gespräch mit einem deiner Kontakte bekommt das so vielfache Budget.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_direct": {
+    "value": "Auch direkte Pakete prüfen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_direct_desc": {
+    "value": "Für die Grenze pro Gespräch und die Login-Prüfung. Ist das aus, sehen sich diese beiden nur Floods an.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_heading": {
+    "value": "Logins bei vielen Nodes",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_desc": {
+    "value": "Wer es bei jedem Repeater in Reichweite versucht, meldet sich mit einem Schlüssel bei vielen Nodes an. Über dieser Zahl wird ein Login bei einem weiteren Node verworfen, bis die Zeit ab dem ersten Login um ist. Logins bei einem schon benutzten Node gehen weiter durch. Auch ein eigenes Gerät, das hier kein Kontakt ist, kann diese Grenze erreichen, wenn es sich bei mehreren deiner Repeater anmeldet.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_targets": {
+    "value": "Nodes, bei denen sich ein Schlüssel anmelden darf (0 = aus)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_minutes": {
+    "value": "Innerhalb von (Minuten)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_heading": {
+    "value": "Anfragen, die niemand beantwortet",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_desc": {
+    "value": "Ein Node, der ständig einen verschwundenen Node fragt, belastet das ganze Mesh umsonst. Nach so vielen gefluteten Anfragen ohne Antwort geht nur noch eine pro Zeitraum durch. Eine Antwort hebt das sofort auf, wenn dieser Repeater sie selbst weitergeben muss.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_requests": {
+    "value": "Anfragen ohne Antwort (0 = aus)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_minutes": {
+    "value": "Danach eine pro (Minuten)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_contacts": {
+    "value": "Deine Kontakte sind die unter \"Verkehr von oder zu immer durchlassen\" gewählten. Gespräche mit ihnen bekommen das größere Budget, und Anfragen von ihnen oder an sie werden nie zurückgehalten. Bei den Logins bleiben nur die von einem Kontakt außerhalb der Login-Prüfung, nicht Logins bei einem Kontakt. Solange RTFM-EV nur einen Teil des Schlüssels kennt, zählt ein Kontakt in all diesen Prüfungen als Unbekannter.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_heading": {
+    "value": "Öffentliche Schlüssel und Gespräche",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_dropped": {
+    "value": "{count} verworfen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_direct": {
+    "value": "davon {count} direkt",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_table": {
+    "value": "Verfolgt {tracked} von höchstens {slots} Gesprächen, {machine} in gleichmäßigem Takt. {evicted} verdrängt, weil die Tabelle voll war.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_sweep": {
+    "value": "Logins bei vielen Nodes: {drops} verworfen, verfolgte Schlüssel: {tracked}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_dead": {
+    "value": "Anfragen, die niemand beantwortet: {drops} verworfen, {held} zurückgehalten, {revived} doch beantwortet",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_clear": {
+    "value": "Gespräche vergessen",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_key": {
+    "value": "Filter: Regel nach öffentlichem Schlüssel",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_flow": {
+    "value": "Filter: Grenze pro Gespräch",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_sweep": {
+    "value": "Filter: Logins bei vielen Nodes",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_dead": {
+    "value": "Filter: Anfrage, die niemand beantwortet",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_advert_clear": {
+    "value": "Gemerkte Adverts vergessen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_reset": {
+    "value": "Filter auf Standard zurücksetzen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_reset_desc": {
+    "value": "Schaltet den Filter aus und leert jede Liste, auch beobachtete Kanäle und Ausnahmen. Deine Wahl bei \"Verkehr von oder zu immer durchlassen\" bleibt. Gilt, nachdem du gespeichert hast. Du kannst es rückgängig machen, aber nach dem Speichern ist der Schlüssel eines privaten Kanals weg.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_reset_name": {
+    "value": "Standardeinstellungen",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_forged": {
+    "value": "Filter: erfundene Hops",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_air": {
+    "value": "Filter: Sendezeitsperre",
     "_ai": true
   },
   "settings_host_repeater_reason_filter_unscoped": {
@@ -39275,7 +40019,7 @@
     "_ai": true
   },
   "settings_chat_list_column_chats_hint": {
-    "value": "Die Spalte ist sichtbar, solange ein Chat offen ist. Andere Seiten bekommen die volle Breite.",
+    "value": "Die Spalte ist sichtbar, solange ein Chat offen ist. Andere Seiten bekommen die volle Breite. Bei einem offenen Chat blendet Chats in der Seitenleiste die Spalte aus und wieder ein.",
     "_ai": true
   },
   "settings_chat_list_sidebar_hint": {
@@ -39308,6 +40052,18 @@
   },
   "nav_rail_finder_running": {
     "value": "{name}, Kanalfinder läuft",
+    "_ai": true
+  },
+  "settings_list_rail_label": {
+    "value": "Sprungleiste",
+    "_ai": true
+  },
+  "settings_list_rail_switch": {
+    "value": "Sprungleiste neben langen Listen anzeigen",
+    "_ai": true
+  },
+  "settings_list_rail_hint": {
+    "value": "Striche neben der Liste der Kontaktübersicht, die dich zu einem Datum, einem Namen oder einer anderen Gruppe der aktuellen Sortierung bringen. Braucht einen Bildschirm ab 1024 px und eine Maus oder ein Touchpad. Wird in diesem Browser gespeichert.",
     "_ai": true
   },
   "settings_collapsed_sidebar_label": {
@@ -40538,6 +41294,45 @@
     "value": "Blockiert ({count})",
     "_ai": true
   },
+  "list_rail_nav": {
+    "value": "In der Liste springen",
+    "_ai": true
+  },
+  "list_rail_range": {
+    "value": "{from} bis {to}",
+    "_ai": true
+  },
+  "contacts_rail_count": {
+    "plural": {
+      "one": "{count} Kontakt",
+      "other": "{count} Kontakte"
+    },
+    "_ai": true
+  },
+  "contacts_rail_ahead": {
+    "value": "Uhr geht vor",
+    "_ai": true
+  },
+  "contacts_rail_today": {
+    "value": "Heute",
+    "_ai": true
+  },
+  "contacts_rail_yesterday": {
+    "value": "Gestern",
+    "_ai": true
+  },
+  "contacts_rail_days": {
+    "value": "Letzte {count} Tage",
+    "_ai": true
+  },
+  "contacts_rail_hops_range": {
+    "value": "{from} bis {to} Hops",
+    "_ai": true
+  },
+  "contacts_rail_hops_more": {
+    "value": "{from} Hops oder mehr",
+    "_ai": true
+  },
   "contacts_page_col_blocked_by": {
     "value": "Blockiert über",
     "_ai": true
@@ -41670,12 +42465,20 @@
     "value": "Und mindestens",
     "_ai": true
   },
+  "event_source_own_firmware": {
+    "value": "Firmware des verbundenen Funkgeräts",
+    "_ai": true
+  },
+  "event_source_own_firmware_hint": {
+    "value": "Eine neue Firmware-Version auf dem Funkgerät, mit dem diese App verbunden ist. Schalte es ein, bevor du flashst.",
+    "_ai": true
+  },
   "event_source_firmware": {
-    "value": "Firmware-Änderungen",
+    "value": "Firmware von Repeatern",
     "_ai": true
   },
   "event_source_firmware_hint": {
-    "value": "Eine neue Version auf deinem eigenen Funkgerät oder auf einem Repeater, dessen Dashboard du ausgelesen hast.",
+    "value": "Eine neue Version auf einem Repeater, dessen Dashboard du ausgelesen hast.",
     "_ai": true
   },
   "event_source_radio_settings": {
@@ -41890,6 +42693,54 @@
   },
   "event_note_less": {
     "value": "Weniger anzeigen",
+    "_ai": true
+  },
+  "event_origin": {
+    "value": "Hinzugefügt von",
+    "_ai": true
+  },
+  "event_origin_manual": {
+    "value": "Dir",
+    "_ai": true
+  },
+  "event_origin_import": {
+    "value": "Aus einer Datei",
+    "_ai": true
+  },
+  "event_origin_import_all": {
+    "value": "Alles aus Dateien",
+    "_ai": true
+  },
+  "event_origin_auto": {
+    "value": "Von der App",
+    "_ai": true
+  },
+  "event_origin_auto_all": {
+    "value": "Alle diese Quellen",
+    "_ai": true
+  },
+  "event_origin_spam_site": {
+    "value": "Spam-Website",
+    "_ai": true
+  },
+  "event_origin_count": null,
+  "event_import_badge": {
+    "value": "Importiert",
+    "_ai": true
+  },
+  "event_import_remove": {
+    "value": "Diesen Import entfernen",
+    "_ai": true
+  },
+  "event_import_remove_title": {
+    "value": "Diesen Import entfernen?",
+    "_ai": true
+  },
+  "event_import_remove_confirm": {
+    "plural": {
+      "one": "Das Ereignis aus dem Import vom {when} entfernen, auch wenn du es bearbeitet oder ausgeblendet hast? Du kannst die Datei erneut importieren.",
+      "other": "Alle {count} Ereignisse aus dem Import vom {when} entfernen, auch bearbeitete und ausgeblendete? Du kannst die Datei erneut importieren."
+    },
     "_ai": true
   },
   "event_order": {
@@ -42523,7 +43374,7 @@
     "_ai": true
   },
   "theme_editor_cvd": {
-    "value": "Der Farbenblindmodus ist an. Er geht vor den Statusfarben eines Themas, Änderungen daran siehst du hier nicht.",
+    "value": "Der Farbenblindmodus ist an. Er geht vor den Status-, Diagramm-, Paket- und Knotenfarben eines Themas, Änderungen daran siehst du hier nicht in der App. In den Beispielen schon.",
     "_ai": true
   },
   "theme_editor_contrast_low": {
@@ -42568,6 +43419,41 @@
       "one": "Durch deine Farben ist ein Farbpaar schwer lesbar. Siehe Kontrast.",
       "other": "Durch deine Farben sind {count} Farbpaare schwer lesbar. Siehe Kontrast."
     },
+    "_ai": true
+  },
+  "theme_editor_alike_count": {
+    "plural": {
+      "one": "Durch deine Farben ist ein Paar Diagramm-, Paket- oder Knotenfarben schwer zu unterscheiden.",
+      "other": "Durch deine Farben sind {count} Paare Diagramm-, Paket- oder Knotenfarben schwer zu unterscheiden."
+    },
+    "_ai": true
+  },
+  "theme_editor_alike": {
+    "value": "{a} und {b} sind schwer zu unterscheiden.",
+    "_ai": true
+  },
+  "theme_editor_alike_cvd": {
+    "value": "{a} und {b} sind für farbenblinde Menschen schwer zu unterscheiden.",
+    "_ai": true
+  },
+  "theme_editor_alike_hint": {
+    "value": "Die ähnlichsten stehen oben. In Diagrammen und Listen steht der Name immer bei der Farbe, es liest sich dadurch nur langsamer.",
+    "_ai": true
+  },
+  "theme_editor_example": {
+    "value": "{group}: ein Beispiel",
+    "_ai": true
+  },
+  "theme_editor_charts_hint": {
+    "value": "Die Linien und Balken eines Diagramms, der Reihe nach. Eine Farbe, die du nicht setzt, folgt in den meisten Diagrammen den Kategorien; manche haben eine andere Reihenfolge. Farben mit einer Bedeutung, etwa Fehler, kommen aus Status oder Kategorien.",
+    "_ai": true
+  },
+  "theme_editor_packets_hint": {
+    "value": "Pakettypen in Diagrammen und Listen, die Lichter der Klanglandschaft und Pakete, die sich über die Knotenkarte oder im Mesh Visualizer bewegen.",
+    "_ai": true
+  },
+  "theme_editor_nodes_hint": {
+    "value": "Der Ring eines Knotens auf der Karte und in der Legende. Eine Farbe, die auf der Karte selbst gewählt wurde, geht vor. Dein eigenes Funkgerät ist auf der kleinen Karte mit den Nachbarn eines Repeaters.",
     "_ai": true
   },
   "theme_editor_save": {
@@ -42615,7 +43501,7 @@
     "_ai": true
   },
   "theme_file_not_a_theme": {
-    "value": "Das ist keine Themendatei.",
+    "value": "Das ist kein Thema.",
     "_ai": true
   },
   "theme_file_newer": {
@@ -42632,6 +43518,158 @@
   },
   "theme_file_base": {
     "value": "Dieses Thema beruht auf einem Thema, das diese Version der App nicht kennt. Es beruht jetzt auf {names} und kann anders aussehen.",
+    "_ai": true
+  },
+  "theme_import": {
+    "value": "Importieren",
+    "_ai": true
+  },
+  "theme_import_title": {
+    "value": "Ein Thema importieren",
+    "_ai": true
+  },
+  "theme_import_description": {
+    "value": "Einen Textcode einfügen, eine Datei öffnen oder einen QR-Code scannen. Du siehst das Thema zuerst: Nichts wird gespeichert oder geändert, bevor du es sagst.",
+    "_ai": true
+  },
+  "theme_import_code": {
+    "value": "Textcode",
+    "_ai": true
+  },
+  "theme_import_bad_code": {
+    "value": "Der Code ist beschädigt oder unvollständig. Kopiere ihn ganz, von {prefix} bis zum Ende.",
+    "_ai": true
+  },
+  "theme_import_unverified": {
+    "value": "Name, Autor und Beschreibung stammen vom Absender. Die App kann sie nicht prüfen.",
+    "_ai": true
+  },
+  "theme_import_author": {
+    "value": "Autor (nicht geprüft): {author}",
+    "_ai": true
+  },
+  "theme_import_no_author": {
+    "value": "Kein Autor angegeben",
+    "_ai": true
+  },
+  "theme_import_colors": {
+    "plural": {
+      "one": "{count} eigene Farbe, beruht auf {base}",
+      "other": "{count} eigene Farben, beruht auf {base}"
+    },
+    "_ai": true
+  },
+  "theme_import_sets": {
+    "value": "Ändert auch: {names}.",
+    "_ai": true
+  },
+  "theme_import_weak": {
+    "plural": {
+      "one": "Ein Farbpaar ist schlecht lesbar:",
+      "other": "{count} Farbpaare sind schlecht lesbar. Die wichtigsten:"
+    },
+    "_ai": true
+  },
+  "theme_import_alike": {
+    "plural": {
+      "one": "Ein Paar Diagramm-, Paket- oder Knotenfarben ist schwer zu unterscheiden:",
+      "other": "{count} Paare Diagramm-, Paket- oder Knotenfarben sind schwer zu unterscheiden. Die ähnlichsten:"
+    },
+    "_ai": true
+  },
+  "theme_import_fine": {
+    "value": "Die Farben sind so gut lesbar wie im eingebauten Thema oder besser.",
+    "_ai": true
+  },
+  "theme_import_try": {
+    "value": "Ausprobieren",
+    "_ai": true
+  },
+  "theme_import_edit": {
+    "value": "Im Editor öffnen",
+    "_ai": true
+  },
+  "theme_import_other": {
+    "value": "Anderes wählen",
+    "_ai": true
+  },
+  "theme_trial_title": {
+    "value": "Dieses Thema behalten?",
+    "_ai": true
+  },
+  "theme_trial_seconds": {
+    "plural": {
+      "one": "Du probierst \"{name}\" aus. Es verschwindet von selbst in {count} Sekunde.",
+      "other": "Du probierst \"{name}\" aus. Es verschwindet von selbst in {count} Sekunden."
+    },
+    "_ai": true
+  },
+  "theme_trial_shared": {
+    "value": "Wenn du es behältst, bekommt es auch jeder Browser, der dem gemeinsamen Thema folgt.",
+    "_ai": true
+  },
+  "theme_trial_storing": {
+    "value": "\"{name}\" wird gespeichert.",
+    "_ai": true
+  },
+  "theme_trial_keep": {
+    "value": "Behalten",
+    "_ai": true
+  },
+  "theme_trial_back": {
+    "value": "Zurück",
+    "_ai": true
+  },
+  "theme_trial_missed": {
+    "value": "\"{name}\" wurde nicht behalten. Du hast wieder dein voriges Thema.",
+    "_ai": true
+  },
+  "theme_trial_again": {
+    "value": "Noch einmal",
+    "_ai": true
+  },
+  "theme_trial_stored": {
+    "value": "\"{name}\" steht in deiner Liste, wird aber nicht verwendet.",
+    "_ai": true
+  },
+  "theme_share": {
+    "value": "{name} teilen",
+    "_ai": true
+  },
+  "theme_share_title": {
+    "value": "\"{name}\" teilen",
+    "_ai": true
+  },
+  "theme_share_description": {
+    "value": "Gib die Datei, den Code oder den QR-Code jemandem, der diese App benutzt; dort wird es mit Importieren geöffnet. Enthalten ist nur das Thema mit Name, Autor und Beschreibung. Die App sendet es nirgendwohin.",
+    "_ai": true
+  },
+  "theme_share_file": {
+    "value": "Als Datei speichern",
+    "_ai": true
+  },
+  "theme_share_copy": {
+    "value": "Code kopieren",
+    "_ai": true
+  },
+  "theme_share_copy_failed": {
+    "value": "Code konnte nicht kopiert werden",
+    "_ai": true
+  },
+  "theme_share_copied": {
+    "value": "Code kopiert",
+    "_ai": true
+  },
+  "theme_share_qr_alt": {
+    "value": "QR-Code des Themas \"{name}\"",
+    "_ai": true
+  },
+  "theme_share_no_qr": {
+    "value": "Dieses Thema ist zu groß für einen QR-Code, den ein Handy vom Bildschirm lesen kann. Nimm die Datei oder den Code.",
+    "_ai": true
+  },
+  "theme_share_no_code": {
+    "value": "Dieser Browser kann keinen Textcode erstellen. Speichere das Thema als Datei.",
     "_ai": true
   },
   "theme_file_left_out": {
@@ -42781,7 +43819,19 @@
     "_ai": true
   },
   "theme_group_categories": {
-    "value": "Diagramme und Kategorien",
+    "value": "Kategorien",
+    "_ai": true
+  },
+  "theme_group_charts": {
+    "value": "Diagramme",
+    "_ai": true
+  },
+  "theme_group_packets": {
+    "value": "Pakettypen",
+    "_ai": true
+  },
+  "theme_group_nodes": {
+    "value": "Knotentypen",
     "_ai": true
   },
   "theme_color_background": {
@@ -42994,8 +44044,230 @@
     "value": "CRT-Leuchten",
     "_ai": true
   },
+  "theme_color_chart": {
+    "value": "Diagrammfarbe {number}",
+    "_ai": true
+  },
   "theme_editor_tab_general": {
     "value": "Thema",
+    "_ai": true
+  },
+  "event_impact_open": {
+    "value": "Vorher und nachher vergleichen",
+    "_ai": true
+  },
+  "event_impact_action": {
+    "value": "Vorher und nachher vergleichen: {title}",
+    "_ai": true
+  },
+  "event_impact_title": {
+    "value": "Vorher und nachher",
+    "_ai": true
+  },
+  "event_impact_caveat": {
+    "value": "Das zeigt einen Unterschied, keine Ursache. Gleichzeitig ändert sich anderes: Wetter, Verkehr, andere Geräte und andere Ereignisse.",
+    "_ai": true
+  },
+  "event_impact_window": {
+    "value": "Zeitfenster auf jeder Seite",
+    "_ai": true
+  },
+  "event_impact_window_1": {
+    "value": "1 Tag",
+    "_ai": true
+  },
+  "event_impact_window_3": {
+    "value": "3 Tage",
+    "_ai": true
+  },
+  "event_impact_window_7": {
+    "value": "7 Tage",
+    "_ai": true
+  },
+  "event_impact_metrics": {
+    "value": "Was vergleichen",
+    "_ai": true
+  },
+  "event_impact_pick": {
+    "value": "Einen Wert zum Vergleichen ankreuzen.",
+    "_ai": true
+  },
+  "event_impact_none_stored": {
+    "value": "Zum Gegenstand dieses Ereignisses ist in diesen Zeitfenstern nichts gespeichert.",
+    "_ai": true
+  },
+  "event_impact_before": {
+    "value": "Vorher",
+    "_ai": true
+  },
+  "event_impact_during": {
+    "value": "Während des Ereignisses",
+    "_ai": true
+  },
+  "event_impact_after": {
+    "value": "Nachher",
+    "_ai": true
+  },
+  "event_impact_no_data": {
+    "value": "Keine Daten",
+    "_ai": true
+  },
+  "event_impact_length": {
+    "value": "{length} lang",
+    "_ai": true
+  },
+  "event_impact_length_days": {
+    "value": "{count} T",
+    "_ai": true
+  },
+  "event_impact_length_hours": {
+    "value": "{count} Std.",
+    "_ai": true
+  },
+  "event_impact_median": null,
+  "event_impact_middle": {
+    "value": "Mittlere Hälfte",
+    "_ai": true
+  },
+  "event_impact_range": {
+    "value": "{low} bis {high}",
+    "_ai": true
+  },
+  "event_impact_points_hour": {
+    "value": "Stunden",
+    "_ai": true
+  },
+  "event_impact_points_reading": {
+    "value": "Messwerte",
+    "_ai": true
+  },
+  "event_impact_points_rate": {
+    "value": "Intervalle",
+    "_ai": true
+  },
+  "event_impact_difference": {
+    "value": "Nachher minus vorher (Mediane)",
+    "_ai": true
+  },
+  "event_impact_running": {
+    "value": "Kein Vergleich: Das Ereignis läuft noch, es gibt noch kein Nachher.",
+    "_ai": true
+  },
+  "event_impact_not_over": {
+    "value": "Kein Vergleich: Das Ereignis ist noch nicht vorbei.",
+    "_ai": true
+  },
+  "event_impact_no_window": {
+    "value": "Kein Vergleich: Auf einer Seite ist weniger als eine Stunde vergangen und noch aufbewahrt.",
+    "_ai": true
+  },
+  "event_impact_too_few": {
+    "value": "Kein Vergleich: zu wenige Punkte. Jede Seite braucht mindestens {count}.",
+    "_ai": true
+  },
+  "event_impact_cut_future": {
+    "value": "Gekürzt: Das Fenster danach würde in die Zukunft reichen.",
+    "_ai": true
+  },
+  "event_impact_cut_retention": {
+    "value": "Gekürzt: Ein Teil des Zeitfensters ist älter als das, was aufbewahrt wird.",
+    "_ai": true
+  },
+  "event_impact_part_day": {
+    "value": "Weniger als ein ganzer Tag: Die beiden Seiten umfassen verschiedene Tageszeiten.",
+    "_ai": true
+  },
+  "event_impact_how_hour": {
+    "value": "Ein Punkt ist eine Stunde. Stunden, von denen die App kein vollständiges Bild hat, fallen weg und zählen nicht als null.",
+    "_ai": true
+  },
+  "event_impact_how_reading": {
+    "value": "Ein Punkt ist ein gespeicherter Messwert.",
+    "_ai": true
+  },
+  "event_impact_how_rate": {
+    "value": "Ein Punkt ist die Rate zwischen zwei gespeicherten Zählerständen. Neustarts fallen weg.",
+    "_ai": true
+  },
+  "event_impact_graph": {
+    "value": "{name}: vorher und nachher",
+    "_ai": true
+  },
+  "event_impact_radios": {
+    "value": "Die beiden Seiten stammen von verschiedenen Funkgeräten.",
+    "_ai": true
+  },
+  "event_impact_others": {
+    "value": "Andere Ereignisse in diesen Zeitfenstern",
+    "_ai": true
+  },
+  "event_impact_others_none": {
+    "value": "In diesen Zeitfenstern ist kein anderes Ereignis erfasst. Das heißt nicht, dass sich sonst nichts geändert hat.",
+    "_ai": true
+  },
+  "event_impact_others_more": {
+    "value": "{count} weitere nicht angezeigt.",
+    "_ai": true
+  },
+  "event_impact_metric_packets": {
+    "value": "Pakete pro Stunde (ein erneut gehörtes Paket zählt einmal)",
+    "_ai": true
+  },
+  "event_impact_metric_noise_floor": {
+    "value": "Grundrauschen",
+    "_ai": true
+  },
+  "event_impact_metric_tx_airtime": {
+    "value": "TX-Sendezeit (Anteil der Zeit)",
+    "_ai": true
+  },
+  "event_impact_metric_rx_airtime": {
+    "value": "RX-Sendezeit (Anteil der Zeit)",
+    "_ai": true
+  },
+  "event_impact_metric_rx_errors": {
+    "value": "Empfangsfehler pro Stunde",
+    "_ai": true
+  },
+  "event_impact_metric_battery": {
+    "value": "Akku",
+    "_ai": true
+  },
+  "event_impact_metric_messages": {
+    "value": "Empfangene Nachrichten pro Stunde",
+    "_ai": true
+  },
+  "event_impact_metric_snr": {
+    "value": "SNR direkt gehörter Adverts",
+    "_ai": true
+  },
+  "event_impact_metric_per_hour": {
+    "value": "{name} pro Stunde",
+    "_ai": true
+  },
+  "event_impact_metric_full_events": {
+    "value": "Warteschlange voll",
+    "_ai": true
+  },
+  "event_impact_metric_room_posted": {
+    "value": "Veröffentlichte Room-Nachrichten",
+    "_ai": true
+  },
+  "event_impact_metric_room_post_pushes": {
+    "value": "Zugestellte Room-Nachrichten",
+    "_ai": true
+  },
+  "event_impact_from_repeater_telemetry": {
+    "value": "{name} (Telemetrie)",
+    "_ai": true
+  },
+  "event_impact_from_contact_telemetry": {
+    "value": "{name} (Sensoren)",
+    "_ai": true
+  },
+  "event_impact_from_snmp": null,
+  "event_impact_percentage_points": {
+    "value": "{value} Prozentpunkte",
     "_ai": true
   }
 }

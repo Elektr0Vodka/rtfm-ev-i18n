@@ -488,6 +488,14 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
+  "nav_chats_hide_list": {
+    "value": "Chatlijst verbergen",
+    "_ai": true
+  },
+  "nav_chats_show_list": {
+    "value": "Chatlijst tonen",
+    "_ai": true
+  },
   "nav_expand_sidebar": {
     "value": "Zijbalk uitklappen",
     "_ai": true
@@ -611,6 +619,21 @@
   },
   "nav_contacts_pill_sensors": {
     "value": "Sensoren",
+    "_ai": true
+  },
+  "nav_contacts_pill_blocked": {
+    "value": "Geblokkeerd",
+    "_ai": true
+  },
+  "nav_blocked_manage": {
+    "value": "Beheren in Contactenoverzicht",
+    "_ai": true
+  },
+  "nav_blocked_unmatched": {
+    "plural": {
+      "one": "{count} blokkade zonder contact: zie Contactenoverzicht",
+      "other": "{count} blokkades zonder contact: zie Contactenoverzicht"
+    },
     "_ai": true
   },
   "a11y_contacts_filter": {
@@ -5623,7 +5646,7 @@
     "_ai": true
   },
   "chat_scroll_up_older": {
-    "value": "Scroll omhoog voor oudere berichten",
+    "value": "Scroll omhoog of druk hier voor oudere berichten",
     "_ai": true
   },
   "chat_select_conversation": {
@@ -15174,6 +15197,22 @@
     "value": "Geen gewijzigde velden",
     "_ai": true
   },
+  "repeater_config_history_added": {
+    "value": "Toegevoegd",
+    "_ai": true
+  },
+  "repeater_config_history_removed": {
+    "value": "Verwijderd",
+    "_ai": true
+  },
+  "repeater_config_history_region_under": {
+    "value": "onder {name}",
+    "_ai": true
+  },
+  "repeater_config_history_order_changed": {
+    "value": "Alleen de volgorde is veranderd",
+    "_ai": true
+  },
   "repeater_config_history_show_all": {
     "value": "Alles tonen ({count})",
     "_ai": true
@@ -17818,11 +17857,124 @@
     "value": "Een lijn betekent dat een pakket die hop echt heeft afgelegd. Van wie een korte repeatercode is, kan nog wel een match met je contacten zijn en geen zekerheid. Andere directe pakketten dan de lokale advert van een node, en traces, dragen de route die ze nog moeten afleggen en worden daarom weggelaten.",
     "_ai": true
   },
-  "visualizer_3d_switch": null,
-  "visualizer_3d_switch_title": {
-    "value": "Wissel tussen een platte en een 3D-grafiek",
+  "visualizer_find": {
+    "value": "Zoek een node",
     "_ai": true
   },
+  "visualizer_find_none": {
+    "value": "Niet in deze grafiek",
+    "_ai": true
+  },
+  "visualizer_card_label": null,
+  "visualizer_list_button": {
+    "value": "Lijst",
+    "_ai": true
+  },
+  "visualizer_list_button_title": {
+    "value": "Toon of verberg de nodes van de grafiek als lijst",
+    "_ai": true
+  },
+  "visualizer_list_caption": {
+    "value": "Nodes: {nodes}, verbindingen: {links}. Kies er een om hem in de grafiek te zien.",
+    "_ai": true
+  },
+  "visualizer_list_role": {
+    "value": "Rol",
+    "_ai": true
+  },
+  "visualizer_list_hops": null,
+  "visualizer_list_hops_title": {
+    "value": "Minste hops naar je radio over de verbindingen in de grafiek",
+    "_ai": true
+  },
+  "visualizer_list_neighbours": {
+    "value": "Buren",
+    "_ai": true
+  },
+  "visualizer_list_packets": {
+    "value": "Pakketten",
+    "_ai": true
+  },
+  "visualizer_list_packets_title": {
+    "value": "De pakketten van al zijn verbindingen samen. Een pakket dat binnenkwam en verder ging, telt bij beide verbindingen.",
+    "_ai": true
+  },
+  "visualizer_list_folded": {
+    "value": "ingevouwen bij {name}",
+    "_ai": true
+  },
+  "visualizer_layout_label": {
+    "value": "Indeling",
+    "_ai": true
+  },
+  "visualizer_layout_rings": {
+    "value": "Ringen",
+    "_ai": true
+  },
+  "visualizer_layout_rings_title": {
+    "value": "Je radio in het midden, elke node op de ring van zijn aantal hops. Nodes blijven staan waar ze staan.",
+    "_ai": true
+  },
+  "visualizer_layout_free": {
+    "value": "Vrij",
+    "_ai": true
+  },
+  "visualizer_layout_free_title": {
+    "value": "Nodes duwen elkaar weg en verbindingen trekken ze naar elkaar toe, dus het beeld beweegt als er iets bijkomt of weggaat.",
+    "_ai": true
+  },
+  "visualizer_layout_3d_title": {
+    "value": "De vrije indeling in 3D: sleep om te draaien",
+    "_ai": true
+  },
+  "visualizer_ring": null,
+  "visualizer_ring_loose": {
+    "value": "geen route gezien",
+    "_ai": true
+  },
+  "visualizer_fold_button": {
+    "value": "Companions invouwen",
+    "_ai": true
+  },
+  "visualizer_fold_title": {
+    "value": "Toon companions die aan één repeater hangen als een getal bij die repeater, zoals +5. Tik op de repeater om ze te openen.",
+    "_ai": true
+  },
+  "visualizer_folded_scope": {
+    "plural": {
+      "one": "{count} companion is ingevouwen bij zijn repeater (+1).",
+      "other": "{count} companions zijn ingevouwen bij hun repeater (de + getallen)."
+    },
+    "_ai": true
+  },
+  "visualizer_folded_here": {
+    "plural": {
+      "one": "{count} companion ingevouwen",
+      "other": "{count} companions ingevouwen"
+    },
+    "_ai": true
+  },
+  "visualizer_unfold": {
+    "value": "Toon ze",
+    "_ai": true
+  },
+  "visualizer_fold_again": {
+    "value": "Weer invouwen",
+    "_ai": true
+  },
+  "visualizer_tooltip_folded": {
+    "value": "(ingevouwen)",
+    "_ai": true
+  },
+  "visualizer_arrange_again": {
+    "value": "Opnieuw indelen",
+    "_ai": true
+  },
+  "visualizer_arrange_again_title": {
+    "value": "Vergeet de onthouden plekken op de ringen en deel alle nodes opnieuw in",
+    "_ai": true
+  },
+  "visualizer_3d_switch": null,
   "visualizer_fit_button": {
     "value": "Passend",
     "_ai": true
@@ -18033,13 +18185,8 @@
     "value": "Overig",
     "_ai": true
   },
-  "visualizer_legend_node_node": {
-    "value": "Node",
-    "_ai": true,
-    "_seeded": "2026-10-20"
-  },
-  "visualizer_legend_node_ambiguous": {
-    "value": "Dubbelzinnig",
+  "visualizer_legend_node_unknown": {
+    "value": "Onbekend, of een gok",
     "_ai": true
   },
   "visualizer_tooltip_self_label": {
@@ -18092,6 +18239,259 @@
     "value": "({names})",
     "_ai": true,
     "_seeded": "2026-10-20"
+  },
+  "visualizer_time_hours_ago": {
+    "value": "{h}u geleden",
+    "_ai": true
+  },
+  "visualizer_time_days_ago": {
+    "value": "{d}d geleden",
+    "_ai": true
+  },
+  "visualizer_period_label": {
+    "value": "Periode",
+    "_ai": true
+  },
+  "visualizer_period_live": null,
+  "visualizer_period_1h": {
+    "value": "1 u",
+    "_ai": true
+  },
+  "visualizer_period_24h": {
+    "value": "24 u",
+    "_ai": true
+  },
+  "visualizer_period_7d": null,
+  "visualizer_period_30d": null,
+  "visualizer_period_live_title": {
+    "value": "Teken de pakketten die deze pagina heeft",
+    "_ai": true
+  },
+  "visualizer_period_stored_title": {
+    "value": "Teken elke verbinding die over deze periode is opgeslagen. Nieuwe pakketten lichten daar bovenop op",
+    "_ai": true
+  },
+  "visualizer_period_phrase_1h": {
+    "value": "in het laatste uur",
+    "_ai": true
+  },
+  "visualizer_period_phrase_24h": {
+    "value": "in de laatste 24 uur",
+    "_ai": true
+  },
+  "visualizer_period_phrase_7d": {
+    "value": "in de laatste 7 dagen",
+    "_ai": true
+  },
+  "visualizer_period_phrase_30d": {
+    "value": "in de laatste 30 dagen",
+    "_ai": true
+  },
+  "visualizer_stored_scope": {
+    "value": "Wat {radio} zelf {when} hoorde. Dit is niet de hele mesh.",
+    "_ai": true
+  },
+  "visualizer_stored_loading": {
+    "value": "Opgeslagen verbindingen {when} lezen...",
+    "_ai": true
+  },
+  "visualizer_stored_empty": {
+    "value": "Er zijn {when} geen verbindingen opgeslagen: {radio} hoorde geen pakket dat er een bewijst. Nieuwe verbindingen verschijnen hier zodra ze binnenkomen.",
+    "_ai": true
+  },
+  "visualizer_stored_too_strict": {
+    "plural": {
+      "one": "Geen verbinding is {when} minstens {count} keer gezien.",
+      "other": "Geen verbinding is {when} minstens {count} keer gezien. Verlaag het aantal om meer te zien."
+    },
+    "_ai": true
+  },
+  "visualizer_stored_first": {
+    "value": "De eerste opgeslagen verbinding is van {time}.",
+    "_ai": true
+  },
+  "visualizer_stored_left_out": {
+    "value": "Te veel om te tekenen: de {shown} drukste van {total} nodes zijn te zien, {count} zijn weggelaten.",
+    "_ai": true
+  },
+  "visualizer_stored_failed": {
+    "value": "De verbindingen {when} konden niet worden gelezen. Zo volgt een nieuwe poging.",
+    "_ai": true
+  },
+  "visualizer_stored_stale": {
+    "value": "De laatste verversing mislukte, dus dit kan verouderd zijn.",
+    "_ai": true
+  },
+  "visualizer_stored_no_radio": {
+    "value": "De opgeslagen verbindingen kunnen worden getekend zodra je radio verbonden is geweest: tot dan weet deze pagina niet welke node dat is.",
+    "_ai": true
+  },
+  "visualizer_playback_button": {
+    "value": "Terugspelen",
+    "_ai": true
+  },
+  "visualizer_playback_button_title": {
+    "value": "Speel de opgeslagen pakketten van de laatste uren af. Na het sluiten komt deze periode terug",
+    "_ai": true
+  },
+  "visualizer_playback_label": {
+    "value": "Terugspelen",
+    "_ai": true
+  },
+  "visualizer_playback_close": {
+    "value": "Terugspelen sluiten",
+    "_ai": true
+  },
+  "visualizer_playback_scope": {
+    "value": "Terugspelen van wat {radio} zelf hoorde van {from} tot {to}. Dit is niet de hele mesh.",
+    "_ai": true
+  },
+  "visualizer_playback_hours": {
+    "value": "Hoe ver terug",
+    "_ai": true
+  },
+  "visualizer_playback_hours_value": {
+    "value": "{n} u",
+    "_ai": true
+  },
+  "visualizer_playback_speed_seconds": {
+    "plural": {
+      "one": "{count} seconde van toen in elke seconde",
+      "other": "{count} seconden van toen in elke seconde"
+    },
+    "_ai": true
+  },
+  "visualizer_playback_speed_minutes": {
+    "plural": {
+      "one": "{count} minuut van toen in elke seconde",
+      "other": "{count} minuten van toen in elke seconde"
+    },
+    "_ai": true
+  },
+  "visualizer_playback_lines": {
+    "plural": {
+      "one": "Lijnen: pakketten van de {count} minuut voor dit moment.",
+      "other": "Lijnen: pakketten van de {count} minuten voor dit moment."
+    },
+    "_ai": true
+  },
+  "visualizer_playback_lines_start": {
+    "value": "Lijnen: pakketten sinds {time}, het begin van dit terugspelen.",
+    "_ai": true
+  },
+  "visualizer_playback_lines_gap": {
+    "value": "Lijnen: pakketten sinds {time}. Daarvoor is niets vastgelegd.",
+    "_ai": true
+  },
+  "visualizer_playback_gap": {
+    "value": "De app luisterde niet van {from} tot {to}.",
+    "_ai": true
+  },
+  "visualizer_playback_gap_unsure": {
+    "value": "Van {from} tot {to} is niets vastgelegd: de app luisterde niet, of er was niets te horen.",
+    "_ai": true
+  },
+  "visualizer_playback_no_picture": {
+    "value": "Geen beeld van dit moment: er is niets vastgelegd.",
+    "_ai": true
+  },
+  "visualizer_playback_legend_gap": {
+    "value": "luisterde niet",
+    "_ai": true
+  },
+  "visualizer_playback_legend_gap_unsure": {
+    "value": "niets vastgelegd",
+    "_ai": true
+  },
+  "visualizer_playback_stored_from": {
+    "value": "Opgeslagen vanaf {time}",
+    "_ai": true
+  },
+  "visualizer_playback_events": {
+    "value": "Gebeurtenissen in deze tijd",
+    "_ai": true
+  },
+  "visualizer_playback_loading": {
+    "value": "Opgeslagen pakketten lezen...",
+    "_ai": true
+  },
+  "visualizer_playback_failed": {
+    "value": "De opgeslagen pakketten konden niet worden gelezen.",
+    "_ai": true
+  },
+  "visualizer_playback_retry": {
+    "value": "Opnieuw proberen",
+    "_ai": true
+  },
+  "visualizer_playback_empty": {
+    "value": "Er zijn nog geen opgeslagen pakketten om terug te spelen. Ze worden bewaard vanaf het moment dat je radio ze hoort.",
+    "_ai": true
+  },
+  "visualizer_min_seen_label": {
+    "value": "Minstens gezien",
+    "_ai": true
+  },
+  "visualizer_min_seen_value": {
+    "plural": {
+      "one": "{count} keer",
+      "other": "{count} keer"
+    },
+    "_ai": true
+  },
+  "visualizer_min_seen_title": {
+    "value": "Verberg verbindingen die in deze periode door minder pakketten zijn gebruikt",
+    "_ai": true
+  },
+  "visualizer_lines_legend": {
+    "value": "Wat de lijnen betekenen",
+    "_ai": true
+  },
+  "visualizer_legend_packets": {
+    "value": "pakketten",
+    "_ai": true
+  },
+  "visualizer_legend_fresh": {
+    "value": "gehoord in de laatste {time}",
+    "_ai": true
+  },
+  "visualizer_legend_old": {
+    "value": "langer geleden",
+    "_ai": true
+  },
+  "visualizer_legend_guess": {
+    "value": "een gok",
+    "_ai": true
+  },
+  "visualizer_legend_guess_title": {
+    "value": "De verbinding is gebruikt, maar kan bij een andere node eindigen dan getekend: een repeatercode erin past bij meerdere nodes, of alleen bij een node die niet doorstuurt.",
+    "_ai": true
+  },
+  "visualizer_age_minutes": null,
+  "visualizer_age_hours": {
+    "value": "{n} uur",
+    "_ai": true
+  },
+  "visualizer_age_days": {
+    "value": "{n} dagen",
+    "_ai": true
+  },
+  "visualizer_controls_clear_reset_stored_title": {
+    "value": "Alleen voor Live: een opgeslagen periode komt uit het verbindingslogboek, dat hiermee niet wordt geleegd",
+    "_ai": true
+  },
+  "visualizer_tooltip_count": {
+    "plural": {
+      "one": "{count} pakket",
+      "other": "{count} pakketten"
+    },
+    "_ai": true
+  },
+  "visualizer_tooltip_count_guess": {
+    "plural": {
+      "one": "{count} pakket, een gok",
+      "other": "{count} pakketten, een gok"
+    },
+    "_ai": true
   },
   "visualizer_3d_aria_label": {
     "value": "Grafiek van de nodes die je radio hoorde en de verbindingen die hun pakketten aflegden",
@@ -22905,6 +23305,10 @@
     "value": "Back-up downloaden",
     "_ai": true
   },
+  "settings_db_backup_download_failed": {
+    "value": "Downloaden mislukt",
+    "_ai": true
+  },
   "settings_db_upstream_export_download": {
     "value": "Downloaden voor originele Remote Terminal",
     "_ai": true
@@ -23623,7 +24027,7 @@
     "_ai": true
   },
   "settings_host_repeater_rearm_desc": {
-    "value": "Als de radio de verbinding verliest terwijl gewapend, automatisch opnieuw wapenen zodra hij weer verbindt en alle controles slagen. Uit: ontwapend blijven tot je opnieuw wapent.",
+    "value": "Als de radio de verbinding verliest terwijl gewapend, automatisch opnieuw wapenen zodra dezelfde radio weer verbindt met dezelfde radio-instellingen en alle controles slagen. Uit: ontwapend blijven tot je opnieuw wapent.",
     "_ai": true
   },
   "settings_host_repeater_timing_heading": {
@@ -23905,7 +24309,7 @@
     "_ai": true
   },
   "settings_host_repeater_filter_desc": {
-    "value": "Port van het DMC-repeater-RF-pakketfilter. Geldt alleen voor floods; directe pakketten worden nooit gefilterd.",
+    "value": "Port van het DMC-repeater-RF-pakketfilter. Het kijkt naar floods. Directe pakketten gaan door, tenzij een regel op publieke sleutel of \"Ook directe pakketten controleren\" hieronder anders zegt.",
     "_ai": true
   },
   "settings_host_repeater_filter_enabled": {
@@ -23917,7 +24321,7 @@
     "_ai": true
   },
   "settings_host_repeater_acl_bypass_desc": {
-    "value": "Vervangt de DMC ACL-client-uitzondering, vergeleken op de 1-byte hash.",
+    "value": "Vervangt de DMC ACL-client-uitzondering, vergeleken op de 1-byte hash. Een regel op publieke sleutel geldt ook voor hen.",
     "_ai": true
   },
   "settings_host_repeater_acl_off": {
@@ -23987,7 +24391,7 @@
     "_ai": true
   },
   "settings_host_repeater_channels_desc": {
-    "value": "Een naam blokkeert alleen dat kanaal: het pakket moet bij de sleutel passen. Een hash-byte blokkeert elk kanaal met dezelfde byte, ongeveer 1 op 256.",
+    "value": "Een naam blokkeert alleen dat kanaal: het pakket moet bij de sleutel passen. Een hash-byte, of een naam alleen op de hash-byte, blokkeert elk kanaal met dezelfde byte, ongeveer 1 op 256.",
     "_ai": true
   },
   "settings_host_repeater_channel_name_placeholder": {
@@ -24404,7 +24808,7 @@
     "_ai": true
   },
   "settings_host_repeater_blocker_identity_unknown": {
-    "value": "radio-identiteit onbekend",
+    "value": "de radio heeft nog niet laten weten welke het is",
     "_ai": true
   },
   "settings_host_repeater_blocker_sub_band_below_minimum": {
@@ -24425,6 +24829,10 @@
   },
   "settings_host_repeater_rearm_pending": {
     "value": "Wapent automatisch opnieuw zodra de radio weer verbindt.",
+    "_ai": true
+  },
+  "settings_host_repeater_rearm_cancel": {
+    "value": "Opnieuw wapenen annuleren",
     "_ai": true
   },
   "settings_host_repeater_disarm_user": {
@@ -26548,6 +26956,323 @@
   },
   "settings_host_repeater_reason_filter_loop": {
     "value": "Filter: loop in het pad",
+    "_ai": true
+  },
+  "settings_host_repeater_channel_name_hash_only": {
+    "value": "alleen op de hash-byte",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_heading": {
+    "value": "Verzonnen hops",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_desc": {
+    "value": "Sommige spam zet hops uit één vaste lijst voor het pad, zodat het doorgegeven lijkt. Een kanaalbericht of kanaaldata wordt gedropt als de eerste hops allemaal op deze lijst staan, in willekeurige volgorde. Een lege lijst dropt niets.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_fill": {
+    "value": "De {count} bekende hashes invullen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_real": {
+    "value": "De bekende hashes komen uit de documentatie van de DMC-firmware, voor de spam op het Nederlandse mesh. Ze horen bij echte repeaters die niets met de spam te maken hebben. Blokkeer die repeaters niet en zet ze niet bij de geblokkeerde padprefixen. Een gewoon bericht dat echt begint bij repeaters op de lijst, na elkaar, wordt ook gedropt: probeer de lijst eerst in dry-run, en haal hashes weg waarmee routes bij jou in de buurt beginnen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_count": {
+    "value": "{count} van {max} op de lijst. Kies een hash om die te verwijderen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_clear": {
+    "value": "Lijst leegmaken",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_remove": {
+    "value": "{hash} verwijderen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_placeholder": {
+    "value": "Hashes, bijv. 011E, 01C8",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_bad": {
+    "value": "Gebruik 4 of 6 hex-tekens per hash, in totaal hooguit {max} hashes.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_run": {
+    "value": "Hops die op de lijst moeten staan",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_run_desc": {
+    "value": "Geteld vanaf het begin van het pad: 2-8, standaard 3.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_heading": {
+    "value": "Zendtijd per buur",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_gate": {
+    "value": "Zendtijdpoort",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_gate_desc": {
+    "value": "Stuur geen kanaalverkeer en adverts meer door van een buur die in het afgelopen uur de limiet heeft bereikt. Directe berichten, logins en kanalen op een actieve whitelist gaan nog door. Ook een drukke repeater op een goede plek haalt de limiet: bekijk eerst een paar dagen de zendtijd per buur in de statistieken.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_limit": {
+    "value": "Limiet per buur (% van een uur)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_limit_desc": {
+    "value": "1-100, of 0 voor de wettelijke limiet van je frequentie. Buiten 863-870 MHz is die er niet, en doet de poort niets tot je er een instelt.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_limit_auto": {
+    "value": "wettelijke limiet",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_air_vs_budget": {
+    "value": "Dit kijkt naar wat één buur zendt. Het zendtijdbudget hoger op deze pagina staat daar los van: dat begrenst wat deze repeater zelf zendt.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_gate_on": {
+    "value": "Poort aan, limiet {limit}, {drops} gedropt",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_gate_off": {
+    "value": "Poort uit, limiet {limit}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_no_limit": {
+    "value": "geen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_inactive": {
+    "value": "De poort dropt niets: deze frequentie heeft geen wettelijke limiet. Stel er een in.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_over": {
+    "value": "op de limiet",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_none": {
+    "value": "Nog geen buren gehoord",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_desc": {
+    "value": "Aandeel van het afgelopen uur, op de eerste 2 bytes van de repeater die de flood uitzond. Dit is een aanwijzing, geen bewijs. Begint leeg na een herstart.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_air_clear": {
+    "value": "Zendtijd per buur wissen",
+    "_ai": true
+  },
+  "settings_host_repeater_hop_names": {
+    "value": "Namen tonen",
+    "_ai": true
+  },
+  "settings_host_repeater_hop_names_desc": {
+    "value": "Uit de repeaters in je contacten. Een hash is alleen het begin van een sleutel: past er meer dan één repeater, dan blijft de hash voor de namen staan.",
+    "_ai": true
+  },
+  "settings_host_repeater_hop_names_none": {
+    "value": "Geen van deze hashes past bij een repeater met een naam in je contacten.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_heading": {
+    "value": "Regels op publieke sleutel",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_desc": {
+    "value": "Blokkeer één node, of rem die af, op de publieke sleutel. Dit werkt voor floods en directe pakketten, en ook als de node een contact van je is. De node hoeft niet in je contacten te staan.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_limits": {
+    "value": "Een regel werkt op adverts en logins, de pakketten met de hele sleutel van de afzender.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_unknown": {
+    "value": "niet in je contacten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_every": {
+    "value": "één per {secs} s",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_remove": {
+    "value": "Regel voor {key} verwijderen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_placeholder": {
+    "value": "Publieke sleutel, of het begin",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_key_hint": {
+    "value": "8 tot 16 hexcijfers; van een hele sleutel worden de eerste 16 gebruikt. Seconden 0 blokkeert; bij 1-65535 gaat er één pakket per zoveel seconden door. Passen er meer regels, dan telt de langste. Maximaal {max} regels.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_heading": {
+    "value": "Controles per gesprek",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_try": {
+    "value": "Probeer deze controles eerst in dry-run: ze kunnen ook gewoon verkeer droppen. Nodes worden uit elkaar gehouden op de eerste byte van hun sleutel, behalve de afzender van een login, dus verschillende nodes kunnen samen één budget of wachttijd delen.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow": {
+    "value": "Limiet per gesprek",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_desc": {
+    "value": "Geef elk gesprek een eigen pakketbudget, vóór de limieten die iedereen deelt. Twee nodes die elkaar blijven bevragen raken door hun budget heen, en de rest van de mesh houdt zijn deel. Een gesprek met pakketten in een vast ritme krijgt zijn budget half zo snel terug.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_req": {
+    "value": "Verzoeken en antwoorden",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_conv": {
+    "value": "Directe berichten en paden",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_group": {
+    "value": "Kanaalberichten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_anon": null,
+  "settings_host_repeater_filter_flow_burst": {
+    "value": "Achter elkaar",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_secs": {
+    "value": "Aanvullen (s)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_budget": {
+    "value": "{burst} achter elkaar, aanvullen {secs} s",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_classes_desc": {
+    "value": "Achter elkaar: hoeveel pakketten een gesprek direct na elkaar mag sturen (0 = geen limiet). Aanvullen: seconden tot een leeg budget weer vol is. Bij 3 achter elkaar wordt het vierde snelle verzoek al gedropt. Bij kanaalberichten is een gesprek één kanaal via één eerste repeater.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_acl": {
+    "value": "Budget voor je contacten (keer)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_acl_desc": {
+    "value": "1-16. Een gesprek met een van je contacten krijgt zoveel keer het budget.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_direct": {
+    "value": "Ook directe pakketten controleren",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_direct_desc": {
+    "value": "Voor de limiet per gesprek en de logincontrole. Staat dit uit, dan kijken die twee alleen naar floods.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_heading": {
+    "value": "Logins bij veel nodes",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_desc": {
+    "value": "Iemand die bij elke repeater in bereik probeert binnen te komen, logt met één sleutel in bij veel nodes. Boven dit aantal wordt een login bij nog een andere node gedropt, tot de tijd vanaf de eerste login om is. Logins bij een node die al gebruikt is gaan nog door. Ook een eigen apparaat dat hier geen contact is kan aan deze limiet komen, als het bij meerdere van je repeaters inlogt.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_targets": {
+    "value": "Nodes waar één sleutel mag inloggen (0 = uit)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_sweep_minutes": {
+    "value": "Binnen (minuten)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_heading": {
+    "value": "Verzoeken die niemand beantwoordt",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_desc": {
+    "value": "Een node die blijft vragen aan een node die weg is, belast de hele mesh voor niets. Na zoveel verzoeken per flood zonder antwoord gaat er nog maar één per periode door. Een antwoord heft dat meteen op, als deze repeater het zelf moet doorgeven.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_requests": {
+    "value": "Verzoeken zonder antwoord (0 = uit)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_dead_minutes": {
+    "value": "Daarna één per (minuten)",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_flow_contacts": {
+    "value": "Je contacten zijn degene die je koos bij \"Verkeer van of naar altijd doorlaten\". Gesprekken met hen krijgen het grotere budget, en verzoeken van of aan hen worden nooit tegengehouden. Van de logins vallen alleen die van een contact buiten de logincontrole, niet logins bij een contact. Een contact telt in al deze controles als onbekende zolang RTFM-EV maar een deel van de sleutel kent.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_heading": {
+    "value": "Publieke sleutels en gesprekken",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_dropped": {
+    "value": "{count} gedropt",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_direct": {
+    "value": "waarvan {count} direct",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_table": {
+    "value": "Volgt {tracked} van maximaal {slots} gesprekken, {machine} in een vast ritme. {evicted} verdrongen omdat de tabel vol was.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_sweep": {
+    "value": "Logins bij veel nodes: {drops} gedropt, gevolgde sleutels: {tracked}",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_dead": {
+    "value": "Verzoeken die niemand beantwoordt: {drops} gedropt, {held} in de wacht, {revived} toch beantwoord",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_flow_clear": {
+    "value": "Gesprekken vergeten",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_key": {
+    "value": "Filter: regel op publieke sleutel",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_flow": {
+    "value": "Filter: limiet per gesprek",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_sweep": {
+    "value": "Filter: logins bij veel nodes",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_dead": {
+    "value": "Filter: verzoek dat niemand beantwoordt",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_stats_advert_clear": {
+    "value": "Onthouden adverts vergeten",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_reset": {
+    "value": "Filter terugzetten naar standaard",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_reset_desc": {
+    "value": "Zet het filter uit en maakt elke lijst leeg, ook gevolgde kanalen en uitzonderingen. Je keuze bij \"Verkeer van of naar altijd doorlaten\" blijft staan. In gebruik nadat je opslaat. Je kunt het ongedaan maken, maar na het opslaan is de sleutel van een privékanaal weg.",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_reset_name": {
+    "value": "Standaardinstellingen",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_forged": {
+    "value": "Filter: verzonnen hops",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_air": {
+    "value": "Filter: zendtijdpoort",
     "_ai": true
   },
   "settings_host_repeater_reason_filter_unscoped": {
@@ -39043,7 +39768,7 @@
     "_ai": true
   },
   "settings_chat_list_column_chats_hint": {
-    "value": "De kolom is zichtbaar zolang er een chat open is. Andere pagina’s krijgen de volle breedte.",
+    "value": "De kolom is zichtbaar zolang er een chat open is. Andere pagina’s krijgen de volle breedte. Bij een open chat verberg je de kolom met Chats in de zijbalk, en toon je haar er weer mee.",
     "_ai": true
   },
   "settings_chat_list_sidebar_hint": {
@@ -39076,6 +39801,18 @@
   },
   "nav_rail_finder_running": {
     "value": "{name}, Kanaalzoeker is actief",
+    "_ai": true
+  },
+  "settings_list_rail_label": {
+    "value": "Springbalk",
+    "_ai": true
+  },
+  "settings_list_rail_switch": {
+    "value": "Toon de springbalk naast lange lijsten",
+    "_ai": true
+  },
+  "settings_list_rail_hint": {
+    "value": "Streepjes naast de lijst van het Contactenoverzicht die je naar een datum, een naam of een andere groep van de huidige sortering brengen. Heeft een scherm van 1024 px of breder en een muis of touchpad nodig. Opgeslagen in deze browser.",
     "_ai": true
   },
   "settings_collapsed_sidebar_label": {
@@ -40312,6 +41049,45 @@
     "value": "Geblokkeerd ({count})",
     "_ai": true
   },
+  "list_rail_nav": {
+    "value": "Spring in de lijst",
+    "_ai": true
+  },
+  "list_rail_range": {
+    "value": "{from} t/m {to}",
+    "_ai": true
+  },
+  "contacts_rail_count": {
+    "plural": {
+      "one": "{count} contact",
+      "other": "{count} contacten"
+    },
+    "_ai": true
+  },
+  "contacts_rail_ahead": {
+    "value": "Klok loopt voor",
+    "_ai": true
+  },
+  "contacts_rail_today": {
+    "value": "Vandaag",
+    "_ai": true
+  },
+  "contacts_rail_yesterday": {
+    "value": "Gisteren",
+    "_ai": true
+  },
+  "contacts_rail_days": {
+    "value": "Laatste {count} dagen",
+    "_ai": true
+  },
+  "contacts_rail_hops_range": {
+    "value": "{from} t/m {to} hops",
+    "_ai": true
+  },
+  "contacts_rail_hops_more": {
+    "value": "{from} hops of meer",
+    "_ai": true
+  },
   "contacts_page_col_blocked_by": {
     "value": "Geblokkeerd op",
     "_ai": true
@@ -41423,12 +42199,20 @@
     "value": "En minstens",
     "_ai": true
   },
+  "event_source_own_firmware": {
+    "value": "Firmware van de verbonden radio",
+    "_ai": true
+  },
+  "event_source_own_firmware_hint": {
+    "value": "Een nieuwe firmwareversie op de radio waarmee deze app verbonden is. Zet dit aan voordat je flasht.",
+    "_ai": true
+  },
   "event_source_firmware": {
-    "value": "Firmwarewijzigingen",
+    "value": "Firmware van repeaters",
     "_ai": true
   },
   "event_source_firmware_hint": {
-    "value": "Een nieuwe versie op je eigen radio, of op een repeater waarvan je het dashboard hebt uitgelezen.",
+    "value": "Een nieuwe versie op een repeater waarvan je het dashboard hebt uitgelezen.",
     "_ai": true
   },
   "event_source_radio_settings": {
@@ -41643,6 +42427,54 @@
   },
   "event_note_less": {
     "value": "Minder tonen",
+    "_ai": true
+  },
+  "event_origin": {
+    "value": "Toegevoegd door",
+    "_ai": true
+  },
+  "event_origin_manual": {
+    "value": "Jou",
+    "_ai": true
+  },
+  "event_origin_import": {
+    "value": "Uit een bestand",
+    "_ai": true
+  },
+  "event_origin_import_all": {
+    "value": "Alles uit bestanden",
+    "_ai": true
+  },
+  "event_origin_auto": {
+    "value": "Door de app",
+    "_ai": true
+  },
+  "event_origin_auto_all": {
+    "value": "Al deze bronnen",
+    "_ai": true
+  },
+  "event_origin_spam_site": {
+    "value": "Spamsite",
+    "_ai": true
+  },
+  "event_origin_count": null,
+  "event_import_badge": {
+    "value": "Geïmporteerd",
+    "_ai": true
+  },
+  "event_import_remove": {
+    "value": "Deze import verwijderen",
+    "_ai": true
+  },
+  "event_import_remove_title": {
+    "value": "Deze import verwijderen?",
+    "_ai": true
+  },
+  "event_import_remove_confirm": {
+    "plural": {
+      "one": "De gebeurtenis uit de import van {when} verwijderen, ook als je die hebt bewerkt of verborgen? Je kunt het bestand opnieuw importeren.",
+      "other": "Alle {count} gebeurtenissen uit de import van {when} verwijderen, ook de bewerkte en verborgen? Je kunt het bestand opnieuw importeren."
+    },
     "_ai": true
   },
   "event_order": {
@@ -42273,7 +43105,7 @@
     "_ai": true
   },
   "theme_editor_cvd": {
-    "value": "De kleurenblindmodus staat aan. Die gaat voor de statuskleuren van een thema, dus wijzigingen daaraan zie je hier niet.",
+    "value": "De kleurenblindmodus staat aan. Die gaat voor de status-, grafiek-, pakket- en nodekleuren van een thema, dus wijzigingen daaraan zie je hier niet in de app. In de voorbeelden wel.",
     "_ai": true
   },
   "theme_editor_contrast_low": {
@@ -42318,6 +43150,41 @@
       "one": "Door jouw kleuren is één kleurenpaar slecht leesbaar. Zie Contrast.",
       "other": "Door jouw kleuren zijn {count} kleurenparen slecht leesbaar. Zie Contrast."
     },
+    "_ai": true
+  },
+  "theme_editor_alike_count": {
+    "plural": {
+      "one": "Door jouw kleuren is één paar grafiek-, pakket- of nodekleuren moeilijk uit elkaar te houden.",
+      "other": "Door jouw kleuren zijn {count} paren grafiek-, pakket- of nodekleuren moeilijk uit elkaar te houden."
+    },
+    "_ai": true
+  },
+  "theme_editor_alike": {
+    "value": "{a} en {b} zijn moeilijk uit elkaar te houden.",
+    "_ai": true
+  },
+  "theme_editor_alike_cvd": {
+    "value": "{a} en {b} zijn voor kleurenblinden moeilijk uit elkaar te houden.",
+    "_ai": true
+  },
+  "theme_editor_alike_hint": {
+    "value": "Wat het meest op elkaar lijkt staat bovenaan. In grafieken en lijsten staat de naam altijd bij de kleur, dus het leest hierdoor alleen minder snel.",
+    "_ai": true
+  },
+  "theme_editor_example": {
+    "value": "{group}: een voorbeeld",
+    "_ai": true
+  },
+  "theme_editor_charts_hint": {
+    "value": "De lijnen en balken van een grafiek, op volgorde. Een kleur die je niet instelt volgt in de meeste grafieken Categorieën; sommige hebben een andere volgorde. Kleuren met een betekenis, zoals fouten, komen uit Status of Categorieën.",
+    "_ai": true
+  },
+  "theme_editor_packets_hint": {
+    "value": "Pakkettypes in grafieken en lijsten, de lichtjes van het klanklandschap, en pakketten die over de nodekaart of in de Mesh Visualizer bewegen.",
+    "_ai": true
+  },
+  "theme_editor_nodes_hint": {
+    "value": "De ring van een node op de kaart en in de legenda. Een kleur die op de kaart zelf is gekozen gaat voor. Je eigen radio staat op het kaartje met de buren van een repeater.",
     "_ai": true
   },
   "theme_editor_save": {
@@ -42365,7 +43232,7 @@
     "_ai": true
   },
   "theme_file_not_a_theme": {
-    "value": "Dit is geen themabestand.",
+    "value": "Dit is geen thema.",
     "_ai": true
   },
   "theme_file_newer": {
@@ -42382,6 +43249,158 @@
   },
   "theme_file_base": {
     "value": "Dit thema bouwt voort op een thema dat deze versie van de app niet kent. Het bouwt nu voort op {names}; dat kan er anders uitzien.",
+    "_ai": true
+  },
+  "theme_import": {
+    "value": "Importeren",
+    "_ai": true
+  },
+  "theme_import_title": {
+    "value": "Een thema importeren",
+    "_ai": true
+  },
+  "theme_import_description": {
+    "value": "Plak een tekstcode, open een bestand of scan een QR-code. Je ziet het thema eerst: er wordt niets opgeslagen of veranderd voordat jij dat zegt.",
+    "_ai": true
+  },
+  "theme_import_code": {
+    "value": "Tekstcode",
+    "_ai": true
+  },
+  "theme_import_bad_code": {
+    "value": "De code is beschadigd of niet compleet. Kopieer hem helemaal, van {prefix} tot het einde.",
+    "_ai": true
+  },
+  "theme_import_unverified": {
+    "value": "De naam, maker en omschrijving komen van wie het stuurde. De app kan ze niet controleren.",
+    "_ai": true
+  },
+  "theme_import_author": {
+    "value": "Maker (niet gecontroleerd): {author}",
+    "_ai": true
+  },
+  "theme_import_no_author": {
+    "value": "Geen maker genoemd",
+    "_ai": true
+  },
+  "theme_import_colors": {
+    "plural": {
+      "one": "{count} eigen kleur, gebaseerd op {base}",
+      "other": "{count} eigen kleuren, gebaseerd op {base}"
+    },
+    "_ai": true
+  },
+  "theme_import_sets": {
+    "value": "Verandert ook: {names}.",
+    "_ai": true
+  },
+  "theme_import_weak": {
+    "plural": {
+      "one": "Eén kleurenpaar is slecht leesbaar:",
+      "other": "{count} kleurenparen zijn slecht leesbaar. De belangrijkste:"
+    },
+    "_ai": true
+  },
+  "theme_import_alike": {
+    "plural": {
+      "one": "Eén paar grafiek-, pakket- of nodekleuren is moeilijk uit elkaar te houden:",
+      "other": "{count} paren grafiek-, pakket- of nodekleuren zijn moeilijk uit elkaar te houden. De meest gelijke:"
+    },
+    "_ai": true
+  },
+  "theme_import_fine": {
+    "value": "De kleuren zijn even goed leesbaar als in het ingebouwde thema, of beter.",
+    "_ai": true
+  },
+  "theme_import_try": {
+    "value": "Uitproberen",
+    "_ai": true
+  },
+  "theme_import_edit": {
+    "value": "Openen in de editor",
+    "_ai": true
+  },
+  "theme_import_other": {
+    "value": "Een ander kiezen",
+    "_ai": true
+  },
+  "theme_trial_title": {
+    "value": "Dit thema houden?",
+    "_ai": true
+  },
+  "theme_trial_seconds": {
+    "plural": {
+      "one": "Je probeert \"{name}\" uit. Het gaat vanzelf weg over {count} seconde.",
+      "other": "Je probeert \"{name}\" uit. Het gaat vanzelf weg over {count} seconden."
+    },
+    "_ai": true
+  },
+  "theme_trial_shared": {
+    "value": "Als je het houdt, krijgt elke browser die het gedeelde thema volgt het ook.",
+    "_ai": true
+  },
+  "theme_trial_storing": {
+    "value": "\"{name}\" wordt opgeslagen.",
+    "_ai": true
+  },
+  "theme_trial_keep": {
+    "value": "Houden",
+    "_ai": true
+  },
+  "theme_trial_back": {
+    "value": "Terug",
+    "_ai": true
+  },
+  "theme_trial_missed": {
+    "value": "\"{name}\" is niet gehouden. Je hebt je vorige thema weer.",
+    "_ai": true
+  },
+  "theme_trial_again": {
+    "value": "Nog een keer",
+    "_ai": true
+  },
+  "theme_trial_stored": {
+    "value": "\"{name}\" staat in je lijst, maar is niet in gebruik.",
+    "_ai": true
+  },
+  "theme_share": {
+    "value": "{name} delen",
+    "_ai": true
+  },
+  "theme_share_title": {
+    "value": "\"{name}\" delen",
+    "_ai": true
+  },
+  "theme_share_description": {
+    "value": "Geef het bestand, de code of de QR-code aan iemand die deze app gebruikt; die opent het met Importeren. Er zit alleen het thema in, met naam, maker en omschrijving. De app stuurt het nergens heen.",
+    "_ai": true
+  },
+  "theme_share_file": {
+    "value": "Als bestand opslaan",
+    "_ai": true
+  },
+  "theme_share_copy": {
+    "value": "Code kopiëren",
+    "_ai": true
+  },
+  "theme_share_copy_failed": {
+    "value": "Kopiëren van de code is mislukt",
+    "_ai": true
+  },
+  "theme_share_copied": {
+    "value": "Code gekopieerd",
+    "_ai": true
+  },
+  "theme_share_qr_alt": {
+    "value": "QR-code van het thema \"{name}\"",
+    "_ai": true
+  },
+  "theme_share_no_qr": {
+    "value": "Dit thema is te groot voor een QR-code die een telefoon van een scherm kan lezen. Gebruik het bestand of de code.",
+    "_ai": true
+  },
+  "theme_share_no_code": {
+    "value": "Deze browser kan geen tekstcode maken. Sla het thema op als bestand.",
     "_ai": true
   },
   "theme_file_left_out": {
@@ -42534,7 +43553,19 @@
     "_ai": true
   },
   "theme_group_categories": {
-    "value": "Grafieken en categorieën",
+    "value": "Categorieën",
+    "_ai": true
+  },
+  "theme_group_charts": {
+    "value": "Grafieken",
+    "_ai": true
+  },
+  "theme_group_packets": {
+    "value": "Pakkettypes",
+    "_ai": true
+  },
+  "theme_group_nodes": {
+    "value": "Nodetypes",
     "_ai": true
   },
   "theme_color_background": {
@@ -42747,8 +43778,230 @@
     "value": "CRT-gloed",
     "_ai": true
   },
+  "theme_color_chart": {
+    "value": "Grafiekkleur {number}",
+    "_ai": true
+  },
   "theme_editor_tab_general": {
     "value": "Thema",
+    "_ai": true
+  },
+  "event_impact_open": {
+    "value": "Vergelijk voor en na",
+    "_ai": true
+  },
+  "event_impact_action": {
+    "value": "Vergelijk voor en na: {title}",
+    "_ai": true
+  },
+  "event_impact_title": {
+    "value": "Voor en na",
+    "_ai": true
+  },
+  "event_impact_caveat": {
+    "value": "Dit toont een verschil, geen oorzaak. Tegelijk veranderen er andere dingen: weer, verkeer, andere apparatuur en andere gebeurtenissen.",
+    "_ai": true
+  },
+  "event_impact_window": {
+    "value": "Venster aan elke kant",
+    "_ai": true
+  },
+  "event_impact_window_1": {
+    "value": "1 dag",
+    "_ai": true
+  },
+  "event_impact_window_3": {
+    "value": "3 dagen",
+    "_ai": true
+  },
+  "event_impact_window_7": {
+    "value": "7 dagen",
+    "_ai": true
+  },
+  "event_impact_metrics": {
+    "value": "Wat vergelijken",
+    "_ai": true
+  },
+  "event_impact_pick": {
+    "value": "Vink een waarde aan om te vergelijken.",
+    "_ai": true
+  },
+  "event_impact_none_stored": {
+    "value": "Voor het onderwerp van deze gebeurtenis is in deze vensters niets opgeslagen.",
+    "_ai": true
+  },
+  "event_impact_before": {
+    "value": "Voor",
+    "_ai": true
+  },
+  "event_impact_during": {
+    "value": "Tijdens de gebeurtenis",
+    "_ai": true
+  },
+  "event_impact_after": {
+    "value": "Na",
+    "_ai": true
+  },
+  "event_impact_no_data": {
+    "value": "Geen gegevens",
+    "_ai": true
+  },
+  "event_impact_length": {
+    "value": "{length} lang",
+    "_ai": true
+  },
+  "event_impact_length_days": null,
+  "event_impact_length_hours": {
+    "value": "{count} u",
+    "_ai": true
+  },
+  "event_impact_median": {
+    "value": "Mediaan",
+    "_ai": true
+  },
+  "event_impact_middle": {
+    "value": "Middelste helft",
+    "_ai": true
+  },
+  "event_impact_range": {
+    "value": "{low} tot {high}",
+    "_ai": true
+  },
+  "event_impact_points_hour": {
+    "value": "Uren",
+    "_ai": true
+  },
+  "event_impact_points_reading": {
+    "value": "Metingen",
+    "_ai": true
+  },
+  "event_impact_points_rate": {
+    "value": "Intervallen",
+    "_ai": true
+  },
+  "event_impact_difference": {
+    "value": "Na min voor (medianen)",
+    "_ai": true
+  },
+  "event_impact_running": {
+    "value": "Geen vergelijking: de gebeurtenis loopt nog, dus er is nog geen erna.",
+    "_ai": true
+  },
+  "event_impact_not_over": {
+    "value": "Geen vergelijking: de gebeurtenis is nog niet voorbij.",
+    "_ai": true
+  },
+  "event_impact_no_window": {
+    "value": "Geen vergelijking: aan een kant is er minder dan een uur dat al voorbij is en nog bewaard wordt.",
+    "_ai": true
+  },
+  "event_impact_too_few": {
+    "value": "Geen vergelijking: te weinig punten. Elke kant heeft er minstens {count} nodig.",
+    "_ai": true
+  },
+  "event_impact_cut_future": {
+    "value": "Ingekort: het venster erna zou tot in de toekomst lopen.",
+    "_ai": true
+  },
+  "event_impact_cut_retention": {
+    "value": "Ingekort: een deel van het venster is ouder dan wat bewaard wordt.",
+    "_ai": true
+  },
+  "event_impact_part_day": {
+    "value": "Minder dan een hele dag: de twee kanten beslaan verschillende uren van de dag.",
+    "_ai": true
+  },
+  "event_impact_how_hour": {
+    "value": "Een punt is een uur. Uren waarvan de app geen volledig beeld heeft, vallen weg en tellen niet als nul.",
+    "_ai": true
+  },
+  "event_impact_how_reading": {
+    "value": "Een punt is een opgeslagen meting.",
+    "_ai": true
+  },
+  "event_impact_how_rate": {
+    "value": "Een punt is het tempo tussen twee opgeslagen tellerstanden. Herstarts vallen weg.",
+    "_ai": true
+  },
+  "event_impact_graph": {
+    "value": "{name}: voor en na",
+    "_ai": true
+  },
+  "event_impact_radios": {
+    "value": "De twee kanten komen van verschillende radio's.",
+    "_ai": true
+  },
+  "event_impact_others": {
+    "value": "Andere gebeurtenissen in deze vensters",
+    "_ai": true
+  },
+  "event_impact_others_none": {
+    "value": "In deze vensters is geen andere gebeurtenis vastgelegd. Dat betekent niet dat er verder niets veranderde.",
+    "_ai": true
+  },
+  "event_impact_others_more": {
+    "value": "Nog {count} niet getoond.",
+    "_ai": true
+  },
+  "event_impact_metric_packets": {
+    "value": "Pakketten per uur (een opnieuw gehoord pakket telt een keer)",
+    "_ai": true
+  },
+  "event_impact_metric_noise_floor": {
+    "value": "Ruisvloer",
+    "_ai": true
+  },
+  "event_impact_metric_tx_airtime": {
+    "value": "TX-zendtijd (deel van de tijd)",
+    "_ai": true
+  },
+  "event_impact_metric_rx_airtime": {
+    "value": "RX-zendtijd (deel van de tijd)",
+    "_ai": true
+  },
+  "event_impact_metric_rx_errors": {
+    "value": "Ontvangstfouten per uur",
+    "_ai": true
+  },
+  "event_impact_metric_battery": {
+    "value": "Batterij",
+    "_ai": true
+  },
+  "event_impact_metric_messages": {
+    "value": "Ontvangen berichten per uur",
+    "_ai": true
+  },
+  "event_impact_metric_snr": {
+    "value": "SNR van direct gehoorde adverts",
+    "_ai": true
+  },
+  "event_impact_metric_per_hour": {
+    "value": "{name} per uur",
+    "_ai": true
+  },
+  "event_impact_metric_full_events": {
+    "value": "Keren wachtrij vol",
+    "_ai": true
+  },
+  "event_impact_metric_room_posted": {
+    "value": "Geplaatste roomberichten",
+    "_ai": true
+  },
+  "event_impact_metric_room_post_pushes": {
+    "value": "Doorgestuurde roomberichten",
+    "_ai": true
+  },
+  "event_impact_from_repeater_telemetry": {
+    "value": "{name} (telemetrie)",
+    "_ai": true
+  },
+  "event_impact_from_contact_telemetry": {
+    "value": "{name} (sensoren)",
+    "_ai": true
+  },
+  "event_impact_from_snmp": null,
+  "event_impact_percentage_points": {
+    "value": "{value} procentpunt",
     "_ai": true
   }
 }
