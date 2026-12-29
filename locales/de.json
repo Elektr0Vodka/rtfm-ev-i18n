@@ -40063,7 +40063,7 @@
     "_ai": true
   },
   "settings_list_rail_hint": {
-    "value": "Striche neben der Liste der Kontaktübersicht, die dich zu einem Datum, einem Namen oder einer anderen Gruppe der aktuellen Sortierung bringen. Braucht einen Bildschirm ab 1024 px und eine Maus oder ein Touchpad. Wird in diesem Browser gespeichert.",
+    "value": "Striche neben der Liste der Kontaktübersicht, am Rand der Chatlistenspalte, in einem Chat und bei den Ereignissen, die dich zu einem Datum, einem Namen oder einer anderen Gruppe der aktuellen Sortierung bringen. Braucht einen Bildschirm ab 1024 px und eine Maus oder ein Touchpad. Wird in diesem Browser gespeichert.",
     "_ai": true
   },
   "settings_collapsed_sidebar_label": {
@@ -42327,6 +42327,10 @@
     "value": "Ein Tag steht zweimal in den Daten.",
     "_ai": true
   },
+  "event_spam_site_error_event_log_file": {
+    "value": "Das ist eine Datei mit Ereignissen, nicht die data.json der Spam-Website. Geh zum Reiter Ereignisse und wähle Importieren unter der Liste.",
+    "_ai": true
+  },
   "event_spam_site_error_host_not_found": {
     "value": "Der Hostname wurde nicht gefunden.",
     "_ai": true
@@ -42600,6 +42604,10 @@
     "value": "Keine Ereignisse passen zu diesem Filter.",
     "_ai": true
   },
+  "event_log_earlier": {
+    "value": "Vorherige anzeigen",
+    "_ai": true
+  },
   "event_log_more": {
     "value": "Mehr anzeigen",
     "_ai": true
@@ -42693,6 +42701,121 @@
   },
   "event_note_less": {
     "value": "Weniger anzeigen",
+    "_ai": true
+  },
+  "event_attachments": {
+    "value": "Anhänge",
+    "_ai": true
+  },
+  "event_attachments_failed": {
+    "value": "Das Ereignis ist gespeichert, aber nicht jeder Anhang. Speichere noch einmal, um den Rest erneut zu versuchen.",
+    "_ai": true
+  },
+  "event_attachment_add_file": {
+    "value": "Datei hinzufügen",
+    "_ai": true
+  },
+  "event_attachment_add_location": {
+    "value": "Ort hinzufügen",
+    "_ai": true
+  },
+  "event_attachment_add": {
+    "value": "Hinzufügen",
+    "_ai": true
+  },
+  "event_attachment_location": {
+    "value": "Webadresse oder Pfad",
+    "_ai": true
+  },
+  "event_attachment_location_hint": {
+    "value": "Nur der Text wird gespeichert. Eine Webadresse öffnest du mit einem Klick; einen Pfad kopierst und öffnest du selbst.",
+    "_ai": true
+  },
+  "event_attachment_hint": {
+    "value": "Optional. Dateien werden auf den Server kopiert, höchstens {mb} MB pro Datei und {count} Anhänge pro Ereignis. Sie sind nicht Teil der Datenbanksicherung.",
+    "_ai": true
+  },
+  "event_attachment_pending": {
+    "value": "noch nicht gespeichert",
+    "_ai": true
+  },
+  "event_attachment_uploading": {
+    "value": "{name} wird hochgeladen...",
+    "_ai": true
+  },
+  "event_attachment_missing": {
+    "value": "Datei fehlt",
+    "_ai": true
+  },
+  "event_attachment_remove": {
+    "value": "{name} entfernen",
+    "_ai": true
+  },
+  "event_attachment_copy": {
+    "value": "{name} kopieren",
+    "_ai": true
+  },
+  "event_attachment_copied": {
+    "value": "Kopiert",
+    "_ai": true
+  },
+  "event_attachment_copy_failed": {
+    "value": "Kopieren ist nicht gelungen",
+    "_ai": true
+  },
+  "event_attachment_error_too_large": {
+    "value": "Größer als {value} MB.",
+    "_ai": true
+  },
+  "event_attachment_error_too_many": {
+    "value": "Ein Ereignis hat höchstens {value} Anhänge.",
+    "_ai": true
+  },
+  "event_attachment_error_empty": {
+    "value": "Die Datei ist leer.",
+    "_ai": true
+  },
+  "event_attachment_error_disk_full": {
+    "value": "Die Festplatte des Servers ist voll.",
+    "_ai": true
+  },
+  "event_files_go": {
+    "value": "Hochgeladene Dateien werden auch vom Server gelöscht.",
+    "_ai": true
+  },
+  "event_files_stay": {
+    "value": "Hochgeladene Dateien bleiben auf dem Server, in {folder}.",
+    "_ai": true
+  },
+  "event_attachment_settings_intro": {
+    "value": "Dateien und Orte, die du einem Ereignis hinzufügst. Diese Einstellungen gelten für alle, die diese Installation nutzen.",
+    "_ai": true
+  },
+  "event_attachment_max_mb": {
+    "value": "Größte Datei, in MB (1 bis 1000)",
+    "_ai": true
+  },
+  "event_attachment_max_count": {
+    "value": "Anhänge pro Ereignis (1 bis 100)",
+    "_ai": true
+  },
+  "event_attachment_delete_files": {
+    "value": "Hochgeladene Dateien zusammen mit dem Ereignis oder Anhang löschen",
+    "_ai": true
+  },
+  "event_attachment_delete_files_hint": {
+    "value": "Aus: Die Dateien bleiben im Ordner unten, und du löschst sie dort selbst. Das Original auf deinem Computer oder im Netzwerk wird nie angetastet.",
+    "_ai": true
+  },
+  "event_attachment_usage": {
+    "plural": {
+      "one": "{count} hochgeladene Datei, {size}.",
+      "other": "{count} hochgeladene Dateien, {size}."
+    },
+    "_ai": true
+  },
+  "event_attachment_folder": {
+    "value": "Ordner auf dem Server, nicht Teil der Datenbanksicherung:",
     "_ai": true
   },
   "event_origin": {
@@ -42891,8 +43014,12 @@
     "value": "Semikolon (;)",
     "_ai": true
   },
-  "event_import_utc": {
-    "value": "Import: Eine Zeit ohne Zeitversatz gilt als UTC.",
+  "event_import_zone": {
+    "value": "Import: Zeiten ohne Zeitversatz sind in",
+    "_ai": true
+  },
+  "event_import_zone_local": {
+    "value": "Meine Zeitzone ({zone})",
     "_ai": true
   },
   "event_import_too_large": {
@@ -44268,6 +44395,44 @@
   "event_impact_from_snmp": null,
   "event_impact_percentage_points": {
     "value": "{value} Prozentpunkte",
+    "_ai": true
+  },
+  "chat_day_today": {
+    "value": "Heute",
+    "_ai": true
+  },
+  "chat_day_yesterday": {
+    "value": "Gestern",
+    "_ai": true
+  },
+  "chat_rail_nav": {
+    "value": "In der Chatliste springen",
+    "_ai": true
+  },
+  "chat_rail_count": {
+    "plural": {
+      "one": "{count} Chat",
+      "other": "{count} Chats"
+    },
+    "_ai": true
+  },
+  "chat_rail_no_messages": {
+    "value": "Keine Nachrichten",
+    "_ai": true
+  },
+  "chat_rail_quiet": {
+    "value": "Keine Nachrichten, gehört: {when}",
+    "_ai": true
+  },
+  "chat_day_rail_nav": {
+    "value": "Zu einem Tag springen",
+    "_ai": true
+  },
+  "chat_day_rail_count": {
+    "plural": {
+      "one": "{count} Nachricht",
+      "other": "{count} Nachrichten"
+    },
     "_ai": true
   }
 }

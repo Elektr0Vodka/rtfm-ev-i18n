@@ -39812,7 +39812,7 @@
     "_ai": true
   },
   "settings_list_rail_hint": {
-    "value": "Streepjes naast de lijst van het Contactenoverzicht die je naar een datum, een naam of een andere groep van de huidige sortering brengen. Heeft een scherm van 1024 px of breder en een muis of touchpad nodig. Opgeslagen in deze browser.",
+    "value": "Streepjes naast de lijst van het Contactenoverzicht, op de rand van de chatlijstkolom, in een chat en bij Gebeurtenissen die je naar een datum, een naam of een andere groep van de huidige sortering brengen. Heeft een scherm van 1024 px of breder en een muis of touchpad nodig. Opgeslagen in deze browser.",
     "_ai": true
   },
   "settings_collapsed_sidebar_label": {
@@ -42061,6 +42061,10 @@
     "value": "Een dag staat twee keer in de gegevens.",
     "_ai": true
   },
+  "event_spam_site_error_event_log_file": {
+    "value": "Dit is een bestand met gebeurtenissen, niet de data.json van de spamsite. Ga naar het tabblad Gebeurtenissen en kies Importeren onder de lijst.",
+    "_ai": true
+  },
   "event_spam_site_error_host_not_found": {
     "value": "De hostnaam is niet gevonden.",
     "_ai": true
@@ -42334,6 +42338,10 @@
     "value": "Geen gebeurtenissen passen bij dit filter.",
     "_ai": true
   },
+  "event_log_earlier": {
+    "value": "Vorige tonen",
+    "_ai": true
+  },
   "event_log_more": {
     "value": "Meer tonen",
     "_ai": true
@@ -42427,6 +42435,121 @@
   },
   "event_note_less": {
     "value": "Minder tonen",
+    "_ai": true
+  },
+  "event_attachments": {
+    "value": "Bijlagen",
+    "_ai": true
+  },
+  "event_attachments_failed": {
+    "value": "De gebeurtenis is opgeslagen, maar niet elke bijlage. Sla nog eens op om de rest opnieuw te proberen.",
+    "_ai": true
+  },
+  "event_attachment_add_file": {
+    "value": "Bestand toevoegen",
+    "_ai": true
+  },
+  "event_attachment_add_location": {
+    "value": "Locatie toevoegen",
+    "_ai": true
+  },
+  "event_attachment_add": {
+    "value": "Toevoegen",
+    "_ai": true
+  },
+  "event_attachment_location": {
+    "value": "Webadres of pad",
+    "_ai": true
+  },
+  "event_attachment_location_hint": {
+    "value": "Alleen de tekst wordt bewaard. Een webadres open je met een klik; een pad kopieer je en open je zelf.",
+    "_ai": true
+  },
+  "event_attachment_hint": {
+    "value": "Niet verplicht. Bestanden worden naar de server gekopieerd, hoogstens {mb} MB per stuk en {count} bijlagen per gebeurtenis. Ze zitten niet in de back-up van de database.",
+    "_ai": true
+  },
+  "event_attachment_pending": {
+    "value": "nog niet opgeslagen",
+    "_ai": true
+  },
+  "event_attachment_uploading": {
+    "value": "{name} uploaden...",
+    "_ai": true
+  },
+  "event_attachment_missing": {
+    "value": "Bestand ontbreekt",
+    "_ai": true
+  },
+  "event_attachment_remove": {
+    "value": "{name} verwijderen",
+    "_ai": true
+  },
+  "event_attachment_copy": {
+    "value": "{name} kopiëren",
+    "_ai": true
+  },
+  "event_attachment_copied": {
+    "value": "Gekopieerd",
+    "_ai": true
+  },
+  "event_attachment_copy_failed": {
+    "value": "Kopiëren is niet gelukt",
+    "_ai": true
+  },
+  "event_attachment_error_too_large": {
+    "value": "Groter dan {value} MB.",
+    "_ai": true
+  },
+  "event_attachment_error_too_many": {
+    "value": "Een gebeurtenis heeft hoogstens {value} bijlagen.",
+    "_ai": true
+  },
+  "event_attachment_error_empty": {
+    "value": "Het bestand is leeg.",
+    "_ai": true
+  },
+  "event_attachment_error_disk_full": {
+    "value": "De schijf van de server is vol.",
+    "_ai": true
+  },
+  "event_files_go": {
+    "value": "Geüploade bestanden worden ook van de server verwijderd.",
+    "_ai": true
+  },
+  "event_files_stay": {
+    "value": "Geüploade bestanden blijven op de server staan, in {folder}.",
+    "_ai": true
+  },
+  "event_attachment_settings_intro": {
+    "value": "Bestanden en locaties die je aan een gebeurtenis toevoegt. Deze instellingen gelden voor iedereen die deze installatie gebruikt.",
+    "_ai": true
+  },
+  "event_attachment_max_mb": {
+    "value": "Grootste bestand, in MB (1 tot 1000)",
+    "_ai": true
+  },
+  "event_attachment_max_count": {
+    "value": "Bijlagen per gebeurtenis (1 tot 100)",
+    "_ai": true
+  },
+  "event_attachment_delete_files": {
+    "value": "Geüploade bestanden samen met de gebeurtenis of bijlage verwijderen",
+    "_ai": true
+  },
+  "event_attachment_delete_files_hint": {
+    "value": "Uit: de bestanden blijven in de map hieronder staan en je verwijdert ze daar zelf. Het origineel op je computer of netwerk wordt nooit aangeraakt.",
+    "_ai": true
+  },
+  "event_attachment_usage": {
+    "plural": {
+      "one": "{count} geüpload bestand, {size}.",
+      "other": "{count} geüploade bestanden, {size}."
+    },
+    "_ai": true
+  },
+  "event_attachment_folder": {
+    "value": "Map op de server, niet in de back-up van de database:",
     "_ai": true
   },
   "event_origin": {
@@ -42625,8 +42748,12 @@
     "value": "Puntkomma (;)",
     "_ai": true
   },
-  "event_import_utc": {
-    "value": "Importeren: een tijd zonder tijdverschil geldt als UTC.",
+  "event_import_zone": {
+    "value": "Importeren: tijden zonder tijdverschil zijn in",
+    "_ai": true
+  },
+  "event_import_zone_local": {
+    "value": "Mijn tijdzone ({zone})",
     "_ai": true
   },
   "event_import_too_large": {
@@ -44002,6 +44129,38 @@
   "event_impact_from_snmp": null,
   "event_impact_percentage_points": {
     "value": "{value} procentpunt",
+    "_ai": true
+  },
+  "chat_day_today": {
+    "value": "Vandaag",
+    "_ai": true
+  },
+  "chat_day_yesterday": {
+    "value": "Gisteren",
+    "_ai": true
+  },
+  "chat_rail_nav": {
+    "value": "Springen in de chatlijst",
+    "_ai": true
+  },
+  "chat_rail_count": null,
+  "chat_rail_no_messages": {
+    "value": "Geen berichten",
+    "_ai": true
+  },
+  "chat_rail_quiet": {
+    "value": "Geen berichten, gehoord: {when}",
+    "_ai": true
+  },
+  "chat_day_rail_nav": {
+    "value": "Springen naar een dag",
+    "_ai": true
+  },
+  "chat_day_rail_count": {
+    "plural": {
+      "one": "{count} bericht",
+      "other": "{count} berichten"
+    },
     "_ai": true
   }
 }

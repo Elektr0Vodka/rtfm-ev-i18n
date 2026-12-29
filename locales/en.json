@@ -10953,7 +10953,7 @@
   "nav_rail_finder_running": "{name}, Channel Finder running",
   "settings_list_rail_label": "Jump rail",
   "settings_list_rail_switch": "Show the jump rail beside long lists",
-  "settings_list_rail_hint": "Ticks beside the Contact Manager list that take you to a date, a name or another group of the current sort. Needs a screen of 1024 px or wider and a mouse or touchpad. Saved in this browser.",
+  "settings_list_rail_hint": "Ticks beside the Contact Manager list, on the edge of the chat list column, inside a chat and on the Event log that take you to a date, a name or another group of the current sort. Needs a screen of 1024 px or wider and a mouse or touchpad. Saved in this browser.",
   "settings_collapsed_sidebar_label": "Collapsed sidebar",
   "settings_collapsed_sidebar_groups": "Groups",
   "settings_collapsed_sidebar_tools": "Every tool",
@@ -11551,6 +11551,7 @@
   "event_spam_site_error_day": "A row of the data has no readable day.",
   "event_spam_site_error_day_range": "A day in the data is before 2024 or in the future.",
   "event_spam_site_error_duplicate_day": "A day is in the data twice.",
+  "event_spam_site_error_event_log_file": "This is an Event log file, not the spam site's data.json. Go to the Events tab and choose Import below the list.",
   "event_spam_site_error_host_not_found": "The host name was not found.",
   "event_spam_site_error_no_address": "Enter the address of the spam site's data first.",
   "event_spam_site_error_not_allowed": "The address points somewhere a download may not go: a public name into your own network, or a link-local address.",
@@ -11632,6 +11633,7 @@
   "event_log_empty": "No events yet",
   "event_log_empty_hint": "Write down a firmware update, a new antenna or an outage, and see on the graphs what changed around it. Nothing is recorded until you add something or turn on an automatic source.",
   "event_log_no_match": "No events match this filter.",
+  "event_log_earlier": "Show previous",
   "event_log_more": "Show more",
   "event_count": {
     "plural": {
@@ -11660,6 +11662,39 @@
   "event_note": "Note",
   "event_note_more": "Show the whole note",
   "event_note_less": "Show less",
+  "event_attachments": "Attachments",
+  "event_attachments_failed": "The event is saved, but not every attachment. Save again to retry what is left.",
+  "event_attachment_add_file": "Add file",
+  "event_attachment_add_location": "Add location",
+  "event_attachment_add": "Add",
+  "event_attachment_location": "Web address or path",
+  "event_attachment_location_hint": "Only the text is stored. A web address opens with a click; a path you copy and open yourself.",
+  "event_attachment_hint": "Optional. Files are copied to the server, at most {mb} MB each and {count} attachments per event. They are not part of the database backup.",
+  "event_attachment_pending": "not saved yet",
+  "event_attachment_uploading": "Uploading {name}...",
+  "event_attachment_missing": "File is missing",
+  "event_attachment_remove": "Remove {name}",
+  "event_attachment_copy": "Copy {name}",
+  "event_attachment_copied": "Copied",
+  "event_attachment_copy_failed": "Could not copy",
+  "event_attachment_error_too_large": "Larger than {value} MB.",
+  "event_attachment_error_too_many": "An event has at most {value} attachments.",
+  "event_attachment_error_empty": "The file is empty.",
+  "event_attachment_error_disk_full": "The server's disk is full.",
+  "event_files_go": "Uploaded files are deleted from the server too.",
+  "event_files_stay": "Uploaded files stay on the server, in {folder}.",
+  "event_attachment_settings_intro": "Files and locations you add to an event. These settings count for everyone who uses this install.",
+  "event_attachment_max_mb": "Largest file, in MB (1 to 1000)",
+  "event_attachment_max_count": "Attachments on one event (1 to 100)",
+  "event_attachment_delete_files": "Delete uploaded files together with the event or attachment",
+  "event_attachment_delete_files_hint": "Off: the files stay in the folder below, and you delete them there yourself. The original on your computer or network is never touched.",
+  "event_attachment_usage": {
+    "plural": {
+      "one": "{count} uploaded file, {size}.",
+      "other": "{count} uploaded files, {size}."
+    }
+  },
+  "event_attachment_folder": "Folder on the server, not part of the database backup:",
   "event_origin": "Added by",
   "event_origin_manual": "You",
   "event_origin_import": "Imported from a file",
@@ -11714,7 +11749,8 @@
   "event_csv_separator": "CSV separator",
   "event_csv_comma": "Comma (,)",
   "event_csv_semicolon": "Semicolon (;)",
-  "event_import_utc": "Import: a time without an offset counts as UTC.",
+  "event_import_zone": "Import: times without an offset are in",
+  "event_import_zone_local": "My time zone ({zone})",
   "event_import_too_large": "The file is too large (at most {max} million characters).",
   "event_import_categories": "Categories created: {count}",
   "event_import_moved": "Rows moved to Note because their category could not be created: {count} ({names}).",
@@ -12098,5 +12134,23 @@
   "event_impact_from_repeater_telemetry": "{name} (telemetry)",
   "event_impact_from_contact_telemetry": "{name} (sensors)",
   "event_impact_from_snmp": "{name} (SNMP)",
-  "event_impact_percentage_points": "{value} percentage points"
+  "event_impact_percentage_points": "{value} percentage points",
+  "chat_day_today": "Today",
+  "chat_day_yesterday": "Yesterday",
+  "chat_rail_nav": "Jump in the chat list",
+  "chat_rail_count": {
+    "plural": {
+      "one": "{count} chat",
+      "other": "{count} chats"
+    }
+  },
+  "chat_rail_no_messages": "No messages",
+  "chat_rail_quiet": "No messages, heard: {when}",
+  "chat_day_rail_nav": "Jump to a day",
+  "chat_day_rail_count": {
+    "plural": {
+      "one": "{count} message",
+      "other": "{count} messages"
+    }
+  }
 }
