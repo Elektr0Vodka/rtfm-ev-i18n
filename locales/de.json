@@ -4696,11 +4696,11 @@
     "_ai": true
   },
   "chat_bulk_help_extended": {
-    "value": "Ein Kanalname pro Zeile (oder durch Kommas getrennt); Leerzeichen bleiben Teil des Namens. Führende #-Zeichen werden automatisch entfernt.",
+    "value": "Ein Kanalname pro Zeile, oder durch Kommas oder Semikolons getrennt; Leerzeichen bleiben Teil des Namens. Führende #-Zeichen werden automatisch entfernt.",
     "_ai": true
   },
   "chat_bulk_help_normal": {
-    "value": "Füge Kanalnamen ein, getrennt durch Zeilen, Leerzeichen oder Kommas. Führende #-Zeichen werden automatisch entfernt.",
+    "value": "Füge Kanalnamen ein, getrennt durch Zeilen, Leerzeichen, Kommas oder Semikolons. Führende #-Zeichen werden automatisch entfernt.",
     "_ai": true
   },
   "chat_channel_key_label": {
@@ -13001,6 +13001,22 @@
     "value": "Uhrgrenze konnte nicht gespeichert werden",
     "_ai": true
   },
+  "settings_malformed_strict_heading": {
+    "value": "Fehlerhaft: kurzer Zufallstext",
+    "_ai": true
+  },
+  "settings_malformed_strict_label": {
+    "value": "Auch kurze Nachrichten aus zufälligen Zeichen markieren",
+    "_ai": true
+  },
+  "settings_malformed_strict_save_failed": {
+    "value": "Die Prüfung kurzer Texte konnte nicht gespeichert werden",
+    "_ai": true
+  },
+  "settings_malformed_strict_desc": {
+    "value": "Die normale Prüfung übersieht oft 3 bis 12 zufällige Zeichen. Diese markiert sie, wenn zum Beispiel Buchstaben einer Schrift mit Symbolen oder unsichtbaren Zeichen gemischt sind. Emoji, Grüße in einer Schrift und alles mit normalen Tastaturzeichen bleiben unberührt. Eine ungewöhnliche, aber echte kurze Nachricht kann trotzdem markiert werden. Gespeicherte Nachrichten werden bei einer Änderung erneut geprüft.",
+    "_ai": true
+  },
   "settings_radioapp_blocked_names_label": {
     "value": "Blockierte Namen",
     "_ai": true,
@@ -20301,6 +20317,10 @@
     "value": "Wortlisten",
     "_ai": true
   },
+  "cracker_methods_spellings": {
+    "value": "Andere Schreibweisen",
+    "_ai": true
+  },
   "cracker_methods_name_guess": {
     "value": "Namen raten",
     "_ai": true
@@ -20326,7 +20346,7 @@
     "_ai": true
   },
   "cracker_methods_help": {
-    "value": "Live: Pakete, die eingehen, während die Suche offen ist. Gespeichert: Pakete aus einer Verlaufssuche. Wortlisten probiert die eingeschalteten Listen in ihrer Reihenfolge; Wortpaare verbindet zwei Wörter (langsam). Namen raten probiert jeden Namen der gewählten Längen (a-z, 0-9, -); jedes weitere Zeichen dauert etwa 37-mal länger. \"Fehlgeschlagene bei n+1 erneut versuchen\" setzt das Namen raten ein Zeichen länger fort.",
+    "value": "Live: Pakete, die eingehen, während die Suche offen ist. Gespeichert: Pakete aus einer Verlaufssuche. Wortlisten probiert die eingeschalteten Listen in ihrer Reihenfolge. Andere Schreibweisen probiert die Namen bekannter, erwähnter und registrierter Kanäle auch mit Großbuchstaben, Leerzeichen oder Unterstrichen, etwa #Test und #Den Haag: Das sind eigene Kanäle. Wortpaare verbindet zwei Wörter (langsam). Namen raten probiert jeden Namen der gewählten Längen (a-z, 0-9, -); jedes weitere Zeichen dauert etwa 37-mal länger. \"Fehlgeschlagene bei n+1 erneut versuchen\" setzt das Namen raten ein Zeichen länger fort.",
     "_ai": true
   },
   "cracker_lists_all": {
@@ -20435,15 +20455,15 @@
     "_ai": true
   },
   "cracker_list_add_label": {
-    "value": "Hinzuzufügende Wörter",
+    "value": "Hinzuzufügende Namen",
     "_ai": true
   },
   "cracker_list_add_placeholder": {
-    "value": "Hinzuzufügende Wörter, getrennt durch Leerzeichen, Kommas oder Zeilenumbrüche",
+    "value": "Einer pro Zeile, oder durch Kommas oder Semikolons getrennt. Leerzeichen gehören zum Namen.",
     "_ai": true
   },
   "cracker_list_add_button": {
-    "value": "Wörter hinzufügen",
+    "value": "Namen hinzufügen",
     "_ai": true
   },
   "cracker_list_words_added": {
@@ -20606,7 +20626,7 @@
     "_ai": true
   },
   "chat_words_exclude_help": {
-    "value": "Kanalnamen durch Kommas getrennt, zum Beispiel #coredrive, #wardrive. Groß- und Kleinschreibung und ein # am Anfang spielen keine Rolle.",
+    "value": "Kanalnamen durch Kommas oder Semikolons getrennt, zum Beispiel #coredrive, #wardrive. Groß- und Kleinschreibung und ein # am Anfang spielen keine Rolle.",
     "_ai": true
   },
   "chat_words_mentions_enabled": {
@@ -20924,6 +20944,10 @@
   },
   "cracker_found_channels_heading": {
     "value": "Gefundene Kanäle:",
+    "_ai": true
+  },
+  "cracker_found_twin": {
+    "value": "Nicht derselbe Kanal wie {name}, den du schon hast.",
     "_ai": true
   },
   "cracker_explanation_intro": {
@@ -29458,6 +29482,10 @@
     "value": "Ein geschützter privater Kanal wird auf dem OpenHop-Knoten nicht durchgesetzt, weil dafür sein Schlüssel auf dem Knoten liegen muss. Das lässt sich pro Kanal in den Einstellungen erlauben.",
     "_ai": true
   },
+  "spam_health_issue_openhop_no_patterns": {
+    "value": "Dieser OpenHop-Knoten nimmt keine Mustersperren an, daher markieren sie nur Nachrichten hier. Deine anderen Sperren wirken auf dem Knoten. Für Muster ist eine neuere OpenHop-Version nötig.",
+    "_ai": true
+  },
   "spam_health_issue_no_channels": {
     "value": "Kein Kanal ist geschützt. Wähle in den Einstellungen mindestens einen.",
     "_ai": true
@@ -29608,6 +29636,10 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
+  "spam_block_pattern": {
+    "value": "Muster {pattern}",
+    "_ai": true
+  },
   "spam_block_meta": {
     "value": "Treffer: {hits} | {expiry}",
     "_ai": true
@@ -29683,6 +29715,10 @@
   },
   "spam_group_words": {
     "value": "Nachrichten mit all diesen Wörtern",
+    "_ai": true
+  },
+  "spam_group_pattern": {
+    "value": "Muster",
     "_ai": true
   },
   "spam_group_links": null,
@@ -29849,6 +29885,82 @@
   },
   "spam_manual_block_text": {
     "value": "Text sperren",
+    "_ai": true
+  },
+  "spam_pattern_title": {
+    "value": "Selbst ein Muster sperren",
+    "_ai": true
+  },
+  "spam_pattern_desc": {
+    "value": "Für Spam ohne festen Text, etwa zufällige Zeichen. Neue passende Nachrichten werden als Spam markiert, und in Schützen leitet dein Repeater sie nicht weiter. Es gilt nur für Namen, die Spam Guard nicht kennt.",
+    "_ai": true
+  },
+  "spam_pattern_label": {
+    "value": "Muster (regulärer Ausdruck)",
+    "_ai": true
+  },
+  "spam_pattern_hint": {
+    "value": "Wird überall in der Nachricht gesucht, Groß- und Kleinschreibung ist egal, .* am Anfang oder Ende ist also nicht nötig. Höchstens zwei offene Wiederholungen wie .* oder \\w+. Beispiel: ^\\S{3,8}$",
+    "_ai": true
+  },
+  "spam_pattern_channel_label": {
+    "value": "Kanal für das Muster",
+    "_ai": true
+  },
+  "spam_pattern_lasts_label": {
+    "value": "Wie lange das Muster gilt",
+    "_ai": true
+  },
+  "spam_pattern_lasts_default": {
+    "value": "So lange wie automatische Sperren",
+    "_ai": true
+  },
+  "spam_pattern_lasts_week": {
+    "value": "7 Tage",
+    "_ai": true
+  },
+  "spam_pattern_lasts_keep": {
+    "value": "Bis ich es entferne",
+    "_ai": true
+  },
+  "spam_pattern_keep_note": {
+    "value": "Andere Textsperren enden innerhalb von 7 Tagen. Diese hält neue Namen auf, bis du sie entfernst. Sieh also ab und zu nach, was sie erfasst.",
+    "_ai": true
+  },
+  "spam_pattern_try": {
+    "value": "Ausprobieren",
+    "_ai": true
+  },
+  "spam_pattern_trying": {
+    "value": "Wird geprüft...",
+    "_ai": true
+  },
+  "spam_pattern_block": {
+    "value": "Muster sperren",
+    "_ai": true
+  },
+  "spam_pattern_result": {
+    "value": "{matched} von {checked} gespeicherten Nachrichten der letzten {days} Tage passen. Davon stammen {known} von bekannten Personen und würden durchgelassen.",
+    "_ai": true
+  },
+  "spam_pattern_limited": {
+    "value": "Es waren zu viele Nachrichten, um alle zu prüfen; die neuesten wurden geprüft.",
+    "_ai": true
+  },
+  "spam_pattern_too_broad": {
+    "value": "Das ist weit gefasst: In den letzten {days} Tagen passt es auf Nachrichten von {people} bekannten Personen. Sie kommen weiterhin durch, aber auch normale Nachrichten neuer Namen würden aufgehalten.",
+    "_ai": true
+  },
+  "spam_pattern_block_anyway": {
+    "value": "Trotzdem sperren",
+    "_ai": true
+  },
+  "spam_pattern_spaces_note": {
+    "value": "Leerzeichen am Anfang oder Ende des Musters zählen mit.",
+    "_ai": true
+  },
+  "spam_pattern_known_passes": {
+    "value": "bekannt, wird durchgelassen",
     "_ai": true
   },
   "spam_messages_title": {

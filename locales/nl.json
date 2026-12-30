@@ -4688,11 +4688,11 @@
     "_ai": true
   },
   "chat_bulk_help_extended": {
-    "value": "Eén kanaalnaam per regel (of gescheiden door komma's); spaties blijven onderdeel van de naam. Voorloop-#-tekens worden automatisch verwijderd.",
+    "value": "Eén kanaalnaam per regel, of gescheiden door komma's of puntkomma's; spaties blijven onderdeel van de naam. Voorloop-#-tekens worden automatisch verwijderd.",
     "_ai": true
   },
   "chat_bulk_help_normal": {
-    "value": "Plak kanaalnamen gescheiden door regels, spaties of komma's. Voorloop-#-tekens worden automatisch verwijderd.",
+    "value": "Plak kanaalnamen gescheiden door regels, spaties, komma's of puntkomma's. Voorloop-#-tekens worden automatisch verwijderd.",
     "_ai": true
   },
   "chat_channel_key_label": {
@@ -12908,6 +12908,22 @@
     "value": "Kon de kloklimiet niet opslaan",
     "_ai": true
   },
+  "settings_malformed_strict_heading": {
+    "value": "Misvormd: korte willekeurige tekst",
+    "_ai": true
+  },
+  "settings_malformed_strict_label": {
+    "value": "Ook korte berichten van willekeurige tekens markeren",
+    "_ai": true
+  },
+  "settings_malformed_strict_save_failed": {
+    "value": "Kon de controle op korte tekst niet opslaan",
+    "_ai": true
+  },
+  "settings_malformed_strict_desc": {
+    "value": "De gewone controle mist vaak 3 tot 12 willekeurige tekens. Deze markeert ze als bijvoorbeeld letters van een schrift gemengd zijn met symbolen of onzichtbare tekens. Emoji, begroetingen in één schrift en alles met gewone toetsenbordtekens blijven ongemoeid. Een ongewoon maar echt kort bericht kan toch gemarkeerd worden. Opgeslagen berichten worden opnieuw gecontroleerd als je dit wijzigt.",
+    "_ai": true
+  },
   "settings_radioapp_blocked_names_label": {
     "value": "Geblokkeerde namen",
     "_ai": true
@@ -20180,6 +20196,10 @@
     "value": "Woordenlijsten",
     "_ai": true
   },
+  "cracker_methods_spellings": {
+    "value": "Andere schrijfwijzen",
+    "_ai": true
+  },
   "cracker_methods_name_guess": {
     "value": "Namen raden",
     "_ai": true
@@ -20205,7 +20225,7 @@
     "_ai": true
   },
   "cracker_methods_help": {
-    "value": "Live: pakketten die binnenkomen terwijl de zoeker open is. Opgeslagen: pakketten uit een historische scan. Woordenlijsten probeert de lijsten die aan staan, in hun volgorde; woordparen plakt twee woorden aan elkaar (traag). Namen raden probeert elke naam van de gekozen lengtes (a-z, 0-9, -); elk extra teken duurt ongeveer 37 keer langer. \"Mislukte opnieuw proberen bij n+1\" gaat met namen raden één teken langer verder.",
+    "value": "Live: pakketten die binnenkomen terwijl de zoeker open is. Opgeslagen: pakketten uit een historische scan. Woordenlijsten probeert de lijsten die aan staan, in hun volgorde. Andere schrijfwijzen probeert de namen van bekende, genoemde en registerkanalen ook met hoofdletters, spaties of underscores, zoals #Test en #Den Haag: dat zijn aparte kanalen. Woordparen plakt twee woorden aan elkaar (traag). Namen raden probeert elke naam van de gekozen lengtes (a-z, 0-9, -); elk extra teken duurt ongeveer 37 keer langer. \"Mislukte opnieuw proberen bij n+1\" gaat met namen raden één teken langer verder.",
     "_ai": true
   },
   "cracker_lists_all": {
@@ -20314,15 +20334,15 @@
     "_ai": true
   },
   "cracker_list_add_label": {
-    "value": "Woorden om toe te voegen",
+    "value": "Namen om toe te voegen",
     "_ai": true
   },
   "cracker_list_add_placeholder": {
-    "value": "Woorden om toe te voegen, gescheiden door spaties, komma's of nieuwe regels",
+    "value": "Eén per regel, of gescheiden door komma's of puntkomma's. Spaties horen bij de naam.",
     "_ai": true
   },
   "cracker_list_add_button": {
-    "value": "Woorden toevoegen",
+    "value": "Namen toevoegen",
     "_ai": true
   },
   "cracker_list_words_added": {
@@ -20485,7 +20505,7 @@
     "_ai": true
   },
   "chat_words_exclude_help": {
-    "value": "Kanaalnamen gescheiden door komma's, bijvoorbeeld #coredrive, #wardrive. Hoofdletters en een # vooraan maken niet uit.",
+    "value": "Kanaalnamen gescheiden door komma's of puntkomma's, bijvoorbeeld #coredrive, #wardrive. Hoofdletters en een # vooraan maken niet uit.",
     "_ai": true
   },
   "chat_words_mentions_enabled": {
@@ -20803,6 +20823,10 @@
   },
   "cracker_found_channels_heading": {
     "value": "Gevonden kanalen:",
+    "_ai": true
+  },
+  "cracker_found_twin": {
+    "value": "Niet hetzelfde kanaal als {name}, dat je al hebt.",
     "_ai": true
   },
   "cracker_explanation_intro": {
@@ -29332,6 +29356,10 @@
     "value": "Een beschermd privékanaal wordt niet afgedwongen op de OpenHop-node, omdat de sleutel daarvoor op de node moet staan. Je kunt dat per kanaal toestaan bij Instellingen.",
     "_ai": true
   },
+  "spam_health_issue_openhop_no_patterns": {
+    "value": "Deze OpenHop-node accepteert geen patroonblokkades, dus die markeren alleen berichten hier. Je andere blokkades werken wel op de node. Voor patronen is een nieuwere OpenHop-versie nodig.",
+    "_ai": true
+  },
   "spam_health_issue_no_channels": {
     "value": "Er is geen kanaal beschermd. Kies er minstens een in Instellingen.",
     "_ai": true
@@ -29481,6 +29509,10 @@
     "value": "Tekst \"{text}\"",
     "_ai": true
   },
+  "spam_block_pattern": {
+    "value": "Patroon {pattern}",
+    "_ai": true
+  },
   "spam_block_meta": {
     "value": "Vangsten: {hits} | {expiry}",
     "_ai": true
@@ -29549,6 +29581,10 @@
   },
   "spam_group_words": {
     "value": "Berichten met al deze woorden",
+    "_ai": true
+  },
+  "spam_group_pattern": {
+    "value": "Patronen",
     "_ai": true
   },
   "spam_group_links": null,
@@ -29716,6 +29752,82 @@
   },
   "spam_manual_block_text": {
     "value": "Tekst blokkeren",
+    "_ai": true
+  },
+  "spam_pattern_title": {
+    "value": "Zelf een patroon blokkeren",
+    "_ai": true
+  },
+  "spam_pattern_desc": {
+    "value": "Voor spam zonder vaste tekst, zoals willekeurige tekens. Nieuwe berichten die overeenkomen worden als spam gemarkeerd en in Beschermen stuurt je repeater ze niet door. Het geldt alleen voor namen die Spam Guard niet kent.",
+    "_ai": true
+  },
+  "spam_pattern_label": {
+    "value": "Patroon (reguliere expressie)",
+    "_ai": true
+  },
+  "spam_pattern_hint": {
+    "value": "Wordt overal in het bericht gezocht, hoofdletters maken niet uit, dus .* aan het begin of eind is niet nodig. Hoogstens twee open herhalingen zoals .* of \\w+. Voorbeeld: ^\\S{3,8}$",
+    "_ai": true
+  },
+  "spam_pattern_channel_label": {
+    "value": "Kanaal voor het patroon",
+    "_ai": true
+  },
+  "spam_pattern_lasts_label": {
+    "value": "Hoe lang het patroon blijft",
+    "_ai": true
+  },
+  "spam_pattern_lasts_default": {
+    "value": "Even lang als automatische blokkades",
+    "_ai": true
+  },
+  "spam_pattern_lasts_week": {
+    "value": "7 dagen",
+    "_ai": true
+  },
+  "spam_pattern_lasts_keep": {
+    "value": "Tot ik het verwijder",
+    "_ai": true
+  },
+  "spam_pattern_keep_note": {
+    "value": "Andere tekstblokkades eindigen binnen 7 dagen. Deze blijft nieuwe namen tegenhouden tot je hem verwijdert, dus kijk af en toe wat hij vangt.",
+    "_ai": true
+  },
+  "spam_pattern_try": {
+    "value": "Proberen",
+    "_ai": true
+  },
+  "spam_pattern_trying": {
+    "value": "Controleren...",
+    "_ai": true
+  },
+  "spam_pattern_block": {
+    "value": "Patroon blokkeren",
+    "_ai": true
+  },
+  "spam_pattern_result": {
+    "value": "{matched} van de {checked} opgeslagen berichten van de laatste {days} dagen komen overeen. Daarvan zijn er {known} van bekenden; die gaan gewoon door.",
+    "_ai": true
+  },
+  "spam_pattern_limited": {
+    "value": "Er waren te veel berichten om ze allemaal te controleren; de nieuwste zijn gecontroleerd.",
+    "_ai": true
+  },
+  "spam_pattern_too_broad": {
+    "value": "Dit is ruim: in de laatste {days} dagen komt het overeen met berichten van {people} bekenden. Zij komen er nog door, maar gewone berichten van nieuwe namen worden dan ook tegengehouden.",
+    "_ai": true
+  },
+  "spam_pattern_block_anyway": {
+    "value": "Toch blokkeren",
+    "_ai": true
+  },
+  "spam_pattern_spaces_note": {
+    "value": "Spaties aan het begin of eind van het patroon tellen ook mee.",
+    "_ai": true
+  },
+  "spam_pattern_known_passes": {
+    "value": "bekend, gaat door",
     "_ai": true
   },
   "spam_messages_title": {
