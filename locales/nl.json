@@ -1570,6 +1570,7 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
+  "time_range_90d": null,
   "time_range_1y": {
     "value": "1j",
     "_ai": true,
@@ -12885,7 +12886,7 @@
     "_ai": true
   },
   "settings_malformed_clock_desc": {
-    "value": "Een kanaalbericht met een tijdstempel die verder vooruit loopt op de ontvangsttijd dan dit, wordt als misvormd gemarkeerd, zodat Misvormde verbergen het verbergt (en Spam Guard het meetelt als die optie aan staat). Opgeslagen berichten worden opnieuw gecontroleerd bij opslaan.",
+    "value": "Een kanaalbericht met een tijdstempel die verder vooruit loopt op de ontvangsttijd dan dit, wordt als misvormd gemarkeerd, zodat Misvormde verbergen het verbergt (en RichGuard het meetelt als die optie aan staat). Opgeslagen berichten worden opnieuw gecontroleerd bij opslaan.",
     "_ai": true
   },
   "settings_malformed_clock_label": {
@@ -18529,7 +18530,7 @@
     "_ai": true
   },
   "openhop_policy_moved": {
-    "value": "De beleidsregels staan op de pagina Spam Guard, onder Beleid, zolang Spam Guard is ingeschakeld.",
+    "value": "De beleidsregels staan op de pagina RichGuard, onder Beleid, zolang RichGuard is ingeschakeld.",
     "_ai": true
   },
   "openhop_tab_plugins": {
@@ -23338,7 +23339,7 @@
     "_ai": true
   },
   "settings_db_upstream_export_desc": {
-    "value": "Een kopie in het formaat van de originele Remote Terminal for MeshCore 3.17.1, om daar naar terug te stappen. Alleen gegevens die de originele app kent blijven behouden; gegevens en instellingen die alleen in RTFM-EV bestaan vallen weg. Berichten die hier verborgen zijn (misvormd, Spam Guard, dubbel) worden daar als gewone berichten getoond.",
+    "value": "Een kopie in het formaat van de originele Remote Terminal for MeshCore 3.17.1, om daar naar terug te stappen. Alleen gegevens die de originele app kent blijven behouden; gegevens en instellingen die alleen in RTFM-EV bestaan vallen weg. Berichten die hier verborgen zijn (misvormd, RichGuard, dubbel) worden daar als gewone berichten getoond.",
     "_ai": true
   },
   "settings_db_backup_server_toggle": {
@@ -26032,7 +26033,7 @@
     "_ai": true
   },
   "mesh_filter_bots_none_enabled": {
-    "value": "Geen botlijst aan (Spam Guard, Botlijsten)",
+    "value": "Geen botlijst aan (RichGuard, Botlijsten)",
     "_ai": true
   },
   "mesh_filter_bots_flagged_sub": {
@@ -26200,15 +26201,15 @@
     "_seeded": "2026-10-20"
   },
   "mesh_filter_sg_off": {
-    "value": "Spam Guard staat uit, dus voor nieuwe berichten wordt geen uitkomst vastgelegd.",
+    "value": "RichGuard staat uit, dus voor nieuwe berichten wordt geen uitkomst vastgelegd.",
     "_ai": true
   },
   "mesh_filter_open_spam_guard": {
-    "value": "Spam Guard openen",
+    "value": "RichGuard openen",
     "_ai": true
   },
   "mesh_filter_outcome_heading": {
-    "value": "Uitkomst Spam Guard",
+    "value": "Uitkomst RichGuard",
     "_ai": true
   },
   "mesh_filter_outcome_stopped": {
@@ -26388,7 +26389,7 @@
     "_seeded": "2026-10-20"
   },
   "mesh_filter_summary_line_outcome": {
-    "value": "Spam Guard: {stopped} gestopt, {would} zou gestopt zijn, {let_through} doorgelaten, {held} tegengehouden",
+    "value": "RichGuard: {stopped} gestopt, {would} zou gestopt zijn, {let_through} doorgelaten, {held} tegengehouden",
     "_ai": true
   },
   "mesh_filter_summary_top_senders": {
@@ -28512,10 +28513,11 @@
   "nav_spam_guard": {
     "value": "Spam Guard",
     "_ai": true,
-    "_seeded": "2026-10-20"
+    "_seeded": "2026-10-20",
+    "_stale": true
   },
   "common_loading_spam_guard": {
-    "value": "Spam Guard laden...",
+    "value": "RichGuard laden...",
     "_ai": true
   },
   "chat_filter_hide_spam": {
@@ -28523,7 +28525,7 @@
     "_ai": true
   },
   "chat_filter_spam_hint": {
-    "value": "Berichten die Spam Guard als spam heeft gemarkeerd.",
+    "value": "Berichten die RichGuard als spam heeft gemarkeerd.",
     "_ai": true
   },
   "chat_filter_hide_duplicates": {
@@ -28531,7 +28533,7 @@
     "_ai": true
   },
   "chat_filter_duplicates_hint": {
-    "value": "Herhalingen die Spam Guard als duplicaat heeft gevangen.",
+    "value": "Herhalingen die RichGuard als duplicaat heeft gevangen.",
     "_ai": true
   },
   "chat_mark_spam_action": {
@@ -28548,7 +28550,7 @@
     "_seeded": "2026-10-20"
   },
   "chat_spam_badge_title": {
-    "value": "Spam Guard heeft dit bericht als spam gemarkeerd",
+    "value": "RichGuard heeft dit bericht als spam gemarkeerd",
     "_ai": true
   },
   "chat_bot_badge": {
@@ -28657,7 +28659,7 @@
     "_ai": true
   },
   "settings_bot_lists_moved": {
-    "value": "Botlijsten, Bots verbergen in chat en de namen die nooit een bot zijn staan nu op een eigen tabblad van de Spam Guard-pagina. Ze werken ook als Spam Guard uit staat.",
+    "value": "Botlijsten, Bots verbergen in chat en de namen die nooit een bot zijn staan nu op een eigen tabblad van de RichGuard-pagina. Ze werken ook als RichGuard uit staat.",
     "_ai": true
   },
   "settings_bot_lists_desc": {
@@ -28689,7 +28691,7 @@
     "_ai": true
   },
   "settings_bot_lists_block_help": {
-    "value": "Doorsturen blokkeren zorgt dat deze repeater kanaalberichten van de namen op een lijst niet meer doorstuurt. Het werkt via Spam Guard: in de modus Beschermen, op de beschermde kanalen waar 'Gelijste bots hier blokkeren' aan staat. Andere repeaters sturen ze nog wel door en ze komen hier nog steeds aan.",
+    "value": "Doorsturen blokkeren zorgt dat deze repeater kanaalberichten van de namen op een lijst niet meer doorstuurt. Het werkt via RichGuard: in de modus Beschermen, op de beschermde kanalen waar 'Gelijste bots hier blokkeren' aan staat. Andere repeaters sturen ze nog wel door en ze komen hier nog steeds aan.",
     "_ai": true
   },
   "settings_bot_lists_review_count": {
@@ -28707,15 +28709,15 @@
     "_ai": true
   },
   "bot_forward_off": {
-    "value": "Wacht: Spam Guard staat uit",
+    "value": "Wacht: RichGuard staat uit",
     "_ai": true
   },
   "bot_forward_monitor": {
-    "value": "Wacht: Spam Guard staat op Meekijken",
+    "value": "Wacht: RichGuard staat op Meekijken",
     "_ai": true
   },
   "bot_forward_paused": {
-    "value": "Wacht: Spam Guard is gepauzeerd",
+    "value": "Wacht: RichGuard is gepauzeerd",
     "_ai": true
   },
   "bot_forward_no_names": {
@@ -28731,7 +28733,7 @@
     "_ai": true
   },
   "bot_forward_no_channels": {
-    "value": "Wacht: Spam Guard heeft geen beschermde kanalen",
+    "value": "Wacht: RichGuard heeft geen beschermde kanalen",
     "_ai": true
   },
   "bot_forward_no_bot_channels": {
@@ -29031,7 +29033,7 @@
     "_ai": true
   },
   "chat_duplicate_badge_title": {
-    "value": "Spam Guard heeft dit gevangen als herhaling van een kort daarvoor gezien bericht",
+    "value": "RichGuard heeft dit gevangen als herhaling van een kort daarvoor gezien bericht",
     "_ai": true
   },
   "settings_spam_guard_heading": {
@@ -29063,26 +29065,24 @@
     "_ai": true
   },
   "settings_spam_guard_enabled_label": {
-    "value": "Spam Guard inschakelen",
+    "value": "RichGuard inschakelen",
     "_ai": true
   },
   "settings_spam_guard_enabled_desc": {
-    "value": "Herkent spamgedrag op kanalen: dezelfde tekst onder verzonnen namen, stortvloeden van kopieën en repeaters die spam injecteren. Voegt een Spam Guard-pagina toe aan de zijbalk. Start in de modus Meekijken, waarin niets wordt geblokkeerd.",
-    "_ai": true,
-    "_stale": true
+    "value": "Herkent spamgedrag op kanalen: dezelfde tekst onder verzonnen namen, stortvloeden van kopieën en repeaters die spam injecteren. Voegt een RichGuard-pagina toe aan de zijbalk. Start in de modus Meekijken, waarin niets wordt geblokkeerd.",
+    "_ai": true
   },
   "settings_spam_guard_hide_label": {
     "value": "Spam verbergen in chat",
     "_ai": true
   },
   "settings_spam_guard_hide_desc": {
-    "value": "Verberg berichten die Spam Guard als spam heeft gemarkeerd en houd ze buiten ongelezen-tellers, vermeldingen en pushmeldingen.",
+    "value": "Verberg berichten die RichGuard als spam heeft gemarkeerd en houd ze buiten ongelezen-tellers, vermeldingen en pushmeldingen.",
     "_ai": true
   },
   "spam_page_desc": {
-    "value": "Stopt kanaalspam bij je repeater. Het beoordeelt gedrag, nooit mensen of meningen, en elke automatische blokkade verloopt vanzelf.",
-    "_ai": true,
-    "_stale": true
+    "value": "Stopt kanaalspam bij je repeater. Het beoordeelt gedrag, nooit mensen of meningen, en automatische blokkades verlopen vanzelf, tenzij je anders kiest.",
+    "_ai": true
   },
   "spam_tab_overview": {
     "value": "Overzicht",
@@ -29137,15 +29137,15 @@
     "_ai": true
   },
   "spam_policy_desc": {
-    "value": "De filterregels op de OpenHop-node. De node doet het filteren. Regels met de naam rtfm-spam: worden door Spam Guard geschreven en worden teruggezet als ze hier worden gewijzigd.",
+    "value": "De filterregels op de OpenHop-node. De node doet het filteren. Regels met de naam rtfm-spam: worden door RichGuard geschreven en worden teruggezet als ze hier worden gewijzigd.",
     "_ai": true
   },
   "spam_load_failed": {
-    "value": "Spam Guard kon niet worden geladen: {error}",
+    "value": "RichGuard kon niet worden geladen: {error}",
     "_ai": true
   },
   "spam_disabled_notice": {
-    "value": "Spam Guard staat uit, dus hier staat alleen Botlijsten: botlijsten werken ook zonder. Zet Spam Guard aan in Instellingen, onder Spam Guard, voor de andere tabbladen.",
+    "value": "RichGuard staat uit, dus hier staat alleen Botlijsten: botlijsten werken ook zonder. Zet RichGuard aan in Instellingen, onder RichGuard, voor de andere tabbladen.",
     "_ai": true
   },
   "spam_mode_label": {
@@ -29173,7 +29173,7 @@
     "_ai": true
   },
   "spam_auto_protect_waiting_paused": {
-    "value": "Vanzelf naar Beschermen wacht zolang Spam Guard gepauzeerd is.",
+    "value": "Vanzelf naar Beschermen wacht zolang RichGuard gepauzeerd is.",
     "_ai": true
   },
   "spam_auto_protect_waiting_marked_genuine": {
@@ -29321,7 +29321,7 @@
     "_ai": true
   },
   "spam_health_issue_not_running": {
-    "value": "De herkenning draait niet. Zet Spam Guard uit en weer aan.",
+    "value": "De herkenning draait niet. Zet RichGuard uit en weer aan.",
     "_ai": true
   },
   "spam_health_issue_rules_failed": {
@@ -29521,6 +29521,14 @@
     "value": "bekende mensen komen erdoor",
     "_ai": true
   },
+  "spam_block_everyone": {
+    "value": "geldt voor iedereen",
+    "_ai": true
+  },
+  "spam_block_everyone_no_end": {
+    "value": "Voor iedereen, zonder einde: houdt ook mensen tegen die je kent en vertrouwt.",
+    "_ai": true
+  },
   "spam_block_observing": {
     "value": "alleen meekijken",
     "_ai": true
@@ -29656,6 +29664,10 @@
     "value": "Lockdown van {minutes} min, door jou gestart",
     "_ai": true
   },
+  "spam_reason_lockdown_no_end": {
+    "value": "Lockdown zonder einde, door jou gestart",
+    "_ai": true
+  },
   "spam_reason_auto_lockdown": {
     "value": "Vanzelf gestart: {count} verzonnen namen via {origins} repeaters in twee minuten",
     "_ai": true
@@ -29674,7 +29686,7 @@
     "_seeded": "2026-10-20"
   },
   "spam_lockdown_desc": {
-    "value": "Voor een zware aanval: een tijdlang komen alleen namen die Spam Guard al kent door op de beschermde kanalen, elk via de repeaters waar ze meestal van worden gehoord. Nieuwe mensen worden ook tegengehouden. Het eindigt vanzelf.",
+    "value": "Voor een zware aanval: een tijdlang komen alleen namen die RichGuard al kent door op de beschermde kanalen, elk via de repeaters waar ze meestal van worden gehoord. Nieuwe mensen worden ook tegengehouden. Het eindigt vanzelf, tenzij je Tot ik hem beëindig kiest.",
     "_ai": true
   },
   "spam_lockdown_duration": {
@@ -29691,6 +29703,18 @@
   },
   "spam_lockdown_active": {
     "value": "Lockdown actief, eindigt over {time}",
+    "_ai": true
+  },
+  "spam_lockdown_active_no_end": {
+    "value": "Lockdown actief tot je hem beëindigt",
+    "_ai": true
+  },
+  "spam_lockdown_no_end": {
+    "value": "Tot ik hem beëindig",
+    "_ai": true
+  },
+  "spam_lockdown_no_end_note": {
+    "value": "Nieuwe mensen worden op de beschermde kanalen tegengehouden tot je hem beëindigt.",
     "_ai": true
   },
   "spam_lockdown_known": {
@@ -29759,7 +29783,7 @@
     "_ai": true
   },
   "spam_pattern_desc": {
-    "value": "Voor spam zonder vaste tekst, zoals willekeurige tekens. Nieuwe berichten die overeenkomen worden als spam gemarkeerd en in Beschermen stuurt je repeater ze niet door. Het geldt alleen voor namen die Spam Guard niet kent.",
+    "value": "Voor spam zonder vaste tekst, zoals willekeurige tekens. Nieuwe berichten die overeenkomen worden als spam gemarkeerd en in Beschermen stuurt je repeater ze niet door. Het geldt alleen voor namen die RichGuard niet kent, tenzij je instelt dat het niemand doorlaat.",
     "_ai": true
   },
   "spam_pattern_label": {
@@ -29778,6 +29802,10 @@
     "value": "Hoe lang het patroon blijft",
     "_ai": true
   },
+  "spam_lasts_label": {
+    "value": "Hoe lang de blokkade blijft",
+    "_ai": true
+  },
   "spam_pattern_lasts_default": {
     "value": "Even lang als automatische blokkades",
     "_ai": true
@@ -29791,7 +29819,11 @@
     "_ai": true
   },
   "spam_pattern_keep_note": {
-    "value": "Andere tekstblokkades eindigen binnen 7 dagen. Deze blijft nieuwe namen tegenhouden tot je hem verwijdert, dus kijk af en toe wat hij vangt.",
+    "value": "Deze blijft passende berichten van namen die RichGuard niet kent tegenhouden tot je hem verwijdert, dus kijk af en toe wat hij vangt.",
+    "_ai": true
+  },
+  "spam_pattern_keep_note_everyone": {
+    "value": "Dit houdt ook berichten tegen van mensen die je kent en vertrouwt, zonder einde, tot je het verwijdert. Kijk af en toe wat het vangt.",
     "_ai": true
   },
   "spam_pattern_try": {
@@ -29830,12 +29862,40 @@
     "value": "bekend, gaat door",
     "_ai": true
   },
+  "spam_pattern_known_stopped": {
+    "value": "bekend, zou ook worden tegengehouden",
+    "_ai": true
+  },
+  "spam_pattern_spares_label": {
+    "value": "Wie het doorlaat",
+    "_ai": true
+  },
+  "spam_pattern_spares_known": {
+    "value": "Bekende mensen en vertrouwde namen",
+    "_ai": true
+  },
+  "spam_pattern_spares_nobody": {
+    "value": "Niemand: het geldt voor iedereen",
+    "_ai": true
+  },
+  "spam_pattern_everyone_note": {
+    "value": "Bekende mensen, vertrouwde namen en vertrouwde contacten worden ook tegengehouden.",
+    "_ai": true
+  },
+  "spam_pattern_result_everyone": {
+    "value": "{matched} van {checked} opgeslagen berichten van de afgelopen {days} dagen komen overeen. {known} daarvan zijn van bekende mensen en zouden ook worden tegengehouden.",
+    "_ai": true
+  },
+  "spam_pattern_too_broad_everyone": {
+    "value": "Het is breed: in de afgelopen {days} dagen komt het overeen met berichten van {people} bekende mensen. Die worden ook tegengehouden, net als gewoon gesprek van nieuwe namen.",
+    "_ai": true
+  },
   "spam_messages_title": {
     "value": "Recente berichten",
     "_ai": true
   },
   "spam_messages_desc": {
-    "value": "Kanaalberichten die Spam Guard heeft gelezen, standaard nieuwste eerst, met de signalen die het zag.",
+    "value": "Kanaalberichten die RichGuard heeft gelezen, standaard nieuwste eerst, met de signalen die het zag.",
     "_ai": true
   },
   "spam_messages_empty": {
@@ -29947,7 +30007,7 @@
     "_ai": true
   },
   "spam_activity_contact_trust_changed": {
-    "value": "Vertrouwde contacten zijn nu je favorieten, vastgezette contacten en mensen met wie je directe berichten hebt uitgewisseld. Andere mensen komen erdoor zodra Spam Guard ze kent",
+    "value": "Vertrouwde contacten zijn nu je favorieten, vastgezette contacten en mensen met wie je directe berichten hebt uitgewisseld. Andere mensen komen erdoor zodra RichGuard ze kent",
     "_ai": true
   },
   "spam_activity_cleared_auto": {
@@ -30015,7 +30075,7 @@
     "_ai": true
   },
   "spam_channels_desc": {
-    "value": "Spam Guard leest de kanalen in deze lijst. Zoek een kanaal om het toe te voegen. Zet spamherkenning op een kanaal uit om daar alleen gelijste bots te blokkeren.",
+    "value": "RichGuard leest de kanalen in deze lijst. Zoek een kanaal om het toe te voegen. Zet spamherkenning op een kanaal uit om daar alleen gelijste bots te blokkeren.",
     "_ai": true
   },
   "spam_channels_missing": {
@@ -30190,7 +30250,7 @@
     "_ai": true
   },
   "spam_profile_apply_protect_warning": {
-    "value": "Dit zet Spam Guard op Beschermen. Je repeater stuurt dan niet meer door wat Spam Guard blokkeert.",
+    "value": "Dit zet RichGuard op Beschermen. Je repeater stuurt dan niet meer door wat RichGuard blokkeert.",
     "_ai": true
   },
   "spam_profile_apply_confirm": {
@@ -30308,6 +30368,57 @@
   },
   "spam_contacts_search": {
     "value": "Contact zoeken",
+    "_ai": true
+  },
+  "spam_contacts_empty": {
+    "value": "Geen namen om te tonen. Een contact telt mee als het een persoon is (geen repeater of roomserver) en favoriet is, vast op de radio staat, of directe berichten in beide richtingen heeft, waarvan een vanuit deze app verstuurd.",
+    "_ai": true
+  },
+  "spam_contacts_no_match": {
+    "value": "Geen resultaat voor \"{query}\".",
+    "_ai": true
+  },
+  "spam_contacts_left_trusted": {
+    "value": "{count} weggelaten: staan al bij Vertrouwde namen.",
+    "_ai": true
+  },
+  "spam_contacts_left_never": {
+    "value": "{count} weggelaten: staan bij Nooit-vertrouwde namen.",
+    "_ai": true
+  },
+  "spam_contacts_other_title": {
+    "value": "Wel in je contacten, maar niet op deze lijst:",
+    "_ai": true
+  },
+  "spam_contacts_other_heard": {
+    "value": "Geen favoriet, niet vastgezet op de radio en geen directe berichten in beide richtingen waarvan een vanuit deze app verstuurd.",
+    "_ai": true
+  },
+  "spam_contacts_other_kind": {
+    "value": "Een repeater, roomserver of sensor telt niet mee.",
+    "_ai": true
+  },
+  "spam_contacts_other_trusted": {
+    "value": "Staat al bij Vertrouwde namen.",
+    "_ai": true
+  },
+  "spam_contacts_other_never": {
+    "value": "Staat bij Nooit-vertrouwde namen.",
+    "_ai": true
+  },
+  "spam_contacts_other_favorite": {
+    "value": "Favoriet maken",
+    "_ai": true
+  },
+  "spam_contacts_other_favorite_label": {
+    "value": "{name} favoriet maken",
+    "_ai": true
+  },
+  "spam_contacts_other_more": {
+    "plural": {
+      "one": "en nog {count}; typ meer van de naam.",
+      "other": "en nog {count}; typ meer van de naam."
+    },
     "_ai": true
   },
   "spam_exceptions_denied": {
@@ -30495,7 +30606,7 @@
     "_ai": true
   },
   "spam_status_line": {
-    "value": "Spam Guard: {mode}, {blocks} actieve blokkades.",
+    "value": "RichGuard: {mode}, {blocks} actieve blokkades.",
     "_ai": true
   },
   "spam_status_paused": {
@@ -30503,7 +30614,7 @@
     "_ai": true
   },
   "spam_status_where": {
-    "value": "Beheer het op de Spam Guard-pagina in de zijbalk.",
+    "value": "Beheer het op de RichGuard-pagina in de zijbalk.",
     "_ai": true
   },
   "spam_status_openhop_note": {
@@ -30655,7 +30766,7 @@
     "_ai": true
   },
   "spam_set_auto_lockdown_help": {
-    "value": "Als er veel verzonnen namen tegelijk binnenstromen via veel repeaters die normaal gewone chat doorgeven, sneller dan blokkades op losse repeaters kunnen volgen, komen 15 minuten lang alleen mensen door die Spam Guard kent, elk via de repeaters waar ze meestal van worden gehoord. Het gaat alleen door zolang de golf doorgaat, en hooguit 2 uur per dag.",
+    "value": "Als er veel verzonnen namen tegelijk binnenstromen via veel repeaters die normaal gewone chat doorgeven, sneller dan blokkades op losse repeaters kunnen volgen, komen 15 minuten lang alleen mensen door die RichGuard kent, elk via de repeaters waar ze meestal van worden gehoord. Het gaat alleen door zolang de golf doorgaat, en hooguit 2 uur per dag.",
     "_ai": true
   },
   "spam_set_auto_lockdown_risk": {
@@ -30679,7 +30790,7 @@
     "_ai": true
   },
   "spam_set_route_memory_days_help": {
-    "value": "Hoe lang Spam Guard onthoudt welke repeaters normaal verkeer sturen.",
+    "value": "Hoe lang RichGuard onthoudt welke repeaters normaal verkeer sturen.",
     "_ai": true
   },
   "spam_set_route_memory_days_risk": {
@@ -30943,7 +31054,7 @@
     "_ai": true
   },
   "spam_set_detect_unreadable_help": {
-    "value": "Sommige golven sturen korte betekenisloze tekst, een paar tekens uit verschillende schriften en symbolen, onder verzonnen namen. Zo'n bericht van een naam die Spam Guard niet kent telt als een verzonnen naam. Gewone berichten in welke taal ook, emoji en kaomoji vallen hier niet onder, en ook niemand die Spam Guard kent.",
+    "value": "Sommige golven sturen korte betekenisloze tekst, een paar tekens uit verschillende schriften en symbolen, onder verzonnen namen. Zo'n bericht van een naam die RichGuard niet kent telt als een verzonnen naam. Gewone berichten in welke taal ook, emoji en kaomoji vallen hier niet onder, en ook niemand die RichGuard kent.",
     "_ai": true
   },
   "spam_set_detect_unreadable_risk": {
@@ -30955,7 +31066,7 @@
     "_ai": true
   },
   "spam_set_learn_known_help": {
-    "value": "Spam Guard voegt elke naam toe die een echt bericht stuurt en telt hun berichten tot de naam bekend is. Uit: er komen geen nieuwe namen bij en er worden geen berichten geteld. Namen die al op de lijst staan blijven staan tot ze het ingestelde aantal dagen niet zijn gehoord, of tot je op Vergeten klikt. Toevoegen aan Bekende mensen bij een chatbericht werkt nog steeds.",
+    "value": "RichGuard voegt elke naam toe die een echt bericht stuurt en telt hun berichten tot de naam bekend is. Uit: er komen geen nieuwe namen bij en er worden geen berichten geteld. Namen die al op de lijst staan blijven staan tot ze het ingestelde aantal dagen niet zijn gehoord, of tot je op Vergeten klikt. Toevoegen aan Bekende mensen bij een chatbericht werkt nog steeds.",
     "_ai": true
   },
   "spam_set_learn_known_risk": {
@@ -30967,7 +31078,7 @@
     "_ai": true
   },
   "spam_set_window_seconds_help": {
-    "value": "Hoe ver Spam Guard terugkijkt bij het tellen van afzenders via een repeater.",
+    "value": "Hoe ver RichGuard terugkijkt bij het tellen van afzenders via een repeater.",
     "_ai": true
   },
   "spam_set_window_seconds_risk": {
@@ -30998,6 +31109,14 @@
     "value": "Langer houdt een onterecht geblokkeerde tekst of route langer geblokkeerd. Korter laat spam tussen blokkades terugkomen.",
     "_ai": true
   },
+  "spam_setting_no_end": {
+    "value": "Tot ik ze verwijder",
+    "_ai": true
+  },
+  "spam_set_block_ttl_seconds_no_end": {
+    "value": "Automatische tekst- en routeblokkades blijven nu tot je ze verwijdert, ook een onterechte, en tekstblokkades houden ook mensen tegen die je kent. Een tekst die meerdere bekende mensen gebruiken wordt nog steeds vrijgegeven. Zijn er meer dan het maximale aantal regels, dan verdwijnt eerst de blokkade die het langst niets ving.",
+    "_ai": true
+  },
   "spam_set_hop_block_ttl_seconds_label": {
     "value": "Repeaterblokkades duren",
     "_ai": true
@@ -31008,6 +31127,10 @@
   },
   "spam_set_hop_block_ttl_seconds_risk": {
     "value": "Langer houdt nieuwe mensen achter die repeater langer tegen. Korter laat een terugkerende spammer eerst een paar kopieën doorkrijgen.",
+    "_ai": true
+  },
+  "spam_set_hop_block_ttl_seconds_no_end": {
+    "value": "Automatische repeaterblokkades blijven nu tot je ze verwijdert, ook een onterechte. Zijn er meer dan het maximale aantal regels, dan verdwijnt eerst de blokkade die het langst niets ving.",
     "_ai": true
   },
   "spam_set_spam_text_hours_label": {
@@ -31039,7 +31162,7 @@
     "_ai": true
   },
   "spam_set_auto_protect_help": {
-    "value": "Standaard uit. Als Spam Guard minstens een dag heeft meegekeken en minstens 10 spamberichten zag die het zou hebben tegengehouden (of na drie rustige dagen), schakelt het zelf naar Beschermen en meldt dat bij Activiteit. Het wacht op jou als je iets dat het zou blokkeren als echt hebt gemarkeerd, of als meer dan 3 echt ogende berichten werden tegengehouden. Zelf Meekijken kiezen zet dit uit.",
+    "value": "Standaard uit. Als RichGuard minstens een dag heeft meegekeken en minstens 10 spamberichten zag die het zou hebben tegengehouden (of na drie rustige dagen), schakelt het zelf naar Beschermen en meldt dat bij Activiteit. Het wacht op jou als je iets dat het zou blokkeren als echt hebt gemarkeerd, of als meer dan 3 echt ogende berichten werden tegengehouden. Zelf Meekijken kiezen zet dit uit.",
     "_ai": true
   },
   "spam_set_auto_protect_risk": {
@@ -31051,7 +31174,7 @@
     "_ai": true
   },
   "spam_set_evidence_log_help": {
-    "value": "Bewaart elk bericht dat Spam Guard op de beschermde kanalen leest, met wat het ervan vond, en je antwoorden Dit is spam / Geen spam. De download en de herhaling hieronder werken met dit log.",
+    "value": "Bewaart elk bericht dat RichGuard op de beschermde kanalen leest, met wat het ervan vond, en je antwoorden Dit is spam / Geen spam. De download en de herhaling hieronder werken met dit log.",
     "_ai": true
   },
   "spam_set_evidence_log_risk": {
@@ -31075,7 +31198,7 @@
     "_ai": true
   },
   "spam_channels_none": {
-    "value": "Er is geen kanaal beschermd, dus Spam Guard leest niets.",
+    "value": "Er is geen kanaal beschermd, dus RichGuard leest niets.",
     "_ai": true
   },
   "spam_channels_search_label": {
@@ -31118,12 +31241,174 @@
     "value": "Alle beschermde kanalen",
     "_ai": true
   },
+  "spam_hop_contact_action": {
+    "value": "Deze repeater blokkeren in RichGuard",
+    "_ai": true
+  },
+  "spam_hop_contact_add_length": {
+    "value": "Nog een hashlengte blokkeren",
+    "_ai": true
+  },
+  "spam_hop_contact_remove": {
+    "value": "RichGuard-blokkade {hop} verwijderen",
+    "_ai": true
+  },
+  "spam_hop_contact_off": {
+    "value": "RichGuard staat uit, dus een blokkade doet niets.",
+    "_ai": true
+  },
+  "spam_hop_open_page": {
+    "value": "RichGuard openen",
+    "_ai": true
+  },
+  "spam_hop_observe": {
+    "value": "Alleen geteld: deze blokkade houdt niets tegen.",
+    "_ai": true
+  },
+  "spam_hop_confirm": {
+    "value": "{hop} blokkeren",
+    "_ai": true
+  },
+  "spam_hop_choose_list": {
+    "value": "Kies uit bekende repeaters",
+    "_ai": true
+  },
+  "spam_hop_hide_list": {
+    "value": "Lijst verbergen",
+    "_ai": true
+  },
+  "spam_hop_invalid": {
+    "value": "Een repeater-hash is 2, 4 of 6 hextekens, bijvoorbeeld 27.",
+    "_ai": true
+  },
+  "spam_hop_length_legend": {
+    "value": "Hashlengte om te blokkeren",
+    "_ai": true
+  },
+  "spam_hop_length_option": null,
+  "spam_hop_length_alone": {
+    "value": "geen andere bekende repeater",
+    "_ai": true
+  },
+  "spam_hop_length_shared": {
+    "plural": {
+      "one": "gedeeld met {count} andere bekende repeater",
+      "other": "gedeeld met {count} andere bekende repeaters"
+    },
+    "_ai": true
+  },
+  "spam_hop_length_blocked": {
+    "value": "al geblokkeerd",
+    "_ai": true
+  },
+  "spam_hop_will_block": {
+    "plural": {
+      "one": "Blokkeert hash {hop} ({count} byte).",
+      "other": "Blokkeert hash {hop} ({count} bytes)."
+    },
+    "_ai": true
+  },
+  "spam_hop_shares": {
+    "value": "Andere bekende repeaters met deze hash, die mee geblokkeerd worden: {names}",
+    "_ai": true
+  },
+  "spam_hop_shares_typed": {
+    "value": "Bekende repeaters met deze hash, allemaal geblokkeerd: {names}",
+    "_ai": true
+  },
+  "spam_hop_shares_none": {
+    "value": "Geen andere bekende repeater heeft deze hash. Een repeater die deze radio niet heeft gehoord kan hem wel hebben.",
+    "_ai": true
+  },
+  "spam_hop_shares_none_typed": {
+    "value": "Geen bekende repeater heeft deze hash.",
+    "_ai": true
+  },
+  "spam_hop_seen": {
+    "value": "Deze hash zat in de route van {seen} van de laatste {total} kanaalberichten die RichGuard las.",
+    "_ai": true
+  },
+  "spam_hop_width_only": {
+    "plural": {
+      "one": "Alleen routes met hashes van {count} byte tellen mee. Een bericht met een andere hashlengte wordt niet gevangen, ook niet via deze repeater.",
+      "other": "Alleen routes met hashes van {count} bytes tellen mee. Een bericht met een andere hashlengte wordt niet gevangen, ook niet via deze repeater."
+    },
+    "_ai": true
+  },
+  "spam_hop_where_protected": {
+    "value": "op beschermde kanalen",
+    "_ai": true
+  },
+  "spam_hop_where_all": {
+    "value": "op elk kanaal",
+    "_ai": true
+  },
+  "spam_hop_where_channel": {
+    "value": "op {name}",
+    "_ai": true
+  },
+  "spam_hop_effect_known": {
+    "value": "In de stand Beschermen geeft je repeater kanaalberichten {where} niet meer door als ze via een repeater met deze hash kwamen. Mensen die RichGuard kent komen er nog door.",
+    "_ai": true
+  },
+  "spam_hop_effect_any": {
+    "value": "In de stand Beschermen geeft je repeater kanaalberichten {where} niet meer door als ze via een repeater met deze hash kwamen, van iedereen, ook van bekenden.",
+    "_ai": true
+  },
+  "spam_hop_effect_starts": {
+    "value": "In de stand Beschermen geeft je repeater kanaalberichten {where} niet meer door als ze het mesh binnenkwamen via een repeater met deze hash, van iedereen, ook van bekenden.",
+    "_ai": true
+  },
+  "spam_hop_effect_paths": {
+    "value": "In de stand Beschermen geeft je repeater kanaalberichten {where} alleen niet door langs routes die RichGuard bij deze repeater heeft zien beginnen. Zolang het er geen heeft gezien, wordt niets tegengehouden.",
+    "_ai": true
+  },
+  "spam_hop_chat_untouched": {
+    "value": "In je eigen chat wordt niets verborgen.",
+    "_ai": true
+  },
+  "spam_hop_chat_marked": {
+    "value": "Wat de blokkade vangt wordt ook als spam gemarkeerd in je chat, behalve van vertrouwde namen en toegestane teksten.",
+    "_ai": true
+  },
+  "spam_hop_lasts": {
+    "value": "De blokkade duurt {time}, tenzij je haar eerder verwijdert.",
+    "_ai": true
+  },
+  "spam_hop_lasts_keep": {
+    "value": "De blokkade blijft tot je haar verwijdert: nieuwe mensen achter deze repeater worden al die tijd tegengehouden.",
+    "_ai": true
+  },
+  "spam_hop_lasts_keep_everyone": {
+    "value": "De blokkade blijft tot je haar verwijdert en houdt ook mensen tegen die je kent en vertrouwt.",
+    "_ai": true
+  },
+  "spam_hop_already": {
+    "value": "{hop} is al geblokkeerd. Opnieuw blokkeren vervangt die blokkade.",
+    "_ai": true
+  },
+  "spam_hop_unallows": {
+    "value": "Blokkeren haalt {hops} ook van je toegestane repeaters.",
+    "_ai": true
+  },
+  "spam_hop_monitor": {
+    "value": "RichGuard staat op Meekijken: de blokkade telt alleen wat ze zou vangen. Niets wordt tegengehouden tot je Beschermen kiest.",
+    "_ai": true
+  },
+  "spam_hop_paused": {
+    "value": "RichGuard is gepauzeerd: niets wordt tegengehouden tot je het hervat.",
+    "_ai": true
+  },
+  "spam_hop_not_armed": {
+    "value": "De host-repeater op deze radio is niet ingeschakeld en geeft dus sowieso niets door.",
+    "_ai": true
+  },
   "spam_list_clear": {
     "value": "Lijst legen",
     "_ai": true
   },
   "spam_messages_clear_hint": {
-    "value": "Leegt alleen deze lijst. Spam Guard blijft deze berichten als bewijs gebruiken.",
+    "value": "Leegt alleen deze lijst. RichGuard blijft deze berichten als bewijs gebruiken.",
     "_ai": true
   },
   "spam_sources_remove": {
@@ -31151,7 +31436,7 @@
     "_ai": true
   },
   "spam_reset_learned_confirm": {
-    "value": "Alles vergeten wat Spam Guard heeft geleerd? Elke blokkade wordt verwijderd, ook die van jou. Dit kan niet ongedaan worden gemaakt.",
+    "value": "Alles vergeten wat RichGuard heeft geleerd? Elke blokkade wordt verwijderd, ook die van jou. Dit kan niet ongedaan worden gemaakt.",
     "_ai": true
   },
   "spam_reset_settings": {
@@ -31163,7 +31448,7 @@
     "_ai": true
   },
   "spam_reset_settings_confirm": {
-    "value": "Alle instellingen van Spam Guard terugzetten naar de standaard? Beschermde kanalen, gewijzigde instellingen en uitzonderingen gaan verloren, behalve de vertrouwde en nooit-vertrouwde namen. Dit kan niet ongedaan worden gemaakt.",
+    "value": "Alle instellingen van RichGuard terugzetten naar de standaard? Beschermde kanalen, gewijzigde instellingen en uitzonderingen gaan verloren, behalve de vertrouwde en nooit-vertrouwde namen. Dit kan niet ongedaan worden gemaakt.",
     "_ai": true
   },
   "spam_activity_reset_learned": {
@@ -31183,7 +31468,7 @@
     "_ai": true
   },
   "spam_known_desc": {
-    "value": "Namen die Spam Guard leerde uit echte berichten. Een naam is bekend na {count} daarvan en komt dan door de blokkades die mensen tegenhouden. Toevoegen aan Vertrouwde namen zet een naam op die lijst in Instellingen; Nooit vertrouwen houdt hem voorgoed van deze lijst; Vergeten laat iemand weer als nieuw tellen. Alleen namen, nooit berichten.",
+    "value": "Namen die RichGuard leerde uit echte berichten. Een naam is bekend na {count} daarvan en komt dan door de blokkades die mensen tegenhouden. Toevoegen aan Vertrouwde namen zet een naam op die lijst in Instellingen; Nooit vertrouwen houdt hem voorgoed van deze lijst; Vergeten laat iemand weer als nieuw tellen. Alleen namen, nooit berichten.",
     "_ai": true
   },
   "spam_known_search": {
@@ -39080,7 +39365,7 @@
     "_ai": true
   },
   "nav_tool_off_spam_guard": {
-    "value": "Spam Guard staat uit. Zet het aan via Instellingen > {section}.",
+    "value": "RichGuard staat uit. Zet het aan via Instellingen > {section}.",
     "_ai": true
   },
   "nav_tool_off_wardrive": {
@@ -42253,6 +42538,29 @@
     "value": "Nu ophalen",
     "_ai": true
   },
+  "event_source_category_standard": {
+    "value": "Standaard: {name}",
+    "_ai": true
+  },
+  "event_source_category_new": {
+    "value": "Nieuwe categorie...",
+    "_ai": true
+  },
+  "event_source_category_name": {
+    "value": "Naam van de nieuwe categorie",
+    "_ai": true
+  },
+  "event_source_category_move": {
+    "plural": {
+      "one": "Verplaats ook de {count} gebeurtenis die al in het logboek staat",
+      "other": "Verplaats ook de {count} gebeurtenissen die al in het logboek staan"
+    },
+    "_ai": true
+  },
+  "event_source_spam_site_category_name": {
+    "value": "Spamsite-geschiedenis",
+    "_ai": true
+  },
   "event_source_remove": {
     "value": "Gebeurtenissen verwijderen",
     "_ai": true
@@ -42384,7 +42692,7 @@
     "_ai": true
   },
   "event_source_spam_copies_hint": {
-    "value": "Veel kanaalberichten die Spam Guard als herhaling tegenhield. Vereist Spam Guard.",
+    "value": "Veel kanaalberichten die RichGuard als herhaling tegenhield. Vereist RichGuard.",
     "_ai": true
   },
   "event_source_spam_chatter": {
@@ -42392,7 +42700,7 @@
     "_ai": true
   },
   "event_source_spam_chatter_hint": {
-    "value": "Veel afzendernamen die Spam Guard in een uur tegenhield. Vereist Spam Guard.",
+    "value": "Veel afzendernamen die RichGuard in een uur tegenhield. Vereist RichGuard.",
     "_ai": true
   },
   "event_source_spam_forged_path": {
@@ -42400,11 +42708,11 @@
     "_ai": true
   },
   "event_source_spam_forged_path_hint": {
-    "value": "Links en aantallen hops uit zo'n periode kloppen mogelijk niet. Vereist Spam Guard.",
+    "value": "Links en aantallen hops uit zo'n periode kloppen mogelijk niet. Vereist RichGuard.",
     "_ai": true
   },
   "event_source_spam_lockdown": {
-    "value": "Spam Guard-lockdowns",
+    "value": "RichGuard-lockdowns",
     "_ai": true
   },
   "event_source_spam_lockdown_hint": {
@@ -42432,6 +42740,70 @@
   },
   "event_log_tab_events": {
     "value": "Gebeurtenissen",
+    "_ai": true
+  },
+  "event_log_tab_overview": {
+    "value": "Overzicht",
+    "_ai": true
+  },
+  "event_overview_hint": {
+    "value": "Alle gebeurtenissen per categorie in de tijd, ook wat je op grafieken verbergt. Druk op een markering of balk om de gebeurtenis te openen.",
+    "_ai": true
+  },
+  "event_overview_period": {
+    "value": "Periode",
+    "_ai": true
+  },
+  "event_overview_now": {
+    "value": "nu",
+    "_ai": true
+  },
+  "event_overview_key_moment": null,
+  "event_overview_key_period": {
+    "value": "Periode",
+    "_ai": true
+  },
+  "event_overview_key_ongoing": {
+    "value": "Nog bezig",
+    "_ai": true
+  },
+  "event_overview_key_several": {
+    "value": "Meerdere dicht bij elkaar",
+    "_ai": true
+  },
+  "event_overview_none_in": {
+    "value": "Geen gebeurtenissen in deze periode: {names}",
+    "_ai": true
+  },
+  "event_overview_empty": {
+    "value": "Geen gebeurtenissen in deze periode.",
+    "_ai": true
+  },
+  "event_overview_all": {
+    "value": "Hele logboek tonen",
+    "_ai": true
+  },
+  "event_overview_show_list": {
+    "value": "Toon {name} in de lijst",
+    "_ai": true
+  },
+  "event_overview_show_group": {
+    "value": "Toon deze in de lijst",
+    "_ai": true
+  },
+  "event_overview_row": {
+    "value": "{name}: {events}. Met de pijltjestoetsen ga je van gebeurtenis naar gebeurtenis.",
+    "_ai": true
+  },
+  "event_overview_open_failed": {
+    "value": "Kon de gebeurtenis niet openen",
+    "_ai": true
+  },
+  "event_overview_more": {
+    "plural": {
+      "one": "en nog {count}",
+      "other": "en nog {count}"
+    },
     "_ai": true
   },
   "event_log_tab_categories": {
@@ -42882,6 +43254,10 @@
   },
   "event_import_more": {
     "value": "Nog {count} regels zijn niet geïmporteerd.",
+    "_ai": true
+  },
+  "event_import_zone_unused": {
+    "value": "Regels met een tijd die een eigen verschil met UTC heeft of in Unix-seconden staat: {count}. De gekozen tijdzone is voor die tijden niet gebruikt.",
     "_ai": true
   },
   "event_export_csv": {

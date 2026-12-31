@@ -1576,6 +1576,10 @@
     "_ai": true,
     "_seeded": "2026-10-20"
   },
+  "time_range_90d": {
+    "value": "90T",
+    "_ai": true
+  },
   "time_range_1y": {
     "value": "1J",
     "_ai": true,
@@ -12978,7 +12982,7 @@
     "_ai": true
   },
   "settings_malformed_clock_desc": {
-    "value": "Eine Kanalnachricht, deren Zeitstempel weiter vor der Empfangszeit liegt als dies, wird als fehlerhaft markiert, sodass Fehlerhafte ausblenden sie ausblendet (und Spam Guard sie mitzählt, wenn diese Option an ist). Gespeicherte Nachrichten werden beim Speichern erneut geprüft.",
+    "value": "Eine Kanalnachricht, deren Zeitstempel weiter vor der Empfangszeit liegt als dies, wird als fehlerhaft markiert, sodass Fehlerhafte ausblenden sie ausblendet (und RichGuard sie mitzählt, wenn diese Option an ist). Gespeicherte Nachrichten werden beim Speichern erneut geprüft.",
     "_ai": true
   },
   "settings_malformed_clock_label": {
@@ -18643,7 +18647,7 @@
     "_ai": true
   },
   "openhop_policy_moved": {
-    "value": "Die Richtlinienregeln stehen auf der Seite Spam Guard unter Richtlinie, solange Spam Guard eingeschaltet ist.",
+    "value": "Die Richtlinienregeln stehen auf der Seite RichGuard unter Richtlinie, solange RichGuard eingeschaltet ist.",
     "_ai": true
   },
   "openhop_tab_plugins": {
@@ -23456,7 +23460,7 @@
     "_ai": true
   },
   "settings_db_upstream_export_desc": {
-    "value": "Eine Kopie im Format des originalen Remote Terminal for MeshCore 3.17.1, um dorthin zurückzuwechseln. Nur Daten, die die originale App kennt, bleiben erhalten; Daten und Einstellungen, die es nur in RTFM-EV gibt, entfallen. Hier ausgeblendete Nachrichten (fehlerhaft, Spam Guard, Duplikate) erscheinen dort als normale Nachrichten.",
+    "value": "Eine Kopie im Format des originalen Remote Terminal for MeshCore 3.17.1, um dorthin zurückzuwechseln. Nur Daten, die die originale App kennt, bleiben erhalten; Daten und Einstellungen, die es nur in RTFM-EV gibt, entfallen. Hier ausgeblendete Nachrichten (fehlerhaft, RichGuard, Duplikate) erscheinen dort als normale Nachrichten.",
     "_ai": true
   },
   "settings_db_backup_server_toggle": {
@@ -26166,7 +26170,7 @@
     "_ai": true
   },
   "mesh_filter_bots_none_enabled": {
-    "value": "Keine Botliste aktiv (Spam Guard, Botlisten)",
+    "value": "Keine Botliste aktiv (RichGuard, Botlisten)",
     "_ai": true
   },
   "mesh_filter_bots_flagged_sub": {
@@ -26332,15 +26336,15 @@
     "_ai": true
   },
   "mesh_filter_sg_off": {
-    "value": "Spam Guard ist aus, daher wird für neue Nachrichten kein Ergebnis festgehalten.",
+    "value": "RichGuard ist aus, daher wird für neue Nachrichten kein Ergebnis festgehalten.",
     "_ai": true
   },
   "mesh_filter_open_spam_guard": {
-    "value": "Spam Guard öffnen",
+    "value": "RichGuard öffnen",
     "_ai": true
   },
   "mesh_filter_outcome_heading": {
-    "value": "Ergebnis von Spam Guard",
+    "value": "Ergebnis von RichGuard",
     "_ai": true
   },
   "mesh_filter_outcome_stopped": {
@@ -26521,7 +26525,7 @@
     "_seeded": "2026-10-20"
   },
   "mesh_filter_summary_line_outcome": {
-    "value": "Spam Guard: {stopped} gestoppt, {would} wären gestoppt worden, {let_through} durchgelassen, {held} zurückgehalten",
+    "value": "RichGuard: {stopped} gestoppt, {would} wären gestoppt worden, {let_through} durchgelassen, {held} zurückgehalten",
     "_ai": true
   },
   "mesh_filter_summary_top_senders": {
@@ -28637,10 +28641,11 @@
   "nav_spam_guard": {
     "value": "Spam Guard",
     "_ai": true,
-    "_seeded": "2026-10-20"
+    "_seeded": "2026-10-20",
+    "_stale": true
   },
   "common_loading_spam_guard": {
-    "value": "Spam Guard wird geladen...",
+    "value": "RichGuard wird geladen...",
     "_ai": true
   },
   "chat_filter_hide_spam": {
@@ -28648,7 +28653,7 @@
     "_ai": true
   },
   "chat_filter_spam_hint": {
-    "value": "Nachrichten, die Spam Guard als Spam markiert hat.",
+    "value": "Nachrichten, die RichGuard als Spam markiert hat.",
     "_ai": true
   },
   "chat_filter_hide_duplicates": {
@@ -28656,7 +28661,7 @@
     "_ai": true
   },
   "chat_filter_duplicates_hint": {
-    "value": "Wiederholungen, die Spam Guard als Duplikat erfasst hat.",
+    "value": "Wiederholungen, die RichGuard als Duplikat erfasst hat.",
     "_ai": true
   },
   "chat_mark_spam_action": {
@@ -28673,7 +28678,7 @@
     "_seeded": "2026-10-20"
   },
   "chat_spam_badge_title": {
-    "value": "Spam Guard hat diese Nachricht als Spam markiert",
+    "value": "RichGuard hat diese Nachricht als Spam markiert",
     "_ai": true
   },
   "chat_bot_badge": {
@@ -28782,7 +28787,7 @@
     "_ai": true
   },
   "settings_bot_lists_moved": {
-    "value": "Botlisten, Bots im Chat ausblenden und die Namen, die nie ein Bot sind, haben jetzt einen eigenen Tab auf der Spam-Guard-Seite. Sie funktionieren auch bei ausgeschaltetem Spam Guard.",
+    "value": "Botlisten, Bots im Chat ausblenden und die Namen, die nie ein Bot sind, haben jetzt einen eigenen Tab auf der RichGuard-Seite. Sie funktionieren auch bei ausgeschaltetem RichGuard.",
     "_ai": true
   },
   "settings_bot_lists_desc": {
@@ -28814,7 +28819,7 @@
     "_ai": true
   },
   "settings_bot_lists_block_help": {
-    "value": "Weiterleitung blockieren sorgt dafür, dass dieser Repeater Kanalnachrichten der Namen einer Liste nicht mehr weiterleitet. Es läuft über Spam Guard: im Modus Schützen, auf den geschützten Kanälen, bei denen „Gelistete Bots hier blockieren“ an ist. Andere Repeater leiten sie weiterhin weiter, und sie kommen hier weiterhin an.",
+    "value": "Weiterleitung blockieren sorgt dafür, dass dieser Repeater Kanalnachrichten der Namen einer Liste nicht mehr weiterleitet. Es läuft über RichGuard: im Modus Schützen, auf den geschützten Kanälen, bei denen „Gelistete Bots hier blockieren“ an ist. Andere Repeater leiten sie weiterhin weiter, und sie kommen hier weiterhin an.",
     "_ai": true
   },
   "settings_bot_lists_review_count": {
@@ -28832,15 +28837,15 @@
     "_ai": true
   },
   "bot_forward_off": {
-    "value": "Wartet: Spam Guard ist aus",
+    "value": "Wartet: RichGuard ist aus",
     "_ai": true
   },
   "bot_forward_monitor": {
-    "value": "Wartet: Spam Guard ist im Modus Beobachten",
+    "value": "Wartet: RichGuard ist im Modus Beobachten",
     "_ai": true
   },
   "bot_forward_paused": {
-    "value": "Wartet: Spam Guard ist pausiert",
+    "value": "Wartet: RichGuard ist pausiert",
     "_ai": true
   },
   "bot_forward_no_names": {
@@ -28856,7 +28861,7 @@
     "_ai": true
   },
   "bot_forward_no_channels": {
-    "value": "Wartet: Spam Guard hat keine geschützten Kanäle",
+    "value": "Wartet: RichGuard hat keine geschützten Kanäle",
     "_ai": true
   },
   "bot_forward_no_bot_channels": {
@@ -29156,7 +29161,7 @@
     "_ai": true
   },
   "chat_duplicate_badge_title": {
-    "value": "Spam Guard hat dies als Wiederholung einer kurz zuvor gesehenen Nachricht erfasst",
+    "value": "RichGuard hat dies als Wiederholung einer kurz zuvor gesehenen Nachricht erfasst",
     "_ai": true
   },
   "settings_spam_guard_heading": {
@@ -29188,26 +29193,24 @@
     "_ai": true
   },
   "settings_spam_guard_enabled_label": {
-    "value": "Spam Guard aktivieren",
+    "value": "RichGuard aktivieren",
     "_ai": true
   },
   "settings_spam_guard_enabled_desc": {
-    "value": "Erkennt Spamverhalten in Kanälen: derselbe Text unter erfundenen Namen, Fluten von Kopien und Repeater, die Spam einschleusen. Fügt der Seitenleiste eine Spam-Guard-Seite hinzu. Startet im Modus Beobachten, in dem nichts blockiert wird.",
-    "_ai": true,
-    "_stale": true
+    "value": "Erkennt Spamverhalten in Kanälen: derselbe Text unter erfundenen Namen, Fluten von Kopien und Repeater, die Spam einschleusen. Fügt der Seitenleiste eine RichGuard-Seite hinzu. Startet im Modus Beobachten, in dem nichts blockiert wird.",
+    "_ai": true
   },
   "settings_spam_guard_hide_label": {
     "value": "Spam im Chat ausblenden",
     "_ai": true
   },
   "settings_spam_guard_hide_desc": {
-    "value": "Blendet Nachrichten aus, die Spam Guard als Spam markiert hat, und hält sie aus Ungelesen-Zählern, Erwähnungen und Push-Benachrichtigungen heraus.",
+    "value": "Blendet Nachrichten aus, die RichGuard als Spam markiert hat, und hält sie aus Ungelesen-Zählern, Erwähnungen und Push-Benachrichtigungen heraus.",
     "_ai": true
   },
   "spam_page_desc": {
-    "value": "Stoppt Kanalspam an deinem Repeater. Bewertet wird Verhalten, nie Personen oder Meinungen, und jede automatische Sperre läuft von selbst ab.",
-    "_ai": true,
-    "_stale": true
+    "value": "Stoppt Kanalspam an deinem Repeater. Bewertet wird Verhalten, nie Personen oder Meinungen, und automatische Sperren laufen von selbst ab, sofern du nichts anderes wählst.",
+    "_ai": true
   },
   "spam_tab_overview": {
     "value": "Übersicht",
@@ -29262,15 +29265,15 @@
     "_ai": true
   },
   "spam_policy_desc": {
-    "value": "Die Filterregeln auf dem OpenHop-Knoten. Der Knoten filtert. Regeln mit dem Namen rtfm-spam: werden von Spam Guard geschrieben und wiederhergestellt, wenn sie hier geändert werden.",
+    "value": "Die Filterregeln auf dem OpenHop-Knoten. Der Knoten filtert. Regeln mit dem Namen rtfm-spam: werden von RichGuard geschrieben und wiederhergestellt, wenn sie hier geändert werden.",
     "_ai": true
   },
   "spam_load_failed": {
-    "value": "Spam Guard konnte nicht geladen werden: {error}",
+    "value": "RichGuard konnte nicht geladen werden: {error}",
     "_ai": true
   },
   "spam_disabled_notice": {
-    "value": "Spam Guard ist ausgeschaltet, daher wird hier nur Botlisten angezeigt: Botlisten funktionieren auch ohne. Schalte Spam Guard in den Einstellungen unter Spam Guard ein, um die anderen Tabs zu sehen.",
+    "value": "RichGuard ist ausgeschaltet, daher wird hier nur Botlisten angezeigt: Botlisten funktionieren auch ohne. Schalte RichGuard in den Einstellungen unter RichGuard ein, um die anderen Tabs zu sehen.",
     "_ai": true
   },
   "spam_mode_label": {
@@ -29298,7 +29301,7 @@
     "_ai": true
   },
   "spam_auto_protect_waiting_paused": {
-    "value": "Der automatische Wechsel zu Schützen wartet, solange Spam Guard pausiert ist.",
+    "value": "Der automatische Wechsel zu Schützen wartet, solange RichGuard pausiert ist.",
     "_ai": true
   },
   "spam_auto_protect_waiting_marked_genuine": {
@@ -29447,7 +29450,7 @@
     "_ai": true
   },
   "spam_health_issue_not_running": {
-    "value": "Die Erkennung läuft nicht. Schalte Spam Guard aus und wieder ein.",
+    "value": "Die Erkennung läuft nicht. Schalte RichGuard aus und wieder ein.",
     "_ai": true
   },
   "spam_health_issue_rules_failed": {
@@ -29648,6 +29651,14 @@
     "value": "bekannte Personen kommen durch",
     "_ai": true
   },
+  "spam_block_everyone": {
+    "value": "gilt für alle",
+    "_ai": true
+  },
+  "spam_block_everyone_no_end": {
+    "value": "Für alle, ohne Ende: hält auch Personen auf, die du kennst und denen du vertraust.",
+    "_ai": true
+  },
   "spam_block_observing": {
     "value": "nur beobachten",
     "_ai": true
@@ -29790,6 +29801,10 @@
     "value": "Lockdown für {minutes} min, von dir gestartet",
     "_ai": true
   },
+  "spam_reason_lockdown_no_end": {
+    "value": "Lockdown ohne Ende, von dir gestartet",
+    "_ai": true
+  },
   "spam_reason_auto_lockdown": {
     "value": "Von selbst gestartet: {count} erfundene Namen über {origins} Repeater in zwei Minuten",
     "_ai": true
@@ -29808,7 +29823,7 @@
     "_seeded": "2026-10-20"
   },
   "spam_lockdown_desc": {
-    "value": "Für einen starken Angriff: Eine Zeit lang kommen in den geschützten Kanälen nur Namen durch, die Spam Guard schon kennt, jeweils über die Repeater, über die sie meist gehört werden. Auch neue Personen werden zurückgehalten. Es endet von selbst.",
+    "value": "Für einen starken Angriff: Eine Zeit lang kommen in den geschützten Kanälen nur Namen durch, die RichGuard schon kennt, jeweils über die Repeater, über die sie meist gehört werden. Auch neue Personen werden zurückgehalten. Es endet von selbst, sofern du nicht Bis ich ihn beende wählst.",
     "_ai": true
   },
   "spam_lockdown_duration": {
@@ -29825,6 +29840,18 @@
   },
   "spam_lockdown_active": {
     "value": "Lockdown aktiv, endet in {time}",
+    "_ai": true
+  },
+  "spam_lockdown_active_no_end": {
+    "value": "Lockdown aktiv, bis du ihn beendest",
+    "_ai": true
+  },
+  "spam_lockdown_no_end": {
+    "value": "Bis ich ihn beende",
+    "_ai": true
+  },
+  "spam_lockdown_no_end_note": {
+    "value": "Neue Personen werden in den geschützten Kanälen zurückgehalten, bis du ihn beendest.",
     "_ai": true
   },
   "spam_lockdown_known": {
@@ -29892,7 +29919,7 @@
     "_ai": true
   },
   "spam_pattern_desc": {
-    "value": "Für Spam ohne festen Text, etwa zufällige Zeichen. Neue passende Nachrichten werden als Spam markiert, und in Schützen leitet dein Repeater sie nicht weiter. Es gilt nur für Namen, die Spam Guard nicht kennt.",
+    "value": "Für Spam ohne festen Text, etwa zufällige Zeichen. Neue passende Nachrichten werden als Spam markiert, und in Schützen leitet dein Repeater sie nicht weiter. Es gilt nur für Namen, die RichGuard nicht kennt, außer du stellst ein, dass es niemanden durchlässt.",
     "_ai": true
   },
   "spam_pattern_label": {
@@ -29911,6 +29938,10 @@
     "value": "Wie lange das Muster gilt",
     "_ai": true
   },
+  "spam_lasts_label": {
+    "value": "Wie lange die Sperre gilt",
+    "_ai": true
+  },
   "spam_pattern_lasts_default": {
     "value": "So lange wie automatische Sperren",
     "_ai": true
@@ -29924,7 +29955,11 @@
     "_ai": true
   },
   "spam_pattern_keep_note": {
-    "value": "Andere Textsperren enden innerhalb von 7 Tagen. Diese hält neue Namen auf, bis du sie entfernst. Sieh also ab und zu nach, was sie erfasst.",
+    "value": "Diese Sperre hält passende Nachrichten von Namen, die RichGuard nicht kennt, auf, bis du sie entfernst. Sieh also ab und zu nach, was sie erfasst.",
+    "_ai": true
+  },
+  "spam_pattern_keep_note_everyone": {
+    "value": "Das hält auch Nachrichten von Personen auf, die du kennst und denen du vertraust, ohne Ende, bis du es entfernst. Sieh ab und zu nach, was es erfasst.",
     "_ai": true
   },
   "spam_pattern_try": {
@@ -29963,12 +29998,40 @@
     "value": "bekannt, wird durchgelassen",
     "_ai": true
   },
+  "spam_pattern_known_stopped": {
+    "value": "bekannt, würde auch gestoppt",
+    "_ai": true
+  },
+  "spam_pattern_spares_label": {
+    "value": "Wen es durchlässt",
+    "_ai": true
+  },
+  "spam_pattern_spares_known": {
+    "value": "Bekannte Personen und vertrauenswürdige Namen",
+    "_ai": true
+  },
+  "spam_pattern_spares_nobody": {
+    "value": "Niemanden: es gilt für alle",
+    "_ai": true
+  },
+  "spam_pattern_everyone_note": {
+    "value": "Bekannte Personen, vertrauenswürdige Namen und vertraute Kontakte werden auch gestoppt.",
+    "_ai": true
+  },
+  "spam_pattern_result_everyone": {
+    "value": "{matched} von {checked} gespeicherten Nachrichten der letzten {days} Tage passen. {known} davon sind von bekannten Personen und würden auch gestoppt.",
+    "_ai": true
+  },
+  "spam_pattern_too_broad_everyone": {
+    "value": "Es ist breit: in den letzten {days} Tagen passt es auf Nachrichten von {people} bekannten Personen. Sie würden auch gestoppt, ebenso normales Gespräch neuer Namen.",
+    "_ai": true
+  },
   "spam_messages_title": {
     "value": "Letzte Nachrichten",
     "_ai": true
   },
   "spam_messages_desc": {
-    "value": "Kanalnachrichten, die Spam Guard gelesen hat, standardmäßig neueste zuerst, mit den erkannten Signalen.",
+    "value": "Kanalnachrichten, die RichGuard gelesen hat, standardmäßig neueste zuerst, mit den erkannten Signalen.",
     "_ai": true
   },
   "spam_messages_empty": {
@@ -30080,7 +30143,7 @@
     "_ai": true
   },
   "spam_activity_contact_trust_changed": {
-    "value": "Vertraute Kontakte sind jetzt deine Favoriten, angeheftete Kontakte und Personen, mit denen du Direktnachrichten ausgetauscht hast. Andere kommen durch, sobald Spam Guard sie kennt",
+    "value": "Vertraute Kontakte sind jetzt deine Favoriten, angeheftete Kontakte und Personen, mit denen du Direktnachrichten ausgetauscht hast. Andere kommen durch, sobald RichGuard sie kennt",
     "_ai": true
   },
   "spam_activity_cleared_auto": {
@@ -30149,7 +30212,7 @@
     "_ai": true
   },
   "spam_channels_desc": {
-    "value": "Spam Guard liest die Kanäle in dieser Liste. Suche einen Kanal, um ihn hinzuzufügen. Schalte die Spamerkennung für einen Kanal aus, um dort nur gelistete Bots zu blockieren.",
+    "value": "RichGuard liest die Kanäle in dieser Liste. Suche einen Kanal, um ihn hinzuzufügen. Schalte die Spamerkennung für einen Kanal aus, um dort nur gelistete Bots zu blockieren.",
     "_ai": true
   },
   "spam_channels_missing": {
@@ -30324,7 +30387,7 @@
     "_ai": true
   },
   "spam_profile_apply_protect_warning": {
-    "value": "Das schaltet Spam Guard auf Schützen. Dein Repeater leitet dann nicht mehr weiter, was Spam Guard blockiert.",
+    "value": "Das schaltet RichGuard auf Schützen. Dein Repeater leitet dann nicht mehr weiter, was RichGuard blockiert.",
     "_ai": true
   },
   "spam_profile_apply_confirm": {
@@ -30442,6 +30505,57 @@
   },
   "spam_contacts_search": {
     "value": "Kontakt suchen",
+    "_ai": true
+  },
+  "spam_contacts_empty": {
+    "value": "Keine Namen anzuzeigen. Ein Kontakt zählt, wenn er eine Person ist (kein Repeater oder Raumserver) und Favorit ist, am Funkgerät angeheftet ist oder Direktnachrichten in beide Richtungen hat, eine davon aus dieser App gesendet.",
+    "_ai": true
+  },
+  "spam_contacts_no_match": {
+    "value": "Kein Treffer für \"{query}\".",
+    "_ai": true
+  },
+  "spam_contacts_left_trusted": {
+    "value": "{count} ausgelassen: stehen schon unter Vertrauenswürdige Namen.",
+    "_ai": true
+  },
+  "spam_contacts_left_never": {
+    "value": "{count} ausgelassen: stehen unter Nie vertraute Namen.",
+    "_ai": true
+  },
+  "spam_contacts_other_title": {
+    "value": "In deinen Kontakten, aber nicht auf dieser Liste:",
+    "_ai": true
+  },
+  "spam_contacts_other_heard": {
+    "value": "Kein Favorit, nicht am Funkgerät angeheftet und keine Direktnachrichten in beide Richtungen, davon eine aus dieser App gesendet.",
+    "_ai": true
+  },
+  "spam_contacts_other_kind": {
+    "value": "Ein Repeater, Raumserver oder Sensor zählt nicht.",
+    "_ai": true
+  },
+  "spam_contacts_other_trusted": {
+    "value": "Steht schon unter Vertrauenswürdige Namen.",
+    "_ai": true
+  },
+  "spam_contacts_other_never": {
+    "value": "Steht unter Nie vertraute Namen.",
+    "_ai": true
+  },
+  "spam_contacts_other_favorite": {
+    "value": "Zum Favoriten machen",
+    "_ai": true
+  },
+  "spam_contacts_other_favorite_label": {
+    "value": "{name} zum Favoriten machen",
+    "_ai": true
+  },
+  "spam_contacts_other_more": {
+    "plural": {
+      "one": "und {count} weiterer; gib mehr vom Namen ein.",
+      "other": "und {count} weitere; gib mehr vom Namen ein."
+    },
     "_ai": true
   },
   "spam_exceptions_denied": {
@@ -30629,7 +30743,7 @@
     "_ai": true
   },
   "spam_status_line": {
-    "value": "Spam Guard: {mode}, {blocks} aktive Sperren.",
+    "value": "RichGuard: {mode}, {blocks} aktive Sperren.",
     "_ai": true
   },
   "spam_status_paused": {
@@ -30637,7 +30751,7 @@
     "_ai": true
   },
   "spam_status_where": {
-    "value": "Verwalte es auf der Spam-Guard-Seite in der Seitenleiste.",
+    "value": "Verwalte es auf der RichGuard-Seite in der Seitenleiste.",
     "_ai": true
   },
   "spam_status_openhop_note": {
@@ -30789,7 +30903,7 @@
     "_ai": true
   },
   "spam_set_auto_lockdown_help": {
-    "value": "Wenn viele erfundene Namen gleichzeitig über viele Repeater hereinströmen, die sonst normalen Chat weitergeben, schneller als Sperren einzelner Repeater folgen können, kommen 15 Minuten lang nur Personen durch, die Spam Guard kennt, jeweils über die Repeater, über die sie meist gehört werden. Es geht nur weiter, solange die Welle anhält, und höchstens 2 Stunden am Tag.",
+    "value": "Wenn viele erfundene Namen gleichzeitig über viele Repeater hereinströmen, die sonst normalen Chat weitergeben, schneller als Sperren einzelner Repeater folgen können, kommen 15 Minuten lang nur Personen durch, die RichGuard kennt, jeweils über die Repeater, über die sie meist gehört werden. Es geht nur weiter, solange die Welle anhält, und höchstens 2 Stunden am Tag.",
     "_ai": true
   },
   "spam_set_auto_lockdown_risk": {
@@ -30813,7 +30927,7 @@
     "_ai": true
   },
   "spam_set_route_memory_days_help": {
-    "value": "Wie lange sich Spam Guard merkt, welche Repeater normalerweise Verkehr senden.",
+    "value": "Wie lange sich RichGuard merkt, welche Repeater normalerweise Verkehr senden.",
     "_ai": true
   },
   "spam_set_route_memory_days_risk": {
@@ -31077,7 +31191,7 @@
     "_ai": true
   },
   "spam_set_detect_unreadable_help": {
-    "value": "Manche Wellen senden kurzen sinnlosen Text, ein paar Zeichen aus verschiedenen Schriften und Symbolen, unter erfundenen Namen. So eine Nachricht von einem Namen, den Spam Guard nicht kennt, zählt als erfundener Name. Normale Nachrichten in jeder Sprache, Emoji und Kaomoji sind nicht betroffen, und auch niemand, den Spam Guard kennt.",
+    "value": "Manche Wellen senden kurzen sinnlosen Text, ein paar Zeichen aus verschiedenen Schriften und Symbolen, unter erfundenen Namen. So eine Nachricht von einem Namen, den RichGuard nicht kennt, zählt als erfundener Name. Normale Nachrichten in jeder Sprache, Emoji und Kaomoji sind nicht betroffen, und auch niemand, den RichGuard kennt.",
     "_ai": true
   },
   "spam_set_detect_unreadable_risk": {
@@ -31089,7 +31203,7 @@
     "_ai": true
   },
   "spam_set_learn_known_help": {
-    "value": "Spam Guard fügt jeden Namen hinzu, der eine echte Nachricht sendet, und zählt dessen Nachrichten, bis der Name bekannt ist. Aus: Es kommen keine neuen Namen hinzu und es werden keine Nachrichten gezählt. Namen, die schon auf der Liste stehen, bleiben, bis sie die eingestellte Anzahl Tage nicht gehört wurden oder du auf Vergessen klickst. Zu „Bekannte Personen“ hinzufügen bei einer Chatnachricht funktioniert weiterhin.",
+    "value": "RichGuard fügt jeden Namen hinzu, der eine echte Nachricht sendet, und zählt dessen Nachrichten, bis der Name bekannt ist. Aus: Es kommen keine neuen Namen hinzu und es werden keine Nachrichten gezählt. Namen, die schon auf der Liste stehen, bleiben, bis sie die eingestellte Anzahl Tage nicht gehört wurden oder du auf Vergessen klickst. Zu „Bekannte Personen“ hinzufügen bei einer Chatnachricht funktioniert weiterhin.",
     "_ai": true
   },
   "spam_set_learn_known_risk": {
@@ -31101,7 +31215,7 @@
     "_ai": true
   },
   "spam_set_window_seconds_help": {
-    "value": "Wie weit Spam Guard zurückschaut, wenn es Absender über einen Repeater zählt.",
+    "value": "Wie weit RichGuard zurückschaut, wenn es Absender über einen Repeater zählt.",
     "_ai": true
   },
   "spam_set_window_seconds_risk": {
@@ -31132,6 +31246,14 @@
     "value": "Länger hält einen zu Unrecht gesperrten Text oder eine Route länger gesperrt. Kürzer lässt Spam zwischen Sperren zurückkehren.",
     "_ai": true
   },
+  "spam_setting_no_end": {
+    "value": "Bis ich sie entferne",
+    "_ai": true
+  },
+  "spam_set_block_ttl_seconds_no_end": {
+    "value": "Automatische Text- und Routensperren bleiben jetzt, bis du sie entfernst, auch eine falsche, und Textsperren halten auch Personen auf, die du kennst. Ein Text, den mehrere bekannte Personen verwenden, wird weiterhin freigegeben. Gibt es mehr als die maximale Anzahl Regeln, verschwindet zuerst die Sperre, die am längsten nichts erfasst hat.",
+    "_ai": true
+  },
   "spam_set_hop_block_ttl_seconds_label": {
     "value": "Repeatersperren dauern",
     "_ai": true
@@ -31142,6 +31264,10 @@
   },
   "spam_set_hop_block_ttl_seconds_risk": {
     "value": "Länger hält neue Personen hinter diesem Repeater länger zurück. Kürzer lässt einen zurückkehrenden Spammer zuerst ein paar Kopien durchbringen.",
+    "_ai": true
+  },
+  "spam_set_hop_block_ttl_seconds_no_end": {
+    "value": "Automatische Repeatersperren bleiben jetzt, bis du sie entfernst, auch eine falsche. Gibt es mehr als die maximale Anzahl Regeln, verschwindet zuerst die Sperre, die am längsten nichts erfasst hat.",
     "_ai": true
   },
   "spam_set_spam_text_hours_label": {
@@ -31173,7 +31299,7 @@
     "_ai": true
   },
   "spam_set_auto_protect_help": {
-    "value": "Standardmäßig aus. Wenn Spam Guard mindestens einen Tag beobachtet und mindestens 10 Spamnachrichten gesehen hat, die es gestoppt hätte (oder nach drei ruhigen Tagen), wechselt es von selbst zu Schützen und meldet das unter Aktivität. Es wartet auf dich, wenn du etwas, das es sperren würde, als echt markiert hast, oder wenn mehr als 3 echt wirkende Nachrichten zurückgehalten wurden. Selbst Beobachten zu wählen schaltet das aus.",
+    "value": "Standardmäßig aus. Wenn RichGuard mindestens einen Tag beobachtet und mindestens 10 Spamnachrichten gesehen hat, die es gestoppt hätte (oder nach drei ruhigen Tagen), wechselt es von selbst zu Schützen und meldet das unter Aktivität. Es wartet auf dich, wenn du etwas, das es sperren würde, als echt markiert hast, oder wenn mehr als 3 echt wirkende Nachrichten zurückgehalten wurden. Selbst Beobachten zu wählen schaltet das aus.",
     "_ai": true
   },
   "spam_set_auto_protect_risk": {
@@ -31185,7 +31311,7 @@
     "_ai": true
   },
   "spam_set_evidence_log_help": {
-    "value": "Speichert jede Nachricht, die Spam Guard auf den geschützten Kanälen liest, mit seiner Bewertung, und deine Antworten Das ist Spam / Kein Spam. Der Download und die Wiederholung unten arbeiten mit diesem Protokoll.",
+    "value": "Speichert jede Nachricht, die RichGuard auf den geschützten Kanälen liest, mit seiner Bewertung, und deine Antworten Das ist Spam / Kein Spam. Der Download und die Wiederholung unten arbeiten mit diesem Protokoll.",
     "_ai": true
   },
   "spam_set_evidence_log_risk": {
@@ -31209,7 +31335,7 @@
     "_ai": true
   },
   "spam_channels_none": {
-    "value": "Kein Kanal ist geschützt, also liest Spam Guard nichts.",
+    "value": "Kein Kanal ist geschützt, also liest RichGuard nichts.",
     "_ai": true
   },
   "spam_channels_search_label": {
@@ -31252,12 +31378,180 @@
     "value": "Alle geschützten Kanäle",
     "_ai": true
   },
+  "spam_hop_contact_action": {
+    "value": "Diesen Repeater in RichGuard sperren",
+    "_ai": true
+  },
+  "spam_hop_contact_add_length": {
+    "value": "Weitere Hashlänge sperren",
+    "_ai": true
+  },
+  "spam_hop_contact_remove": {
+    "value": "RichGuard-Sperre {hop} entfernen",
+    "_ai": true
+  },
+  "spam_hop_contact_off": {
+    "value": "RichGuard ist ausgeschaltet, eine Sperre bewirkt also nichts.",
+    "_ai": true
+  },
+  "spam_hop_open_page": {
+    "value": "RichGuard öffnen",
+    "_ai": true
+  },
+  "spam_hop_observe": {
+    "value": "Nur gezählt: diese Sperre hält nichts zurück.",
+    "_ai": true
+  },
+  "spam_hop_confirm": {
+    "value": "{hop} sperren",
+    "_ai": true
+  },
+  "spam_hop_choose_list": {
+    "value": "Aus bekannten Repeatern wählen",
+    "_ai": true
+  },
+  "spam_hop_hide_list": {
+    "value": "Liste ausblenden",
+    "_ai": true
+  },
+  "spam_hop_invalid": {
+    "value": "Ein Repeater-Hash hat 2, 4 oder 6 Hexzeichen, z. B. 27.",
+    "_ai": true
+  },
+  "spam_hop_length_legend": {
+    "value": "Zu sperrende Hashlänge",
+    "_ai": true
+  },
+  "spam_hop_length_option": {
+    "plural": {
+      "one": "{count} Byte: {hop}",
+      "other": "{count} Byte: {hop}"
+    },
+    "_ai": true
+  },
+  "spam_hop_length_alone": {
+    "value": "kein anderer bekannter Repeater",
+    "_ai": true
+  },
+  "spam_hop_length_shared": {
+    "plural": {
+      "one": "geteilt mit {count} anderen bekannten Repeater",
+      "other": "geteilt mit {count} anderen bekannten Repeatern"
+    },
+    "_ai": true
+  },
+  "spam_hop_length_blocked": {
+    "value": "bereits gesperrt",
+    "_ai": true
+  },
+  "spam_hop_will_block": {
+    "plural": {
+      "one": "Gesperrt wird Hash {hop} ({count} Byte).",
+      "other": "Gesperrt wird Hash {hop} ({count} Byte)."
+    },
+    "_ai": true
+  },
+  "spam_hop_shares": {
+    "value": "Andere bekannte Repeater mit diesem Hash, die mit gesperrt werden: {names}",
+    "_ai": true
+  },
+  "spam_hop_shares_typed": {
+    "value": "Bekannte Repeater mit diesem Hash, alle gesperrt: {names}",
+    "_ai": true
+  },
+  "spam_hop_shares_none": {
+    "value": "Kein anderer bekannter Repeater hat diesen Hash. Einer, den dieses Funkgerät nicht gehört hat, kann ihn trotzdem haben.",
+    "_ai": true
+  },
+  "spam_hop_shares_none_typed": {
+    "value": "Kein bekannter Repeater hat diesen Hash.",
+    "_ai": true
+  },
+  "spam_hop_seen": {
+    "value": "Dieser Hash stand im Weg von {seen} der letzten {total} Kanalnachrichten, die RichGuard gelesen hat.",
+    "_ai": true
+  },
+  "spam_hop_width_only": {
+    "plural": {
+      "one": "Nur Wege mit {count}-Byte-Hashes passen. Eine Nachricht mit anderer Hashlänge wird nicht erfasst, auch nicht über diesen Repeater.",
+      "other": "Nur Wege mit {count}-Byte-Hashes passen. Eine Nachricht mit anderer Hashlänge wird nicht erfasst, auch nicht über diesen Repeater."
+    },
+    "_ai": true
+  },
+  "spam_hop_where_protected": {
+    "value": "auf geschützten Kanälen",
+    "_ai": true
+  },
+  "spam_hop_where_all": {
+    "value": "auf jedem Kanal",
+    "_ai": true
+  },
+  "spam_hop_where_channel": {
+    "value": "auf {name}",
+    "_ai": true
+  },
+  "spam_hop_effect_known": {
+    "value": "Im Modus Schützen leitet dein Repeater Kanalnachrichten {where} nicht mehr weiter, die über einen Repeater mit diesem Hash kamen. Personen, die RichGuard kennt, kommen weiter durch.",
+    "_ai": true
+  },
+  "spam_hop_effect_any": {
+    "value": "Im Modus Schützen leitet dein Repeater Kanalnachrichten {where} nicht mehr weiter, die über einen Repeater mit diesem Hash kamen, von allen, auch von Bekannten.",
+    "_ai": true
+  },
+  "spam_hop_effect_starts": {
+    "value": "Im Modus Schützen leitet dein Repeater Kanalnachrichten {where} nicht mehr weiter, die an einem Repeater mit diesem Hash ins Mesh kamen, von allen, auch von Bekannten.",
+    "_ai": true
+  },
+  "spam_hop_effect_paths": {
+    "value": "Im Modus Schützen hält dein Repeater Kanalnachrichten {where} nur auf Wegen zurück, die RichGuard an diesem Repeater beginnen gesehen hat. Solange es keinen gesehen hat, wird nichts zurückgehalten.",
+    "_ai": true
+  },
+  "spam_hop_chat_untouched": {
+    "value": "In deinem eigenen Chat wird nichts ausgeblendet.",
+    "_ai": true
+  },
+  "spam_hop_chat_marked": {
+    "value": "Was die Sperre erfasst, wird im Chat auch als Spam markiert, außer bei vertrauten Namen und erlaubten Texten.",
+    "_ai": true
+  },
+  "spam_hop_lasts": {
+    "value": "Die Sperre gilt {time}, sofern du sie nicht früher entfernst.",
+    "_ai": true
+  },
+  "spam_hop_lasts_keep": {
+    "value": "Die Sperre bleibt, bis du sie entfernst: Neue Personen hinter diesem Repeater werden die ganze Zeit zurückgehalten.",
+    "_ai": true
+  },
+  "spam_hop_lasts_keep_everyone": {
+    "value": "Die Sperre bleibt, bis du sie entfernst, und hält auch Personen auf, die du kennst und denen du vertraust.",
+    "_ai": true
+  },
+  "spam_hop_already": {
+    "value": "{hop} ist bereits gesperrt. Erneutes Sperren ersetzt diese Sperre.",
+    "_ai": true
+  },
+  "spam_hop_unallows": {
+    "value": "Das Sperren nimmt {hops} auch aus deinen erlaubten Repeatern.",
+    "_ai": true
+  },
+  "spam_hop_monitor": {
+    "value": "RichGuard ist im Modus Beobachten: die Sperre zählt nur, was sie erfassen würde. Nichts wird zurückgehalten, bis du Schützen wählst.",
+    "_ai": true
+  },
+  "spam_hop_paused": {
+    "value": "RichGuard ist pausiert: nichts wird zurückgehalten, bis du es fortsetzt.",
+    "_ai": true
+  },
+  "spam_hop_not_armed": {
+    "value": "Der Host-Repeater auf diesem Funkgerät ist nicht scharf geschaltet und leitet ohnehin nichts weiter.",
+    "_ai": true
+  },
   "spam_list_clear": {
     "value": "Liste leeren",
     "_ai": true
   },
   "spam_messages_clear_hint": {
-    "value": "Leert nur diese Liste. Spam Guard nutzt diese Nachrichten weiter als Beleg.",
+    "value": "Leert nur diese Liste. RichGuard nutzt diese Nachrichten weiter als Beleg.",
     "_ai": true
   },
   "spam_sources_remove": {
@@ -31285,7 +31579,7 @@
     "_ai": true
   },
   "spam_reset_learned_confirm": {
-    "value": "Alles vergessen, was Spam Guard gelernt hat? Jede Sperre wird entfernt, auch deine eigenen. Das lässt sich nicht rückgängig machen.",
+    "value": "Alles vergessen, was RichGuard gelernt hat? Jede Sperre wird entfernt, auch deine eigenen. Das lässt sich nicht rückgängig machen.",
     "_ai": true
   },
   "spam_reset_settings": {
@@ -31297,7 +31591,7 @@
     "_ai": true
   },
   "spam_reset_settings_confirm": {
-    "value": "Alle Einstellungen von Spam Guard auf die Standardwerte zurücksetzen? Geschützte Kanäle, geänderte Einstellungen und Ausnahmen gehen verloren, außer den vertrauten und nie vertrauten Namen. Das lässt sich nicht rückgängig machen.",
+    "value": "Alle Einstellungen von RichGuard auf die Standardwerte zurücksetzen? Geschützte Kanäle, geänderte Einstellungen und Ausnahmen gehen verloren, außer den vertrauten und nie vertrauten Namen. Das lässt sich nicht rückgängig machen.",
     "_ai": true
   },
   "spam_activity_reset_learned": {
@@ -31317,7 +31611,7 @@
     "_ai": true
   },
   "spam_known_desc": {
-    "value": "Namen, die Spam Guard aus echten Nachrichten gelernt hat. Ein Name gilt nach {count} davon als bekannt und kommt dann durch die Sperren, die Personen zurückhalten. Zu Vertrauenswürdige Namen hinzufügen setzt einen Namen auf diese Liste in den Einstellungen; Nie vertrauen hält ihn dauerhaft von dieser Liste fern; Vergessen lässt jemanden wieder als neu zählen. Nur Namen, nie Nachrichten.",
+    "value": "Namen, die RichGuard aus echten Nachrichten gelernt hat. Ein Name gilt nach {count} davon als bekannt und kommt dann durch die Sperren, die Personen zurückhalten. Zu Vertrauenswürdige Namen hinzufügen setzt einen Namen auf diese Liste in den Einstellungen; Nie vertrauen hält ihn dauerhaft von dieser Liste fern; Vergessen lässt jemanden wieder als neu zählen. Nur Namen, nie Nachrichten.",
     "_ai": true
   },
   "spam_known_search": {
@@ -39325,7 +39619,7 @@
     "_ai": true
   },
   "nav_tool_off_spam_guard": {
-    "value": "Spam Guard ist aus. Unter Einstellungen > {section} einschalten.",
+    "value": "RichGuard ist aus. Unter Einstellungen > {section} einschalten.",
     "_ai": true
   },
   "nav_tool_off_wardrive": {
@@ -41623,7 +41917,7 @@
     "_ai": true
   },
   "cockpit_i_chat_lockdown": {
-    "value": "Spam Guard Lockdown",
+    "value": "RichGuard Lockdown",
     "_ai": true
   },
   "cockpit_i_chat_distress": {
@@ -42519,6 +42813,26 @@
     "value": "Jetzt abrufen",
     "_ai": true
   },
+  "event_source_category_standard": null,
+  "event_source_category_new": {
+    "value": "Neue Kategorie...",
+    "_ai": true
+  },
+  "event_source_category_name": {
+    "value": "Name der neuen Kategorie",
+    "_ai": true
+  },
+  "event_source_category_move": {
+    "plural": {
+      "one": "Auch das {count} Ereignis verschieben, das schon im Protokoll steht",
+      "other": "Auch die {count} Ereignisse verschieben, die schon im Protokoll stehen"
+    },
+    "_ai": true
+  },
+  "event_source_spam_site_category_name": {
+    "value": "Spamseiten-Verlauf",
+    "_ai": true
+  },
   "event_source_remove": {
     "value": "Ereignisse entfernen",
     "_ai": true
@@ -42650,7 +42964,7 @@
     "_ai": true
   },
   "event_source_spam_copies_hint": {
-    "value": "Viele Kanalnachrichten, die Spam Guard als Wiederholung abgefangen hat. Braucht Spam Guard.",
+    "value": "Viele Kanalnachrichten, die RichGuard als Wiederholung abgefangen hat. Braucht RichGuard.",
     "_ai": true
   },
   "event_source_spam_chatter": {
@@ -42658,7 +42972,7 @@
     "_ai": true
   },
   "event_source_spam_chatter_hint": {
-    "value": "Viele Absendernamen, die Spam Guard in einer Stunde abgefangen hat. Braucht Spam Guard.",
+    "value": "Viele Absendernamen, die RichGuard in einer Stunde abgefangen hat. Braucht RichGuard.",
     "_ai": true
   },
   "event_source_spam_forged_path": {
@@ -42666,11 +42980,11 @@
     "_ai": true
   },
   "event_source_spam_forged_path_hint": {
-    "value": "Links und Hop-Zahlen aus so einem Zeitraum stimmen möglicherweise nicht. Braucht Spam Guard.",
+    "value": "Links und Hop-Zahlen aus so einem Zeitraum stimmen möglicherweise nicht. Braucht RichGuard.",
     "_ai": true
   },
   "event_source_spam_lockdown": {
-    "value": "Spam Guard Lockdowns",
+    "value": "RichGuard Lockdowns",
     "_ai": true
   },
   "event_source_spam_lockdown_hint": {
@@ -42698,6 +43012,73 @@
   },
   "event_log_tab_events": {
     "value": "Ereignisse",
+    "_ai": true
+  },
+  "event_log_tab_overview": {
+    "value": "Übersicht",
+    "_ai": true
+  },
+  "event_overview_hint": {
+    "value": "Alle Ereignisse je Kategorie im Zeitverlauf, auch was du in Diagrammen ausblendest. Drücke auf eine Markierung oder einen Balken, um das Ereignis zu öffnen.",
+    "_ai": true
+  },
+  "event_overview_period": {
+    "value": "Zeitraum",
+    "_ai": true
+  },
+  "event_overview_now": {
+    "value": "jetzt",
+    "_ai": true
+  },
+  "event_overview_key_moment": {
+    "value": "Zeitpunkt",
+    "_ai": true
+  },
+  "event_overview_key_period": {
+    "value": "Zeitraum",
+    "_ai": true
+  },
+  "event_overview_key_ongoing": {
+    "value": "Dauert noch an",
+    "_ai": true
+  },
+  "event_overview_key_several": {
+    "value": "Mehrere dicht beieinander",
+    "_ai": true
+  },
+  "event_overview_none_in": {
+    "value": "Keine Ereignisse in diesem Zeitraum: {names}",
+    "_ai": true
+  },
+  "event_overview_empty": {
+    "value": "Keine Ereignisse in diesem Zeitraum.",
+    "_ai": true
+  },
+  "event_overview_all": {
+    "value": "Gesamtes Protokoll zeigen",
+    "_ai": true
+  },
+  "event_overview_show_list": {
+    "value": "{name} in der Liste zeigen",
+    "_ai": true
+  },
+  "event_overview_show_group": {
+    "value": "Diese in der Liste zeigen",
+    "_ai": true
+  },
+  "event_overview_row": {
+    "value": "{name}: {events}. Mit den Pfeiltasten gehst du von Ereignis zu Ereignis.",
+    "_ai": true
+  },
+  "event_overview_open_failed": {
+    "value": "Das Ereignis konnte nicht geöffnet werden",
+    "_ai": true
+  },
+  "event_overview_more": {
+    "plural": {
+      "one": "und {count} weiteres",
+      "other": "und {count} weitere"
+    },
     "_ai": true
   },
   "event_log_tab_categories": {
@@ -43148,6 +43529,10 @@
   },
   "event_import_more": {
     "value": "{count} weitere Zeilen wurden nicht importiert.",
+    "_ai": true
+  },
+  "event_import_zone_unused": {
+    "value": "Zeilen mit einer Zeit, die eine eigene Abweichung von UTC hat oder in Unix-Sekunden angegeben ist: {count}. Die gewählte Zeitzone wurde für diese Zeiten nicht verwendet.",
     "_ai": true
   },
   "event_export_csv": {
