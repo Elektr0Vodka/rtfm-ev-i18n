@@ -4032,6 +4032,10 @@
     "value": "Gem. SNR",
     "_ai": true
   },
+  "relay_reception_col_freq_title": {
+    "value": "Onze eigen frequentie min die van de relay, middelste waarde: boven 0 betekent dat de relay lager zit. Vergelijk alleen binnen deze radio: hij heeft zelf een afwijking.",
+    "_ai": true
+  },
   "relay_reception_col_last_seen": {
     "value": "Laatst gehoord",
     "_ai": true
@@ -4127,6 +4131,10 @@
   },
   "relay_detail_tile_rssi": {
     "value": "Gem. RSSI",
+    "_ai": true
+  },
+  "relay_detail_freq_sub": {
+    "value": "{low} tot {high}, {count} kopieën",
     "_ai": true
   },
   "relay_detail_tile_best": {
@@ -5475,6 +5483,14 @@
   },
   "chat_permit_extended_help_single": {
     "value": "Uit normaliseert naar kleine letters, cijfers en streepjes. Aan hasht de naam precies zoals getypt - komt overeen met andere MeshCore-clients en laat je kanalen met hoofdletters, spaties of symbolen zoals & toevoegen.",
+    "_ai": true
+  },
+  "chat_double_hash_question": {
+    "value": "De # staat al voor het veld, dus dit zou {name} toevoegen. Welk kanaal bedoel je?",
+    "_ai": true
+  },
+  "chat_double_hash_add": {
+    "value": "{name} toevoegen",
     "_ai": true
   },
   "chat_placeholder_channel_name": {
@@ -6890,8 +6906,16 @@
     "value": "uit",
     "_ai": true
   },
+  "snmp_filter_rules_on": {
+    "value": "aan",
+    "_ai": true
+  },
   "snmp_filter_rules_forged_on": {
     "value": "{listed} hashes op de lijst, reeks {run}",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged_dm": {
+    "value": "Directe berichten: {state}",
     "_ai": true
   },
   "snmp_filter_rules_gate_on": {
@@ -15465,6 +15489,10 @@
     "value": "RSSI (dBm)",
     "_ai": true,
     "_seeded": "2026-10-20"
+  },
+  "packet_csv_freq_error": {
+    "value": "Frequentieafwijking (Hz)",
+    "_ai": true
   },
   "packet_csv_decrypted": {
     "value": "Ontsleuteld",
@@ -27031,6 +27059,14 @@
     "value": "Geteld vanaf het begin van het pad: 2-8, standaard 3.",
     "_ai": true
   },
+  "settings_host_repeater_filter_forged_dm": {
+    "value": "Ook directe berichten droppen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_dm_desc": {
+    "value": "Dropt ook directe berichten die als flood binnenkomen en waarvan de eerste hops allemaal op de lijst staan. Ze zijn versleuteld, dus deze repeater kan alleen het pad controleren. Berichten met een directe route, verzoeken, logins en alle andere soorten gaan gewoon door, net als berichten van of aan je keuze bij \"Verkeer van of naar altijd doorlaten\". In de floods van december 2026 vingen de bekende hashes 88 tot 89% van de neppe directe berichten, en 0,26% van de gewone (176 van de 67.274). Probeer het eerst in dry-run.",
+    "_ai": true
+  },
   "settings_host_repeater_filter_air_heading": {
     "value": "Zendtijd per buur",
     "_ai": true
@@ -27294,6 +27330,10 @@
   },
   "settings_host_repeater_reason_filter_forged": {
     "value": "Filter: verzonnen hops",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_forged_dm": {
+    "value": "Filter: verzonnen hops, directe berichten",
     "_ai": true
   },
   "settings_host_repeater_reason_filter_air": {
@@ -32989,6 +33029,10 @@
     "_ai": true
   },
   "lan_pkt_col_hops": null,
+  "freq_error": {
+    "value": "Frequentieafwijking",
+    "_ai": true
+  },
   "lan_pkt_col_reported": {
     "value": "Gemeld",
     "_ai": true
@@ -33063,6 +33107,10 @@
   },
   "filter_rule_forged": {
     "value": "Verzonnen hops",
+    "_ai": true
+  },
+  "filter_rule_forged_dm": {
+    "value": "Verzonnen hops, directe berichten",
     "_ai": true
   },
   "filter_rule_air_gate": {
@@ -33149,6 +33197,10 @@
     "value": "Zou zijn weggegooid per uur, verzonnen hops",
     "_ai": true
   },
+  "lan_obs_filter_would_rate_forged_dm": {
+    "value": "Zou zijn weggegooid per uur, verzonnen hops, directe berichten",
+    "_ai": true
+  },
   "lan_obs_filter_would_rate_air_gate": {
     "value": "Zou zijn weggegooid per uur, zendtijdpoort",
     "_ai": true
@@ -33218,12 +33270,28 @@
     "value": "Weggegooid per uur, verzonnen hops",
     "_ai": true
   },
+  "lan_obs_filter_rate_forged_dm": {
+    "value": "Weggegooid per uur, verzonnen hops, directe berichten",
+    "_ai": true
+  },
   "lan_obs_filter_rate_air_gate": {
     "value": "Weggegooid per uur, zendtijdpoort",
     "_ai": true
   },
   "lan_obs_filter_caption": {
     "value": "Gemeld {ago}, door de repeater zelf via MQTT. \"onbekend\" betekent dat zijn firmware de waarde niet meldt, en dat is niet hetzelfde als 0.",
+    "_ai": true
+  },
+  "lan_obs_filter_sender_rules": {
+    "value": "Afzenderregels: {count} van {max}",
+    "_ai": true
+  },
+  "lan_obs_filter_text_rules": {
+    "value": "Tekstregels: {count} van {max}",
+    "_ai": true
+  },
+  "lan_obs_filter_cut": {
+    "value": "Berichten waarbij niet elke regel geprobeerd kon worden: {count}",
     "_ai": true
   },
   "lan_obs_read_packets": {
@@ -33347,6 +33415,42 @@
   },
   "lan_obs_signal_caption": {
     "value": "De nieuwste {count} meldingen met een signaal; één stip is één melding, welke periode je ook kiest. Meer naar rechts is luider, hoger is duidelijker.",
+    "_ai": true
+  },
+  "lan_obs_freq": {
+    "value": "Frequentie per relay",
+    "_ai": true
+  },
+  "lan_obs_freq_empty": {
+    "value": "Geen enkel pakket uit deze periode zegt hoe ver de relay naast de frequentie zat. Daarvoor is observerfirmware van 31 december 2026 of later nodig, en een radio die het meet: SX1262, SX1268, LLCC68 of SX1276.",
+    "_ai": true
+  },
+  "lan_obs_freq_turn_on": {
+    "value": "De observer stuurt het niet vanzelf naar een eigen broker. Zet het daar aan, met het nummer van het MQTT-slot van die broker:",
+    "_ai": true
+  },
+  "lan_obs_freq_col_packets": {
+    "value": "Pakketten",
+    "_ai": true
+  },
+  "lan_obs_freq_col_median": {
+    "value": "Middelste waarde",
+    "_ai": true
+  },
+  "lan_obs_freq_col_range": {
+    "value": "Laagste tot hoogste",
+    "_ai": true
+  },
+  "lan_obs_freq_range": {
+    "value": "{low} tot {high}",
+    "_ai": true
+  },
+  "lan_obs_freq_more": {
+    "value": "Weggelaten relays met minder pakketten: {count}",
+    "_ai": true
+  },
+  "lan_obs_freq_caption": {
+    "value": "De eigen frequentie van de observer min die van de relay die hij hoorde; boven 0 betekent dus dat de relay lager zit. Vergelijk alleen binnen deze observer: hij heeft zelf ook een afwijking, en beide verlopen met de temperatuur. Een groot verschil onder één id kan meer dan één zender zijn. Pakketten die van de afzender zelf kwamen, zijn weggelaten.",
     "_ai": true
   },
   "lan_obs_signal_empty": {
@@ -42752,6 +42856,10 @@
   },
   "event_overview_period": {
     "value": "Periode",
+    "_ai": true
+  },
+  "event_overview_bad_range": {
+    "value": "Kies een begin en een einde, met het begin voor het einde. Tot dan blijft de grafiek zoals hij was.",
     "_ai": true
   },
   "event_overview_now": {

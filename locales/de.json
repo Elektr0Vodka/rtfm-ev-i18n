@@ -4046,6 +4046,10 @@
     "value": "Ø SNR",
     "_ai": true
   },
+  "relay_reception_col_freq_title": {
+    "value": "Unsere eigene Frequenz minus die des Relays, mittlerer Wert: über 0 heißt, dass das Relay tiefer liegt. Nur bei diesem Funkgerät vergleichen: Es hat selbst eine Abweichung.",
+    "_ai": true
+  },
   "relay_reception_col_last_seen": {
     "value": "Zuletzt gehört",
     "_ai": true
@@ -4140,6 +4144,10 @@
   },
   "relay_detail_tile_rssi": {
     "value": "Ø RSSI",
+    "_ai": true
+  },
+  "relay_detail_freq_sub": {
+    "value": "{low} bis {high}, {count} Kopien",
     "_ai": true
   },
   "relay_detail_tile_best": {
@@ -5479,6 +5487,14 @@
   },
   "chat_permit_extended_help_single": {
     "value": "Aus normalisiert zu Kleinbuchstaben, Zahlen und Bindestrichen. Ein hasht den Namen genau wie eingegeben - stimmt mit anderen MeshCore-Clients überein und erlaubt den Beitritt zu Kanälen mit Großbuchstaben, Leerzeichen oder Symbolen wie &.",
+    "_ai": true
+  },
+  "chat_double_hash_question": {
+    "value": "Das # steht schon vor dem Feld, damit würde {name} hinzugefügt. Welchen Kanal meinst du?",
+    "_ai": true
+  },
+  "chat_double_hash_add": {
+    "value": "{name} hinzufügen",
     "_ai": true
   },
   "chat_placeholder_channel_name": {
@@ -6902,8 +6918,16 @@
     "value": "aus",
     "_ai": true
   },
+  "snmp_filter_rules_on": {
+    "value": "an",
+    "_ai": true
+  },
   "snmp_filter_rules_forged_on": {
     "value": "{listed} Hashes auf der Liste, Folge {run}",
+    "_ai": true
+  },
+  "snmp_filter_rules_forged_dm": {
+    "value": "Direktnachrichten: {state}",
     "_ai": true
   },
   "snmp_filter_rules_gate_on": {
@@ -15569,6 +15593,10 @@
     "value": "RSSI (dBm)",
     "_ai": true,
     "_seeded": "2026-10-20"
+  },
+  "packet_csv_freq_error": {
+    "value": "Frequenzabweichung (Hz)",
+    "_ai": true
   },
   "packet_csv_decrypted": {
     "value": "Entschlüsselt",
@@ -27163,6 +27191,14 @@
     "value": "Vom Anfang des Pfads gezählt: 2-8, Standard 3.",
     "_ai": true
   },
+  "settings_host_repeater_filter_forged_dm": {
+    "value": "Auch Direktnachrichten verwerfen",
+    "_ai": true
+  },
+  "settings_host_repeater_filter_forged_dm_desc": {
+    "value": "Verwirft auch geflutete Direktnachrichten, deren erste Hops alle auf der Liste stehen. Sie sind verschlüsselt, daher kann dieser Repeater nur den Pfad prüfen. Nachrichten mit direkter Route, Anfragen, Logins und alle anderen Typen gehen weiter durch, ebenso Nachrichten von oder an deine Auswahl unter \"Verkehr von oder zu immer durchlassen\". In den Fluten vom Dezember 2026 erfassten die bekannten Hashes 88 bis 89% der gefälschten Direktnachrichten und 0,26% der gewöhnlichen (176 von 67.274). Teste es zuerst im Probelauf.",
+    "_ai": true
+  },
   "settings_host_repeater_filter_air_heading": {
     "value": "Sendezeit pro Nachbar",
     "_ai": true
@@ -27426,6 +27462,10 @@
   },
   "settings_host_repeater_reason_filter_forged": {
     "value": "Filter: erfundene Hops",
+    "_ai": true
+  },
+  "settings_host_repeater_reason_filter_forged_dm": {
+    "value": "Filter: erfundene Hops, Direktnachrichten",
     "_ai": true
   },
   "settings_host_repeater_reason_filter_air": {
@@ -33136,6 +33176,10 @@
     "_ai": true
   },
   "lan_pkt_col_hops": null,
+  "freq_error": {
+    "value": "Frequenzabweichung",
+    "_ai": true
+  },
   "lan_pkt_col_reported": {
     "value": "Gemeldet",
     "_ai": true
@@ -33210,6 +33254,10 @@
   },
   "filter_rule_forged": {
     "value": "Erfundene Hops",
+    "_ai": true
+  },
+  "filter_rule_forged_dm": {
+    "value": "Erfundene Hops, Direktnachrichten",
     "_ai": true
   },
   "filter_rule_air_gate": {
@@ -33296,6 +33344,10 @@
     "value": "Wäre verworfen worden pro Stunde, erfundene Hops",
     "_ai": true
   },
+  "lan_obs_filter_would_rate_forged_dm": {
+    "value": "Wäre verworfen worden pro Stunde, erfundene Hops, Direktnachrichten",
+    "_ai": true
+  },
   "lan_obs_filter_would_rate_air_gate": {
     "value": "Wäre verworfen worden pro Stunde, Sendezeitsperre",
     "_ai": true
@@ -33365,12 +33417,28 @@
     "value": "Verworfen pro Stunde, erfundene Hops",
     "_ai": true
   },
+  "lan_obs_filter_rate_forged_dm": {
+    "value": "Verworfen pro Stunde, erfundene Hops, Direktnachrichten",
+    "_ai": true
+  },
   "lan_obs_filter_rate_air_gate": {
     "value": "Verworfen pro Stunde, Sendezeitsperre",
     "_ai": true
   },
   "lan_obs_filter_caption": {
     "value": "Gemeldet {ago}, vom Repeater selbst über MQTT. \"unbekannt\" heißt, dass seine Firmware den Wert nicht meldet, was nicht dasselbe ist wie 0.",
+    "_ai": true
+  },
+  "lan_obs_filter_sender_rules": {
+    "value": "Absenderregeln: {count} von {max}",
+    "_ai": true
+  },
+  "lan_obs_filter_text_rules": {
+    "value": "Textregeln: {count} von {max}",
+    "_ai": true
+  },
+  "lan_obs_filter_cut": {
+    "value": "Nachrichten, bei denen nicht jede Regel geprüft werden konnte: {count}",
     "_ai": true
   },
   "lan_obs_read_packets": {
@@ -33491,6 +33559,42 @@
   "lan_obs_signal": null,
   "lan_obs_signal_caption": {
     "value": "Die neuesten {count} Meldungen mit einem Signal; ein Punkt ist eine Meldung, egal welcher Zeitraum gewählt ist. Weiter rechts ist lauter, höher ist klarer.",
+    "_ai": true
+  },
+  "lan_obs_freq": {
+    "value": "Frequenz je Relay",
+    "_ai": true
+  },
+  "lan_obs_freq_empty": {
+    "value": "Kein Paket aus diesem Zeitraum sagt, wie weit das Relay neben der Frequenz lag. Dafür braucht es Observer-Firmware vom 31. Dezember 2026 oder neuer und ein Funkmodul, das es misst: SX1262, SX1268, LLCC68 oder SX1276.",
+    "_ai": true
+  },
+  "lan_obs_freq_turn_on": {
+    "value": "Der Observer sendet es nicht von selbst an einen eigenen Broker. Schalte es dort ein, mit der Nummer des MQTT-Slots dieses Brokers:",
+    "_ai": true
+  },
+  "lan_obs_freq_col_packets": {
+    "value": "Pakete",
+    "_ai": true
+  },
+  "lan_obs_freq_col_median": {
+    "value": "Mittlerer Wert",
+    "_ai": true
+  },
+  "lan_obs_freq_col_range": {
+    "value": "Niedrigster bis höchster",
+    "_ai": true
+  },
+  "lan_obs_freq_range": {
+    "value": "{low} bis {high}",
+    "_ai": true
+  },
+  "lan_obs_freq_more": {
+    "value": "Weggelassene Relays mit weniger Paketen: {count}",
+    "_ai": true
+  },
+  "lan_obs_freq_caption": {
+    "value": "Die eigene Frequenz des Observers minus die des Relays, das er gehört hat; über 0 heißt also, dass das Relay tiefer liegt. Vergleiche nur innerhalb dieses Observers: Er hat selbst eine Abweichung, und beide verschieben sich mit der Temperatur. Eine große Spanne unter einer ID kann mehr als ein Sender sein. Pakete, die vom Absender selbst kamen, sind weggelassen.",
     "_ai": true
   },
   "lan_obs_signal_empty": {
@@ -43024,6 +43128,10 @@
   },
   "event_overview_period": {
     "value": "Zeitraum",
+    "_ai": true
+  },
+  "event_overview_bad_range": {
+    "value": "Wähle einen Anfang und ein Ende, mit dem Anfang vor dem Ende. Bis dahin bleibt das Diagramm, wie es war.",
     "_ai": true
   },
   "event_overview_now": {
