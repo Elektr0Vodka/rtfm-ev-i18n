@@ -17020,6 +17020,14 @@
     "value": "ID-tag",
     "_ai": true
   },
+  "map_steady_labels_label": {
+    "value": "Elk label op zijn plek houden",
+    "_ai": true
+  },
+  "map_steady_labels_hint": {
+    "value": "Elke node houdt zijn label, zodat er geen komt of gaat terwijl de kaart draait of zoomt. Labels kunnen elkaar bedekken. Net als alle labels zie je ze pas als je inzoomt.",
+    "_ai": true
+  },
   "map_telemetry_label": {
     "value": "Telemetrie (accu/temp)",
     "_ai": true
@@ -18156,6 +18164,14 @@
     "value": "Om het mesh cirkelen",
     "_ai": true
   },
+  "visualizer_controls_steady_names_title": {
+    "value": "Elke naam blijft recht onder zijn node, zodat er geen komt of gaat terwijl de graaf beweegt. Namen kunnen elkaar bedekken.",
+    "_ai": true
+  },
+  "visualizer_controls_steady_names_label": {
+    "value": "Elke naam op zijn plek houden",
+    "_ai": true
+  },
   "visualizer_controls_repulsion_title": {
     "value": "Hoe sterk nodes elkaar afstoten. Hogere waarden spreiden nodes verder uit.",
     "_ai": true
@@ -19234,6 +19250,10 @@
   },
   "openhop_rule_name": {
     "value": "Regelnaam",
+    "_ai": true
+  },
+  "openhop_rule_name_reserved": {
+    "value": "Namen die beginnen met {prefix} zijn van RichGuard, dat zo'n regel zelf verwijdert of terugzet. Kies een andere naam. Gebruik Zelf een repeater blokkeren op de RichGuard-pagina om een repeater te blokkeren.",
     "_ai": true
   },
   "openhop_rule_enabled": {
@@ -29177,7 +29197,7 @@
     "_ai": true
   },
   "spam_policy_desc": {
-    "value": "De filterregels op de OpenHop-node. De node doet het filteren. Regels met de naam rtfm-spam: worden door RichGuard geschreven en worden teruggezet als ze hier worden gewijzigd.",
+    "value": "De filterregels op de OpenHop-node. De node doet het filteren. Regels met de naam rtfm-spam: worden door RichGuard geschreven en worden teruggezet als ze hier worden gewijzigd. Een regel die je hier toevoegt is geen RichGuard-blokkade en telt daar niet mee.",
     "_ai": true
   },
   "spam_load_failed": {
@@ -29589,6 +29609,18 @@
     "value": "Afdwingen",
     "_ai": true
   },
+  "spam_block_no_rule": {
+    "value": "geen regel, alleen hier gemarkeerd",
+    "_ai": true
+  },
+  "spam_block_make_rule": {
+    "value": "Regel maken",
+    "_ai": true
+  },
+  "spam_block_drop_rule": {
+    "value": "Geen regel",
+    "_ai": true
+  },
   "spam_block_remove": {
     "value": "Verwijderen",
     "_ai": true
@@ -29777,6 +29809,7 @@
     "value": "via {path}, {time} geleden",
     "_ai": true
   },
+  "spam_held_meta_at": null,
   "spam_path_direct": {
     "value": "direct",
     "_ai": true,
@@ -29887,7 +29920,7 @@
     "_ai": true
   },
   "spam_pattern_too_broad": {
-    "value": "Dit is ruim: in de laatste {days} dagen komt het overeen met berichten van {people} bekenden. Zij komen er nog door, maar gewone berichten van nieuwe namen worden dan ook tegengehouden.",
+    "value": "Dit is ruim: in de laatste {days} dagen komt het overeen met berichten van {people} bekenden. Zij komen er nog door, maar gewone berichten van nieuwe namen worden dan ook gevangen.",
     "_ai": true
   },
   "spam_pattern_block_anyway": {
@@ -29898,12 +29931,16 @@
     "value": "Spaties aan het begin of eind van het patroon tellen ook mee.",
     "_ai": true
   },
+  "spam_pattern_openhop_end_note": {
+    "value": "Dit zoekt naar spaties of regeleinden aan het eind van een bericht. OpenHop haalt die weg voordat zijn regels de tekst zien, dus je node houdt deze berichten niet tegen. Ze worden alleen in de chat als spam gemarkeerd.",
+    "_ai": true
+  },
   "spam_pattern_known_passes": {
     "value": "bekend, gaat door",
     "_ai": true
   },
   "spam_pattern_known_stopped": {
-    "value": "bekend, zou ook worden tegengehouden",
+    "value": "bekend, zou ook worden gevangen",
     "_ai": true
   },
   "spam_pattern_spares_label": {
@@ -29922,12 +29959,40 @@
     "value": "Bekende mensen, vertrouwde namen en vertrouwde contacten worden ook tegengehouden.",
     "_ai": true
   },
+  "spam_pattern_rule_label": {
+    "value": "Wat er met een treffer gebeurt",
+    "_ai": true
+  },
+  "spam_pattern_rule_openhop": {
+    "value": "Markeren, en een regel in OpenHop maken",
+    "_ai": true
+  },
+  "spam_pattern_rule_host": {
+    "value": "Markeren, en niet doorsturen",
+    "_ai": true
+  },
+  "spam_pattern_rule_none": {
+    "value": "Alleen hier markeren, geen regel",
+    "_ai": true
+  },
+  "spam_pattern_no_rule_note": {
+    "value": "Treffers worden in deze app als spam gemarkeerd. Er komt geen regel, dus je repeater stuurt ze nog gewoon door.",
+    "_ai": true
+  },
+  "spam_pattern_everyone_note_no_rule": {
+    "value": "Berichten van bekende mensen, vertrouwde namen en vertrouwde contacten worden ook gemarkeerd.",
+    "_ai": true
+  },
+  "spam_pattern_keep_note_no_rule": {
+    "value": "Deze blijft passende berichten markeren tot je hem verwijdert, dus kijk af en toe wat hij vangt.",
+    "_ai": true
+  },
   "spam_pattern_result_everyone": {
-    "value": "{matched} van {checked} opgeslagen berichten van de afgelopen {days} dagen komen overeen. {known} daarvan zijn van bekende mensen en zouden ook worden tegengehouden.",
+    "value": "{matched} van {checked} opgeslagen berichten van de afgelopen {days} dagen komen overeen. {known} daarvan zijn van bekende mensen en zouden ook worden gevangen.",
     "_ai": true
   },
   "spam_pattern_too_broad_everyone": {
-    "value": "Het is breed: in de afgelopen {days} dagen komt het overeen met berichten van {people} bekende mensen. Die worden ook tegengehouden, net als gewoon gesprek van nieuwe namen.",
+    "value": "Het is breed: in de afgelopen {days} dagen komt het overeen met berichten van {people} bekende mensen. Die worden ook gevangen, net als gewoon gesprek van nieuwe namen.",
     "_ai": true
   },
   "spam_messages_title": {
@@ -29974,12 +30039,35 @@
     "value": "naamscore {score} | via {path} | {time} geleden",
     "_ai": true
   },
+  "spam_message_meta_at": {
+    "value": "naamscore {score} | via {path} | {time}",
+    "_ai": true
+  },
+  "spam_time_label": {
+    "value": "Hoe de tijd wordt getoond",
+    "_ai": true
+  },
+  "spam_time_ago": {
+    "value": "Hoe lang geleden",
+    "_ai": true
+  },
+  "spam_time_clock": {
+    "value": "Kloktijd",
+    "_ai": true
+  },
   "spam_message_caught": {
     "value": "Gevangen door: {block}",
     "_ai": true
   },
   "spam_message_caught_in": {
     "value": "Gevangen door: {block} in kanaal {channel}",
+    "_ai": true
+  },
+  "spam_message_end": {
+    "plural": {
+      "one": "eindigt op {count} spatie of regeleinde",
+      "other": "eindigt op {count} spaties of regeleinden"
+    },
     "_ai": true
   },
   "spam_campaigns_title": {
@@ -31409,6 +31497,10 @@
   },
   "spam_hop_chat_marked": {
     "value": "Wat de blokkade vangt wordt ook als spam gemarkeerd in je chat, behalve van vertrouwde namen en toegestane teksten.",
+    "_ai": true
+  },
+  "spam_hop_not_made": {
+    "value": "Deze blokkade is nog niet gemaakt: klik op Repeater blokkeren. Instellingen opslaan doet dat niet.",
     "_ai": true
   },
   "spam_hop_lasts": {
